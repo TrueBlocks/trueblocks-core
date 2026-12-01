@@ -1,0 +1,11 @@
+when?truncate=100
+Args: [truncate=100]
+Opts: {"truncate":100}
+Truncate:  100
+Caps:  cache,decache
+Format:  json
+{
+  "errors": [
+    "The --truncate option is only available with the --timestamps option."
+  ]
+}

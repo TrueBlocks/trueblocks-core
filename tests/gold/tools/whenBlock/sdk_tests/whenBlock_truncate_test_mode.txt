@@ -1,0 +1,12 @@
+when?timestamps&truncate=100
+Args: [timestamps truncate=100]
+Opts: {"timestamps":true,"truncate":100}
+Timestamps:  true
+Truncate:  100
+Caps:  cache,decache
+Format:  json
+{
+  "errors": [
+    "--timestamp option not tested in testMode"
+  ]
+}

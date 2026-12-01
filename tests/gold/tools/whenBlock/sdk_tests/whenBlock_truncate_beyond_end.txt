@@ -1,0 +1,12 @@
+when?timestamps&truncate=999999999
+Args: [timestamps truncate=999999999]
+Opts: {"timestamps":true,"truncate":999999999}
+Timestamps:  true
+Truncate:  999999999
+Caps:  cache,decache
+Format:  json
+{
+  "errors": [
+    "The --truncate block (999999999) is at or beyond the end of the timestamps file (5000000 blocks). Nothing to truncate."
+  ]
+}

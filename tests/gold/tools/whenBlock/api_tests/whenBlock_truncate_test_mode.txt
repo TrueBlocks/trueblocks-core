@@ -1,0 +1,6 @@
+when?timestamps&truncate=100
+{
+  "errors": [
+    "The --truncate option is not available in API mode."
+  ]
+}
