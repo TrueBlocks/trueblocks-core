@@ -1,6 +1,6 @@
-export?addrs=rhyslindmark.eth&firstBlock=4037786&lastBlock=4081450
-Args: [addrs=rhyslindmark.eth firstBlock=4037786 lastBlock=4081450]
-Opts: {"addrs":["rhyslindmark.eth"],"firstBlock":4037786,"lastBlock":4081450}
+export?addrs=0xff9387a9aae1f5daab1cd8eb0e92113ea9d19ca3&firstBlock=4037786&lastBlock=4081450
+Args: [addrs=0xff9387a9aae1f5daab1cd8eb0e92113ea9d19ca3 firstBlock=4037786 lastBlock=4081450]
+Opts: {"addrs":["0xff9387a9aae1f5daab1cd8eb0e92113ea9d19ca3"],"firstBlock":4037786,"lastBlock":4081450}
 Addrs:  [0xff9387a9aae1f5daab1cd8eb0e92113ea9d19ca3]
 FirstBlock:  4037786
 LastBlock:  4081450

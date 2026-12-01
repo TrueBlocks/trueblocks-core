@@ -1,6 +1,6 @@
-list?addrs=rhyslindmark.eth&firstBlock=4037786&lastBlock=4081406
-Args: [addrs=rhyslindmark.eth firstBlock=4037786 lastBlock=4081406]
-Opts: {"addrs":["rhyslindmark.eth"],"publisher":"0x0","firstBlock":4037786,"lastBlock":4081406}
+list?addrs=0xff9387a9aae1f5daab1cd8eb0e92113ea9d19ca3&firstBlock=4037786&lastBlock=4081406
+Args: [addrs=0xff9387a9aae1f5daab1cd8eb0e92113ea9d19ca3 firstBlock=4037786 lastBlock=4081406]
+Opts: {"addrs":["0xff9387a9aae1f5daab1cd8eb0e92113ea9d19ca3"],"publisher":"0x0","firstBlock":4037786,"lastBlock":4081406}
 Addrs:  [0xff9387a9aae1f5daab1cd8eb0e92113ea9d19ca3]
 Publisher:  0x02f2b09b33fdbd406ead954a31f98bd29a2a3492
 FirstBlock:  4037786
