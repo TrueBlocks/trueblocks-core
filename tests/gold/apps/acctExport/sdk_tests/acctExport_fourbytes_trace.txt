@@ -136,7 +136,7 @@ Format:  json
       "blockHash": "0xed86c9e1b1f83ce5879af86c37843e351abdf51e46f4ffd672da77a98b33aa85",
       "blockNumber": 9193806,
       "date": "2020-01-01 02:36:41 UTC",
-      "error": "out of gas",
+      "error": "Out of gas",
       "result": {},
       "subtraces": 0,
       "timestamp": 1577846201,

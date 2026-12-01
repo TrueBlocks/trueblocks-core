@@ -2,6 +2,30 @@
 
 This file details changes made to TrueBlocks over time. All version prior to version 3.0.0 are now no longer supported.
 
+## Unreleased
+
+chifra
+	block ranges with periods (#3946)
+		`:hourly`, `:daily`, `:weekly`, `:monthly`, `:quarterly` and `:annually` ranges no longer fail
+		("invalid block number") when they run past the end of the timestamp file; they stop at the
+		newest block. When the file is more than a day behind, a one-line warning says so.
+
+	timestamps (tslib)
+		past the end of the timestamp file, block-to-date and date-to-block lookups ask the node
+		instead of failing or guessing. Commands that showed a date of 1970 for such blocks
+		(export --verbose, list, state, tokens, chunks, status) now show the real date.
+		future dates are estimated from the newest block, not from the end of the timestamp file.
+		the in-memory copy of the timestamp file is now safe to share between concurrent daemon
+		requests (lock-free; no change in speed).
+		the timestamp file is still written only by the scraper and `chifra when --timestamps`.
+
+	config
+		default block time for mainnet, sepolia, goerli and unknown chains changed from 13 to 12
+		seconds (12-second slots since the Merge).
+
+	when
+		help text: future dates are estimated from the newest block and the chain block time.
+
 ## v6.4.5 - MAJOR REWORKING OF GO MODULES - BREAKING
 
 **See the [MIGRATIONS.md](./MIGRATIONS.md) file for detailed migration instructions.**
