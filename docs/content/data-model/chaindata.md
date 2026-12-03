@@ -26,20 +26,22 @@ The following commands produce and manage Blocks:
 
 Blocks consist of the following fields:
 
-| Field         | Description                                                   | Type                                                |
-| ------------- | ------------------------------------------------------------- | --------------------------------------------------- |
-| gasLimit      | the system-wide maximum amount of gas permitted in this block | gas                                                 |
-| hash          | the hash of the current block                                 | hash                                                |
-| blockNumber   | the number of the block                                       | blknum                                              |
-| parentHash    | hash of previous block                                        | hash                                                |
-| miner         | address of block's winning miner                              | address                                             |
-| difficulty    | the computational difficulty at this block                    | value                                               |
-| timestamp     | the Unix timestamp of the object                              | timestamp                                           |
-| date          | the timestamp as a date (calculated)                          | datetime                                            |
-| transactions  | a possibly empty array of transactions                        | [Transaction[]](/data-model/chaindata/#transaction) |
-| baseFeePerGas | the base fee for this block                                   | gas                                                 |
-| uncles        | a possibly empty array of uncle hashes                        | hash[]                                              |
-| withdrawals   | a possibly empty array of withdrawals (post Shanghai)         | [Withdrawal[]](/data-model/chaindata/#withdrawal)   |
+| Field         | Description                                                                                  | Type                                                |
+| ------------- | -------------------------------------------------------------------------------------------- | --------------------------------------------------- |
+| gasLimit      | the system-wide maximum amount of gas permitted in this block                                | gas                                                 |
+| hash          | the hash of the current block                                                                | hash                                                |
+| blockNumber   | the number of the block                                                                      | blknum                                              |
+| parentHash    | hash of previous block                                                                       | hash                                                |
+| miner         | address of block's winning miner                                                             | address                                             |
+| difficulty    | the computational difficulty at this block                                                   | value                                               |
+| timestamp     | the Unix timestamp of the object                                                             | timestamp                                           |
+| date          | the timestamp as a date (calculated)                                                         | datetime                                            |
+| transactions  | a possibly empty array of transactions                                                       | [Transaction[]](/data-model/chaindata/#transaction) |
+| baseFeePerGas | the base fee for this block                                                                  | gas                                                 |
+| blobGasUsed   | the total amount of blob gas used by the transactions in this block (post Dencun)            | gas                                                 |
+| excessBlobGas | the running excess of blob gas above the target, which sets the blob gas price (post Dencun) | gas                                                 |
+| uncles        | a possibly empty array of uncle hashes                                                       | hash[]                                              |
+| withdrawals   | a possibly empty array of withdrawals (post Shanghai)                                        | [Withdrawal[]](/data-model/chaindata/#withdrawal)   |
 
 ## Transaction
 
@@ -118,17 +120,19 @@ The following commands produce and manage Receipts:
 
 Receipts consist of the following fields:
 
-| Field            | Description                                                                | Type                                |
-| ---------------- | -------------------------------------------------------------------------- | ----------------------------------- |
-| blockHash        |                                                                            | hash                                |
-| blockNumber      |                                                                            | blknum                              |
-| contractAddress  | the address of the newly created contract, if any                          | address                             |
-| gasUsed          | the amount of gas actually used by the transaction                         | gas                                 |
-| isError          |                                                                            | bool                                |
-| logs             | a possibly empty array of logs                                             | [Log[]](/data-model/chaindata/#log) |
-| status           | `1` on transaction suceess, `null` if tx precedes Byzantium, `0` otherwise | value                               |
-| transactionHash  |                                                                            | hash                                |
-| transactionIndex |                                                                            | txnum                               |
+| Field            | Description                                                                                  | Type                                |
+| ---------------- | -------------------------------------------------------------------------------------------- | ----------------------------------- |
+| blockHash        |                                                                                              | hash                                |
+| blockNumber      |                                                                                              | blknum                              |
+| contractAddress  | the address of the newly created contract, if any                                            | address                             |
+| gasUsed          | the amount of gas actually used by the transaction                                           | gas                                 |
+| blobGasUsed      | the amount of blob gas used by the transaction (blob transactions only, post Dencun)         | gas                                 |
+| blobGasPrice     | the price per unit of blob gas paid by the transaction (blob transactions only, post Dencun) | gas                                 |
+| isError          |                                                                                              | bool                                |
+| logs             | a possibly empty array of logs                                                               | [Log[]](/data-model/chaindata/#log) |
+| status           | `1` on transaction suceess, `null` if tx precedes Byzantium, `0` otherwise                   | value                               |
+| transactionHash  |                                                                                              | hash                                |
+| transactionIndex |                                                                                              | txnum                               |
 
 ## Log
 
@@ -371,20 +375,22 @@ The following commands produce and manage LightBlocks:
 
 LightBlocks consist of the following fields:
 
-| Field         | Description                                                   | Type                                              |
-| ------------- | ------------------------------------------------------------- | ------------------------------------------------- |
-| gasLimit      | the system-wide maximum amount of gas permitted in this block | gas                                               |
-| hash          | the hash of the current block                                 | hash                                              |
-| blockNumber   | the number of the block                                       | blknum                                            |
-| parentHash    | hash of previous block                                        | hash                                              |
-| miner         | address of block's winning miner                              | address                                           |
-| difficulty    | the computational difficulty at this block                    | value                                             |
-| timestamp     | the Unix timestamp of the object                              | timestamp                                         |
-| date          | the timestamp as a date (calculated)                          | datetime                                          |
-| transactions  | a possibly empty array of transaction hashes                  | string[]                                          |
-| baseFeePerGas | the base fee for this block                                   | gas                                               |
-| uncles        | a possibly empty array of uncle hashes                        | hash[]                                            |
-| withdrawals   | a possibly empty array of withdrawals (post Shanghai)         | [Withdrawal[]](/data-model/chaindata/#withdrawal) |
+| Field         | Description                                                                                  | Type                                              |
+| ------------- | -------------------------------------------------------------------------------------------- | ------------------------------------------------- |
+| gasLimit      | the system-wide maximum amount of gas permitted in this block                                | gas                                               |
+| hash          | the hash of the current block                                                                | hash                                              |
+| blockNumber   | the number of the block                                                                      | blknum                                            |
+| parentHash    | hash of previous block                                                                       | hash                                              |
+| miner         | address of block's winning miner                                                             | address                                           |
+| difficulty    | the computational difficulty at this block                                                   | value                                             |
+| timestamp     | the Unix timestamp of the object                                                             | timestamp                                         |
+| date          | the timestamp as a date (calculated)                                                         | datetime                                          |
+| transactions  | a possibly empty array of transaction hashes                                                 | string[]                                          |
+| baseFeePerGas | the base fee for this block                                                                  | gas                                               |
+| blobGasUsed   | the total amount of blob gas used by the transactions in this block (post Dencun)            | gas                                               |
+| excessBlobGas | the running excess of blob gas above the target, which sets the blob gas price (post Dencun) | gas                                               |
+| uncles        | a possibly empty array of uncle hashes                                                       | hash[]                                            |
+| withdrawals   | a possibly empty array of withdrawals (post Shanghai)                                        | [Withdrawal[]](/data-model/chaindata/#withdrawal) |
 
 ## Base types
 

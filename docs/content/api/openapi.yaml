@@ -7,7 +7,7 @@ info:
   license:
     name: GPL 3.0
     url: http://www.gnu.org/licenses/
-  version: 6.5.0
+  version: 6.8.0
   description: >
     A REST layer over the TrueBlocks chifra command line. With `chifra daemon`, you can
     run this on your own machine, and make calls to `localhost`.
@@ -3468,6 +3468,10 @@ components:
           type: string
           format: int256
           description: "if the transaction's original sender is the accountedFor address, the amount of gas expended"
+        blobGasOut:
+          type: string
+          format: int256
+          description: "if the transaction's original sender is the accountedFor address, the amount spent on blob gas (post Dencun)"
         prevBal:
           type: string
           format: int256
@@ -3568,6 +3572,10 @@ components:
           type: string
           format: int256
           description: "if the transaction's original sender is the holder address, the amount of gas expended"
+        blobGasOut:
+          type: string
+          format: int256
+          description: "if the transaction's original sender is the holder address, the amount spent on blob gas (post Dencun)"
         selfDestructOut:
           type: string
           format: int256
@@ -3689,6 +3697,14 @@ components:
           type: number
           format: gas
           description: "the base fee for this block"
+        blobGasUsed:
+          type: number
+          format: gas
+          description: "the total amount of blob gas used by the transactions in this block (post Dencun)"
+        excessBlobGas:
+          type: number
+          format: gas
+          description: "the running excess of blob gas above the target, which sets the blob gas price (post Dencun)"
         uncles:
           type: array
           items:
@@ -3747,14 +3763,14 @@ components:
           type: string
           format: ether
           description: "if --ether is specified, the value in ether (calculated)"
-        gasPrice:
-          type: number
-          format: gas
-          description: "the number of wei per unit of gas the sender is willing to spend"
         gas:
           type: number
           format: gas
           description: "the maximum number of gas allowed for this transaction"
+        gasPrice:
+          type: number
+          format: gas
+          description: "the number of wei per unit of gas the sender is willing to spend"
         input:
           type: string
           format: bytes
@@ -3763,6 +3779,14 @@ components:
           type: object
           items:
             $ref: "#/components/schemas/receipt"
+        hasToken:
+          type: boolean
+          format: boolean
+          description: "`true` if the transaction is token related, `false` otherwise"
+        isError:
+          type: boolean
+          format: boolean
+          description: "`true` if the transaction ended in error, `false` otherwise"
         statements:
           type: array
           items:
@@ -3772,14 +3796,6 @@ components:
           type: object
           items:
             $ref: "#/components/schemas/function"
-        hasToken:
-          type: boolean
-          format: boolean
-          description: "`true` if the transaction is token related, `false` otherwise"
-        isError:
-          type: boolean
-          format: boolean
-          description: "`true` if the transaction ended in error, `false` otherwise"
         compressedTx:
           type: string
           format: string
@@ -3838,6 +3854,14 @@ components:
           type: number
           format: gas
           description: "the amount of gas actually used by the transaction"
+        blobGasUsed:
+          type: number
+          format: gas
+          description: "the amount of blob gas used by the transaction (blob transactions only, post Dencun)"
+        blobGasPrice:
+          type: number
+          format: gas
+          description: "the price per unit of blob gas paid by the transaction (blob transactions only, post Dencun)"
         isError:
           type: boolean
           format: boolean
@@ -4231,6 +4255,14 @@ components:
           type: number
           format: gas
           description: "the base fee for this block"
+        blobGasUsed:
+          type: number
+          format: gas
+          description: "the total amount of blob gas used by the transactions in this block (post Dencun)"
+        excessBlobGas:
+          type: number
+          format: gas
+          description: "the running excess of blob gas above the target, which sets the blob gas price (post Dencun)"
         uncles:
           type: array
           items:
