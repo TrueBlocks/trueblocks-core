@@ -153,7 +153,12 @@ cd \"$1\"
 exec go build -ldflags \"-X 'main.compileTime=$COMPILE_TIME'\" -o \"$2\"
 ")
 
+# Builds a Go program and rebuilds it only when something it is built from changes: the Go
+# sources, go.mod and go.sum of its own module and of each module listed in USES (modules it
+# builds against through go.work), the repo's go.work, and any EMBEDS (files it //go:embed's).
+# Test files do not trigger a rebuild. CONFIGURE_DEPENDS notices files that are added or removed.
 function(add_go_installable_program NAME MAIN_SRC DEST_DIR)
+    cmake_parse_arguments(GO "" "" "USES;EMBEDS" ${ARGN})
     get_filename_component(MAIN_SRC_ABS ${MAIN_SRC} ABSOLUTE)
     set(EXE_NAME ${NAME})
     if(WIN32)
@@ -162,9 +167,40 @@ function(add_go_installable_program NAME MAIN_SRC DEST_DIR)
 
     set(OUTPUT_FILE "${DEST_DIR}/${EXE_NAME}")
 
+    set(GO_SOURCES "")
+    foreach(MODULE_DIR ${MAIN_SRC_ABS} ${GO_USES})
+        file(GLOB_RECURSE MODULE_SOURCES CONFIGURE_DEPENDS
+            ${MODULE_DIR}/*.go ${MODULE_DIR}/go.mod ${MODULE_DIR}/go.sum)
+        list(APPEND GO_SOURCES ${MODULE_SOURCES})
+    endforeach()
+    list(FILTER GO_SOURCES EXCLUDE REGEX "_test\\.go$")
+    list(FILTER GO_SOURCES EXCLUDE REGEX "/node_modules/")
+    foreach(EMBED ${GO_EMBEDS})
+        list(APPEND GO_SOURCES ${MAIN_SRC_ABS}/${EMBED})
+    endforeach()
+    foreach(WORK_FILE ${REPO_DIR}/go.work ${REPO_DIR}/go.work.sum)
+        if(EXISTS ${WORK_FILE})
+            list(APPEND GO_SOURCES ${WORK_FILE})
+        endif()
+    endforeach()
+
+    # A deleted source leaves nothing newer than the binary, so record the file list and depend
+    # on it too. It is rewritten only when the list changes, which then forces a rebuild.
+    set(SOURCE_LIST_FILE ${CMAKE_BINARY_DIR}/go_sources_${NAME}.txt)
+    string(REPLACE ";" "\n" SOURCE_LIST "${GO_SOURCES}")
+    set(OLD_SOURCE_LIST "")
+    if(EXISTS ${SOURCE_LIST_FILE})
+        file(READ ${SOURCE_LIST_FILE} OLD_SOURCE_LIST)
+    endif()
+    if(NOT "${SOURCE_LIST}" STREQUAL "${OLD_SOURCE_LIST}")
+        file(WRITE ${SOURCE_LIST_FILE} "${SOURCE_LIST}")
+    endif()
+    list(APPEND GO_SOURCES ${SOURCE_LIST_FILE})
+
     add_custom_command(OUTPUT ${OUTPUT_FILE}
                     COMMAND sh ${CMAKE_BINARY_DIR}/go_build_with_timestamp.sh
                     ${MAIN_SRC_ABS} ${OUTPUT_FILE}
+                    DEPENDS ${GO_SOURCES}
                     COMMENT "Building ${NAME} from ${MAIN_SRC_ABS}")
 
     add_custom_target(${NAME} ALL DEPENDS ${OUTPUT_FILE})
@@ -181,8 +217,13 @@ add_go_installable_program(chifra
 
 # Only build goMaker if the submodule is present
 if(EXISTS "${CMAKE_SOURCE_DIR}/../dev-tools/goMaker/go.mod")
+    # goMaker reports the repo's version (goMaker --version). Copying here makes CMake watch the root
+    # VERSION, so editing it re-copies this file at the next make, which then rebuilds goMaker.
+    configure_file(${REPO_DIR}/VERSION ${REPO_DIR}/dev-tools/goMaker/VERSION COPYONLY)
     add_go_installable_program(goMaker
-        ${CMAKE_SOURCE_DIR}/../dev-tools/goMaker /usr/local/bin)
+        ${CMAKE_SOURCE_DIR}/../dev-tools/goMaker /usr/local/bin
+        USES ${REPO_DIR}/chifra
+        EMBEDS help.txt help_verbose.txt VERSION)
 else()
     message(STATUS "goMaker submodule not found, skipping goMaker build")
 endif()
@@ -191,7 +232,8 @@ if(NOT WIN32)
     # Only build testRunner if the submodule is present
     if(EXISTS "${CMAKE_SOURCE_DIR}/../dev-tools/testRunner/go.mod")
         add_go_installable_program(testRunner
-            ${CMAKE_SOURCE_DIR}/../dev-tools/testRunner ${BIN_DIR})
+            ${CMAKE_SOURCE_DIR}/../dev-tools/testRunner ${BIN_DIR}
+            USES ${REPO_DIR}/chifra ${REPO_DIR}/sdk)
         
         # Only add goMaker dependency if goMaker exists
         if(EXISTS "${CMAKE_SOURCE_DIR}/../dev-tools/goMaker/go.mod")
