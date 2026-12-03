@@ -1,0 +1,117 @@
+transactions?transactions=19426586.0
+Args: [transactions=19426586.0]
+Opts: {"transactions":["19426586.0"]}
+Transactions:  [19426586.0]
+Caps:  cache,decache,ether
+Format:  json
+{
+  "data": [
+    {
+      "blockHash": "0xdb672c41cfd47c84ddb478ffde5a09b76964f77dceca0e62bdf719c965d73e7f",
+      "blockNumber": 19426586,
+      "date": "2024-03-13 13:55:23 UTC",
+      "ether": "0",
+      "from": "0x27df4fb207b1314a6964e7ec459f071d5f3ad90a",
+      "gas": 300000,
+      "gasCost": 11984129487972518,
+      "gasPrice": 61871454397,
+      "gasUsed": 193694,
+      "hash": "0xd90b5a38ed360ae1ceb5100df8898be234375d364ac8888cefce65a0d48057b5",
+      "input": "0x91f5c3be00000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000001286d1a000000000000000000000000000000000000000000000000003f39502e35314700000000000000000000000000000000000000000000000000000000000000a0000000000000000000000000ef97b8a6cbb72feeccf5bc5e897078e9e53ee0a40000000000000000000000000000000000000000000000000000000065f1b0ad000000000000000000000000000000000000000000000003276accb74db21c0b000000000000000000000000000000000000000000000000000000358bb28840000000000000000000000000000000000000000000000000000000000000002bc02aaa39b223fe8d0a0e5c4f27ead9083c756cc20001f4a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000000000000000000000000000000000000000000",
+      "nonce": 118,
+      "receipt": {
+        "contractAddress": "0x0",
+        "effectiveGasPrice": 61871454397,
+        "gasUsed": 193694,
+        "logs": [
+          {
+            "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+            "data": "0x000000000000000000000000000000000000000000000003276accb74db21c0b",
+            "date": "2024-03-13 13:55:23 UTC",
+            "logIndex": 0,
+            "timestamp": 1710338123,
+            "topics": [
+              "0xe1fffcc4923d04b559f4d29a8bfc6cda04eb5b0d3c460751c2402c5c5cc9109c",
+              "0x000000000000000000000000ef97b8a6cbb72feeccf5bc5e897078e9e53ee0a4"
+            ]
+          },
+          {
+            "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "data": "0x000000000000000000000000000000000000000000000000000000358d117c00",
+            "date": "2024-03-13 13:55:23 UTC",
+            "logIndex": 1,
+            "timestamp": 1710338123,
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x00000000000000000000000088e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+              "0x000000000000000000000000ef97b8a6cbb72feeccf5bc5e897078e9e53ee0a4"
+            ]
+          },
+          {
+            "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+            "data": "0x000000000000000000000000000000000000000000000003276accb74db21c0b",
+            "date": "2024-03-13 13:55:23 UTC",
+            "logIndex": 2,
+            "timestamp": 1710338123,
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x000000000000000000000000ef97b8a6cbb72feeccf5bc5e897078e9e53ee0a4",
+              "0x00000000000000000000000088e6a0c2ddd26feeb64f039a2c41296fcb3f5640"
+            ]
+          },
+          {
+            "address": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+            "data": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffca72ee8400000000000000000000000000000000000000000000000003276accb74db21c0b0000000000000000000000000000000000003e2073763b1e5f4be8f9441e72600000000000000000000000000000000000000000000000006d21803247f11526000000000000000000000000000000000000000000000000000000000002f3d8",
+            "date": "2024-03-13 13:55:23 UTC",
+            "logIndex": 3,
+            "timestamp": 1710338123,
+            "topics": [
+              "0xc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67",
+              "0x000000000000000000000000e592427a0aece92de3edee1f18e0157c05861564",
+              "0x000000000000000000000000ef97b8a6cbb72feeccf5bc5e897078e9e53ee0a4"
+            ]
+          },
+          {
+            "address": "0xef97b8a6cbb72feeccf5bc5e897078e9e53ee0a4",
+            "data": "0x",
+            "date": "2024-03-13 13:55:23 UTC",
+            "logIndex": 4,
+            "timestamp": 1710338123,
+            "topics": [
+              "0xe56cca97ffa59b00b9b5f0a383a4b57ee49c365ba9a658494174f8e80bd01c16"
+            ]
+          },
+          {
+            "address": "0x72ab6e3ca289b854e171e3e54efc0d60c3ebc9b0",
+            "data": "0x000000000000000000000000000000000000000000000000003f39502e353147",
+            "date": "2024-03-13 13:55:23 UTC",
+            "logIndex": 5,
+            "timestamp": 1710338123,
+            "topics": [
+              "0x9fd19661a36caebc6fa05e2164a79b6a9356b7d8342f0cfaca8b0c389e3f059d",
+              "0x0000000000000000000000000000000000000000000000000000000000000001",
+              "0x000000000000000000000000e94f1fa4f27d9d288ffea234bb62e1fbc086ca0c",
+              "0x000000000000000000000000ef97b8a6cbb72feeccf5bc5e897078e9e53ee0a4"
+            ]
+          }
+        ],
+        "status": 1
+      },
+      "timestamp": 1710338123,
+      "to": "0xef97b8a6cbb72feeccf5bc5e897078e9e53ee0a4",
+      "traces": [],
+      "transactionIndex": 0,
+      "value": "0"
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

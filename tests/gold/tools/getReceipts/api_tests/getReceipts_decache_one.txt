@@ -2,7 +2,7 @@ receipts?transactions=46147.0&decache
 {
   "data": [
     {
-      "msg": "1 items totaling 405 bytes were removed from the receipts cache."
+      "msg": "1 items totaling 429 bytes were removed from the receipts cache."
     }
   ],
   "meta": {

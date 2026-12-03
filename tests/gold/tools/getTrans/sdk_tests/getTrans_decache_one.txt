@@ -8,7 +8,7 @@ Format:  json
 {
   "data": [
     {
-      "msg": "1 items totaling 405 bytes were removed from the transactions cache."
+      "msg": "1 items totaling 429 bytes were removed from the transactions cache."
     }
   ],
   "meta": {

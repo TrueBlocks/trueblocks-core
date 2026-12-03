@@ -182,70 +182,20 @@ TEST[DATE|TIME] priceSource:            3558.538741 (uniswap)
 TEST[DATE|TIME] --------------------------------------------------- 
 TEST[DATE|TIME] Trial balance:
 TEST[DATE|TIME]    prevBal:             0.0155
-TEST[DATE|TIME]    begBal:              0.0155 (0.004176659358416896)
+TEST[DATE|TIME]    begBal:              0.0155 (0)
 TEST[DATE|TIME]    totalIn:             0
-TEST[DATE|TIME]    totalOut:            0.0004177577916304
-TEST[DATE|TIME]    amountNet:           -0.0004177577916304
+TEST[DATE|TIME]    totalOut:            0.004594417150047296
+TEST[DATE|TIME]    amountNet:           -0.004594417150047296
 TEST[DATE|TIME]                        ======================= 
 TEST[DATE|TIME]    endBal:              0.010905582849952704 (0)
-TEST[DATE|TIME]    endBalCalc:          0.0150822422083696
+TEST[DATE|TIME]    endBalCalc:          0.010905582849952704
 TEST[DATE|TIME] --------------------------------------------------- 
 TEST[DATE|TIME]    gasOut:              0.0004177577916304
-TEST[DATE|TIME]    material:            true
-TEST[DATE|TIME]    reconciled:          false
-TEST[DATE|TIME]  ^^ we need to fix this ^^
-TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Top-level ETH transfer debugFailed to reconcile, falling back to traces
-TEST[DATE|TIME] Fetched and converted trace-based ETH transfer to statement
-TEST[DATE|TIME] XXX =============[ traces ]======================
-TEST[DATE|TIME] XXX Case 4: Last statement in block with prior
-TEST[DATE|TIME] XXX Block: 19559596 Tx: 31 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
-TEST[DATE|TIME] =========================================================
-TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
-TEST[DATE|TIME] =========================================================
-TEST[DATE|TIME] blockNumber:         19559596
-TEST[DATE|TIME] source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
-TEST[DATE|TIME] str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
-TEST[DATE|TIME] source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
-TEST[DATE|TIME] str1 (call/data):    getReserves()
-TEST[DATE|TIME] first:               0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
-TEST[DATE|TIME] reversed:            false
-TEST[DATE|TIME] float0:              7.734229549e+24
-TEST[DATE|TIME] float1:              2.173428509e+21
-TEST[DATE|TIME] float2:              1
-TEST[DATE|TIME] bigPrice:            3558.538741
-TEST[DATE|TIME] price:               3558.538741
-TEST[DATE|TIME] source:              uniswap
-TEST[DATE|TIME] ===================================================
-TEST[DATE|TIME] Previous:               19559592 252 ( true )
-TEST[DATE|TIME] Current:                19559596 31 ( true )
-TEST[DATE|TIME] Next:                   19559600 63 ( true )
-TEST[DATE|TIME] accountedFor:           0x9726bed3d2e3b4b6221d4eec4f35ea22b7198f57
-TEST[DATE|TIME] sender:                 0x9726bed3d2e3b4b6221d4eec4f35ea22b7198f57  ==>  0x9726bed3d2e3b4b6221d4eec4f35ea22b7198f57
-TEST[DATE|TIME] asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
-TEST[DATE|TIME] hash:                   0xa364350c7392cba8001abd51b678b44f0a5fc286c0e4a42555ebf21466839e5e
-TEST[DATE|TIME] timestamp:              1711957643
-TEST[DATE|TIME] blockNumber:            19559596.31.0
-TEST[DATE|TIME] priceSource:            3558.538741 (uniswap)
-TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME] Trial balance:
-TEST[DATE|TIME]    prevBal:             0.0150822422083696
-TEST[DATE|TIME]    begBal:              0.0150822422083696 (0)
-TEST[DATE|TIME]    totalIn:             0
-TEST[DATE|TIME]    totalOut:            0.0004177577916304
-TEST[DATE|TIME]    amountNet:           -0.0004177577916304
-TEST[DATE|TIME]                        ======================= 
-TEST[DATE|TIME]    endBal:              0.0146644844167392 (0)
-TEST[DATE|TIME]    endBalCalc:          0.0146644844167392
-TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME]    gasOut:              0.0004177577916304
+TEST[DATE|TIME]    blobGasOut:          0.004176659358416896
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Trace-based statement is material - appending. reconciled: true
+TEST[DATE|TIME] Top-level statement is material and reconciled - appending
 TEST[DATE|TIME] No log transfers to process
 TEST[DATE|TIME] ~~~ Leaving: 19559596.31 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
@@ -264,7 +214,6 @@ TEST[DATE|TIME] XXX Case 1: Only statement in block
 TEST[DATE|TIME] XXX Block: 19559600 Tx: 63 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
 TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
 TEST[DATE|TIME] XXX ================================================
-TEST[DATE|TIME] Discrepancy detected for 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee at block 19559600 running: 14664484416739200 chain: 10905582849952704
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -296,70 +245,20 @@ TEST[DATE|TIME] priceSource:            3558.538741 (uniswap)
 TEST[DATE|TIME] --------------------------------------------------- 
 TEST[DATE|TIME] Trial balance:
 TEST[DATE|TIME]    prevBal:             0.010905582849952704
-TEST[DATE|TIME]    begBal:              0.010905582849952704 (0.00469874184159232)
+TEST[DATE|TIME]    begBal:              0.010905582849952704 (0)
 TEST[DATE|TIME]    totalIn:             0
-TEST[DATE|TIME]    totalOut:            0.000392298811766632
-TEST[DATE|TIME]    amountNet:           -0.000392298811766632
+TEST[DATE|TIME]    totalOut:            0.005091040653358952
+TEST[DATE|TIME]    amountNet:           -0.005091040653358952
 TEST[DATE|TIME]                        ======================= 
 TEST[DATE|TIME]    endBal:              0.005814542196593752 (0)
-TEST[DATE|TIME]    endBalCalc:          0.010513284038186072
+TEST[DATE|TIME]    endBalCalc:          0.005814542196593752
 TEST[DATE|TIME] --------------------------------------------------- 
 TEST[DATE|TIME]    gasOut:              0.000392298811766632
-TEST[DATE|TIME]    material:            true
-TEST[DATE|TIME]    reconciled:          false
-TEST[DATE|TIME]  ^^ we need to fix this ^^
-TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Top-level ETH transfer debugFailed to reconcile, falling back to traces
-TEST[DATE|TIME] Fetched and converted trace-based ETH transfer to statement
-TEST[DATE|TIME] XXX =============[ traces ]======================
-TEST[DATE|TIME] XXX Case 4: Last statement in block with prior
-TEST[DATE|TIME] XXX Block: 19559600 Tx: 63 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
-TEST[DATE|TIME] =========================================================
-TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
-TEST[DATE|TIME] =========================================================
-TEST[DATE|TIME] blockNumber:         19559600
-TEST[DATE|TIME] source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
-TEST[DATE|TIME] str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
-TEST[DATE|TIME] source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
-TEST[DATE|TIME] str1 (call/data):    getReserves()
-TEST[DATE|TIME] first:               0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
-TEST[DATE|TIME] reversed:            false
-TEST[DATE|TIME] float0:              7.734229549e+24
-TEST[DATE|TIME] float1:              2.173428509e+21
-TEST[DATE|TIME] float2:              1
-TEST[DATE|TIME] bigPrice:            3558.538741
-TEST[DATE|TIME] price:               3558.538741
-TEST[DATE|TIME] source:              uniswap
-TEST[DATE|TIME] ===================================================
-TEST[DATE|TIME] Previous:               19559596 31 ( true )
-TEST[DATE|TIME] Current:                19559600 63 ( true )
-TEST[DATE|TIME] Next:                   19723830 92 ( true )
-TEST[DATE|TIME] accountedFor:           0x9726bed3d2e3b4b6221d4eec4f35ea22b7198f57
-TEST[DATE|TIME] sender:                 0x9726bed3d2e3b4b6221d4eec4f35ea22b7198f57  ==>  0x9726bed3d2e3b4b6221d4eec4f35ea22b7198f57
-TEST[DATE|TIME] asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
-TEST[DATE|TIME] hash:                   0x21c63f18adbf138f94b2c06df9291ae29bffb58176987eb2f127e679fee4207e
-TEST[DATE|TIME] timestamp:              1711957691
-TEST[DATE|TIME] blockNumber:            19559600.63.0
-TEST[DATE|TIME] priceSource:            3558.538741 (uniswap)
-TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME] Trial balance:
-TEST[DATE|TIME]    prevBal:             0.010513284038186072
-TEST[DATE|TIME]    begBal:              0.010513284038186072 (0)
-TEST[DATE|TIME]    totalIn:             0
-TEST[DATE|TIME]    totalOut:            0.000392298811766632
-TEST[DATE|TIME]    amountNet:           -0.000392298811766632
-TEST[DATE|TIME]                        ======================= 
-TEST[DATE|TIME]    endBal:              0.01012098522641944 (0)
-TEST[DATE|TIME]    endBalCalc:          0.01012098522641944
-TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME]    gasOut:              0.000392298811766632
+TEST[DATE|TIME]    blobGasOut:          0.00469874184159232
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Trace-based statement is material - appending. reconciled: true
+TEST[DATE|TIME] Top-level statement is material and reconciled - appending
 TEST[DATE|TIME] No log transfers to process
 TEST[DATE|TIME] ~~~ Leaving: 19559600.63 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
@@ -378,7 +277,6 @@ TEST[DATE|TIME] XXX Case 1: Only statement in block
 TEST[DATE|TIME] XXX Block: 19723830 Tx: 92 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
 TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
 TEST[DATE|TIME] XXX ================================================
-TEST[DATE|TIME] Discrepancy detected for 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee at block 19723830 running: 10120985226419440 chain: 5814542196593752
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================

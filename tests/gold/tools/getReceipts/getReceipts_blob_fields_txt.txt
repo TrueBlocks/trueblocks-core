@@ -1,0 +1,6 @@
+chifra receipts  19973190.3
+TEST[DATE|TIME] Transactions:  [19973190.3]
+TEST[DATE|TIME] Caps:  cache,decache
+TEST[DATE|TIME] Format:  txt
+blockNumber	transactionIndex	transactionHash	status	gasUsed	blobGasUsed	blobGasPrice	logsCnt	isError
+19973190	3	0x71dafb7abec6d6051f01491ced5a4212b7780c3416079ec40ad28ac65746b43e	1	328516	131072	1	6	false

@@ -1,0 +1,6 @@
+chifra transactions  19973190.3
+TEST[DATE|TIME] Transactions:  [19973190.3]
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+blockNumber	transactionIndex	timestamp	date	from	to	value	gasPrice	gasUsed	gasCost	blobGasPrice	blobGasUsed	blobGasCost	hash	isError	encoding	type	ether
+19973190	3	1716957575	2024-05-29 04:39:35 UTC	0x000000633b68f5d8d3a86593ebb815b4663bcbe0	0x06a9ab27c7e2255df1815e6cc0168d7755feb19a	1000000000	14866630299	328516	4883925919306284	1	131072	131072	0x71dafb7abec6d6051f01491ced5a4212b7780c3416079ec40ad28ac65746b43e	false	0xef16e845	0x3	0.000000001
