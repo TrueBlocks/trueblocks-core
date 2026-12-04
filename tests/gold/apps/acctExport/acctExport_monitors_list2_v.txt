@@ -4,7 +4,7 @@ TEST[DATE|TIME] List:  true
 TEST[DATE|TIME] Verbose:  true
 TEST[DATE|TIME] Caps:  cache,decache
 TEST[DATE|TIME] Format:  csv
-Error: Do not provide addresses with --list or --count.
+Error: The addrs and --list options may not be used together.
 Usage:
   chifra monitors [flags] <address> [address...]
 
