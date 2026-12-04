@@ -720,6 +720,31 @@ paths:
           explode: true
           schema:
             type: boolean
+        - name: truncate
+          description: remove appearances after this block and mark the monitor as scanned only to it
+          required: false
+          style: form
+          in: query
+          explode: true
+          schema:
+            type: number
+            format: blknum
+        - name: all
+          description: for --truncate only, truncate every monitor rather than the given addresses
+          required: false
+          style: form
+          in: query
+          explode: true
+          schema:
+            type: boolean
+        - name: dryRun
+          description: for --truncate only, show what would be removed without changing anything
+          required: false
+          style: form
+          in: query
+          explode: true
+          schema:
+            type: boolean
         - name: chain
           description: the chain to use
           required: false
