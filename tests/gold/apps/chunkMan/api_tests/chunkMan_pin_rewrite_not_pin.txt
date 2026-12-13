@@ -1,6 +1,6 @@
 chunks?mode=manifest&rewrite
 {
   "errors": [
-    "The --rewrite option is only available with the --pin option."
+    "The --rewrite option is only available with --pin or --remote."
   ]
 }

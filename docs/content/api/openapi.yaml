@@ -2801,7 +2801,7 @@ paths:
             type: number
             format: float64
         - name: rewrite
-          description: for the --pin --deep mode only, writes the manifest back to the index folder (see notes)
+          description: with --pin, writes the manifest to the index folder rather than a temp folder (see notes); with --remote, saves the downloaded manifest over the local one
           required: false
           style: form
           in: query
