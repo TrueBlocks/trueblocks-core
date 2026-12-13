@@ -107,7 +107,7 @@ endif()
 
 # ----------------------------------------------------------------------------
 add_custom_target(generate
-    COMMAND goMaker
+    COMMAND ${BIN_DIR}/goMaker
     COMMAND ${CMAKE_COMMAND} -E chdir ${REPO_DIR}/chifra make generate
     COMMAND ${CMAKE_COMMAND} -E chdir ${REPO_DIR}/sdk make generate
     COMMAND ${CMAKE_COMMAND} -E chdir ${REPO_DIR}/examples make generate
@@ -221,7 +221,7 @@ if(EXISTS "${CMAKE_SOURCE_DIR}/../dev-tools/goMaker/go.mod")
     # VERSION, so editing it re-copies this file at the next make, which then rebuilds goMaker.
     configure_file(${REPO_DIR}/VERSION ${REPO_DIR}/dev-tools/goMaker/VERSION COPYONLY)
     add_go_installable_program(goMaker
-        ${CMAKE_SOURCE_DIR}/../dev-tools/goMaker /usr/local/bin
+        ${CMAKE_SOURCE_DIR}/../dev-tools/goMaker ${BIN_DIR}
         USES ${REPO_DIR}/chifra
         EMBEDS help.txt help_verbose.txt VERSION)
 else()
