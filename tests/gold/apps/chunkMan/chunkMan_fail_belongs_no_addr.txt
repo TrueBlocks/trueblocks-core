@@ -3,7 +3,7 @@ TEST[DATE|TIME] Mode:  index
 TEST[DATE|TIME] Publisher:  0x02f2b09b33fdbd406ead954a31f98bd29a2a3492
 TEST[DATE|TIME] Belongs:  [2287625]
 TEST[DATE|TIME] Format:  json
-Error: Please specify at least one valid Ethereum address.
+Error: The --belongs option is only available with the blocks option.
 Usage:
   chifra chunks <mode> [flags] [blocks...] [address...]
 
@@ -25,6 +25,7 @@ Flags:
   -L, --last_block uint    last block to process (inclusive)
   -m, --max_addrs uint     the max number of addresses to process in a given chunk
   -D, --deep               if true, dig more deeply during checking (manifest only)
+      --sample float       for --deep only, check a random percentage of the chunks (for example, 5 for five percent)
   -e, --rewrite            for the --pin --deep mode only, writes the manifest back to the index folder (see notes)
   -l, --list               for the pins mode only, list the remote pins (hidden)
   -u, --unpin              for the pins mode only, if true reads local ./unpins file for valid CIDs and remotely unpins each (skips non-CIDs) (hidden)

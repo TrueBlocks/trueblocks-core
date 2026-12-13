@@ -9,6 +9,6 @@ Verbose:  true
 Format:  json
 {
   "errors": [
-    "Choose either --verbose or --belongs, not both."
+    "The --belongs and --verbose options may not be used together."
   ]
 }
