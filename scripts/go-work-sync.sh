@@ -79,11 +79,11 @@ find . -type f -name 'go.mod' | while read -r modfile; do
     fi
 
     if [ "$isSdk" = false ] && [ "$isChifra" = false ] && [ "$isGoMaker" = false ] && [ "$isNode" = false ]; then
-        go get github.com/TrueBlocks/trueblocks-sdk/v6@latest
+        go get github.com/TrueBlocks/trueblocks-sdk/v6@upgrade
     fi
 
     if [ "$isChifra" = false ]; then
-        go get github.com/TrueBlocks/trueblocks-chifra/v6@latest
+        go get github.com/TrueBlocks/trueblocks-chifra/v6@upgrade
     fi
 
     go mod tidy >/dev/null 2>&1
