@@ -31,6 +31,7 @@ Flags:
   -U, --count               for --appearances mode only, display only the count of records
   -c, --first_record uint   the first record to process
   -e, --max_records uint    the maximum number of records to process (default 250)
+      --max_traces uint     for --traces only, a mainnet transaction in the fall 2016 DDoS window with more than this many traces is shown as one placeholder trace (hidden) (default 250)
   -N, --relevant            for log and accounting export only, export only logs relevant to one of the given export addresses
   -m, --emitter strings     for the --logs option only, filter logs to show only those logs emitted by the given address(es)
   -B, --topic strings       for the --logs option only, filter logs to show only those with this topic(s)

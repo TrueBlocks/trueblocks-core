@@ -1,0 +1,27 @@
+chifra traces  0x343ba476313771d4431018d7d2e935eba2bfe26d5be3e6cb84af6817fd0e4309 --max_traces 1 --fmt json
+TEST[DATE|TIME] Transactions:  [0x343ba476313771d4431018d7d2e935eba2bfe26d5be3e6cb84af6817fd0e4309]
+TEST[DATE|TIME] MaxTraces:  1
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+{
+  "data": [
+    {
+      "action": {
+        "callType": "ddos",
+        "from": "0xdd05dd05dd05dd05dd05dd05dd05dd05dd05dd05",
+        "input": "0xdd05",
+        "to": "0xdd05dd05dd05dd05dd05dd05dd05dd05dd05dd05",
+        "value": "490372688211999273"
+      },
+      "blockHash": "0x86a0d17255a65e6bd660dd7e8f747350c15bcc3d270b12ec9bd9ab16d189a3b3",
+      "blockNumber": 2608034,
+      "date": "2016-11-11 16:03:57 UTC",
+      "result": {},
+      "subtraces": 0,
+      "timestamp": 1478880237,
+      "traceAddress": [],
+      "transactionHash": "0x343ba476313771d4431018d7d2e935eba2bfe26d5be3e6cb84af6817fd0e4309",
+      "transactionIndex": 5
+    }
+  ]
+}

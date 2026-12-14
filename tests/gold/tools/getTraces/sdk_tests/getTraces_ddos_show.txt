@@ -1,33 +1,53 @@
-traces?transactions=0x37c469573ca24f538d91f39e9d0b8d49927a36d70496ef74521cbf5c44a056d4
-Args: [transactions=0x37c469573ca24f538d91f39e9d0b8d49927a36d70496ef74521cbf5c44a056d4]
-Opts: {"transactions":["0x37c469573ca24f538d91f39e9d0b8d49927a36d70496ef74521cbf5c44a056d4"]}
-Transactions:  [0x37c469573ca24f538d91f39e9d0b8d49927a36d70496ef74521cbf5c44a056d4]
+traces?transactions=0x343ba476313771d4431018d7d2e935eba2bfe26d5be3e6cb84af6817fd0e4309&maxTraces=1000
+Args: [transactions=0x343ba476313771d4431018d7d2e935eba2bfe26d5be3e6cb84af6817fd0e4309 maxTraces=1000]
+Opts: {"transactions":["0x343ba476313771d4431018d7d2e935eba2bfe26d5be3e6cb84af6817fd0e4309"],"maxTraces":1000}
+Transactions:  [0x343ba476313771d4431018d7d2e935eba2bfe26d5be3e6cb84af6817fd0e4309]
+MaxTraces:  1000
 Caps:  cache,decache,ether
 Format:  json
 {
   "data": [
     {
       "action": {
-        "from": "0xd31f381ad54386895852f311fc3be2008c88cb27",
-        "gas": 179014,
-        "init": "0x6060604052604...000000000000000",
+        "from": "0x42c8fcbc73d625f1d258a32915b6a573095de93d",
+        "gas": 5021,
+        "init": "0x606060405273fb6916095ca1df60bb79ce92ce3ea74c37c5d359ff",
         "to": "0x0",
+        "value": "490372688211999273"
+      },
+      "blockHash": "0x86a0d17255a65e6bd660dd7e8f747350c15bcc3d270b12ec9bd9ab16d189a3b3",
+      "blockNumber": 2608034,
+      "date": "2016-11-11 16:03:57 UTC",
+      "result": {
+        "address": "0x9bd20e68b22f63c651a30f2cdbf6d539e465f83c",
+        "gasUsed": 5021
+      },
+      "subtraces": 1,
+      "timestamp": 1478880237,
+      "traceAddress": [],
+      "transactionHash": "0x343ba476313771d4431018d7d2e935eba2bfe26d5be3e6cb84af6817fd0e4309",
+      "transactionIndex": 5,
+      "type": "create"
+    },
+    {
+      "action": {
+        "address": "0x9bd20e68b22f63c651a30f2cdbf6d539e465f83c",
+        "balance": "490372688211999273",
+        "refundAddress": "0xfb6916095ca1df60bb79ce92ce3ea74c37c5d359",
         "value": "0"
       },
-      "blockHash": "0x7d7e699feaf7658d34e9e8b637021824bc15dda1e8ddc626bf33dab01153e6a2",
-      "blockNumber": 2597783,
-      "date": "2016-11-09 22:57:22 UTC",
-      "result": {
-        "address": "0x5e1432b1646716c7b2d15f6b670a406dd00b0598",
-        "code": "0x606060405260e...b50505050508156",
-        "gasUsed": 79014
-      },
+      "blockHash": "0x86a0d17255a65e6bd660dd7e8f747350c15bcc3d270b12ec9bd9ab16d189a3b3",
+      "blockNumber": 2608034,
+      "date": "2016-11-11 16:03:57 UTC",
+      "result": {},
       "subtraces": 0,
-      "timestamp": 1478732242,
-      "traceAddress": [],
-      "transactionHash": "0x37c469573ca24f538d91f39e9d0b8d49927a36d70496ef74521cbf5c44a056d4",
-      "transactionIndex": 24,
-      "type": "create"
+      "timestamp": 1478880237,
+      "traceAddress": [
+        0
+      ],
+      "transactionHash": "0x343ba476313771d4431018d7d2e935eba2bfe26d5be3e6cb84af6817fd0e4309",
+      "transactionIndex": 5,
+      "type": "suicide"
     }
   ],
   "meta": {

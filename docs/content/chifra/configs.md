@@ -105,8 +105,6 @@ configuration per chain.
 | cache_traces        | If true, queried traces are cached<br />false                                                                                       |
 | ether_rounding      | When doing reconciliations, round to this number of decimals places<br />18                                                         |
 | start_when_deployed | For smart contracts only, if `true`, start scan when contract is first deployed. If `false`, scan entire history (slower)<br />true |
-| max_traces          | For any given transaction, limit number of traces to this number<br />250                                                           |
-| skip_ddos           | Skip over 2016 dDos attacks<br />true                                                                                               |
 |                     |                                                                                                                                     |
 | [display]           |                                                                                                                                     |
 | format              | Display format when exporting transactions (search source code)<br />STR_DISPLAY_TRANSACTION                                        |
@@ -143,15 +141,6 @@ configuration per chain.
 |                   |                                                                    |
 | [enabled]         |                                                                    |
 | download_manifest | If true, download the index manifest prior to processing<br />true |
-
-<div style="padding:2px;padding-left:10px;background-color:green;color:white">getTraces.toml for chifra traces</div>
-
-| Item       | Description / Default                                                                 |
-| ---------- | ------------------------------------------------------------------------------------- |
-|            |                                                                                       |
-| [settings] |                                                                                       |
-| skip_ddos  | If true, skip over September 2016 dDos transactions<br />true                         |
-| max        | If `skip_ddos` is `true`, this number of traces defines a 'dDos' transaction<br />250 |
 
 <div style="padding:2px;padding-left:10px;background-color:green;color:white">ethslurp.toml for chifra slurp</div>
 
