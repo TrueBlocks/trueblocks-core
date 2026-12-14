@@ -5,6 +5,7 @@ export?addrs=0xbb9bc244d798123fde783fcc1c72d3bb8c189413&maxRecords=3&neighbors&v
       "address": "0x17cd41543a3c3c77d5e372704c9577df09eea003",
       "blockNumber": 1428757,
       "date": "2016-04-30 01:42:58 UTC",
+      "reason": "trace",
       "timestamp": 1461980578,
       "transactionIndex": 0
     },
@@ -12,6 +13,7 @@ export?addrs=0xbb9bc244d798123fde783fcc1c72d3bb8c189413&maxRecords=3&neighbors&v
       "address": "0x793ea9692ada1900fbd0b80fffec6e431fe8b391",
       "blockNumber": 1428757,
       "date": "2016-04-30 01:42:58 UTC",
+      "reason": "from",
       "timestamp": 1461980578,
       "transactionIndex": 0
     },
@@ -20,6 +22,7 @@ export?addrs=0xbb9bc244d798123fde783fcc1c72d3bb8c189413&maxRecords=3&neighbors&v
       "addressName": "DAO Drain 116 Extra Balance Acct",
       "blockNumber": 1428757,
       "date": "2016-04-30 01:42:58 UTC",
+      "reason": "trace",
       "timestamp": 1461980578,
       "transactionIndex": 0
     }
