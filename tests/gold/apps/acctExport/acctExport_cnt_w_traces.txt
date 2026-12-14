@@ -5,7 +5,7 @@ TEST[DATE|TIME] Count:  true
 TEST[DATE|TIME] LastBlock:  15508000
 TEST[DATE|TIME] Caps:  cache,decache,ether
 TEST[DATE|TIME] Format:  txt
-Error: The --count option is not available with --logs, --traces, or --neighbors.
+Error: The --count option is not available with --logs or --traces.
 Usage:
   chifra export [flags] <address> [address...] [topics...] [fourbytes...]
 

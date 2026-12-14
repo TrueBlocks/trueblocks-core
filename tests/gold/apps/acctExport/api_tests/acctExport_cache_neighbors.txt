@@ -2,9 +2,13 @@ export?addrs=0x04fe1f0c597fbc65700f4fba6f87501edc20e665&firstBlock=10277780&last
 {
   "data": [
     {
-      "address": "0x04fe1f0c597fbc65700f4fba6f87501edc20e665",
+      "address": "0x7fc3be02c7f18b24a98870c543fd0ec3c25f3ff9",
       "blockNumber": 10277780,
-      "reason": "self",
+      "transactionIndex": 88
+    },
+    {
+      "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "blockNumber": 10277780,
       "transactionIndex": 88
     }
   ],

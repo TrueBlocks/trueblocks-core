@@ -1,19 +1,25 @@
-export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&neighbors&firstBlock=0&lastBlock=10
+export?addrs=0xa1e4380a3b1f749673e270229993ee55f35663b4&neighbors&firstBlock=46000&lastBlock=47000
 {
   "data": [
     {
-      "address": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
-      "blockNumber": 1,
-      "transactionIndex": 99999,
-      "traceIndex": "",
-      "reason": "miner"
+      "address": "0x5df9b87991262f6ba471f09758cde1c0fc1de734",
+      "blockNumber": 46147,
+      "transactionIndex": 0
     },
     {
-      "address": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
-      "blockNumber": 5,
-      "transactionIndex": 99999,
-      "traceIndex": "",
-      "reason": "miner"
+      "address": "0xc9d4035f4a9226d50f79b73aafb5d874a1b6537e",
+      "blockNumber": 46214,
+      "transactionIndex": 0
+    },
+    {
+      "address": "0x5df9b87991262f6ba471f09758cde1c0fc1de734",
+      "blockNumber": 46219,
+      "transactionIndex": 0
+    },
+    {
+      "address": "0x9a049f5d18c239efaa258af9f3e7002949a977a0",
+      "blockNumber": 46402,
+      "transactionIndex": 0
     }
   ],
   "meta": {
@@ -24,16 +30,6 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&neighbors&firstBlock=0&l
     "unripe": "0xdeadbeef",
     "chainId": 1,
     "networkId": 1,
-    "chain": "mainnet",
-    "first_block": "0xdeadbeef",
-    "last_block": "0xdeadbeef",
-    "accountedFor": {
-      "tags": "",
-      "address": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
-      "name": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
-      "symbol": "",
-      "source": "",
-      "decimals": 18,
-    }
+    "chain": "mainnet"
   }
 }

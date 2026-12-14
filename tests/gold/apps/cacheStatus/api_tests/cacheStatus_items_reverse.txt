@@ -1,4 +1,4 @@
-status?modes=maps&maxRecords=100
+status?modes=reverse&maxRecords=100
 {
   "data": [],
   "meta": {
@@ -12,6 +12,6 @@ status?modes=maps&maxRecords=100
     "chain": "mainnet"
   },
   "errors": [
-    "no files were found in the [maps] caches"
+    "no files were found in the [reverse] caches"
   ]
 }

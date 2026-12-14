@@ -1,9 +1,12 @@
-chifra export  0x05a56e2d52c817161883f50c441c3228cfe54d9f --neighbors --first_block 0 --last_block 10
-TEST[DATE|TIME] Addrs:  [0x05a56e2d52c817161883f50c441c3228cfe54d9f]
+chifra export  0xa1e4380a3b1f749673e270229993ee55f35663b4 --neighbors --first_block 46000 --last_block 47000
+TEST[DATE|TIME] Addrs:  [0xa1e4380a3b1f749673e270229993ee55f35663b4]
 TEST[DATE|TIME] Neighbors:  true
-TEST[DATE|TIME] LastBlock:  10
-TEST[DATE|TIME] Caps:  cache,decache,wei,ether
+TEST[DATE|TIME] FirstBlock:  46000
+TEST[DATE|TIME] LastBlock:  47000
+TEST[DATE|TIME] Caps:  cache,decache,ether
 TEST[DATE|TIME] Format:  txt
-blockNumber	transactionIndex	address	reason
-1	99999	0x05a56e2d52c817161883f50c441c3228cfe54d9f	miner
-5	99999	0x05a56e2d52c817161883f50c441c3228cfe54d9f	miner
+address	blockNumber	transactionIndex	traceIndex	reason
+0x5df9b87991262f6ba471f09758cde1c0fc1de734	46147	0		
+0xc9d4035f4a9226d50f79b73aafb5d874a1b6537e	46214	0		
+0x5df9b87991262f6ba471f09758cde1c0fc1de734	46219	0		
+0x9a049f5d18c239efaa258af9f3e7002949a977a0	46402	0		

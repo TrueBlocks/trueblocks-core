@@ -2608,7 +2608,7 @@ paths:
                 - slurps
                 - staging
                 - unripe
-                - maps
+                - reverse
                 - some
                 - all
         - name: diagnose

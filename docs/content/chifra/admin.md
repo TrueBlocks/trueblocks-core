@@ -338,6 +338,7 @@ Flags:
   -L, --last_block uint    last block to process (inclusive)
   -m, --max_addrs uint     the max number of addresses to process in a given chunk
   -D, --deep               if true, dig more deeply during checking (manifest only)
+      --sample float       for --deep only, check a random percentage of the chunks (for example, 5 for five percent)
   -e, --rewrite            for the --pin --deep mode only, writes the manifest back to the index folder (see notes)
   -U, --count              for certain modes only, display the count of records
   -M, --metadata           for --pin only, pin only metadata files (ts.bin and manifest.json)

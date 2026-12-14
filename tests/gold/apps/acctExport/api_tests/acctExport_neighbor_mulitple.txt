@@ -1,26 +1,30 @@
-export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f%200x004bfbe1546bc6c65b5c7eaa55304b38bbfec6d3&neighbors&firstBlock=0&lastBlock=10
+export?addrs=0xa1e4380a3b1f749673e270229993ee55f35663b4%200x5df9b87991262f6ba471f09758cde1c0fc1de734&neighbors&firstBlock=46147&lastBlock=46219
 {
   "data": [
     {
-      "address": "0x004bfbe1546bc6c65b5c7eaa55304b38bbfec6d3",
-      "blockNumber": 0,
-      "transactionIndex": 5,
-      "traceIndex": "",
-      "reason": "to"
+      "address": "0x5df9b87991262f6ba471f09758cde1c0fc1de734",
+      "blockNumber": 46147,
+      "transactionIndex": 0
     },
     {
-      "address": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
-      "blockNumber": 1,
-      "transactionIndex": 99999,
-      "traceIndex": "",
-      "reason": "miner"
+      "address": "0xc9d4035f4a9226d50f79b73aafb5d874a1b6537e",
+      "blockNumber": 46214,
+      "transactionIndex": 0
     },
     {
-      "address": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
-      "blockNumber": 5,
-      "transactionIndex": 99999,
-      "traceIndex": "",
-      "reason": "miner"
+      "address": "0x5df9b87991262f6ba471f09758cde1c0fc1de734",
+      "blockNumber": 46219,
+      "transactionIndex": 0
+    },
+    {
+      "address": "0xa1e4380a3b1f749673e270229993ee55f35663b4",
+      "blockNumber": 46147,
+      "transactionIndex": 0
+    },
+    {
+      "address": "0xa1e4380a3b1f749673e270229993ee55f35663b4",
+      "blockNumber": 46219,
+      "transactionIndex": 0
     }
   ],
   "meta": {
@@ -31,8 +35,6 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f%200x004bfbe1546bc6c65b5c
     "unripe": "0xdeadbeef",
     "chainId": 1,
     "networkId": 1,
-    "chain": "mainnet",
-    "first_block": "0xdeadbeef",
-    "last_block": "0xdeadbeef"
+    "chain": "mainnet"
   }
 }

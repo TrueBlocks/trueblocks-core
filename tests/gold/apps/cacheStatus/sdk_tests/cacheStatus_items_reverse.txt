@@ -1,9 +1,8 @@
-status?modes=maps&verbose&maxRecords=2
-Args: [modes=maps verbose maxRecords=2]
-Opts: {"modes":131072,"maxRecords":2,"verbose":true}
-Modes:  [maps]
-MaxRecords:  2
-Verbose:  true
+status?modes=reverse&maxRecords=100
+Args: [modes=reverse maxRecords=100]
+Opts: {"modes":131072,"maxRecords":100}
+Modes:  [reverse]
+MaxRecords:  100
 Format:  json
 {
   "data": [],
@@ -18,6 +17,6 @@ Format:  json
     "chain": "mainnet"
   },
   "errors": [
-    "no files were found in the [maps] caches"
+    "no files were found in the [reverse] caches"
   ]
 }

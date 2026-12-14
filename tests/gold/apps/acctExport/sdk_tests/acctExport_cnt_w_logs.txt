@@ -9,6 +9,6 @@ Caps:  cache,decache,ether
 Format:  json
 {
   "errors": [
-    "The --count option is not available with --logs, --traces, or --neighbors."
+    "The --count option is not available with --logs or --traces."
   ]
 }
