@@ -293,6 +293,21 @@ AppearanceTables consist of the following fields:
 | AddressRecord | the address record for these appearances | AddrRecord  |
 | Appearances   | all the appearances for this address     | AppRecord[] |
 
+## NeighborCount
+
+Shows, for each address that appears in the same transactions as the export address, how many times it appears. With `--verbose`, the counts are split by role: how the neighbor took part in those transactions (for example `from`, `to`, or `log_0_generator`).
+
+The following commands produce and manage NeighborCounts:
+
+- [chifra export](/chifra/accounts/#chifra-export)
+
+NeighborCounts consist of the following fields:
+
+| Field   | Description                                                                             | Type    |
+| ------- | --------------------------------------------------------------------------------------- | ------- |
+| role    | how the neighbor took part in the transactions (with --verbose only)                    | string  |
+| address | the address of the neighbor                                                             | address |
+| count   | the number of times the neighbor appears with the export address (in this role, if any) | uint64  |
 
 ## Base types
 

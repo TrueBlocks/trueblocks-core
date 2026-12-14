@@ -3233,6 +3233,10 @@ components:
           type: string
           format: datetime
           description: "the timestamp as a date (calculated)"
+        neighborOf:
+          type: string
+          format: address
+          description: "with --neighbors and several export addresses, the export address this neighbor appeared with"
     monitor:
       description: "a local file indicating a user's interest in an address. Includes caches for reconicilations, transactions, and appearances as well as an optional association to named account"
       type: object
@@ -3711,6 +3715,10 @@ components:
           type: number
           format: uint64
           description: "the number of times the neighbor appears with the export address (in this role, if any)"
+        neighborOf:
+          type: string
+          format: address
+          description: "with several export addresses, the export address whose neighbors are counted"
     block:
       description: "block data as returned from the RPC (with slight enhancements)"
       type: object

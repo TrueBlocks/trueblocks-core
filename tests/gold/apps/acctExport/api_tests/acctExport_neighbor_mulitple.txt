@@ -4,26 +4,31 @@ export?addrs=0xa1e4380a3b1f749673e270229993ee55f35663b4%200x5df9b87991262f6ba471
     {
       "address": "0x5df9b87991262f6ba471f09758cde1c0fc1de734",
       "blockNumber": 46147,
+      "neighborOf": "0xa1e4380a3b1f749673e270229993ee55f35663b4",
       "transactionIndex": 0
     },
     {
       "address": "0xc9d4035f4a9226d50f79b73aafb5d874a1b6537e",
       "blockNumber": 46214,
+      "neighborOf": "0xa1e4380a3b1f749673e270229993ee55f35663b4",
       "transactionIndex": 0
     },
     {
       "address": "0x5df9b87991262f6ba471f09758cde1c0fc1de734",
       "blockNumber": 46219,
+      "neighborOf": "0xa1e4380a3b1f749673e270229993ee55f35663b4",
       "transactionIndex": 0
     },
     {
       "address": "0xa1e4380a3b1f749673e270229993ee55f35663b4",
       "blockNumber": 46147,
+      "neighborOf": "0x5df9b87991262f6ba471f09758cde1c0fc1de734",
       "transactionIndex": 0
     },
     {
       "address": "0xa1e4380a3b1f749673e270229993ee55f35663b4",
       "blockNumber": 46219,
+      "neighborOf": "0x5df9b87991262f6ba471f09758cde1c0fc1de734",
       "transactionIndex": 0
     }
   ],

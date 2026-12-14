@@ -1,0 +1,12 @@
+chifra export  0xa1e4380a3b1f749673e270229993ee55f35663b4 0x5df9b87991262f6ba471f09758cde1c0fc1de734 --summary --verbose --first_block 46147 --last_block 46219
+TEST[DATE|TIME] Addrs:  [0xa1e4380a3b1f749673e270229993ee55f35663b4 0x5df9b87991262f6ba471f09758cde1c0fc1de734]
+TEST[DATE|TIME] Summary:  true
+TEST[DATE|TIME] FirstBlock:  46147
+TEST[DATE|TIME] LastBlock:  46219
+TEST[DATE|TIME] Verbose:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+neighborOf	neighborOfName	role	address	addressName	count
+0xa1e4380a3b1f749673e270229993ee55f35663b4	First Sender	to	0x5df9b87991262f6ba471f09758cde1c0fc1de734	First Receiver	2
+0xa1e4380a3b1f749673e270229993ee55f35663b4	First Sender	to	0xc9d4035f4a9226d50f79b73aafb5d874a1b6537e		1
+0x5df9b87991262f6ba471f09758cde1c0fc1de734	First Receiver	from	0xa1e4380a3b1f749673e270229993ee55f35663b4	First Sender	2
