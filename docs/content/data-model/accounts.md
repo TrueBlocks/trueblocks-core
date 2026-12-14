@@ -303,11 +303,33 @@ The following commands produce and manage NeighborCounts:
 
 NeighborCounts consist of the following fields:
 
-| Field   | Description                                                                             | Type    |
-| ------- | --------------------------------------------------------------------------------------- | ------- |
-| role    | how the neighbor took part in the transactions (with --verbose only)                    | string  |
-| address | the address of the neighbor                                                             | address |
-| count   | the number of times the neighbor appears with the export address (in this role, if any) | uint64  |
+| Field      | Description                                                                             | Type    |
+| ---------- | --------------------------------------------------------------------------------------- | ------- |
+| role       | how the neighbor took part in the transactions (with --verbose only)                    | string  |
+| address    | the address of the neighbor                                                             | address |
+| count      | the number of times the neighbor appears with the export address (in this role, if any) | uint64  |
+| neighborOf | with several export addresses, the export address whose neighbors are counted           | address |
+
+## Neighbor
+
+A neighbor is an address that appears in the same transaction as the export address. With `--verbose`, each row also shows the transaction's timestamp and how the neighbor took part in it (for example `from`, `to`, or `log_0_generator`).
+
+The following commands produce and manage Neighbors:
+
+- [chifra export](/chifra/accounts/#chifra-export)
+
+Neighbors consist of the following fields:
+
+| Field            | Description                                                                   | Type      |
+| ---------------- | ----------------------------------------------------------------------------- | --------- |
+| address          | the address of the neighbor                                                   | address   |
+| blockNumber      | the number of the block                                                       | uint32    |
+| transactionIndex | the index of the transaction in the block                                     | uint32    |
+| traceIndex       | always empty: neighbors are found per transaction, not per trace              | uint32    |
+| reason           | how the neighbor took part in the transaction (with --verbose only)           | string    |
+| timestamp        | the timestamp of the transaction (with --verbose only)                        | timestamp |
+| date             | the timestamp as a date (with --verbose only) (calculated)                    | datetime  |
+| neighborOf       | with several export addresses, the export address this neighbor appeared with | address   |
 
 ## Base types
 

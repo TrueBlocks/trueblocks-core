@@ -599,7 +599,7 @@ paths:
               schema:
                 properties:
                   data:
-                    description: Produces <a href="/data-model/accounts/#appearance">Appearance</a>, <a href="/data-model/other/#function">Function</a>, <a href="/data-model/chaindata/#log">Log</a>, <a href="/data-model/other/#message">Message</a>, <a href="/data-model/accounts/#monitor">Monitor</a>, <a href="/data-model/accounts/#neighborcount">NeighborCount</a>, <a href="/data-model/other/#parameter">Parameter</a>, <a href="/data-model/chaindata/#receipt">Receipt</a>, <a href="/data-model/accounts/#statement">Statement</a>, <a href="/data-model/chainstate/#token">Token</a>, <a href="/data-model/chaindata/#trace">Trace</a>, <a href="/data-model/chaindata/#traceaction">TraceAction</a>, <a href="/data-model/chaindata/#traceresult">TraceResult</a>, <a href="/data-model/chaindata/#transaction">Transaction</a>, <a href="/data-model/accounts/#transfer">Transfer</a> or <a href="/data-model/chaindata/#withdrawal">Withdrawal</a> data. Corresponds to the <a href="/chifra/accounts/#chifra-export">chifra export</a> command line.
+                    description: Produces <a href="/data-model/accounts/#appearance">Appearance</a>, <a href="/data-model/other/#function">Function</a>, <a href="/data-model/chaindata/#log">Log</a>, <a href="/data-model/other/#message">Message</a>, <a href="/data-model/accounts/#monitor">Monitor</a>, <a href="/data-model/accounts/#neighbor">Neighbor</a>, <a href="/data-model/accounts/#neighborcount">NeighborCount</a>, <a href="/data-model/other/#parameter">Parameter</a>, <a href="/data-model/chaindata/#receipt">Receipt</a>, <a href="/data-model/accounts/#statement">Statement</a>, <a href="/data-model/chainstate/#token">Token</a>, <a href="/data-model/chaindata/#trace">Trace</a>, <a href="/data-model/chaindata/#traceaction">TraceAction</a>, <a href="/data-model/chaindata/#traceresult">TraceResult</a>, <a href="/data-model/chaindata/#transaction">Transaction</a>, <a href="/data-model/accounts/#transfer">Transfer</a> or <a href="/data-model/chaindata/#withdrawal">Withdrawal</a> data. Corresponds to the <a href="/chifra/accounts/#chifra-export">chifra export</a> command line.
                     type: array
                     items:
                       oneOf:
@@ -608,6 +608,7 @@ paths:
                         - $ref: "#/components/schemas/log"
                         - $ref: "#/components/schemas/message"
                         - $ref: "#/components/schemas/monitor"
+                        - $ref: "#/components/schemas/neighbor"
                         - $ref: "#/components/schemas/neighborCount"
                         - $ref: "#/components/schemas/parameter"
                         - $ref: "#/components/schemas/receipt"
@@ -3233,10 +3234,6 @@ components:
           type: string
           format: datetime
           description: "the timestamp as a date (calculated)"
-        neighborOf:
-          type: string
-          format: address
-          description: "with --neighbors and several export addresses, the export address this neighbor appeared with"
     monitor:
       description: "a local file indicating a user's interest in an address. Includes caches for reconicilations, transactions, and appearances as well as an optional association to named account"
       type: object
@@ -3719,6 +3716,42 @@ components:
           type: string
           format: address
           description: "with several export addresses, the export address whose neighbors are counted"
+    neighbor:
+      description: "an address that appears in the same transaction as the export address (from chifra export --neighbors)"
+      type: object
+      properties:
+        address:
+          type: string
+          format: address
+          description: "the address of the neighbor"
+        blockNumber:
+          type: number
+          format: uint32
+          description: "the number of the block"
+        transactionIndex:
+          type: number
+          format: uint32
+          description: "the index of the transaction in the block"
+        traceIndex:
+          type: number
+          format: uint32
+          description: "always empty: neighbors are found per transaction, not per trace"
+        reason:
+          type: string
+          format: string
+          description: "how the neighbor took part in the transaction (with --verbose only)"
+        timestamp:
+          type: number
+          format: timestamp
+          description: "the timestamp of the transaction (with --verbose only)"
+        date:
+          type: string
+          format: datetime
+          description: "the timestamp as a date (with --verbose only) (calculated)"
+        neighborOf:
+          type: string
+          format: address
+          description: "with several export addresses, the export address this neighbor appeared with"
     block:
       description: "block data as returned from the RPC (with slight enhancements)"
       type: object

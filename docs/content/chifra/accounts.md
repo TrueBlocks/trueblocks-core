@@ -111,6 +111,7 @@ Flags:
   -O, --approvals           export all token approval transactions for the given address
   -t, --traces              export traces instead of transactional data
   -n, --neighbors           export the neighbors of the given address
+      --summary             for --neighbors (which it implies), count how often each neighbor appears instead of listing them (add --verbose to count by role)
   -A, --statements          export only statements
   -X, --transfers           export only eth or token transfers
   -s, --assets              list all assets (with names) that appear in any transfer
@@ -165,6 +166,7 @@ Data models produced by this tool:
 - [log](/data-model/chaindata/#log)
 - [message](/data-model/other/#message)
 - [monitor](/data-model/accounts/#monitor)
+- [neighbor](/data-model/accounts/#neighbor)
 - [neighborcount](/data-model/accounts/#neighborcount)
 - [parameter](/data-model/other/#parameter)
 - [receipt](/data-model/chaindata/#receipt)
