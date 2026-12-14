@@ -326,6 +326,14 @@ paths:
           explode: true
           schema:
             type: boolean
+        - name: summary
+          description: for --neighbors (which it implies), count how often each neighbor appears instead of listing them (add --verbose to count by role)
+          required: false
+          style: form
+          in: query
+          explode: true
+          schema:
+            type: boolean
         - name: statements
           description: export only statements
           required: false
@@ -591,7 +599,7 @@ paths:
               schema:
                 properties:
                   data:
-                    description: Produces <a href="/data-model/accounts/#appearance">Appearance</a>, <a href="/data-model/other/#function">Function</a>, <a href="/data-model/chaindata/#log">Log</a>, <a href="/data-model/other/#message">Message</a>, <a href="/data-model/accounts/#monitor">Monitor</a>, <a href="/data-model/other/#parameter">Parameter</a>, <a href="/data-model/chaindata/#receipt">Receipt</a>, <a href="/data-model/accounts/#statement">Statement</a>, <a href="/data-model/chainstate/#token">Token</a>, <a href="/data-model/chaindata/#trace">Trace</a>, <a href="/data-model/chaindata/#traceaction">TraceAction</a>, <a href="/data-model/chaindata/#traceresult">TraceResult</a>, <a href="/data-model/chaindata/#transaction">Transaction</a>, <a href="/data-model/accounts/#transfer">Transfer</a> or <a href="/data-model/chaindata/#withdrawal">Withdrawal</a> data. Corresponds to the <a href="/chifra/accounts/#chifra-export">chifra export</a> command line.
+                    description: Produces <a href="/data-model/accounts/#appearance">Appearance</a>, <a href="/data-model/other/#function">Function</a>, <a href="/data-model/chaindata/#log">Log</a>, <a href="/data-model/other/#message">Message</a>, <a href="/data-model/accounts/#monitor">Monitor</a>, <a href="/data-model/accounts/#neighborcount">NeighborCount</a>, <a href="/data-model/other/#parameter">Parameter</a>, <a href="/data-model/chaindata/#receipt">Receipt</a>, <a href="/data-model/accounts/#statement">Statement</a>, <a href="/data-model/chainstate/#token">Token</a>, <a href="/data-model/chaindata/#trace">Trace</a>, <a href="/data-model/chaindata/#traceaction">TraceAction</a>, <a href="/data-model/chaindata/#traceresult">TraceResult</a>, <a href="/data-model/chaindata/#transaction">Transaction</a>, <a href="/data-model/accounts/#transfer">Transfer</a> or <a href="/data-model/chaindata/#withdrawal">Withdrawal</a> data. Corresponds to the <a href="/chifra/accounts/#chifra-export">chifra export</a> command line.
                     type: array
                     items:
                       oneOf:
@@ -600,6 +608,7 @@ paths:
                         - $ref: "#/components/schemas/log"
                         - $ref: "#/components/schemas/message"
                         - $ref: "#/components/schemas/monitor"
+                        - $ref: "#/components/schemas/neighborCount"
                         - $ref: "#/components/schemas/parameter"
                         - $ref: "#/components/schemas/receipt"
                         - $ref: "#/components/schemas/statement"
@@ -3686,6 +3695,22 @@ components:
           items:
             $ref: "#/components/schemas/appRecord"
           description: "all the appearances for this address"
+    neighborCount:
+      description: "how often an address appears in the same transactions as the export address, and in what role (from chifra export --neighbors --summary)"
+      type: object
+      properties:
+        role:
+          type: string
+          format: string
+          description: "how the neighbor took part in the transactions (with --verbose only)"
+        address:
+          type: string
+          format: address
+          description: "the address of the neighbor"
+        count:
+          type: number
+          format: uint64
+          description: "the number of times the neighbor appears with the export address (in this role, if any)"
     block:
       description: "block data as returned from the RPC (with slight enhancements)"
       type: object

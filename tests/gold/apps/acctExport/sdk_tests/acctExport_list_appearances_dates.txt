@@ -14,7 +14,6 @@ Format:  json
       "addressName": "Prefund_0002",
       "blockNumber": 202249,
       "date": "2015-09-08 09:09:16 UTC",
-      "reason": "",
       "timestamp": 1441703356,
       "transactionIndex": 0
     },
@@ -23,7 +22,6 @@ Format:  json
       "addressName": "Prefund_0002",
       "blockNumber": 1501459,
       "date": "2016-05-12 03:53:53 UTC",
-      "reason": "",
       "timestamp": 1463025233,
       "transactionIndex": 2
     }

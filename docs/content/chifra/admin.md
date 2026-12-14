@@ -82,7 +82,7 @@ Usage:
 
 Arguments:
   modes - the (optional) name of the binary cache to report on, terse otherwise
-    One or more of [ index | blooms | blocks | transactions | traces | logs | statements | results | state | tokens | monitors | names | abis | slurps | staging | unripe | maps | some | all ]
+    One or more of [ index | blooms | blocks | transactions | traces | logs | statements | results | state | tokens | monitors | names | abis | slurps | staging | unripe | reverse | some | all ]
 
 Flags:
   -d, --diagnose            same as the default but with additional diagnostics
@@ -332,14 +332,14 @@ Flags:
   -c, --check              check the manifest, index, or blooms for internal consistency
   -i, --pin                pin the manifest or each index chunk and bloom
   -p, --publish            publish the manifest to the Unchained Index smart contract
-  -r, --remote             prior to processing, retrieve the manifest from the Unchained Index smart contract
+  -r, --remote             prior to processing, retrieve the manifest from the Unchained Index smart contract (add --rewrite to save it over the local manifest)
   -b, --belongs strings    in index mode only, checks the address(es) for inclusion in the given index chunk
   -F, --first_block uint   first block to process (inclusive)
   -L, --last_block uint    last block to process (inclusive)
   -m, --max_addrs uint     the max number of addresses to process in a given chunk
   -D, --deep               if true, dig more deeply during checking (manifest only)
       --sample float       for --deep only, check a random percentage of the chunks (for example, 5 for five percent)
-  -e, --rewrite            for the --pin --deep mode only, writes the manifest back to the index folder (see notes)
+  -e, --rewrite            with --pin, writes the manifest to the index folder rather than a temp folder (see notes); with --remote, saves the downloaded manifest over the local one
   -U, --count              for certain modes only, display the count of records
   -M, --metadata           for --pin only, pin only metadata files (ts.bin and manifest.json)
   -s, --sleep float        for --remote pinning only, seconds to sleep between API calls

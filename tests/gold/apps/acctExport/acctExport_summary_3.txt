@@ -1,0 +1,19 @@
+chifra export  0x001d14804b399c6ef80e64576f657660804fec0b --summary --verbose --last_block 15508000 --max_records 10
+TEST[DATE|TIME] Addrs:  [0x001d14804b399c6ef80e64576f657660804fec0b]
+TEST[DATE|TIME] Summary:  true
+TEST[DATE|TIME] MaxRecords:  10
+TEST[DATE|TIME] LastBlock:  15508000
+TEST[DATE|TIME] Verbose:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+role	address	addressName	count
+from	0xed963059f74f17124943cf9c12bae8f7776c4e4c		1
+log_topic_2	0x0413d0cf78c001898a378b918cd6e498ea773c4d	Prefund_0142	1
+log_topic_2	0x05c64004a9a826e94e5e4ee267fa2a7632dd4e6f	Prefund_0199	1
+log_topic_2	0x06ac26ad92cb859bd5905ddce4266aa0ec50a9c5	Prefund_0225	1
+log_topic_2	0x0a06fad7dcd7a492cbc053eeabde6934b39d8637	Prefund_0340	1
+log_topic_2	0x0b0e055b28cbd03dc5ff44aa64f3dce04f5e63fb	Prefund_0371	1
+log_topic_2	0x0b93fca4a4f09cac20db60e065edcccc11e0a5b6	Prefund_0390	1
+log_topic_2	0x0f83461ba224bb1e8fdd9dae535172b735acb4e0	Prefund_0535	1
+log_topic_2	0x135cecd955e5798370769230159303d9b1839f66	Prefund_0655	1
+log_topic_2	0x1864a3c7b48155448c54c88c708f166709736d31	Prefund_0837	1

@@ -1,0 +1,13 @@
+chifra export  0xa1e4380a3b1f749673e270229993ee55f35663b4 --neighbors --summary --verbose --first_block 46000 --last_block 47000
+TEST[DATE|TIME] Addrs:  [0xa1e4380a3b1f749673e270229993ee55f35663b4]
+TEST[DATE|TIME] Neighbors:  true
+TEST[DATE|TIME] Summary:  true
+TEST[DATE|TIME] FirstBlock:  46000
+TEST[DATE|TIME] LastBlock:  47000
+TEST[DATE|TIME] Verbose:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+role	address	addressName	count
+creation	0x9a049f5d18c239efaa258af9f3e7002949a977a0		1
+to	0x5df9b87991262f6ba471f09758cde1c0fc1de734	First Receiver	2
+to	0xc9d4035f4a9226d50f79b73aafb5d874a1b6537e		1

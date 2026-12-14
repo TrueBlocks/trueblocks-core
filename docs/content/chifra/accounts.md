@@ -165,6 +165,7 @@ Data models produced by this tool:
 - [log](/data-model/chaindata/#log)
 - [message](/data-model/other/#message)
 - [monitor](/data-model/accounts/#monitor)
+- [neighborcount](/data-model/accounts/#neighborcount)
 - [parameter](/data-model/other/#parameter)
 - [receipt](/data-model/chaindata/#receipt)
 - [statement](/data-model/accounts/#statement)

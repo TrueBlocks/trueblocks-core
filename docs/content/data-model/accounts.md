@@ -293,6 +293,7 @@ AppearanceTables consist of the following fields:
 | AddressRecord | the address record for these appearances | AddrRecord  |
 | Appearances   | all the appearances for this address     | AppRecord[] |
 
+
 ## Base types
 
 This documentation mentions the following basic data types.

@@ -1,0 +1,83 @@
+export?addrs=0x001d14804b399c6ef80e64576f657660804fec0b&summary&verbose&lastBlock=15508000&maxRecords=10
+Args: [addrs=0x001d14804b399c6ef80e64576f657660804fec0b summary verbose lastBlock=15508000 maxRecords=10]
+Opts: {"addrs":["0x001d14804b399c6ef80e64576f657660804fec0b"],"summary":true,"maxRecords":10,"lastBlock":15508000,"verbose":true}
+Addrs:  [0x001d14804b399c6ef80e64576f657660804fec0b]
+Summary:  true
+MaxRecords:  10
+LastBlock:  15508000
+Verbose:  true
+Caps:  cache,decache,ether
+Format:  json
+{
+  "data": [
+    {
+      "address": "0xed963059f74f17124943cf9c12bae8f7776c4e4c",
+      "count": 1,
+      "role": "from"
+    },
+    {
+      "address": "0x0413d0cf78c001898a378b918cd6e498ea773c4d",
+      "addressName": "Prefund_0142",
+      "count": 1,
+      "role": "log_topic_2"
+    },
+    {
+      "address": "0x05c64004a9a826e94e5e4ee267fa2a7632dd4e6f",
+      "addressName": "Prefund_0199",
+      "count": 1,
+      "role": "log_topic_2"
+    },
+    {
+      "address": "0x06ac26ad92cb859bd5905ddce4266aa0ec50a9c5",
+      "addressName": "Prefund_0225",
+      "count": 1,
+      "role": "log_topic_2"
+    },
+    {
+      "address": "0x0a06fad7dcd7a492cbc053eeabde6934b39d8637",
+      "addressName": "Prefund_0340",
+      "count": 1,
+      "role": "log_topic_2"
+    },
+    {
+      "address": "0x0b0e055b28cbd03dc5ff44aa64f3dce04f5e63fb",
+      "addressName": "Prefund_0371",
+      "count": 1,
+      "role": "log_topic_2"
+    },
+    {
+      "address": "0x0b93fca4a4f09cac20db60e065edcccc11e0a5b6",
+      "addressName": "Prefund_0390",
+      "count": 1,
+      "role": "log_topic_2"
+    },
+    {
+      "address": "0x0f83461ba224bb1e8fdd9dae535172b735acb4e0",
+      "addressName": "Prefund_0535",
+      "count": 1,
+      "role": "log_topic_2"
+    },
+    {
+      "address": "0x135cecd955e5798370769230159303d9b1839f66",
+      "addressName": "Prefund_0655",
+      "count": 1,
+      "role": "log_topic_2"
+    },
+    {
+      "address": "0x1864a3c7b48155448c54c88c708f166709736d31",
+      "addressName": "Prefund_0837",
+      "count": 1,
+      "role": "log_topic_2"
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}
