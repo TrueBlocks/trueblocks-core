@@ -1,0 +1,6 @@
+export?addrs=0x111111517e4929d3dcbdfa7cce55d30d4b6bc4d6&receipts&emitter=0x111111517e4929d3dcbdfa7cce55d30d4b6bc4d6&maxRecords=3
+{
+  "errors": [
+    "The --emitter option is only available with the --logs or --approvals options."
+  ]
+}

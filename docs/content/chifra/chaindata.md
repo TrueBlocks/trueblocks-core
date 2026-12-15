@@ -67,9 +67,9 @@ Notes:
   - Blocks is a space-separated list of values, a start-end range, a special, or any combination.
   - Blocks may be specified as either numbers or hashes.
   - Special blocks are detailed under chifra when --list.
-  - With the --logs option, optionally specify one or more --emitter, one or more --topics, either or both.
+  - With the --logs option, optionally specify one or more --emitter, one or more --topic, either or both.
   - The --logs option is significantly faster if you provide an --emitter and/or a --topic.
-  - Multiple topics match on topic0, topic1, and so on, not on different topic0's.
+  - With more than one --topic, a log matches if any of them appears in any of its topics.
   - The --decache option removes the block(s), all transactions in those block(s), and all traces in those transactions from the cache.
   - The --withdrawals option is only available on certain chains. It is ignored otherwise.
   - The --traces option requires your RPC to provide trace data. See the README for more information.
@@ -242,7 +242,7 @@ Notes:
   - The transactions list may be one or more transaction hashes, blockNumber.transactionID pairs, or a blockHash.transactionID pairs.
   - This tool checks for valid input syntax, but does not check that the transaction requested actually exists.
   - If the queried node does not store historical state, the results for most older transactions are undefined.
-  - If you specify a 32-byte hash, it will be assumed to be a transaction hash, if it is not, the hash will be used as a topic.
+  - If you specify a 32-byte hash, it will be assumed to be a transaction hash.
 ```
 
 Data models produced by this tool:

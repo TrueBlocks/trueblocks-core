@@ -1,0 +1,14 @@
+export?addrs=0x111111517e4929d3dcbdfa7cce55d30d4b6bc4d6&receipts&emitter=0x111111517e4929d3dcbdfa7cce55d30d4b6bc4d6&maxRecords=3
+Args: [addrs=0x111111517e4929d3dcbdfa7cce55d30d4b6bc4d6 receipts emitter=0x111111517e4929d3dcbdfa7cce55d30d4b6bc4d6 maxRecords=3]
+Opts: {"addrs":["0x111111517e4929d3dcbdfa7cce55d30d4b6bc4d6"],"receipts":true,"maxRecords":3,"emitter":["0x111111517e4929d3dcbdfa7cce55d30d4b6bc4d6"]}
+Addrs:  [0x111111517e4929d3dcbdfa7cce55d30d4b6bc4d6]
+Receipts:  true
+MaxRecords:  3
+Emitter:  [0x111111517e4929d3dcbdfa7cce55d30d4b6bc4d6]
+Caps:  cache,decache,ether
+Format:  json
+{
+  "errors": [
+    "The --emitter option is only available with the --logs or --approvals options."
+  ]
+}

@@ -7,6 +7,6 @@ Caps:  cache,decache,ether
 Format:  json
 {
   "errors": [
-    "The --topic option is only available with the --logs option."
+    "Topics are only available with the --logs or --receipts options."
   ]
 }

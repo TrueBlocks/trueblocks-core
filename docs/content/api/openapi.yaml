@@ -257,7 +257,7 @@ paths:
               type: string
               format: address
         - name: topics
-          description: filter by one or more log topics (only for --logs option)
+          description: filter by one or more log topics (only for --logs and --receipts options)
           required: false
           style: form
           in: query
@@ -417,7 +417,7 @@ paths:
             type: number
             format: uint64
         - name: relevant
-          description: for log and accounting export only, export only logs relevant to one of the given export addresses
+          description: deprecated, there is no replacement
           required: false
           style: form
           in: query
@@ -425,7 +425,7 @@ paths:
           schema:
             type: boolean
         - name: emitter
-          description: for the --logs option only, filter logs to show only those logs emitted by the given address(es)
+          description: for the --logs and --approvals options only, filter logs to show only those logs emitted by the given address(es)
           required: false
           style: form
           in: query
@@ -436,7 +436,7 @@ paths:
               type: string
               format: address
         - name: topic
-          description: for the --logs option only, filter logs to show only those with this topic(s)
+          description: for the --logs and --receipts options only, filter logs to show only those with this topic(s)
           required: false
           style: form
           in: query
