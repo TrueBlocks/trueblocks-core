@@ -1,0 +1,749 @@
+chifra export  chasewright.eth --statements --first_block 17134397 --last_block 17335751 --fmt json
+TEST[DATE|TIME] Addrs:  [0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] FirstBlock:  17134397
+TEST[DATE|TIME] LastBlock:  17335751
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+TEST[DATE|TIME] 0: 17134397 92
+TEST[DATE|TIME] 1: 17134403 96
+TEST[DATE|TIME] 2: 17139594 99995
+TEST[DATE|TIME] 3: 17145275 99995
+TEST[DATE|TIME] 4: 17170590 99995
+TEST[DATE|TIME] 5: 17176765 99995
+TEST[DATE|TIME] 6: 17201765 99995
+TEST[DATE|TIME] 7: 17208437 99995
+TEST[DATE|TIME] 8: 17232991 99995
+TEST[DATE|TIME] 9: 17240168 99995
+TEST[DATE|TIME] 10: 17264679 99995
+TEST[DATE|TIME] 11: 17272293 99995
+TEST[DATE|TIME] 12: 17296890 99995
+TEST[DATE|TIME] 13: 17303931 99999
+TEST[DATE|TIME] 14: 17305045 99995
+TEST[DATE|TIME] 15: 17329733 99995
+TEST[DATE|TIME] 16: 17335751 123
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17134397.92 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 1 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] Processing ETH transfer
+TEST[DATE|TIME] Converted ETH transfer to statement
+TEST[DATE|TIME] Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63
+TEST[DATE|TIME] XXX =============[ top-level ]======================
+TEST[DATE|TIME] XXX Case 1: Only statement in block
+TEST[DATE|TIME] XXX Block: 17134397 Tx: 92 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
+TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] blockNumber:         17134397
+TEST[DATE|TIME] source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+TEST[DATE|TIME] str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+TEST[DATE|TIME] source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+TEST[DATE|TIME] str1 (call/data):    getReserves()
+TEST[DATE|TIME] first:               0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+TEST[DATE|TIME] reversed:            false
+TEST[DATE|TIME] float0:              7.813603171e+24
+TEST[DATE|TIME] float1:              4.121922272e+21
+TEST[DATE|TIME] float2:              1
+TEST[DATE|TIME] bigPrice:            1895.621182
+TEST[DATE|TIME] price:               1895.621182
+TEST[DATE|TIME] source:              uniswap
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               17134396 0 ( true )
+TEST[DATE|TIME] Current:                17134397 92 ( true )
+TEST[DATE|TIME] Next:                   17134403 96 ( true )
+TEST[DATE|TIME] accountedFor:           0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63
+TEST[DATE|TIME] sender:                 0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63  ==>  0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+TEST[DATE|TIME] asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+TEST[DATE|TIME] hash:                   0x261002d33f1dd9fa5b14853b917d7d30419ec11502a3530edece63e666bd6319
+TEST[DATE|TIME] timestamp:              1682560619
+TEST[DATE|TIME] blockNumber:            17134397.92.0
+TEST[DATE|TIME] priceSource:            1895.621182 (uniswap)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             9.698246308740970605
+TEST[DATE|TIME]    begBal:              9.698246308740970605 (0)
+TEST[DATE|TIME]    totalIn:             0
+TEST[DATE|TIME]    totalOut:            2.001130548387997832
+TEST[DATE|TIME]    amountNet:           -2.001130548387997832
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              7.697115760352972773 (0)
+TEST[DATE|TIME]    endBalCalc:          7.697115760352972773
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    amountOut:           2
+TEST[DATE|TIME]    gasOut:              0.001130548387997832
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] Top-level statement is material and reconciled - appending
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17134397.92 ~~~
+TEST[DATE|TIME] ------------------------------------ 1 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17134403.96 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 2 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] Processing ETH transfer
+TEST[DATE|TIME] Converted ETH transfer to statement
+TEST[DATE|TIME] Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63
+TEST[DATE|TIME] XXX =============[ top-level ]======================
+TEST[DATE|TIME] XXX Case 1: Only statement in block
+TEST[DATE|TIME] XXX Block: 17134403 Tx: 96 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
+TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] blockNumber:         17134403
+TEST[DATE|TIME] source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+TEST[DATE|TIME] str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+TEST[DATE|TIME] source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+TEST[DATE|TIME] str1 (call/data):    getReserves()
+TEST[DATE|TIME] first:               0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+TEST[DATE|TIME] reversed:            false
+TEST[DATE|TIME] float0:              7.813603171e+24
+TEST[DATE|TIME] float1:              4.121922272e+21
+TEST[DATE|TIME] float2:              1
+TEST[DATE|TIME] bigPrice:            1895.621182
+TEST[DATE|TIME] price:               1895.621182
+TEST[DATE|TIME] source:              uniswap
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               17134397 92 ( true )
+TEST[DATE|TIME] Current:                17134403 96 ( true )
+TEST[DATE|TIME] Next:                   17139594 99995 ( true )
+TEST[DATE|TIME] accountedFor:           0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63
+TEST[DATE|TIME] sender:                 0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63  ==>  0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+TEST[DATE|TIME] asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+TEST[DATE|TIME] hash:                   0x6c27e5f49c7e867dd3a4f0e8d839979fa44a3fbead8ac5a4d5aa48a78aaf635e
+TEST[DATE|TIME] timestamp:              1682560691
+TEST[DATE|TIME] blockNumber:            17134403.96.0
+TEST[DATE|TIME] priceSource:            1895.621182 (uniswap)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             7.697115760352972773
+TEST[DATE|TIME]    begBal:              7.697115760352972773 (0)
+TEST[DATE|TIME]    totalIn:             0
+TEST[DATE|TIME]    totalOut:            0.001522824394896828
+TEST[DATE|TIME]    amountNet:           -0.001522824394896828
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              7.695592935958075945 (0)
+TEST[DATE|TIME]    endBalCalc:          7.695592935958075945
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    gasOut:              0.001522824394896828
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] Top-level statement is material and reconciled - appending
+TEST[DATE|TIME] Processing 1 log transfers
+TEST[DATE|TIME] Set BegSentinel for first log transfer
+TEST[DATE|TIME] Set EndSentinel for last log transfer
+TEST[DATE|TIME] Converted log transfer to statement for asset: 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+TEST[DATE|TIME] XXX =============[ token ]======================
+TEST[DATE|TIME] XXX Case 1: Only statement in block
+TEST[DATE|TIME] XXX Block: 17134403 Tx: 96 Asset: 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
+TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] blockNumber:         17134403
+TEST[DATE|TIME] source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+TEST[DATE|TIME] str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+TEST[DATE|TIME] source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+TEST[DATE|TIME] str1 (call/data):    getReserves()
+TEST[DATE|TIME] first:               0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+TEST[DATE|TIME] reversed:            false
+TEST[DATE|TIME] float0:              7.813603171e+24
+TEST[DATE|TIME] float1:              4.121922272e+21
+TEST[DATE|TIME] float2:              1
+TEST[DATE|TIME] bigPrice:            1895.621182
+TEST[DATE|TIME] price:               1895.621182
+TEST[DATE|TIME] source:              uniswap
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               17134397 92 ( true )
+TEST[DATE|TIME] Current:                17134403 96 ( true )
+TEST[DATE|TIME] Next:                   17139594 99995 ( true )
+TEST[DATE|TIME] accountedFor:           0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63
+TEST[DATE|TIME] sender:                 0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63  ==>  0x8ae6422631292c31aeeb2efe154d6326f703f46b
+TEST[DATE|TIME] asset:                  0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2 (WETH) decimals: 18
+TEST[DATE|TIME] hash:                   0x6c27e5f49c7e867dd3a4f0e8d839979fa44a3fbead8ac5a4d5aa48a78aaf635e
+TEST[DATE|TIME] timestamp:              1682560691
+TEST[DATE|TIME] blockNumber:            17134403.96.225
+TEST[DATE|TIME] priceSource:            0 (not-priced)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             2.280587715590712946
+TEST[DATE|TIME]    begBal:              2.280587715590712946 (0)
+TEST[DATE|TIME]    totalIn:             0
+TEST[DATE|TIME]    totalOut:            2
+TEST[DATE|TIME]    amountNet:           -2
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              0.280587715590712946 (0)
+TEST[DATE|TIME]    endBalCalc:          0.280587715590712946
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    amountOut:           2
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] Log statement is material - appending. reconciled: true
+TEST[DATE|TIME] ~~~ Leaving: 17134403.96 ~~~
+TEST[DATE|TIME] ------------------------------------ 2 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17139594.99995 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17139594.99995 ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17145275.99995 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17145275.99995 ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17170590.99995 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17170590.99995 ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17176765.99995 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17176765.99995 ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17201765.99995 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17201765.99995 ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17208437.99995 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17208437.99995 ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17232991.99995 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17232991.99995 ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17240168.99995 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17240168.99995 ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17264679.99995 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17264679.99995 ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17272293.99995 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17272293.99995 ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17296890.99995 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17296890.99995 ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17303931.99999 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 1 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] Processing ETH transfer
+TEST[DATE|TIME] Converted ETH transfer to statement
+TEST[DATE|TIME] Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63
+TEST[DATE|TIME] XXX =============[ top-level ]======================
+TEST[DATE|TIME] XXX Case 1: Only statement in block
+TEST[DATE|TIME] XXX Block: 17303931 Tx: 99999 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
+TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Discrepancy detected for 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee at block 17303931 running: 7695592935958075945 chain: 7832321298958075945
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] blockNumber:         17303931
+TEST[DATE|TIME] source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+TEST[DATE|TIME] str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+TEST[DATE|TIME] source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+TEST[DATE|TIME] str1 (call/data):    getReserves()
+TEST[DATE|TIME] first:               0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+TEST[DATE|TIME] reversed:            false
+TEST[DATE|TIME] float0:              7.61626117e+24
+TEST[DATE|TIME] float1:              4.195310464e+21
+TEST[DATE|TIME] float2:              1
+TEST[DATE|TIME] bigPrice:            1815.422538
+TEST[DATE|TIME] price:               1815.422538
+TEST[DATE|TIME] source:              uniswap
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               17296890 99995 ( true )
+TEST[DATE|TIME] Current:                17303931 99999 ( true )
+TEST[DATE|TIME] Next:                   17305045 99995 ( true )
+TEST[DATE|TIME] accountedFor:           0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63
+TEST[DATE|TIME] sender:                 0x0000000000000000000000000000004d696e6572  ==>  0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63
+TEST[DATE|TIME] asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+TEST[DATE|TIME] hash:                   0x0000000000000000000000000000000000000000000000000000000000000000
+TEST[DATE|TIME] timestamp:              1684625771
+TEST[DATE|TIME] blockNumber:            17303931.99999.0
+TEST[DATE|TIME] priceSource:            1815.422538 (uniswap)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             7.832321298958075945
+TEST[DATE|TIME]    begBal:              7.832321298958075945 (0.230404247933895)
+TEST[DATE|TIME]    totalIn:             0.249527752340873716
+TEST[DATE|TIME]    totalOut:            0
+TEST[DATE|TIME]    amountNet:           0.249527752340873716
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              7.851444803365054661 (0)
+TEST[DATE|TIME]    endBalCalc:          8.081849051298949661
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    minerTxFeeIn:        0.249527752340873716
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          false
+TEST[DATE|TIME]  ^^ we need to fix this ^^
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] Top-level ETH transfer debugFailed to reconcile, falling back to traces
+TEST[DATE|TIME] Fetched and converted trace-based ETH transfer to statement
+TEST[DATE|TIME] XXX =============[ traces ]======================
+TEST[DATE|TIME] XXX Case 1: Only statement in block
+TEST[DATE|TIME] XXX Block: 17303931 Tx: 99999 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
+TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Discrepancy detected for 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee at block 17303931 running: 7695592935958075945 chain: 7832321298958075945
+TEST[DATE|TIME] Correcting ending balance diff: 230404247933895000 absDiff: 230404247933895000
+TEST[DATE|TIME] correctEndBalOut: 230404247933895000
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] blockNumber:         17303931
+TEST[DATE|TIME] source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+TEST[DATE|TIME] str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+TEST[DATE|TIME] source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+TEST[DATE|TIME] str1 (call/data):    getReserves()
+TEST[DATE|TIME] first:               0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+TEST[DATE|TIME] reversed:            false
+TEST[DATE|TIME] float0:              7.61626117e+24
+TEST[DATE|TIME] float1:              4.195310464e+21
+TEST[DATE|TIME] float2:              1
+TEST[DATE|TIME] bigPrice:            1815.422538
+TEST[DATE|TIME] price:               1815.422538
+TEST[DATE|TIME] source:              uniswap
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               17296890 99995 ( true )
+TEST[DATE|TIME] Current:                17303931 99999 ( true )
+TEST[DATE|TIME] Next:                   17305045 99995 ( true )
+TEST[DATE|TIME] accountedFor:           0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63
+TEST[DATE|TIME] sender:                 0x0000000000000000000000000000004d696e6572  ==>  0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63
+TEST[DATE|TIME] asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+TEST[DATE|TIME] hash:                   0x0000000000000000000000000000000000000000000000000000000000000000
+TEST[DATE|TIME] timestamp:              1684625771
+TEST[DATE|TIME] blockNumber:            17303931.99999.0
+TEST[DATE|TIME] priceSource:            1815.422538 (uniswap)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             7.832321298958075945
+TEST[DATE|TIME]    begBal:              7.832321298958075945 (0)
+TEST[DATE|TIME]    totalIn:             0.249527752340873716
+TEST[DATE|TIME]    totalOut:            0.230404247933895
+TEST[DATE|TIME]    amountNet:           0.019123504406978716
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              7.851444803365054661 (0)
+TEST[DATE|TIME]    endBalCalc:          7.851444803365054661
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    minerTxFeeIn:        0.249527752340873716
+TEST[DATE|TIME]    correctEndBalOut:    0.230404247933895
+TEST[DATE|TIME]    correctingReasons:   endBalOut
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] Trace-based statement is material - appending. reconciled: true
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17303931.99999 ~~~
+TEST[DATE|TIME] ------------------------------------ 1 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17305045.99995 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17305045.99995 ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17329733.99995 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17329733.99995 ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 17335751.123 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 1 unreconciled transfers
+TEST[DATE|TIME] Second pass: Reconciling transfers
+TEST[DATE|TIME] Processing ETH transfer
+TEST[DATE|TIME] Converted ETH transfer to statement
+TEST[DATE|TIME] Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63
+TEST[DATE|TIME] XXX =============[ top-level ]======================
+TEST[DATE|TIME] XXX Case 1: Only statement in block
+TEST[DATE|TIME] XXX Block: 17335751 Tx: 123 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
+TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Discrepancy detected for 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee at block 17335751 running: 8081849051298949661 chain: 7910953471365054661
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] blockNumber:         17335751
+TEST[DATE|TIME] source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+TEST[DATE|TIME] str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+TEST[DATE|TIME] source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+TEST[DATE|TIME] str1 (call/data):    getReserves()
+TEST[DATE|TIME] first:               0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+TEST[DATE|TIME] reversed:            false
+TEST[DATE|TIME] float0:              7.559957083e+24
+TEST[DATE|TIME] float1:              4.228691347e+21
+TEST[DATE|TIME] float2:              1
+TEST[DATE|TIME] bigPrice:            1787.776989
+TEST[DATE|TIME] price:               1787.776989
+TEST[DATE|TIME] source:              uniswap
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               17329733 99995 ( true )
+TEST[DATE|TIME] Current:                17335751 123 ( true )
+TEST[DATE|TIME] Next:                   17335752 0 ( true )
+TEST[DATE|TIME] accountedFor:           0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63
+TEST[DATE|TIME] sender:                 0x690b9a9e9aa1c9db991c7721a92d351db4fac990  ==>  0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63
+TEST[DATE|TIME] asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+TEST[DATE|TIME] hash:                   0x3174ba11bef4276707dbe0ba36e46422527afbaf91a41a994e20667621328813
+TEST[DATE|TIME] timestamp:              1685012723
+TEST[DATE|TIME] blockNumber:            17335751.123.0
+TEST[DATE|TIME] priceSource:            1787.776989 (uniswap)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             7.910953471365054661
+TEST[DATE|TIME]    begBal:              7.910953471365054661 (0)
+TEST[DATE|TIME]    totalIn:             0.078233551927651376
+TEST[DATE|TIME]    totalOut:            0
+TEST[DATE|TIME]    amountNet:           0.078233551927651376
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              7.989187023292706037 (0)
+TEST[DATE|TIME]    endBalCalc:          7.989187023292706037
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    amountIn:            0.078233551927651376
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] Top-level statement is material and reconciled - appending
+TEST[DATE|TIME] No log transfers to process
+TEST[DATE|TIME] ~~~ Leaving: 17335751.123 ~~~
+TEST[DATE|TIME] ------------------------------------ 1 statements generated.
+TEST[DATE|TIME] 
+{
+  "data": [
+    {
+      "accountedFor": "0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63",
+      "amountIn": "0",
+      "amountNet": "-2001130548387997832",
+      "amountOut": "2000000000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "9698246308740970605",
+      "begBalDiff": "0",
+      "blockNumber": 17134397,
+      "correctAmountIn": "0",
+      "correctAmountOut": "0",
+      "correctBegBalIn": "0",
+      "correctBegBalOut": "0",
+      "correctEndBalIn": "0",
+      "correctEndBalOut": "0",
+      "correctingReasons": "",
+      "date": "2023-04-27 01:56:59 UTC",
+      "decimals": 18,
+      "endBal": "7697115760352972773",
+      "endBalCalc": "7697115760352972773",
+      "endBalDiff": "0",
+      "gasOut": "1130548387997832",
+      "internalIn": "0",
+      "internalOut": "0",
+      "logIndex": 0,
+      "minerBaseRewardIn": "0",
+      "minerNephewRewardIn": "0",
+      "minerTxFeeIn": "0",
+      "minerUncleRewardIn": "0",
+      "prefundIn": "0",
+      "prevBal": "9698246308740970605",
+      "priceSource": "uniswap",
+      "recipient": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "recipientName": "Wrapped Ether (L1)",
+      "reconciled": true,
+      "selfDestructIn": "0",
+      "selfDestructOut": "0",
+      "sender": "0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63",
+      "spotPrice": "1895.621182",
+      "symbol": "WEI",
+      "timestamp": 1682560619,
+      "totalIn": "0",
+      "totalOut": "2001130548387997832",
+      "transactionHash": "0x261002d33f1dd9fa5b14853b917d7d30419ec11502a3530edece63e666bd6319",
+      "transactionIndex": 92
+    },
+    {
+      "accountedFor": "0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63",
+      "amountIn": "0",
+      "amountNet": "-1522824394896828",
+      "amountOut": "0",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "7697115760352972773",
+      "begBalDiff": "0",
+      "blockNumber": 17134403,
+      "correctAmountIn": "0",
+      "correctAmountOut": "0",
+      "correctBegBalIn": "0",
+      "correctBegBalOut": "0",
+      "correctEndBalIn": "0",
+      "correctEndBalOut": "0",
+      "correctingReasons": "",
+      "date": "2023-04-27 01:58:11 UTC",
+      "decimals": 18,
+      "endBal": "7695592935958075945",
+      "endBalCalc": "7695592935958075945",
+      "endBalDiff": "0",
+      "gasOut": "1522824394896828",
+      "internalIn": "0",
+      "internalOut": "0",
+      "logIndex": 0,
+      "minerBaseRewardIn": "0",
+      "minerNephewRewardIn": "0",
+      "minerTxFeeIn": "0",
+      "minerUncleRewardIn": "0",
+      "prefundIn": "0",
+      "prevBal": "7697115760352972773",
+      "priceSource": "uniswap",
+      "recipient": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "recipientName": "Wrapped Ether (L1)",
+      "reconciled": true,
+      "selfDestructIn": "0",
+      "selfDestructOut": "0",
+      "sender": "0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63",
+      "spotPrice": "1895.621182",
+      "symbol": "WEI",
+      "timestamp": 1682560691,
+      "totalIn": "0",
+      "totalOut": "1522824394896828",
+      "transactionHash": "0x6c27e5f49c7e867dd3a4f0e8d839979fa44a3fbead8ac5a4d5aa48a78aaf635e",
+      "transactionIndex": 96
+    },
+    {
+      "accountedFor": "0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63",
+      "amountIn": "0",
+      "amountNet": "-2000000000000000000",
+      "amountOut": "2000000000000000000",
+      "asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "assetName": "Wrapped Ether (L1)",
+      "begBal": "2280587715590712946",
+      "begBalDiff": "0",
+      "blockNumber": 17134403,
+      "correctAmountIn": "0",
+      "correctAmountOut": "0",
+      "correctBegBalIn": "0",
+      "correctBegBalOut": "0",
+      "correctEndBalIn": "0",
+      "correctEndBalOut": "0",
+      "correctingReasons": "",
+      "date": "2023-04-27 01:58:11 UTC",
+      "decimals": 18,
+      "endBal": "280587715590712946",
+      "endBalCalc": "280587715590712946",
+      "endBalDiff": "0",
+      "gasOut": "0",
+      "internalIn": "0",
+      "internalOut": "0",
+      "logIndex": 225,
+      "minerBaseRewardIn": "0",
+      "minerNephewRewardIn": "0",
+      "minerTxFeeIn": "0",
+      "minerUncleRewardIn": "0",
+      "prefundIn": "0",
+      "prevBal": "2280587715590712946",
+      "priceSource": "not-priced",
+      "recipient": "0x8ae6422631292c31aeeb2efe154d6326f703f46b",
+      "reconciled": true,
+      "selfDestructIn": "0",
+      "selfDestructOut": "0",
+      "sender": "0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63",
+      "spotPrice": "0",
+      "symbol": "WETH",
+      "timestamp": 1682560691,
+      "totalIn": "0",
+      "totalOut": "2000000000000000000",
+      "transactionHash": "0x6c27e5f49c7e867dd3a4f0e8d839979fa44a3fbead8ac5a4d5aa48a78aaf635e",
+      "transactionIndex": 96
+    },
+    {
+      "accountedFor": "0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63",
+      "amountIn": "0",
+      "amountNet": "19123504406978716",
+      "amountOut": "0",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "7832321298958075945",
+      "begBalDiff": "0",
+      "blockNumber": 17303931,
+      "correctAmountIn": "0",
+      "correctAmountOut": "0",
+      "correctBegBalIn": "0",
+      "correctBegBalOut": "0",
+      "correctEndBalIn": "0",
+      "correctEndBalOut": "230404247933895000",
+      "correctingReasons": "endBalOut",
+      "date": "2023-05-20 23:36:11 UTC",
+      "decimals": 18,
+      "endBal": "7851444803365054661",
+      "endBalCalc": "7851444803365054661",
+      "endBalDiff": "0",
+      "gasOut": "0",
+      "internalIn": "0",
+      "internalOut": "0",
+      "logIndex": 0,
+      "minerBaseRewardIn": "0",
+      "minerNephewRewardIn": "0",
+      "minerTxFeeIn": "249527752340873716",
+      "minerUncleRewardIn": "0",
+      "prefundIn": "0",
+      "prevBal": "7832321298958075945",
+      "priceSource": "uniswap",
+      "recipient": "0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63",
+      "reconciled": true,
+      "selfDestructIn": "0",
+      "selfDestructOut": "0",
+      "sender": "0x0000000000000000000000000000004d696e6572",
+      "spotPrice": "1815.422538",
+      "symbol": "WEI",
+      "timestamp": 1684625771,
+      "totalIn": "249527752340873716",
+      "totalOut": "230404247933895000",
+      "transactionHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "transactionIndex": 99999
+    },
+    {
+      "accountedFor": "0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63",
+      "amountIn": "78233551927651376",
+      "amountNet": "78233551927651376",
+      "amountOut": "0",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "7910953471365054661",
+      "begBalDiff": "0",
+      "blockNumber": 17335751,
+      "correctAmountIn": "0",
+      "correctAmountOut": "0",
+      "correctBegBalIn": "0",
+      "correctBegBalOut": "0",
+      "correctEndBalIn": "0",
+      "correctEndBalOut": "0",
+      "correctingReasons": "",
+      "date": "2023-05-25 11:05:23 UTC",
+      "decimals": 18,
+      "endBal": "7989187023292706037",
+      "endBalCalc": "7989187023292706037",
+      "endBalDiff": "0",
+      "gasOut": "0",
+      "internalIn": "0",
+      "internalOut": "0",
+      "logIndex": 0,
+      "minerBaseRewardIn": "0",
+      "minerNephewRewardIn": "0",
+      "minerTxFeeIn": "0",
+      "minerUncleRewardIn": "0",
+      "prefundIn": "0",
+      "prevBal": "7910953471365054661",
+      "priceSource": "uniswap",
+      "recipient": "0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63",
+      "reconciled": true,
+      "selfDestructIn": "0",
+      "selfDestructOut": "0",
+      "sender": "0x690b9a9e9aa1c9db991c7721a92d351db4fac990",
+      "spotPrice": "1787.776989",
+      "symbol": "WEI",
+      "timestamp": 1685012723,
+      "totalIn": "78233551927651376",
+      "totalOut": "0",
+      "transactionHash": "0x3174ba11bef4276707dbe0ba36e46422527afbaf91a41a994e20667621328813",
+      "transactionIndex": 123
+    }
+  ]
+}
