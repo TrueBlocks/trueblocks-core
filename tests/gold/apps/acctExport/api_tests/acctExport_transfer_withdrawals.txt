@@ -1,4 +1,4 @@
-export?addrs=chasewright.eth&accounting&transfers&withdrawals&firstBlock=17048500&lastBlock=18409900&fmt=json
+export?addrs=chasewright.eth&transfers&withdrawals&firstBlock=17048500&lastBlock=18409900&fmt=json
 {
   "errors": [
     "Please choose only a single mode (--transfers, --withdrawals, etc.)"

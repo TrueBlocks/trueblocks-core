@@ -1,10 +1,10 @@
-export?addrs=0xf503017d7baf7fbc0fff7492b751025c6a78179b&lastBlock=8856511&maxRecords=10&accounting
-Args: [addrs=0xf503017d7baf7fbc0fff7492b751025c6a78179b lastBlock=8856511 maxRecords=10 accounting]
-Opts: {"addrs":["0xf503017d7baf7fbc0fff7492b751025c6a78179b"],"maxRecords":10,"lastBlock":8856511,"accounting":true}
+export?addrs=0xf503017d7baf7fbc0fff7492b751025c6a78179b&lastBlock=8856511&maxRecords=10&statements
+Args: [addrs=0xf503017d7baf7fbc0fff7492b751025c6a78179b lastBlock=8856511 maxRecords=10 statements]
+Opts: {"addrs":["0xf503017d7baf7fbc0fff7492b751025c6a78179b"],"statements":true,"maxRecords":10,"lastBlock":8856511}
 Addrs:  [0xf503017d7baf7fbc0fff7492b751025c6a78179b]
+Statements:  true
 MaxRecords:  10
 LastBlock:  8856511
-Accounting:  true
 Caps:  cache,decache,ether
 Format:  json
 0: 8854723 61

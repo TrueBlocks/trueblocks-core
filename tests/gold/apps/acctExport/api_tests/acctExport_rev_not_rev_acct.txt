@@ -1,4 +1,4 @@
-export?addrs=0xf503017d7baf7fbc0fff7492b751025c6a78179b&lastBlock=8856511&fmt=json&maxRecords=10&accounting
+export?addrs=0xf503017d7baf7fbc0fff7492b751025c6a78179b&lastBlock=8856511&fmt=json&maxRecords=10&statements
 {
   "data": [
     {

@@ -1,9 +1,8 @@
-chifra export  0xf3e2084213a3e852bda758d0b26504cfefe2c8b2 --accounting --statements --first_block 15000000 --last_block 15000001 --fmt json
+chifra export  0xf3e2084213a3e852bda758d0b26504cfefe2c8b2 --statements --first_block 15000000 --last_block 15000001 --fmt json
 TEST[DATE|TIME] Addrs:  [0xf3e2084213a3e852bda758d0b26504cfefe2c8b2]
 TEST[DATE|TIME] Statements:  true
 TEST[DATE|TIME] FirstBlock:  15000000
 TEST[DATE|TIME] LastBlock:  15000001
-TEST[DATE|TIME] Accounting:  true
 TEST[DATE|TIME] Caps:  cache,decache,ether
 TEST[DATE|TIME] Format:  json
 TEST[DATE|TIME] 0: 15000000 64

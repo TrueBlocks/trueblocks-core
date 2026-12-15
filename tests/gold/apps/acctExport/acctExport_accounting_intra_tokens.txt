@@ -5,6 +5,7 @@ TEST[DATE|TIME] Accounting:  true
 TEST[DATE|TIME] OutputFn:  accounting_intra_tokens_out.file
 TEST[DATE|TIME] Caps:  cache,decache,ether
 TEST[DATE|TIME] Format:  json
+WARN[DATE|TIME] The --accounting option is deprecated. Please use --statements instead.
 INFO[DATE|TIME] { "outputFilename": "--output_filename--" }
 TEST[DATE|TIME] 0: 13960847 66
 TEST[DATE|TIME] 1: 14218245 11

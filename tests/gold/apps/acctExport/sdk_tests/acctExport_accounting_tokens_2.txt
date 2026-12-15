@@ -1,10 +1,10 @@
-export?addrs=0x001d14804b399c6ef80e64576f657660804fec0b&articulate&accounting&lastBlock=9231343&ether
-Args: [addrs=0x001d14804b399c6ef80e64576f657660804fec0b articulate accounting lastBlock=9231343 ether]
-Opts: {"addrs":["0x001d14804b399c6ef80e64576f657660804fec0b"],"articulate":true,"lastBlock":9231343,"accounting":true,"ether":true}
+export?addrs=0x001d14804b399c6ef80e64576f657660804fec0b&articulate&statements&lastBlock=9231343&ether
+Args: [addrs=0x001d14804b399c6ef80e64576f657660804fec0b articulate statements lastBlock=9231343 ether]
+Opts: {"addrs":["0x001d14804b399c6ef80e64576f657660804fec0b"],"statements":true,"articulate":true,"lastBlock":9231343,"ether":true}
 Addrs:  [0x001d14804b399c6ef80e64576f657660804fec0b]
+Statements:  true
 Articulate:  true
 LastBlock:  9231343
-Accounting:  true
 Ether:  true
 Caps:  cache,decache,ether
 Format:  json

@@ -1,9 +1,8 @@
 Env: TB_MAX_TESTING_BLOCK=20000000
-chifra export  0x9726bed3d2e3b4b6221d4eec4f35ea22b7198f57 --accounting --statements --last_block 19973195 --fmt json
+chifra export  0x9726bed3d2e3b4b6221d4eec4f35ea22b7198f57 --statements --last_block 19973195 --fmt json
 TEST[DATE|TIME] Addrs:  [0x9726bed3d2e3b4b6221d4eec4f35ea22b7198f57]
 TEST[DATE|TIME] Statements:  true
 TEST[DATE|TIME] LastBlock:  19973195
-TEST[DATE|TIME] Accounting:  true
 TEST[DATE|TIME] Caps:  cache,decache,ether
 TEST[DATE|TIME] Format:  json
 TEST[DATE|TIME] 0: 19559565 112

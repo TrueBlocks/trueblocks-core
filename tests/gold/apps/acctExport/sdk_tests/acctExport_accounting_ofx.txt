@@ -1,9 +1,9 @@
-export?addrs=0x001d14804b399c6ef80e64576f657660804fec0b&maxRecords=3&accounting
-Args: [addrs=0x001d14804b399c6ef80e64576f657660804fec0b maxRecords=3 accounting]
-Opts: {"addrs":["0x001d14804b399c6ef80e64576f657660804fec0b"],"maxRecords":3,"accounting":true}
+export?addrs=0x001d14804b399c6ef80e64576f657660804fec0b&maxRecords=3&statements
+Args: [addrs=0x001d14804b399c6ef80e64576f657660804fec0b maxRecords=3 statements]
+Opts: {"addrs":["0x001d14804b399c6ef80e64576f657660804fec0b"],"statements":true,"maxRecords":3}
 Addrs:  [0x001d14804b399c6ef80e64576f657660804fec0b]
+Statements:  true
 MaxRecords:  3
-Accounting:  true
 Caps:  cache,decache,ether
 Format:  json
 0: 0 2

@@ -535,14 +535,6 @@ paths:
           schema:
             type: number
             format: blknum
-        - name: accounting
-          description: deprecated option, you may simply remove it
-          required: false
-          style: form
-          in: query
-          explode: true
-          schema:
-            type: boolean
         - name: chain
           description: the chain to use
           required: false

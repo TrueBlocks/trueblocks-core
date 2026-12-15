@@ -6,6 +6,7 @@ TEST[DATE|TIME] LastBlock:  9024186
 TEST[DATE|TIME] Accounting:  true
 TEST[DATE|TIME] Caps:  cache,decache,ether
 TEST[DATE|TIME] Format:  json
+WARN[DATE|TIME] The --accounting option is deprecated. Please use --statements instead.
 TEST[DATE|TIME] 0: 8876232 84
 TEST[DATE|TIME] 1: 9000998 70
 TEST[DATE|TIME] 2: 9024185 29

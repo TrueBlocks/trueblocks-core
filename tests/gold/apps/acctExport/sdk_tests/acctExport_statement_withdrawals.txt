@@ -9,6 +9,7 @@ LastBlock:  18409900
 Accounting:  true
 Caps:  cache,decache,ether
 Format:  json
+The --accounting option is deprecated. Please use --statements instead.
 {
   "errors": [
     "Please choose only a single mode (--statements, --withdrawals, etc.)"

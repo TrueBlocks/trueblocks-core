@@ -8,6 +8,7 @@ LastBlock:  9024186
 Accounting:  true
 Caps:  cache,decache,ether
 Format:  json
+The --accounting option is deprecated. Please use --statements instead.
 0: 8876232 84
 1: 9000998 70
 2: 9024185 29

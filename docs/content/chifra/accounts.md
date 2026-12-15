@@ -135,7 +135,6 @@ Flags:
   -z, --no_zero             for the --count option only, suppress the display of zero appearance accounts
   -F, --first_block uint    first block to process (inclusive)
   -L, --last_block uint     last block to process (inclusive)
-  -C, --accounting          deprecated option, you may simply remove it
   -H, --ether               specify value in ether
   -o, --cache               force the results of the query into the cache
   -D, --decache             removes related items from the cache

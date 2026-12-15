@@ -1,4 +1,4 @@
-export?addrs=0xf3e2084213a3e852bda758d0b26504cfefe2c8b2&accounting&statements&firstBlock=15000000&lastBlock=15000001&fmt=json
+export?addrs=0xf3e2084213a3e852bda758d0b26504cfefe2c8b2&statements&firstBlock=15000000&lastBlock=15000001&fmt=json
 {
   "data": [
     {

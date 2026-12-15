@@ -6,6 +6,7 @@ MaxRecords:  3
 Accounting:  true
 Caps:  cache,decache,ether
 Format:  json
+The --accounting option is deprecated. Please use --statements instead.
 0: 13960847 66
 1: 14218245 11
 2: 14231553 18
