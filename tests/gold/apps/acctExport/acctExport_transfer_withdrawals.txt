@@ -40,8 +40,6 @@ Flags:
   -T, --nfts                for the --logs option only, filter logs to show only nft transfers
   -V, --reverted            export only transactions that were reverted
   -P, --asset strings       export transfers, balances, or statements only for this asset
-  -f, --flow string         export transfers, balances, or statements with incoming, outgoing, or zero value
-                            One of [ in | out | zero ]
   -y, --factory             for --traces only, report addresses created by (or self-destructed by) the given address(es)
   -u, --unripe              export transactions labeled unripe (i.e. less than 28 blocks old)
   -E, --reversed            produce results in reverse chronological order
@@ -73,6 +71,7 @@ Notes:
   - The accounting options (--statements, --transfers, --assets) require one address and an archive node, and may be combined with --traces but not with each other.
   - The accounting options do not support --first_record or --reversed. On chains other than mainnet, spot prices are reported as 1.00.
   - The --relevant option is deprecated, there is no replacement.
+  - The --flow option is deprecated, there is no replacement.
 
 ----
 Results in ./transfer_withdrawals_out.file

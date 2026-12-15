@@ -474,7 +474,7 @@ paths:
               type: string
               format: address
         - name: flow
-          description: export transfers, balances, or statements with incoming, outgoing, or zero value
+          description: deprecated, there is no replacement
           required: false
           style: form
           in: query
