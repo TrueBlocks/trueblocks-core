@@ -201,6 +201,7 @@ Statements consist of the following fields:
 | correctAmountIn     | for unreconciled transfers, increase in the amount of a transfer                                                                      | int256    |
 | correctEndBalIn     | for unreconciled transfers, increase in ending balance need to match running balance or block balance                                 | int256    |
 | prefundIn           | at block zero (0) only, the amount of genesis income for the accountedFor address                                                     | int256    |
+| withdrawalIn        | the amount of staking withdrawals (post Shanghai) received by the accountedFor address in this block                                  | int256    |
 | totalOut            | the sum of the following `Out` fields (calculated)                                                                                    | int256    |
 | amountOut           | the amount (in units of the asset) of regular outflow during this transaction                                                         | int256    |
 | internalOut         | the value of any internal value transfers out of the accountedFor account                                                             | int256    |
@@ -243,6 +244,7 @@ Transfers consist of the following fields:
 | minerTxFeeIn        | the transaction fee reward if the miner is the holder address                                          | int256                                            |
 | minerUncleRewardIn  | the uncle reward if the miner who won the uncle block is the holder address                            | int256                                            |
 | prefundIn           | at block zero (0) only, the amount of genesis income for the holder address                            | int256                                            |
+| withdrawalIn        | the amount of staking withdrawals (post Shanghai) received by the holder address in this block         | int256                                            |
 | selfDestructIn      | the incoming value of a self-destruct if recipient is the holder address                               | int256                                            |
 | amountOut           | the amount (in units of the asset) of regular outflow during this transaction                          | int256                                            |
 | internalOut         | the value of any internal value transfers out of the holder account                                    | int256                                            |

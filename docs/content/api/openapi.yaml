@@ -7,7 +7,7 @@ info:
   license:
     name: GPL 3.0
     url: http://www.gnu.org/licenses/
-  version: 6.8.0
+  version: 6.8.1
   description: >
     A REST layer over the TrueBlocks chifra command line. With `chifra daemon`, you can
     run this on your own machine, and make calls to `localhost`.
@@ -3472,6 +3472,10 @@ components:
           type: string
           format: int256
           description: "at block zero (0) only, the amount of genesis income for the accountedFor address"
+        withdrawalIn:
+          type: string
+          format: int256
+          description: "the amount of staking withdrawals (post Shanghai) received by the accountedFor address in this block"
         totalOut:
           type: string
           format: int256
@@ -3592,6 +3596,10 @@ components:
           type: string
           format: int256
           description: "at block zero (0) only, the amount of genesis income for the holder address"
+        withdrawalIn:
+          type: string
+          format: int256
+          description: "the amount of staking withdrawals (post Shanghai) received by the holder address in this block"
         selfDestructIn:
           type: string
           format: int256
