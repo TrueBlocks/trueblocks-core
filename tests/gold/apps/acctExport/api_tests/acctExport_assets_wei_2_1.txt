@@ -4,7 +4,6 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&assets&fmt=json&maxRecor
     {
       "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "decimals": 18,
-      "isErc20": true,
       "name": "ETH",
       "source": "defipulse.com",
       "symbol": "ETH",
@@ -43,12 +42,14 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&assets&fmt=json&maxRecor
     {
       "address": "0x7f4c7b32b822d2b61826d9345078198ef9668505",
       "decimals": 18,
+      "isErc20": true,
       "name": "0x7f4...505",
       "tags": ""
     },
     {
       "address": "0x8f179114235842978d8917e08721541072c46584",
       "decimals": 18,
+      "isErc20": true,
       "name": "0x8f1...584",
       "tags": ""
     },
@@ -65,18 +66,21 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&assets&fmt=json&maxRecor
     {
       "address": "0x1da4858ad385cc377165a298cc2ce3fce0c5fd31",
       "decimals": 18,
+      "isErc20": true,
       "name": "0x1da...d31",
       "tags": ""
     },
     {
       "address": "0x4c6719bf85903d18c295da44216f862b01b36f43",
       "decimals": 18,
+      "isErc20": true,
       "name": "0x4c6...f43",
       "tags": ""
     },
     {
       "address": "0x6c936d4ae98e6d2172db18c16c4b601c99918ee6",
       "decimals": 18,
+      "isErc20": true,
       "name": "0x6c9...ee6",
       "tags": ""
     },

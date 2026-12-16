@@ -20,7 +20,6 @@ TEST[DATE|TIME] Format:  json
     {
       "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "decimals": 18,
-      "isErc20": true,
       "name": "ETH",
       "source": "defipulse.com",
       "symbol": "ETH",

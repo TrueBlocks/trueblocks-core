@@ -34,7 +34,6 @@ export?addrs=0x054993ab0f2b1acc0fdc65405ee203b4271bebe6&assets&ether&fmt=json&la
     {
       "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "decimals": 18,
-      "isErc20": true,
       "name": "ETH",
       "source": "defipulse.com",
       "symbol": "ETH",

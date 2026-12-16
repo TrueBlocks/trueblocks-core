@@ -36,7 +36,6 @@ Results in ./assets_failed_2572_2_out.file
     {
       "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "decimals": 18,
-      "isErc20": true,
       "name": "ETH",
       "source": "defipulse.com",
       "symbol": "ETH",

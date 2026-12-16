@@ -26,7 +26,6 @@ Results in ./assets_token_ibt_2_out.file
     {
       "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "decimals": 18,
-      "isErc20": true,
       "name": "ETH",
       "source": "defipulse.com",
       "symbol": "ETH",

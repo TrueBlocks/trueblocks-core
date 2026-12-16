@@ -14,7 +14,6 @@ export?addrs=trueblocks.eth&assets&firstBlock=9278039&lastBlock=9279454&fmt=json
     {
       "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "decimals": 18,
-      "isErc20": true,
       "name": "ETH",
       "source": "defipulse.com",
       "symbol": "ETH",

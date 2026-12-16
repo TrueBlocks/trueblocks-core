@@ -1,3 +1,4 @@
+Env: TB_MAX_TESTING_BLOCK=20000000
 chifra export  chasewright.eth --assets --first_block 17048548 --last_block 17052654 --fmt json
 TEST[DATE|TIME] Addrs:  [0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63]
 TEST[DATE|TIME] Assets:  true
@@ -10,7 +11,6 @@ TEST[DATE|TIME] Format:  json
     {
       "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "decimals": 18,
-      "isErc20": true,
       "name": "ETH",
       "source": "defipulse.com",
       "symbol": "ETH",
