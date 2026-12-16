@@ -1,3 +1,4 @@
+Env: TB_MAX_TESTING_BLOCK=20000000
 chifra export  0x6193f68d97921f4765d72a3e6964fc990c59e0e5 --withdrawals --first_block 17013606 --last_block 17083530 --fmt json
 TEST[DATE|TIME] Addrs:  [0x6193f68d97921f4765d72a3e6964fc990c59e0e5]
 TEST[DATE|TIME] Withdrawals:  true

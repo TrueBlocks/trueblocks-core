@@ -1,3 +1,4 @@
+Env: TB_MAX_TESTING_BLOCK=20000000
 chifra export  0x6193f68d97921f4765d72a3e6964fc990c59e0e5 --first_block 17013606 --last_block 17083530 --fmt json
 TEST[DATE|TIME] Addrs:  [0x6193f68d97921f4765d72a3e6964fc990c59e0e5]
 TEST[DATE|TIME] FirstBlock:  17013606
@@ -23,6 +24,96 @@ TEST[DATE|TIME] Format:  json
       "traces": [],
       "transactionIndex": 99999,
       "value": "395974547020990926"
+    },
+    {
+      "blockHash": "0x17cf53189035bbae5bce5c844355badd701aa9d2dd4b4f5ab1f9f0e8dd9fea5b",
+      "blockNumber": 17034871,
+      "date": "2023-04-12 22:28:23 UTC",
+      "ether": "4.451500756",
+      "from": "0x000000000000000000005769746864726177616c",
+      "gas": 0,
+      "gasCost": 0,
+      "gasPrice": 0,
+      "gasUsed": 0,
+      "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "receipt": {},
+      "timestamp": 1681338503,
+      "to": "0x6193f68d97921f4765d72a3e6964fc990c59e0e5",
+      "traces": [],
+      "transactionIndex": 99995,
+      "value": "4451500756000000000"
+    },
+    {
+      "blockHash": "0x997803f461696f058af0768698614c598946bdbd93ed053c0870f7f723eea28c",
+      "blockNumber": 17053367,
+      "date": "2023-04-15 15:44:47 UTC",
+      "ether": "22.511409185",
+      "from": "0x000000000000000000005769746864726177616c",
+      "gas": 0,
+      "gasCost": 0,
+      "gasPrice": 0,
+      "gasUsed": 0,
+      "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "receipt": {},
+      "timestamp": 1681573487,
+      "to": "0x6193f68d97921f4765d72a3e6964fc990c59e0e5",
+      "traces": [],
+      "transactionIndex": 99995,
+      "value": "22511409185000000000"
+    },
+    {
+      "blockHash": "0x3a3cdc463998173a2c1a663dbd86af99cabd73152588abe74bbf9cdbee7d5492",
+      "blockNumber": 17053992,
+      "date": "2023-04-15 17:52:35 UTC",
+      "ether": "8.408606906",
+      "from": "0x000000000000000000005769746864726177616c",
+      "gas": 0,
+      "gasCost": 0,
+      "gasPrice": 0,
+      "gasUsed": 0,
+      "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "receipt": {},
+      "timestamp": 1681581155,
+      "to": "0x6193f68d97921f4765d72a3e6964fc990c59e0e5",
+      "traces": [],
+      "transactionIndex": 99995,
+      "value": "8408606906000000000"
+    },
+    {
+      "blockHash": "0xb36b9c04dff5e080f28015aa52f52fec0d271b456d1c884e502ec7af31f56077",
+      "blockNumber": 17083529,
+      "date": "2023-04-19 22:14:35 UTC",
+      "ether": "0.058466807",
+      "from": "0x000000000000000000005769746864726177616c",
+      "gas": 0,
+      "gasCost": 0,
+      "gasPrice": 0,
+      "gasUsed": 0,
+      "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "receipt": {},
+      "timestamp": 1681942475,
+      "to": "0x6193f68d97921f4765d72a3e6964fc990c59e0e5",
+      "traces": [],
+      "transactionIndex": 99995,
+      "value": "58466807000000000"
+    },
+    {
+      "blockHash": "0xe34f0bce6b615e6b7f574282e5b047ddccf9c115732775a0dec94f8e8128f8e3",
+      "blockNumber": 17083530,
+      "date": "2023-04-19 22:14:47 UTC",
+      "ether": "0.011720875",
+      "from": "0x000000000000000000005769746864726177616c",
+      "gas": 0,
+      "gasCost": 0,
+      "gasPrice": 0,
+      "gasUsed": 0,
+      "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "receipt": {},
+      "timestamp": 1681942487,
+      "to": "0x6193f68d97921f4765d72a3e6964fc990c59e0e5",
+      "traces": [],
+      "transactionIndex": 99995,
+      "value": "11720875000000000"
     }
   ]
 }
