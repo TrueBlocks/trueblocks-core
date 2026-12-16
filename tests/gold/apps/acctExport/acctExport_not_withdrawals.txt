@@ -11,7 +11,7 @@ TEST[DATE|TIME] Format:  json
       "blockHash": "0xcecf698db77636cebbbf6ee9c68de9ae117269cccedd8a20f8e951a9982abc90",
       "blockNumber": 17013606,
       "date": "2023-04-09 22:15:47 UTC",
-      "ether": "0.395974547020990926",
+      "ether": "0.014923433461423092",
       "from": "0x0000000000000000000000000000004d696e6572",
       "gas": 0,
       "gasCost": 0,
@@ -23,7 +23,7 @@ TEST[DATE|TIME] Format:  json
       "to": "0x6193f68d97921f4765d72a3e6964fc990c59e0e5",
       "traces": [],
       "transactionIndex": 99999,
-      "value": "395974547020990926"
+      "value": "14923433461423092"
     },
     {
       "blockHash": "0x17cf53189035bbae5bce5c844355badd701aa9d2dd4b4f5ab1f9f0e8dd9fea5b",
