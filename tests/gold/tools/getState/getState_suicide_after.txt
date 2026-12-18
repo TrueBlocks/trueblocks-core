@@ -1,0 +1,9 @@
+chifra state  0xd450aafdb8a225c901d5379a3d0ff8fea1344bfa --parts accttype 3189961 3189962
+TEST[DATE|TIME] Addrs:  [0xd450aafdb8a225c901d5379a3d0ff8fea1344bfa]
+TEST[DATE|TIME] Blocks:  [3189961 3189962]
+TEST[DATE|TIME] Parts:  [accttype]
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+blockNumber	address	balance	accttype
+3189961	0xd450aafdb8a225c901d5379a3d0ff8fea1344bfa	100000000000000000	Contract
+3189962	0xd450aafdb8a225c901d5379a3d0ff8fea1344bfa	0	EOA

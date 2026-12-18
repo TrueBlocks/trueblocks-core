@@ -104,7 +104,7 @@ abis?list&known
       "name": "erc_01820.json"
     },
     {
-      "fileSize": 43275,
+      "fileSize": 43553,
       "isKnown": true,
       "lastModDate": "--date--",
       "name": "loose.json"

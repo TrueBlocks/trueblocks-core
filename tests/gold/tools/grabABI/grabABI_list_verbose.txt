@@ -21,7 +21,7 @@ address	addressName	name	lastModDate	fileSize	isKnown	isEmpty	nFunctions	nEvents
 		erc_01155.json	--date--	34867	true	false	66	7	false	false	./abis/known-005/
 		erc_01594.json	--date--	4850	true	false	8	2	false	false	./abis/known-005/
 		erc_01820.json	--date--	5713	true	false	11	2	false	false	./abis/known-005/
-		loose.json	--date--	43275	true	false	100	1	false	false	./abis/known-005/
+		loose.json	--date--	43553	true	false	101	1	false	false	./abis/known-005/
 		aragon.json	--date--	232313	true	false	475	59	false	false	./abis/known-010/
 		cryptokitties.json	--date--	19296	true	false	59	5	true	true	./abis/known-010/
 		ens-old.json	--date--	12869	true	false	19	9	true	false	./abis/known-010/

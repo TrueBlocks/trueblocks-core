@@ -1,0 +1,42 @@
+traces?transactions=3189951.12&articulate&fmt=json
+{
+  "data": [
+    {
+      "action": {
+        "callType": "call",
+        "from": "0x00a3819199113fc6a6e6ba1298afde7377e2009b",
+        "gas": 2477448,
+        "input": "0xd8963b9100000000000000000000000000a3819199113fc6a6e6ba1298afde7377e2009b",
+        "to": "0xd450aafdb8a225c901d5379a3d0ff8fea1344bfa",
+        "value": "0"
+      },
+      "articulatedTrace": {
+        "inputs": {
+          "val_1": "0x00a3819199113fc6a6e6ba1298afde7377e2009b"
+        },
+        "name": "sendWinnings"
+      },
+      "blockHash": "0xe599cf766e0e3999bf80aa43535b67474ad58ecb0729d730e7ca06ba8fee1bca",
+      "blockNumber": 3189951,
+      "date": "2017-02-15 20:41:09 UTC",
+      "error": "invalid jump destination",
+      "result": {},
+      "subtraces": 0,
+      "timestamp": 1487191269,
+      "traceAddress": [],
+      "transactionHash": "0xf520b081cc58ad62838006cf29a9217361651c55a0538efb6cb9aac925ad73c7",
+      "transactionIndex": 12,
+      "type": "call"
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

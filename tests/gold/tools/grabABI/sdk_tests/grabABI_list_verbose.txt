@@ -166,11 +166,11 @@ Format:  json
       "path": "./abis/known-005/"
     },
     {
-      "fileSize": 43275,
+      "fileSize": 43553,
       "isKnown": true,
       "lastModDate": "--date--",
       "nEvents": 1,
-      "nFunctions": 100,
+      "nFunctions": 101,
       "name": "loose.json",
       "path": "./abis/known-005/"
     },

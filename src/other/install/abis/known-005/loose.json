@@ -2163,5 +2163,19 @@
     "signature": "register(uint256,uint256)",
     "stateMutability": "nonpayable",
     "type": "function"
+  },
+  {
+    "encoding": "0xd8963b91",
+    "inputs": [
+      {
+        "name": "val_1",
+        "type": "address"
+      }
+    ],
+    "name": "sendWinnings",
+    "outputs": [],
+    "signature": "sendWinnings(address)",
+    "stateMutability": "nonpayable",
+    "type": "function"
   }
 ]

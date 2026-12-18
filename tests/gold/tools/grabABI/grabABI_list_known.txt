@@ -21,7 +21,7 @@ address	addressName	name	lastModDate	fileSize	isKnown
 		erc_01155.json	--date--	34867	true
 		erc_01594.json	--date--	4850	true
 		erc_01820.json	--date--	5713	true
-		loose.json	--date--	43275	true
+		loose.json	--date--	43553	true
 		aragon.json	--date--	232313	true
 		cryptokitties.json	--date--	19296	true
 		ens-old.json	--date--	12869	true

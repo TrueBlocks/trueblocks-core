@@ -1,0 +1,41 @@
+chifra transactions  0x8324490c68e6268db9eadcb4ce8303ee1d256e480f7637853bb13a3ae1fe1328 --articulate --fmt json
+TEST[DATE|TIME] Transactions:  [0x8324490c68e6268db9eadcb4ce8303ee1d256e480f7637853bb13a3ae1fe1328]
+TEST[DATE|TIME] Articulate:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+{
+  "data": [
+    {
+      "articulatedTx": {
+        "inputs": {
+          "val_1": "0x00a3819199113fc6a6e6ba1298afde7377e2009b"
+        },
+        "name": "sendWinnings"
+      },
+      "blockHash": "0x9ee74ad50cb24017ee6fa90cdabc13d00e714ab3692a689a4a22716bdd2de5a4",
+      "blockNumber": 3189962,
+      "date": "2017-02-15 20:43:44 UTC",
+      "ether": "0",
+      "from": "0xb97073b754660bb356dfe12f78ae366d77dbc80f",
+      "gas": 33587,
+      "gasCost": 279900000000000,
+      "gasPrice": 20000000000,
+      "gasUsed": 13995,
+      "hash": "0x8324490c68e6268db9eadcb4ce8303ee1d256e480f7637853bb13a3ae1fe1328",
+      "input": "0xd8963b9100000000000000000000000000a3819199113fc6a6e6ba1298afde7377e2009b",
+      "nonce": 9,
+      "receipt": {
+        "contractAddress": "0x0",
+        "effectiveGasPrice": 20000000000,
+        "gasUsed": 13995,
+        "logs": [],
+        "status": null
+      },
+      "timestamp": 1487191424,
+      "to": "0xd450aafdb8a225c901d5379a3d0ff8fea1344bfa",
+      "traces": [],
+      "transactionIndex": 7,
+      "value": "0"
+    }
+  ]
+}
