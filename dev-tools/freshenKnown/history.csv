@@ -1,0 +1,135 @@
+address,name,why
+# Contracts that always get their full ABI in the known set, whatever the sample says.
+# One per line: address, a short name (it becomes the file name), and why it matters.
+# How this was checked
+# Early Ethereum (2015-2017)
+0xbb9bc244d798123fde783fcc1c72d3bb8c189413,The DAO,The 2016 investment DAO whose hack led to the Ethereum / Ethereum Classic hard fork.
+0xbf4ed7b27f1d666546e30d74d50d173d20bca754,WithdrawDAO (DAO refund contract),The hard fork moved all DAO funds here so token holders could withdraw ETH.
+0x4f2875f631f4fc66b8e051defba0c9f9106d7d5a,Parity WalletLibrary (older; hacked July 2017),Shared library behind early Parity multisigs; its unprotected initWallet let an attacker take over wallets in July 2017.
+0xa657491c1e7f16adb39b9b60e87bbb8d93988bc3,Parity WalletLibrary (hacked July 2017),The later pre-fix Parity library used by the Swarm City and aeternity wallets drained in the July 2017 hack.
+0x863df6bfa4469f3ead0be8f9f2aae51c91a907b4,Parity WalletLibrary (frozen November 2017),The post-July-fix library that was self-destructed on Nov 6, 2017, freezing about 513k ETH in every wallet that used it.
+0x373c55c277b866a69dc047cad488154ab9759466,EtherDelta (first),The first version of the dominant 2016 on-chain order-book exchange.
+0x8d12a197cb00d4747a1fe03395095ce2a5cc6819,EtherDelta 2,The main decentralized exchange of the 2017 ICO boom.
+0x314159265dd8dbb310642f98f50c066173c1259b,ENS original registry,The first ENS registry (2017-2020), before the 2020 migration.
+0x6090a6e47849629b7245dfa1ca21d94cd15878ef,ENS auction registrar (old .eth registrar),The 2017 Vickrey-auction registrar where the first .eth names were won and deeds held.
+0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7,Unicorns token,One of the earliest tokens (Feb 2016), given out for donations to the Ethereum Foundation.
+0xe0b7927c4af23765cb51314a0e0521a9645f0e2a,DigixDAO DGD,Token of the first big crowdsale on Ethereum (March 2016), just before The DAO.
+# ICO era (2016-2018)
+0xe94327d07fc17907b4db788e5adf2ed424addff6,Augur REP (2017 migrated token),The REP token after the 2017 migration, used until Augur v2.
+0x221657776846890989a759ba2973e427dff5c9bb,Augur REPv2,REP for Augur v2 (2020).
+0xa74476443119a942de498590fe1f2454d7d4ac0d,Golem GNT,Token and crowdfunding contract of the November 2016 Golem sale.
+0x6810e776880c02933d47db1b9fc05908e5386b96,Gnosis GNO,Token from the April 2017 Gnosis Dutch auction that sold out in minutes.
+0x1f573d6fb3f13d689ff844b4ce37794d79a7ff1c,Bancor BNT,Token from the June 2017 Bancor sale, then the largest ever.
+0x744d70fdbe2ba4cf95131626614a1763df805b9e,Status SNT,Token from the June 2017 Status sale that congested the network.
+0x86fa049857e0209aa7d9e616f7eb3b3b78ecfdb0,EOS token (ERC-20),ERC-20 EOS token from the year-long 2017-2018 sale.
+0xd0a6e6c54dbc68db5db3a091b171a77407ff7ccf,EOS token sale (EOSSale),The daily-auction distribution contract that raised about $4B for EOS.
+0x0d8775f648430679a709e98d2b0cb6250d2887ef,Basic Attention Token BAT,Token from the May 2017 BAT sale that sold out in about 30 seconds.
+0xd26114cd6ee289accf82350c8d8487fedb8a0c07,OmiseGO OMG,Token from the 2017 OmiseGO sale, a top-ten token of that era.
+0x960b236a07cf122663c4303350609a66a7b288c0,Aragon ANT (v1),Token from the May 2017 Aragon sale.
+0x9f8f72aa9304c8b593d555f12ef6589cc3a579a2,Maker MKR,MakerDAO governance token, used since 2017 across SAI and DAI.
+0x514910771af9ca656af840dff83e8264ecf986ca,Chainlink LINK,Token from the September 2017 Chainlink sale; ERC-677.
+0xe41d2489571d322189246dafa5ebde1f4699f498,0x ZRX,Token from the August 2017 0x sale.
+0xdd974d5c2e2928dea5f71b9825b8b646686bd200,Kyber KNC (legacy),Token from the September 2017 Kyber sale.
+# NFTs and marketplaces by era
+0xe414716f017b5c1457bf98e985bccb135dff81f2,Etheria v1.0,October 2015 hex-tile world, a contender for the first NFT project on Ethereum.
+0xb21f8684f23dbb1008508b4de91a0aaedebdb7e4,Etheria v1.2,The final 2015 Etheria contract, which most tile ownership and trading used.
+0xb47e3cd837ddf8e4c57f05d70ab865de6e193bbb,CryptoPunks (market contract),The June 2017 CryptoPunks contract with its built-in marketplace.
+0x6ba6f2207e343923ba692e5cae646fb0f566db8d,CryptoPunks (original; buggy),The first Punks contract, replaced days later because of a sale bug.
+0x06012c8cf97bead5deae237070f9587f8e7a266d,CryptoKitties Core,The late-2017 game that clogged Ethereum and popularized ERC-721.
+0xb1690c08e213a35ed9bab7b318de14420fb57d8c,CryptoKitties Sale Auction,Where kitties were bought and sold.
+0xc7af99fe5513eb6710e6d5f44f9989da40f27f26,CryptoKitties Siring Auction,Where kitties were rented out for breeding.
+0xf87e31492faf9a91b02ee0deaad50d51d56d5d4d,Decentraland LAND,The parcels of the first big virtual-land project (2018).
+0x0f5d2fb29fb7d3cfee444a200298f468908cc942,Decentraland MANA,Decentraland's token from its August 2017 sale; used to buy LAND.
+0x8e5660b4ab70168b5a6feea0e0315cb49c8cd539,Decentraland Marketplace,The 2018 marketplace where LAND changed hands.
+0xd4e4078ca3495de5b1d4db434bebc5a986197782,Autoglyphs,The first fully on-chain generative art (Larva Labs, 2019).
+0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d,Bored Ape Yacht Club,The flagship PFP collection of the 2021 NFT boom.
+0x059edd72cd353df5106d2b9cc5ab83a52287ac3a,Art Blocks (first core; GenArt721),The first Art Blocks contract (projects 0-2, including Chromie Squiggle).
+0xa7d8d9ef8d8ce8992df33d8b8cf4aebabd5bd270,Art Blocks core (GenArt721Core),The main Art Blocks contract for the 2021 generative-art wave (Fidenza, Ringers, etc.).
+0x23581767a106ae21c074b2276d25e5c3e136a68b,Moonbirds,A flagship 2022 collection (PROOF), known for on-chain nesting.
+0x7be8076f4ea4a4ad08075c2508e481d6c946d12b,OpenSea Wyvern Exchange v1,OpenSea's exchange from 2018 to early 2022, covering most NFT trades of that time.
+0x7f268357a8c2552623316e2562d90e642bb538e5,OpenSea Wyvern Exchange v2,OpenSea's exchange from February to June 2022.
+0x00000000006c3852cbef3e08e8df289169ede581,Seaport 1.1,The first widely used Seaport (OpenSea, mid-2022 to early 2023).
+0x00000000000001ad428e4906ae43d8f9852d0dd6,Seaport 1.4,Seaport version used in early 2023.
+0x00000000000000adc04c56bf30ac9d3c0aaf14dc,Seaport 1.5,Seaport version used from mid-2023 into 2024.
+0x9757f2d2b135150bbeb65308d4a91804107cd8d6,Rarible Exchange V2,Rarible's main marketplace contract since 2021.
+0x41a322b28d0ff354040e2cbc676f0320d8c8850d,SuperRare (SupeRare v1),The original 2018 SuperRare contract, an early single-edition art market.
+0xb932a70a57673d89f4acffbe830e8ed7f75fb9e0,SuperRare V2,SuperRare's token contract since 2019.
+0xcda72070e455bb31c7690a170224ce43623d0b6f,Foundation Market,Foundation's auction market, central to the 2021 crypto-art boom.
+0x000000000000ad05ccc4f10045630fb830b95127,Blur Exchange,Blur's marketplace, which overtook OpenSea in volume in 2022-2023.
+# DeFi by era
+0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359,SAI (single-collateral Dai),The first Dai stablecoin (December 2017).
+0x448a5065aebb8e423f0896e6c5d525c040f59af3,SAI Tub,The CDP engine of single-collateral Dai where users opened, drew, and wiped CDPs.
+0x9b0ccf7c8994e19f39b2b4cf708e0a7df65fa8a3,SAI Top,The global-settlement contract of single-collateral Dai.
+0x6b175474e89094c44da98b954eedeac495271d0f,DAI (multi-collateral),The multi-collateral Dai token since November 2019.
+0x35d1b3f3d7966a1dfe207aa4514c12a259a0492b,MCD Vat,The core accounting engine of multi-collateral Dai.
+0x197e90f9fad81970ba7976f33cbd77088e5d7cf7,MCD Pot (Dai Savings Rate),The Dai Savings Rate contract.
+0x82ecd135dce65fbc6dbdd0e4237e0af93ffd5038,DssProxyActions,The library nearly every Oasis vault action went through (via DSProxy).
+0xa26e15c895efc0616177b7c1e7270a4c7d51c997,DSProxyFactory,Built the DSProxy smart wallets most Maker and early DeFi users had.
+0x5ef30b9986345249bc32d8928b7ee64de9435e39,DssCdpManager,The vault manager behind Oasis vaults.
+0xc0a47dfe034b400b47bdad5fecda2621de6c4d95,Uniswap v1 Factory,The November 2018 factory that created every Uniswap v1 exchange.
+0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f,Uniswap v2 Factory,Creates Uniswap v2 pairs (2020), the template for countless forks.
+0x7a250d5630b4cf539739df2c5dacb4c659f2488d,Uniswap v2 Router02,The main swap entrypoint of DeFi Summer 2020 and long after.
+0x1f98431c8ad98523631ae4a59f267346ea31f984,Uniswap v3 Factory,Creates Uniswap v3 concentrated-liquidity pools (2021).
+0xe592427a0aece92de3edee1f18e0157c05861564,Uniswap v3 SwapRouter,The original v3 swap router.
+0x68b3465833fb72a70ecdf485e0e4c7bd8665fc45,Uniswap v3 SwapRouter02,The combined v2/v3 router used from late 2021.
+0xc36442b4a4522e871399cd717abdd847ab11fe88,Uniswap v3 NonfungiblePositionManager,Mints and manages v3 liquidity positions as NFTs.
+0x3fc91a3afd70395cd496c647d5a6cc9d4b2b7fad,Uniswap Universal Router v1.2,The main Uniswap swap entrypoint from 2023 to early 2025.
+0x1f9840a85d5af5bf1d1762f925bdaddc4201f984,UNI,Uniswap governance token; its September 2020 airdrop was a landmark.
+0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b,Compound Comptroller (Unitroller),The risk-management hub of Compound v2.
+0x5d3a536e4d6dbd6114cc1ead35777bab948e3643,Compound cDAI,The largest Compound v2 market.
+0x4ddc2d193948926d02f9b1fe9e1daa0718270ed5,Compound cETH,The ETH market of Compound v2.
+0xc00e94cb662c3520282e6f5717214004a7f26888,COMP,Compound governance token whose June 2020 distribution started "yield farming".
+0x398ec7346dcd622edc5ae82352f02be94c62d119,Aave v1 LendingPool,Aave's first lending pool (January 2020), which introduced flash loans.
+0x7d2768de32b0b80b7a3454c06bdac94a69ddc7a9,Aave v2 LendingPool,Aave's main market from late 2020 until v3.
+0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9,AAVE,Aave governance token (2020).
+0x80fb784b7ed66730e8b1dbd9820afd29931aab03,LEND (ETHLend),ETHLend's 2017 ICO token, migrated to AAVE.
+0x12459c951127e0c374ff9105dda097662a027093,0x Exchange v1,The first 0x protocol exchange (2017), basis of the relayer era.
+0x4f833a24e1f95d70f028921e27040ca56e09ab0b,0x Exchange v2.0,0x exchange used from September 2018.
+0x61935cbdd02287b511119ddb11aeb42f1593b7ef,0x Exchange v3,0x exchange used from late 2019.
+0xdef1c0ded9bec7f1a1670819833240f027b25eff,0x Exchange Proxy,The 0x API swap entrypoint since 2020.
+0xbebc44782c7db0a1a60cb6fe97d0b483032ff1c7,Curve 3pool,The DAI/USDC/USDT pool at the heart of stablecoin DeFi (2020).
+0xd533a949740bb3306d119cc777fa900ba034cd52,CRV,Curve DAO token (August 2020); the center of the "Curve wars".
+0x5f3b5dfeb7b28cdbd7faba78963ee202a494e2a2,Curve VotingEscrow (veCRV),The vote-escrow model copied across DeFi.
+0x818e6fecd516ecc3849daf6845e3ec868087b755,Kyber Network Proxy,The main entrypoint of Kyber, a leading 2018-2020 liquidity network.
+0x1111111254eeb25477b68fb85ed929f73a960582,1inch Aggregation Router V5,The main 1inch router from late 2022 to early 2024.
+0xae7ab96520de3a18e5e111b5eaab095312d7fe84,Lido stETH,The dominant liquid-staking token since December 2020.
+0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0,Lido wstETH,The wrapped, non-rebasing form of stETH used across DeFi.
+0xc011a73ee8576fb46f5e1c5751ca3b9fe0af2a6f,Synthetix SNX (ProxyERC20),The SNX token proxy; Synthetix started liquidity mining in 2019.
+0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e,YFI,The "fair launch" token of Yearn (July 2020).
+0xba12222222228d8ba445958a75a0704d566bf2c8,Balancer V2 Vault,Holds every Balancer v2 pool's assets (2021).
+0x1e0447b19bb6ecfdae1e4ae1694b0c3659614e4e,dYdX SoloMargin,dYdX margin protocol (2019); a main source of free flash loans in early DeFi exploits.
+0x12d66f87a04a9e220743712ce6d9bb1b5616b8fc,Tornado Cash 0.1 ETH pool,Tornado Cash mixer pool; part of the 2022 OFAC sanctions (lifted 2025).
+0x47ce0c6ed5b0ce3d3a51fdb1c52dc66a7c3c2936,Tornado Cash 1 ETH pool,Tornado Cash mixer pool; part of the 2022 OFAC sanctions (lifted 2025).
+0x910cbd523d972eb0a6f4cae4618ad62622b39dbf,Tornado Cash 10 ETH pool,Tornado Cash mixer pool; part of the 2022 OFAC sanctions (lifted 2025).
+0xa160cdab225685da1d56aa342ad8841c3b53f291,Tornado Cash 100 ETH pool,Tornado Cash mixer pool; part of the 2022 OFAC sanctions (lifted 2025).
+# Infrastructure
+0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2,WETH9,Canonical wrapped ether, in a huge share of DeFi transactions since 2017.
+0xdac17f958d2ee523a2206206994597c13d831ec7,Tether USDT,The most-used token on Ethereum.
+0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48,USDC (proxy),Circle's dollar stablecoin, the second dominant token.
+0x00000000219ab540356cbb839cbe05303d7705fa,Beacon chain deposit contract,Every validator deposit since the beacon chain launched (2020).
+0x12302fe9c02ff50939baaaaf415fc226c078613c,Gnosis Safe ProxyFactory 1.0.0,Created the first Gnosis Safes (2019).
+0xb6029ea3b2c51d09a50b53ca8012feeb05bda35a,Gnosis Safe master copy 1.0.0,The logic contract behind 1.0.0 Safes.
+0x76e2cfc1f5fa8f6a5b3fc4c8f4788f0116861f9b,Gnosis Safe ProxyFactory 1.1.1,Created Safes from late 2019 to 2021.
+0x34cfac646f301356faa8b21e94227e3583fe3f5f,Gnosis Safe master copy 1.1.1,The logic contract behind 1.1.1 Safes.
+0xa6b71e26c5e0845f74c812102ca7114b6a896ab2,Gnosis Safe ProxyFactory 1.3.0,Created most Safes from 2021 to 2023.
+0xd9db270c1b5e3bd161e8c8503c55ceabee709552,Gnosis Safe singleton 1.3.0,The logic contract behind most Safes in use.
+0x00000000000c2e074ec69a0dfb2997ba6c7d2e1e,ENS Registry (with fallback),The ENS registry since the 2020 migration.
+0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85,ENS BaseRegistrar (.eth NFT),Holds every .eth name as an ERC-721 token.
+0x283af0b28c62c092c9727f1ee09c02ca627eb7f5,ENS ETHRegistrarController (2020-2023),Where .eth names were registered and renewed from 2020 to 2023.
+0xc18360217d8f7ab5e7c516566761ea12ce7f9d72,ENS token,ENS governance token and its November 2021 airdrop.
+0x4dbd4fc535ac27206064b68ffcf827b0a60bab3f,Arbitrum One Delayed Inbox,Main L1 entrypoint for deposits and messages into Arbitrum One (2021).
+0x99c9fc46f92e8a1c0dec1b1747d010903e884be1,OP Mainnet L1StandardBridge,Main L1 bridge for deposits into Optimism (2021).
+# Public goods (Gitcoin, Giveth and kin)
+0x2af47a65da8cd66729b4209c22017d6a5c2d2400,Bounties Network StandardBounties v1,The bounty contract Gitcoin's original bounties ran on (2017-2019).
+0x51598ae36102010feca5322098b22dd5b773428b,Bounties Network StandardBounties v2,StandardBounties 2.x (December 2019).
+0x7d655c57f71464b6f83811c55d84009cd9f5221c,Gitcoin Grants BulkCheckout,Carried Gitcoin Grants donations from round 6 (mid-2020) onward.
+0xde30da39c46104798bb5aa3fe8b9e0e1f348163f,Gitcoin GTC,Gitcoin governance token and its May 2021 retroactive airdrop.
+0xdbd27635a534a3d3169ef0498beb56fb9c937489,Gitcoin GovernorAlpha,Gitcoin DAO's on-chain governance from 2021 to 2023.
+0x9d4c63565d5618310271bf3f3c01b2954c1d1639,Gitcoin Governor (Bravo-style),Gitcoin DAO's governor since 2023.
+0x57a8865cfb1ecef7253c27da6b4bc3daee5be518,Gitcoin GTC Timelock (treasury),Holds the Gitcoin DAO treasury and runs passed proposals.
+0x1133ea7af70876e64665ecd07c0a0476d09465a1,Allo v2 (proxy),The Allo v2 core that Gitcoin Grants Stack rounds used from late 2023.
+0x4aacca72145e1df2aec137e1f3c5e3d75db8b5f3,Allo v2 Registry (proxy),The Allo v2 project-profile registry.
+0x30f938fed5de6e06a9a7cd2ac3517131c317b1e7,Giveth Bridge (GivethBridge; "Trace Bridge"),The 2018 mainnet vault that took donations for the Giveth DApp and paid out milestones.
+0x900db999074d9277c5da2a43f252d74366230da0,Giveth GIV,Giveth's GIV token on mainnet (December 2021).
+0x87de995f6744b75bbe0255a973081142adb61f4d,Giveth TokenDistro (GIVstream),Streams GIV to GIVbacks and GIVdrop recipients on mainnet.
+0x1fd169a4f5c59acf79d0fd5d91d1201ef1bce9f1,MolochDAO v1,The February 2019 DAO that funded Ethereum infrastructure; ancestor of many grant DAOs.

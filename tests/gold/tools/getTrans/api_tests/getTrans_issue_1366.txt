@@ -29,8 +29,8 @@ transactions?transactions=0x557c3e14a8e86cd0b947d5c7790d332bbe52bb6ec8cba0aa532d
             "address": "0xd654bdd32fc99471455e86c2e7f7d7b6437e9179",
             "articulatedLog": {
               "inputs": {
-                "from": "0xd8da6bf26964af9d7eed9e03e53415d37aa96045",
-                "value": "1000000000000000000"
+                "_sender": "0xd8da6bf26964af9d7eed9e03e53415d37aa96045",
+                "_value": "1000000000000000000"
               },
               "name": "Deposit"
             },

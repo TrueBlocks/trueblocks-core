@@ -36,11 +36,11 @@ Format:  json
       "path": "./abis/known-000/"
     },
     {
-      "fileSize": 148855,
+      "fileSize": 146421,
       "isKnown": true,
       "lastModDate": "--date--",
       "nEvents": 50,
-      "nFunctions": 332,
+      "nFunctions": 327,
       "name": "openzeppelin.json",
       "path": "./abis/known-000/"
     },
@@ -101,6 +101,15 @@ Format:  json
       "nFunctions": 36,
       "name": "wallet_abis.json",
       "path": "./abis/known-000/"
+    },
+    {
+      "fileSize": 743,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 2,
+      "nFunctions": 0,
+      "name": "erc_00020_variants.json",
+      "path": "./abis/known-005/"
     },
     {
       "fileSize": 380,
@@ -271,13 +280,1287 @@ Format:  json
       "path": "./abis/known-015/"
     },
     {
-      "fileSize": 88733,
+      "fileSize": 88334,
       "isKnown": true,
       "lastModDate": "--date--",
       "nEvents": 10,
-      "nFunctions": 221,
+      "nFunctions": 220,
       "name": "set.json",
       "path": "./abis/known-015/"
+    },
+    {
+      "fileSize": 579,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 0,
+      "nFunctions": 1,
+      "name": "0x-exchange-proxy.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 10353,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 3,
+      "nFunctions": 18,
+      "name": "0x-exchange-v1.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 40308,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 35,
+      "name": "0x-exchange-v2-0.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 83537,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 9,
+      "nFunctions": 43,
+      "name": "0x-exchange-v3.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 3375,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 2,
+      "nFunctions": 9,
+      "name": "0x-zrx.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 44739,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 45,
+      "name": "1inch-aggregation-router-v5.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 26193,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 14,
+      "nFunctions": 29,
+      "name": "aave-v1-lendingpool.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 25280,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 15,
+      "nFunctions": 35,
+      "name": "aave-v2-lendingpool.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 16415,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 6,
+      "nFunctions": 36,
+      "name": "aave.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 27806,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 20,
+      "nFunctions": 44,
+      "name": "allo-v2-proxy.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 21444,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 12,
+      "nFunctions": 26,
+      "name": "allo-v2-registry-proxy.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 12643,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 4,
+      "nFunctions": 34,
+      "name": "aragon-ant-v1.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 21723,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 9,
+      "nFunctions": 33,
+      "name": "arbitrum-one-delayed-inbox.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 34517,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 4,
+      "nFunctions": 77,
+      "name": "art-blocks-core-genart721core.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 29821,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 4,
+      "nFunctions": 65,
+      "name": "art-blocks-first-core-genart721.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 6331,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 19,
+      "name": "augur-rep-2017-migrated-token.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 14110,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 2,
+      "nFunctions": 31,
+      "name": "augur-repv2.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 9064,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 4,
+      "nFunctions": 24,
+      "name": "autoglyphs.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 24952,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 12,
+      "nFunctions": 26,
+      "name": "balancer-v2-vault.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 6989,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 6,
+      "nFunctions": 20,
+      "name": "bancor-bnt.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 6811,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 4,
+      "nFunctions": 22,
+      "name": "basic-attention-token-bat.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 2213,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 1,
+      "nFunctions": 4,
+      "name": "beacon-chain-deposit-contract.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 44759,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 17,
+      "nFunctions": 43,
+      "name": "blur-exchange.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 12410,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 4,
+      "nFunctions": 37,
+      "name": "bored-ape-yacht-club.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 13287,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 11,
+      "nFunctions": 24,
+      "name": "bounties-network-standardbounties-v1.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 28190,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 14,
+      "nFunctions": 28,
+      "name": "bounties-network-standardbounties-v2.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 5086,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 2,
+      "nFunctions": 12,
+      "name": "chainlink-link.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 9912,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 4,
+      "nFunctions": 19,
+      "name": "comp.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 28482,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 17,
+      "nFunctions": 50,
+      "name": "compound-cdai.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 19649,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 15,
+      "nFunctions": 45,
+      "name": "compound-ceth.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 4015,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 8,
+      "name": "compound-comptroller-unitroller.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 8068,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 24,
+      "name": "crv.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 19296,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 59,
+      "name": "cryptokitties-core.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 6681,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 18,
+      "name": "cryptokitties-sale-auction.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 5884,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 15,
+      "name": "cryptokitties-siring-auction.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 9979,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 8,
+      "nFunctions": 27,
+      "name": "cryptopunks-market-contract.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 7687,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 6,
+      "nFunctions": 22,
+      "name": "cryptopunks-original-buggy.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 14515,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 11,
+      "nFunctions": 38,
+      "name": "curve-3pool.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 11753,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 38,
+      "name": "curve-votingescrow-vecrv.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 10438,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 3,
+      "nFunctions": 22,
+      "name": "dai-multi-collateral.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 1976,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 2,
+      "nFunctions": 5,
+      "name": "decentraland-land.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 6140,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 7,
+      "nFunctions": 18,
+      "name": "decentraland-mana.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 15299,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 15,
+      "nFunctions": 32,
+      "name": "decentraland-marketplace.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 7436,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 3,
+      "nFunctions": 23,
+      "name": "digixdao-dgd.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 1566,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 1,
+      "nFunctions": 4,
+      "name": "dsproxyfactory.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 10537,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 2,
+      "nFunctions": 22,
+      "name": "dsscdpmanager.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 24990,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 0,
+      "nFunctions": 40,
+      "name": "dssproxyactions.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 30524,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 2,
+      "nFunctions": 49,
+      "name": "dydx-solomargin.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 9101,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 6,
+      "nFunctions": 23,
+      "name": "ens-auction-registrar-old-eth-registrar.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 14200,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 9,
+      "nFunctions": 27,
+      "name": "ens-baseregistrar-eth-nft.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 10728,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 4,
+      "nFunctions": 21,
+      "name": "ens-ethregistrarcontroller-2020-2023.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 3237,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 4,
+      "nFunctions": 7,
+      "name": "ens-original-registry.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 7943,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 13,
+      "name": "ens-registry-with-fallback.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 15703,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 7,
+      "nFunctions": 35,
+      "name": "ens-token.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 7050,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 21,
+      "name": "eos-token-erc-20.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 8626,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 7,
+      "nFunctions": 29,
+      "name": "eos-token-sale-eossale.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 13869,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 26,
+      "name": "etherdelta-2.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 13847,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 26,
+      "name": "etherdelta-first.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 6907,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 1,
+      "nFunctions": 19,
+      "name": "etheria-v1-0.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 5523,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 1,
+      "nFunctions": 16,
+      "name": "etheria-v1-2.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 37346,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 21,
+      "nFunctions": 34,
+      "name": "foundation-market.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 22823,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 10,
+      "nFunctions": 40,
+      "name": "gitcoin-governor-bravo-style.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 11474,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 22,
+      "name": "gitcoin-governoralpha.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 4303,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 9,
+      "name": "gitcoin-grants-bulkcheckout.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 8549,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 7,
+      "nFunctions": 13,
+      "name": "gitcoin-gtc-timelock-treasury.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 13409,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 6,
+      "nFunctions": 30,
+      "name": "gitcoin-gtc.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 16936,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 14,
+      "nFunctions": 41,
+      "name": "giveth-bridge-givethbridge-trace-bridge.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 10609,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 4,
+      "nFunctions": 25,
+      "name": "giveth-giv.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 18517,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 15,
+      "nFunctions": 40,
+      "name": "giveth-tokendistro-givstream.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 3590,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 2,
+      "nFunctions": 9,
+      "name": "gnosis-gno.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 13362,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 7,
+      "nFunctions": 32,
+      "name": "gnosis-safe-master-copy-1-0-0.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 18949,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 12,
+      "nFunctions": 30,
+      "name": "gnosis-safe-master-copy-1-1-1.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 1557,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 1,
+      "nFunctions": 4,
+      "name": "gnosis-safe-proxyfactory-1-0-0.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 3321,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 1,
+      "nFunctions": 6,
+      "name": "gnosis-safe-proxyfactory-1-1-1.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 3232,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 1,
+      "nFunctions": 6,
+      "name": "gnosis-safe-proxyfactory-1-3-0.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 19847,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 15,
+      "nFunctions": 31,
+      "name": "gnosis-safe-singleton-1-3-0.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 6003,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 3,
+      "nFunctions": 22,
+      "name": "golem-gnt.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 5927,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 3,
+      "nFunctions": 17,
+      "name": "kyber-knc-legacy.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 12142,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 8,
+      "nFunctions": 27,
+      "name": "kyber-network-proxy.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 10371,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 4,
+      "nFunctions": 34,
+      "name": "lend-ethlend.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 37697,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 33,
+      "nFunctions": 89,
+      "name": "lido-steth.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 8730,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 2,
+      "nFunctions": 21,
+      "name": "lido-wsteth.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 9533,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 7,
+      "nFunctions": 25,
+      "name": "maker-mkr.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 5856,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 1,
+      "nFunctions": 17,
+      "name": "mcd-pot-dai-savings-rate.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 12673,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 1,
+      "nFunctions": 28,
+      "name": "mcd-vat.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 12178,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 7,
+      "nFunctions": 26,
+      "name": "molochdao-v1.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 27619,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 14,
+      "nFunctions": 62,
+      "name": "moonbirds.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 5885,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 6,
+      "nFunctions": 18,
+      "name": "omisego-omg.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 1552,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 0,
+      "nFunctions": 5,
+      "name": "op-mainnet-l1standardbridge.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 21405,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 6,
+      "nFunctions": 34,
+      "name": "opensea-wyvern-exchange-v1.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 22910,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 7,
+      "nFunctions": 36,
+      "name": "opensea-wyvern-exchange-v2.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 8863,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 10,
+      "nFunctions": 21,
+      "name": "parity-walletlibrary-frozen-november-2017.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 8863,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 10,
+      "nFunctions": 21,
+      "name": "parity-walletlibrary-hacked-july-2017.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 7917,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 10,
+      "nFunctions": 18,
+      "name": "parity-walletlibrary-older-hacked-july-2017.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 23566,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 11,
+      "nFunctions": 23,
+      "name": "rarible-exchange-v2.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 9523,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 7,
+      "nFunctions": 25,
+      "name": "sai-single-collateral-dai.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 5628,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 3,
+      "nFunctions": 19,
+      "name": "sai-top.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 17230,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 4,
+      "nFunctions": 60,
+      "name": "sai-tub.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 66752,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 4,
+      "nFunctions": 15,
+      "name": "seaport-1-1.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 74791,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 17,
+      "name": "seaport-1-4.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 74791,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 17,
+      "name": "seaport-1-5.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 8753,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 4,
+      "nFunctions": 25,
+      "name": "status-snt.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 11833,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 9,
+      "nFunctions": 30,
+      "name": "superrare-superare-v1.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 11097,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 7,
+      "nFunctions": 29,
+      "name": "superrare-v2.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 7034,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 18,
+      "name": "synthetix-snx-proxyerc20.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 11461,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 11,
+      "nFunctions": 32,
+      "name": "tether-usdt.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 16452,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 10,
+      "nFunctions": 46,
+      "name": "the-dao.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 10986,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 2,
+      "nFunctions": 27,
+      "name": "tornado-cash-0-1-eth-pool.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 9710,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 2,
+      "nFunctions": 23,
+      "name": "tornado-cash-1-eth-pool.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 9710,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 2,
+      "nFunctions": 23,
+      "name": "tornado-cash-10-eth-pool.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 9710,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 2,
+      "nFunctions": 23,
+      "name": "tornado-cash-100-eth-pool.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 13435,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 5,
+      "nFunctions": 27,
+      "name": "uni.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 4833,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 2,
+      "nFunctions": 15,
+      "name": "unicorns-token.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 9582,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 1,
+      "nFunctions": 8,
+      "name": "uniswap-universal-router-v1-2.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 2195,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 1,
+      "nFunctions": 7,
+      "name": "uniswap-v1-factory.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 3571,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 1,
+      "nFunctions": 8,
+      "name": "uniswap-v2-factory.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 19603,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 0,
+      "nFunctions": 24,
+      "name": "uniswap-v2-router02.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 4419,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 3,
+      "nFunctions": 7,
+      "name": "uniswap-v3-factory.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 24314,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 6,
+      "nFunctions": 38,
+      "name": "uniswap-v3-nonfungiblepositionmanager.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 11749,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 0,
+      "nFunctions": 17,
+      "name": "uniswap-v3-swaprouter.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 21647,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 0,
+      "nFunctions": 39,
+      "name": "uniswap-v3-swaprouter02.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 28312,
+      "hasConstructor": true,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 19,
+      "nFunctions": 60,
+      "name": "usdc-proxy.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 4612,
+      "hasFallback": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 4,
+      "nFunctions": 11,
+      "name": "weth9.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 604,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 0,
+      "nFunctions": 4,
+      "name": "withdrawdao-dao-refund-contract.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 7462,
+      "hasConstructor": true,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 2,
+      "nFunctions": 17,
+      "name": "yfi.json",
+      "path": "./abis/known-020/"
+    },
+    {
+      "fileSize": 796733,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "nEvents": 600,
+      "nFunctions": 600,
+      "name": "freshened.json",
+      "path": "./abis/known-025/"
     }
   ],
   "meta": {

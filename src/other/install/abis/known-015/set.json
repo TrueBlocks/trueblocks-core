@@ -2133,26 +2133,6 @@
     "type": "function"
   },
   {
-    "encoding": "0x9979ef45",
-    "inputs": [
-      {
-        "name": "_quantity",
-        "type": "uint256"
-      }
-    ],
-    "name": "placeBid",
-    "outputs": [
-      {
-        "internalType": "struct Rebalance.TokenFlow",
-        "name": "memory",
-        "type": "tuple"
-      }
-    ],
-    "signature": "placeBid(uint256)",
-    "stateMutability": "nonpayable",
-    "type": "function"
-  },
-  {
     "encoding": "0xfa2d8c90",
     "inputs": [],
     "name": "settleRebalance",

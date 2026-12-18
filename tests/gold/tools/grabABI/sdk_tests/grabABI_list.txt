@@ -25,7 +25,7 @@ Format:  json
       "name": "gitcoin.json"
     },
     {
-      "fileSize": 148855,
+      "fileSize": 146421,
       "isKnown": true,
       "lastModDate": "--date--",
       "name": "openzeppelin.json"
@@ -65,6 +65,12 @@ Format:  json
       "isKnown": true,
       "lastModDate": "--date--",
       "name": "wallet_abis.json"
+    },
+    {
+      "fileSize": 743,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "erc_00020_variants.json"
     },
     {
       "fileSize": 380,
@@ -175,10 +181,766 @@ Format:  json
       "name": "sabilier.json"
     },
     {
-      "fileSize": 88733,
+      "fileSize": 88334,
       "isKnown": true,
       "lastModDate": "--date--",
       "name": "set.json"
+    },
+    {
+      "fileSize": 579,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "0x-exchange-proxy.json"
+    },
+    {
+      "fileSize": 10353,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "0x-exchange-v1.json"
+    },
+    {
+      "fileSize": 40308,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "0x-exchange-v2-0.json"
+    },
+    {
+      "fileSize": 83537,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "0x-exchange-v3.json"
+    },
+    {
+      "fileSize": 3375,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "0x-zrx.json"
+    },
+    {
+      "fileSize": 44739,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "1inch-aggregation-router-v5.json"
+    },
+    {
+      "fileSize": 26193,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "aave-v1-lendingpool.json"
+    },
+    {
+      "fileSize": 25280,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "aave-v2-lendingpool.json"
+    },
+    {
+      "fileSize": 16415,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "aave.json"
+    },
+    {
+      "fileSize": 27806,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "allo-v2-proxy.json"
+    },
+    {
+      "fileSize": 21444,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "allo-v2-registry-proxy.json"
+    },
+    {
+      "fileSize": 12643,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "aragon-ant-v1.json"
+    },
+    {
+      "fileSize": 21723,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "arbitrum-one-delayed-inbox.json"
+    },
+    {
+      "fileSize": 34517,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "art-blocks-core-genart721core.json"
+    },
+    {
+      "fileSize": 29821,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "art-blocks-first-core-genart721.json"
+    },
+    {
+      "fileSize": 6331,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "augur-rep-2017-migrated-token.json"
+    },
+    {
+      "fileSize": 14110,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "augur-repv2.json"
+    },
+    {
+      "fileSize": 9064,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "autoglyphs.json"
+    },
+    {
+      "fileSize": 24952,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "balancer-v2-vault.json"
+    },
+    {
+      "fileSize": 6989,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "bancor-bnt.json"
+    },
+    {
+      "fileSize": 6811,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "basic-attention-token-bat.json"
+    },
+    {
+      "fileSize": 2213,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "beacon-chain-deposit-contract.json"
+    },
+    {
+      "fileSize": 44759,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "blur-exchange.json"
+    },
+    {
+      "fileSize": 12410,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "bored-ape-yacht-club.json"
+    },
+    {
+      "fileSize": 13287,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "bounties-network-standardbounties-v1.json"
+    },
+    {
+      "fileSize": 28190,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "bounties-network-standardbounties-v2.json"
+    },
+    {
+      "fileSize": 5086,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "chainlink-link.json"
+    },
+    {
+      "fileSize": 9912,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "comp.json"
+    },
+    {
+      "fileSize": 28482,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "compound-cdai.json"
+    },
+    {
+      "fileSize": 19649,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "compound-ceth.json"
+    },
+    {
+      "fileSize": 4015,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "compound-comptroller-unitroller.json"
+    },
+    {
+      "fileSize": 8068,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "crv.json"
+    },
+    {
+      "fileSize": 19296,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "cryptokitties-core.json"
+    },
+    {
+      "fileSize": 6681,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "cryptokitties-sale-auction.json"
+    },
+    {
+      "fileSize": 5884,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "cryptokitties-siring-auction.json"
+    },
+    {
+      "fileSize": 9979,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "cryptopunks-market-contract.json"
+    },
+    {
+      "fileSize": 7687,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "cryptopunks-original-buggy.json"
+    },
+    {
+      "fileSize": 14515,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "curve-3pool.json"
+    },
+    {
+      "fileSize": 11753,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "curve-votingescrow-vecrv.json"
+    },
+    {
+      "fileSize": 10438,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "dai-multi-collateral.json"
+    },
+    {
+      "fileSize": 1976,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "decentraland-land.json"
+    },
+    {
+      "fileSize": 6140,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "decentraland-mana.json"
+    },
+    {
+      "fileSize": 15299,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "decentraland-marketplace.json"
+    },
+    {
+      "fileSize": 7436,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "digixdao-dgd.json"
+    },
+    {
+      "fileSize": 1566,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "dsproxyfactory.json"
+    },
+    {
+      "fileSize": 10537,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "dsscdpmanager.json"
+    },
+    {
+      "fileSize": 24990,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "dssproxyactions.json"
+    },
+    {
+      "fileSize": 30524,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "dydx-solomargin.json"
+    },
+    {
+      "fileSize": 9101,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "ens-auction-registrar-old-eth-registrar.json"
+    },
+    {
+      "fileSize": 14200,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "ens-baseregistrar-eth-nft.json"
+    },
+    {
+      "fileSize": 10728,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "ens-ethregistrarcontroller-2020-2023.json"
+    },
+    {
+      "fileSize": 3237,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "ens-original-registry.json"
+    },
+    {
+      "fileSize": 7943,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "ens-registry-with-fallback.json"
+    },
+    {
+      "fileSize": 15703,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "ens-token.json"
+    },
+    {
+      "fileSize": 7050,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "eos-token-erc-20.json"
+    },
+    {
+      "fileSize": 8626,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "eos-token-sale-eossale.json"
+    },
+    {
+      "fileSize": 13869,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "etherdelta-2.json"
+    },
+    {
+      "fileSize": 13847,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "etherdelta-first.json"
+    },
+    {
+      "fileSize": 6907,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "etheria-v1-0.json"
+    },
+    {
+      "fileSize": 5523,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "etheria-v1-2.json"
+    },
+    {
+      "fileSize": 37346,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "foundation-market.json"
+    },
+    {
+      "fileSize": 22823,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "gitcoin-governor-bravo-style.json"
+    },
+    {
+      "fileSize": 11474,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "gitcoin-governoralpha.json"
+    },
+    {
+      "fileSize": 4303,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "gitcoin-grants-bulkcheckout.json"
+    },
+    {
+      "fileSize": 8549,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "gitcoin-gtc-timelock-treasury.json"
+    },
+    {
+      "fileSize": 13409,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "gitcoin-gtc.json"
+    },
+    {
+      "fileSize": 16936,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "giveth-bridge-givethbridge-trace-bridge.json"
+    },
+    {
+      "fileSize": 10609,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "giveth-giv.json"
+    },
+    {
+      "fileSize": 18517,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "giveth-tokendistro-givstream.json"
+    },
+    {
+      "fileSize": 3590,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "gnosis-gno.json"
+    },
+    {
+      "fileSize": 13362,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "gnosis-safe-master-copy-1-0-0.json"
+    },
+    {
+      "fileSize": 18949,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "gnosis-safe-master-copy-1-1-1.json"
+    },
+    {
+      "fileSize": 1557,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "gnosis-safe-proxyfactory-1-0-0.json"
+    },
+    {
+      "fileSize": 3321,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "gnosis-safe-proxyfactory-1-1-1.json"
+    },
+    {
+      "fileSize": 3232,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "gnosis-safe-proxyfactory-1-3-0.json"
+    },
+    {
+      "fileSize": 19847,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "gnosis-safe-singleton-1-3-0.json"
+    },
+    {
+      "fileSize": 6003,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "golem-gnt.json"
+    },
+    {
+      "fileSize": 5927,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "kyber-knc-legacy.json"
+    },
+    {
+      "fileSize": 12142,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "kyber-network-proxy.json"
+    },
+    {
+      "fileSize": 10371,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "lend-ethlend.json"
+    },
+    {
+      "fileSize": 37697,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "lido-steth.json"
+    },
+    {
+      "fileSize": 8730,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "lido-wsteth.json"
+    },
+    {
+      "fileSize": 9533,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "maker-mkr.json"
+    },
+    {
+      "fileSize": 5856,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "mcd-pot-dai-savings-rate.json"
+    },
+    {
+      "fileSize": 12673,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "mcd-vat.json"
+    },
+    {
+      "fileSize": 12178,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "molochdao-v1.json"
+    },
+    {
+      "fileSize": 27619,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "moonbirds.json"
+    },
+    {
+      "fileSize": 5885,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "omisego-omg.json"
+    },
+    {
+      "fileSize": 1552,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "op-mainnet-l1standardbridge.json"
+    },
+    {
+      "fileSize": 21405,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "opensea-wyvern-exchange-v1.json"
+    },
+    {
+      "fileSize": 22910,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "opensea-wyvern-exchange-v2.json"
+    },
+    {
+      "fileSize": 8863,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "parity-walletlibrary-frozen-november-2017.json"
+    },
+    {
+      "fileSize": 8863,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "parity-walletlibrary-hacked-july-2017.json"
+    },
+    {
+      "fileSize": 7917,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "parity-walletlibrary-older-hacked-july-2017.json"
+    },
+    {
+      "fileSize": 23566,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "rarible-exchange-v2.json"
+    },
+    {
+      "fileSize": 9523,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "sai-single-collateral-dai.json"
+    },
+    {
+      "fileSize": 5628,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "sai-top.json"
+    },
+    {
+      "fileSize": 17230,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "sai-tub.json"
+    },
+    {
+      "fileSize": 66752,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "seaport-1-1.json"
+    },
+    {
+      "fileSize": 74791,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "seaport-1-4.json"
+    },
+    {
+      "fileSize": 74791,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "seaport-1-5.json"
+    },
+    {
+      "fileSize": 8753,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "status-snt.json"
+    },
+    {
+      "fileSize": 11833,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "superrare-superare-v1.json"
+    },
+    {
+      "fileSize": 11097,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "superrare-v2.json"
+    },
+    {
+      "fileSize": 7034,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "synthetix-snx-proxyerc20.json"
+    },
+    {
+      "fileSize": 11461,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "tether-usdt.json"
+    },
+    {
+      "fileSize": 16452,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "the-dao.json"
+    },
+    {
+      "fileSize": 10986,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "tornado-cash-0-1-eth-pool.json"
+    },
+    {
+      "fileSize": 9710,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "tornado-cash-1-eth-pool.json"
+    },
+    {
+      "fileSize": 9710,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "tornado-cash-10-eth-pool.json"
+    },
+    {
+      "fileSize": 9710,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "tornado-cash-100-eth-pool.json"
+    },
+    {
+      "fileSize": 13435,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "uni.json"
+    },
+    {
+      "fileSize": 4833,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "unicorns-token.json"
+    },
+    {
+      "fileSize": 9582,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "uniswap-universal-router-v1-2.json"
+    },
+    {
+      "fileSize": 2195,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "uniswap-v1-factory.json"
+    },
+    {
+      "fileSize": 3571,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "uniswap-v2-factory.json"
+    },
+    {
+      "fileSize": 19603,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "uniswap-v2-router02.json"
+    },
+    {
+      "fileSize": 4419,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "uniswap-v3-factory.json"
+    },
+    {
+      "fileSize": 24314,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "uniswap-v3-nonfungiblepositionmanager.json"
+    },
+    {
+      "fileSize": 11749,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "uniswap-v3-swaprouter.json"
+    },
+    {
+      "fileSize": 21647,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "uniswap-v3-swaprouter02.json"
+    },
+    {
+      "fileSize": 28312,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "usdc-proxy.json"
+    },
+    {
+      "fileSize": 4612,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "weth9.json"
+    },
+    {
+      "fileSize": 604,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "withdrawdao-dao-refund-contract.json"
+    },
+    {
+      "fileSize": 7462,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "yfi.json"
+    },
+    {
+      "fileSize": 796733,
+      "isKnown": true,
+      "lastModDate": "--date--",
+      "name": "freshened.json"
     }
   ],
   "meta": {

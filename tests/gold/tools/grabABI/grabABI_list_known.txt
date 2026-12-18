@@ -7,13 +7,14 @@ address	addressName	name	lastModDate	fileSize	isKnown
 		erc_00020.json	--date--	3754	true
 		erc_00721.json	--date--	8051	true
 		gitcoin.json	--date--	4392	true
-		openzeppelin.json	--date--	148855	true
+		openzeppelin.json	--date--	146421	true
 		proxy.json	--date--	6974	true
 		unchained.json	--date--	1748	true
 		unchainedV2.json	--date--	3368	true
 		uniswap-pair.json	--date--	14333	true
 		uniswap.json	--date--	41572	true
 		wallet_abis.json	--date--	16664	true
+		erc_00020_variants.json	--date--	743	true
 		erc_00165.json	--date--	380	true
 		erc_00777.json	--date--	7515	true
 		erc_00998.json	--date--	66661	true
@@ -32,4 +33,130 @@ address	addressName	name	lastModDate	fileSize	isKnown
 		moloch.json	--date--	35063	true
 		populous.json	--date--	12016	true
 		sabilier.json	--date--	124415	true
-		set.json	--date--	88733	true
+		set.json	--date--	88334	true
+		0x-exchange-proxy.json	--date--	579	true
+		0x-exchange-v1.json	--date--	10353	true
+		0x-exchange-v2-0.json	--date--	40308	true
+		0x-exchange-v3.json	--date--	83537	true
+		0x-zrx.json	--date--	3375	true
+		1inch-aggregation-router-v5.json	--date--	44739	true
+		aave-v1-lendingpool.json	--date--	26193	true
+		aave-v2-lendingpool.json	--date--	25280	true
+		aave.json	--date--	16415	true
+		allo-v2-proxy.json	--date--	27806	true
+		allo-v2-registry-proxy.json	--date--	21444	true
+		aragon-ant-v1.json	--date--	12643	true
+		arbitrum-one-delayed-inbox.json	--date--	21723	true
+		art-blocks-core-genart721core.json	--date--	34517	true
+		art-blocks-first-core-genart721.json	--date--	29821	true
+		augur-rep-2017-migrated-token.json	--date--	6331	true
+		augur-repv2.json	--date--	14110	true
+		autoglyphs.json	--date--	9064	true
+		balancer-v2-vault.json	--date--	24952	true
+		bancor-bnt.json	--date--	6989	true
+		basic-attention-token-bat.json	--date--	6811	true
+		beacon-chain-deposit-contract.json	--date--	2213	true
+		blur-exchange.json	--date--	44759	true
+		bored-ape-yacht-club.json	--date--	12410	true
+		bounties-network-standardbounties-v1.json	--date--	13287	true
+		bounties-network-standardbounties-v2.json	--date--	28190	true
+		chainlink-link.json	--date--	5086	true
+		comp.json	--date--	9912	true
+		compound-cdai.json	--date--	28482	true
+		compound-ceth.json	--date--	19649	true
+		compound-comptroller-unitroller.json	--date--	4015	true
+		crv.json	--date--	8068	true
+		cryptokitties-core.json	--date--	19296	true
+		cryptokitties-sale-auction.json	--date--	6681	true
+		cryptokitties-siring-auction.json	--date--	5884	true
+		cryptopunks-market-contract.json	--date--	9979	true
+		cryptopunks-original-buggy.json	--date--	7687	true
+		curve-3pool.json	--date--	14515	true
+		curve-votingescrow-vecrv.json	--date--	11753	true
+		dai-multi-collateral.json	--date--	10438	true
+		decentraland-land.json	--date--	1976	true
+		decentraland-mana.json	--date--	6140	true
+		decentraland-marketplace.json	--date--	15299	true
+		digixdao-dgd.json	--date--	7436	true
+		dsproxyfactory.json	--date--	1566	true
+		dsscdpmanager.json	--date--	10537	true
+		dssproxyactions.json	--date--	24990	true
+		dydx-solomargin.json	--date--	30524	true
+		ens-auction-registrar-old-eth-registrar.json	--date--	9101	true
+		ens-baseregistrar-eth-nft.json	--date--	14200	true
+		ens-ethregistrarcontroller-2020-2023.json	--date--	10728	true
+		ens-original-registry.json	--date--	3237	true
+		ens-registry-with-fallback.json	--date--	7943	true
+		ens-token.json	--date--	15703	true
+		eos-token-erc-20.json	--date--	7050	true
+		eos-token-sale-eossale.json	--date--	8626	true
+		etherdelta-2.json	--date--	13869	true
+		etherdelta-first.json	--date--	13847	true
+		etheria-v1-0.json	--date--	6907	true
+		etheria-v1-2.json	--date--	5523	true
+		foundation-market.json	--date--	37346	true
+		gitcoin-governor-bravo-style.json	--date--	22823	true
+		gitcoin-governoralpha.json	--date--	11474	true
+		gitcoin-grants-bulkcheckout.json	--date--	4303	true
+		gitcoin-gtc-timelock-treasury.json	--date--	8549	true
+		gitcoin-gtc.json	--date--	13409	true
+		giveth-bridge-givethbridge-trace-bridge.json	--date--	16936	true
+		giveth-giv.json	--date--	10609	true
+		giveth-tokendistro-givstream.json	--date--	18517	true
+		gnosis-gno.json	--date--	3590	true
+		gnosis-safe-master-copy-1-0-0.json	--date--	13362	true
+		gnosis-safe-master-copy-1-1-1.json	--date--	18949	true
+		gnosis-safe-proxyfactory-1-0-0.json	--date--	1557	true
+		gnosis-safe-proxyfactory-1-1-1.json	--date--	3321	true
+		gnosis-safe-proxyfactory-1-3-0.json	--date--	3232	true
+		gnosis-safe-singleton-1-3-0.json	--date--	19847	true
+		golem-gnt.json	--date--	6003	true
+		kyber-knc-legacy.json	--date--	5927	true
+		kyber-network-proxy.json	--date--	12142	true
+		lend-ethlend.json	--date--	10371	true
+		lido-steth.json	--date--	37697	true
+		lido-wsteth.json	--date--	8730	true
+		maker-mkr.json	--date--	9533	true
+		mcd-pot-dai-savings-rate.json	--date--	5856	true
+		mcd-vat.json	--date--	12673	true
+		molochdao-v1.json	--date--	12178	true
+		moonbirds.json	--date--	27619	true
+		omisego-omg.json	--date--	5885	true
+		op-mainnet-l1standardbridge.json	--date--	1552	true
+		opensea-wyvern-exchange-v1.json	--date--	21405	true
+		opensea-wyvern-exchange-v2.json	--date--	22910	true
+		parity-walletlibrary-frozen-november-2017.json	--date--	8863	true
+		parity-walletlibrary-hacked-july-2017.json	--date--	8863	true
+		parity-walletlibrary-older-hacked-july-2017.json	--date--	7917	true
+		rarible-exchange-v2.json	--date--	23566	true
+		sai-single-collateral-dai.json	--date--	9523	true
+		sai-top.json	--date--	5628	true
+		sai-tub.json	--date--	17230	true
+		seaport-1-1.json	--date--	66752	true
+		seaport-1-4.json	--date--	74791	true
+		seaport-1-5.json	--date--	74791	true
+		status-snt.json	--date--	8753	true
+		superrare-superare-v1.json	--date--	11833	true
+		superrare-v2.json	--date--	11097	true
+		synthetix-snx-proxyerc20.json	--date--	7034	true
+		tether-usdt.json	--date--	11461	true
+		the-dao.json	--date--	16452	true
+		tornado-cash-0-1-eth-pool.json	--date--	10986	true
+		tornado-cash-1-eth-pool.json	--date--	9710	true
+		tornado-cash-10-eth-pool.json	--date--	9710	true
+		tornado-cash-100-eth-pool.json	--date--	9710	true
+		uni.json	--date--	13435	true
+		unicorns-token.json	--date--	4833	true
+		uniswap-universal-router-v1-2.json	--date--	9582	true
+		uniswap-v1-factory.json	--date--	2195	true
+		uniswap-v2-factory.json	--date--	3571	true
+		uniswap-v2-router02.json	--date--	19603	true
+		uniswap-v3-factory.json	--date--	4419	true
+		uniswap-v3-nonfungiblepositionmanager.json	--date--	24314	true
+		uniswap-v3-swaprouter.json	--date--	11749	true
+		uniswap-v3-swaprouter02.json	--date--	21647	true
+		usdc-proxy.json	--date--	28312	true
+		weth9.json	--date--	4612	true
+		withdrawdao-dao-refund-contract.json	--date--	604	true
+		yfi.json	--date--	7462	true
+		freshened.json	--date--	796733	true

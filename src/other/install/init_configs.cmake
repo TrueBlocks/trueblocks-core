@@ -82,6 +82,8 @@ file(MAKE_DIRECTORY "${INSTALL_DEST}/abis/known-000")
 file(MAKE_DIRECTORY "${INSTALL_DEST}/abis/known-005")
 file(MAKE_DIRECTORY "${INSTALL_DEST}/abis/known-010")
 file(MAKE_DIRECTORY "${INSTALL_DEST}/abis/known-015")
+file(MAKE_DIRECTORY "${INSTALL_DEST}/abis/known-020")
+file(MAKE_DIRECTORY "${INSTALL_DEST}/abis/known-025")
 file(MAKE_DIRECTORY "${INSTALL_DEST}/perf")
 
 # ---------------------------------------------------------------
@@ -112,6 +114,8 @@ CopyFolder        (${INSTALL_SOURCE}/abis/known-000/                            
 CopyFolder        (${INSTALL_SOURCE}/abis/known-005/                              ${INSTALL_DEST}/abis/known-005/)
 CopyFolder        (${INSTALL_SOURCE}/abis/known-010/                              ${INSTALL_DEST}/abis/known-010/)
 CopyFolder        (${INSTALL_SOURCE}/abis/known-015/                              ${INSTALL_DEST}/abis/known-015/)
+CopyFolder        (${INSTALL_SOURCE}/abis/known-020/                              ${INSTALL_DEST}/abis/known-020/)
+CopyFolder        (${INSTALL_SOURCE}/abis/known-025/                              ${INSTALL_DEST}/abis/known-025/)
 
 # ---------------------------------------------------------------
 PrintLine("Removing files...")

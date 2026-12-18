@@ -1,0 +1,137 @@
+[
+  {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "name": "token",
+        "type": "address"
+      },
+      {
+        "indexed": true,
+        "name": "exchange",
+        "type": "address"
+      }
+    ],
+    "name": "NewExchange",
+    "type": "event"
+  },
+  {
+    "constant": false,
+    "gas": 187911,
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address"
+      }
+    ],
+    "name": "createExchange",
+    "outputs": [
+      {
+        "name": "out",
+        "type": "address"
+      }
+    ],
+    "payable": false,
+    "type": "function"
+  },
+  {
+    "constant": true,
+    "gas": 633,
+    "inputs": [],
+    "name": "exchangeTemplate",
+    "outputs": [
+      {
+        "name": "out",
+        "type": "address"
+      }
+    ],
+    "payable": false,
+    "type": "function"
+  },
+  {
+    "constant": true,
+    "gas": 715,
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address"
+      }
+    ],
+    "name": "getExchange",
+    "outputs": [
+      {
+        "name": "out",
+        "type": "address"
+      }
+    ],
+    "payable": false,
+    "type": "function"
+  },
+  {
+    "constant": true,
+    "gas": 745,
+    "inputs": [
+      {
+        "name": "exchange",
+        "type": "address"
+      }
+    ],
+    "name": "getToken",
+    "outputs": [
+      {
+        "name": "out",
+        "type": "address"
+      }
+    ],
+    "payable": false,
+    "type": "function"
+  },
+  {
+    "constant": true,
+    "gas": 736,
+    "inputs": [
+      {
+        "name": "token_id",
+        "type": "uint256"
+      }
+    ],
+    "name": "getTokenWithId",
+    "outputs": [
+      {
+        "name": "out",
+        "type": "address"
+      }
+    ],
+    "payable": false,
+    "type": "function"
+  },
+  {
+    "constant": false,
+    "gas": 35725,
+    "inputs": [
+      {
+        "name": "template",
+        "type": "address"
+      }
+    ],
+    "name": "initializeFactory",
+    "outputs": [],
+    "payable": false,
+    "type": "function"
+  },
+  {
+    "constant": true,
+    "gas": 663,
+    "inputs": [],
+    "name": "tokenCount",
+    "outputs": [
+      {
+        "name": "out",
+        "type": "uint256"
+      }
+    ],
+    "payable": false,
+    "type": "function"
+  }
+]

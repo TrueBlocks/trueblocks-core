@@ -5739,35 +5739,6 @@
   },
   {
     "constant": true,
-    "encoding": "0x5cff65b3",
-    "inputs": [
-      {
-        "internalType": "struct Map",
-        "name": "map",
-        "type": "tuple"
-      },
-      {
-        "name": "index",
-        "type": "uint256"
-      }
-    ],
-    "name": "_at",
-    "outputs": [
-      {
-        "name": "ret_0",
-        "type": "bytes32"
-      },
-      {
-        "name": "ret_1",
-        "type": "bytes32"
-      }
-    ],
-    "signature": "_at(tuple,uint256)",
-    "stateMutability": "view",
-    "type": "function"
-  },
-  {
-    "constant": true,
     "encoding": "0x7586978a",
     "inputs": [
       {
@@ -5915,35 +5886,6 @@
       }
     ],
     "signature": "length(tuple)",
-    "stateMutability": "view",
-    "type": "function"
-  },
-  {
-    "constant": true,
-    "encoding": "0xe57b5a47",
-    "inputs": [
-      {
-        "internalType": "struct UintToAddressMap",
-        "name": "map",
-        "type": "tuple"
-      },
-      {
-        "name": "index",
-        "type": "uint256"
-      }
-    ],
-    "name": "at",
-    "outputs": [
-      {
-        "name": "ret_0",
-        "type": "uint256"
-      },
-      {
-        "name": "ret_1",
-        "type": "address"
-      }
-    ],
-    "signature": "at(tuple,uint256)",
     "stateMutability": "view",
     "type": "function"
   },
@@ -6139,31 +6081,6 @@
     "type": "function"
   },
   {
-    "constant": true,
-    "encoding": "0xc203e0ff",
-    "inputs": [
-      {
-        "internalType": "struct Set",
-        "name": "set",
-        "type": "tuple"
-      },
-      {
-        "name": "index",
-        "type": "uint256"
-      }
-    ],
-    "name": "_at",
-    "outputs": [
-      {
-        "name": "ret_0",
-        "type": "bytes32"
-      }
-    ],
-    "signature": "_at(tuple,uint256)",
-    "stateMutability": "view",
-    "type": "function"
-  },
-  {
     "encoding": "0x49ca7600",
     "inputs": [
       {
@@ -6258,31 +6175,6 @@
     "type": "function"
   },
   {
-    "constant": true,
-    "encoding": "0xfa3592c6",
-    "inputs": [
-      {
-        "internalType": "struct AddressSet",
-        "name": "set",
-        "type": "tuple"
-      },
-      {
-        "name": "index",
-        "type": "uint256"
-      }
-    ],
-    "name": "at",
-    "outputs": [
-      {
-        "name": "ret_0",
-        "type": "address"
-      }
-    ],
-    "signature": "at(tuple,uint256)",
-    "stateMutability": "view",
-    "type": "function"
-  },
-  {
     "encoding": "0xa58c3260",
     "inputs": [
       {
@@ -6373,31 +6265,6 @@
       }
     ],
     "signature": "length(tuple)",
-    "stateMutability": "view",
-    "type": "function"
-  },
-  {
-    "constant": true,
-    "encoding": "0x3cba95ef",
-    "inputs": [
-      {
-        "internalType": "struct UintSet",
-        "name": "set",
-        "type": "tuple"
-      },
-      {
-        "name": "index",
-        "type": "uint256"
-      }
-    ],
-    "name": "at",
-    "outputs": [
-      {
-        "name": "ret_0",
-        "type": "uint256"
-      }
-    ],
-    "signature": "at(tuple,uint256)",
     "stateMutability": "view",
     "type": "function"
   },
