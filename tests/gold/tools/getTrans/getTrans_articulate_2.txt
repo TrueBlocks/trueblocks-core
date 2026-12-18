@@ -170,7 +170,7 @@ TEST[DATE|TIME] Format:  json
           },
           "articulatedTrace": {
             "inputs": {
-              "node": "0x93cdeb708b7545dc668eb9280176169d1c33cfd8ed6f04690a0bcc88a93fc4ae"
+              "_node": "0x93cdeb708b7545dc668eb9280176169d1c33cfd8ed6f04690a0bcc88a93fc4ae"
             },
             "name": "owner",
             "outputs": {
@@ -206,7 +206,7 @@ TEST[DATE|TIME] Format:  json
           },
           "articulatedTrace": {
             "inputs": {
-              "node": "0x93cdeb708b7545dc668eb9280176169d1c33cfd8ed6f04690a0bcc88a93fc4ae"
+              "_node": "0x93cdeb708b7545dc668eb9280176169d1c33cfd8ed6f04690a0bcc88a93fc4ae"
             },
             "name": "owner",
             "outputs": {
@@ -242,7 +242,7 @@ TEST[DATE|TIME] Format:  json
           },
           "articulatedTrace": {
             "inputs": {
-              "node": "0x93cdeb708b7545dc668eb9280176169d1c33cfd8ed6f04690a0bcc88a93fc4ae"
+              "_node": "0x93cdeb708b7545dc668eb9280176169d1c33cfd8ed6f04690a0bcc88a93fc4ae"
             },
             "name": "owner",
             "outputs": {
