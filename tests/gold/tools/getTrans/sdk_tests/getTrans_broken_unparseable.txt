@@ -193,12 +193,12 @@ Format:  json
             "address": "0xaa448eff88b1e752d50b87220b543d79eac15a0e",
             "articulatedLog": {
               "inputs": {
-                "destAddress": null,
-                "destAmount": null,
-                "destToken": null,
-                "origin": null,
-                "src": null,
-                "srcAmount": null
+                "destAddress": "0x7c66550c9c730b6fdd4c03bc2e73c5462c5f7acc",
+                "destAmount": "7666038077839988828",
+                "destToken": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+                "origin": "0x7c66550c9c730b6fdd4c03bc2e73c5462c5f7acc",
+                "src": "0x5732046a883704404f284ce41ffadd5b007fd668",
+                "srcAmount": "114395560000000000000000"
               },
               "name": "TradeExecute"
             },
@@ -304,8 +304,8 @@ Format:  json
             "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
             "articulatedLog": {
               "inputs": {
-                "dst": "0xe069cb01d06ba617bcdf789bf2ff0d5e5ca20c71",
-                "wad": "7658372039762148840"
+                "_sender": "0xe069cb01d06ba617bcdf789bf2ff0d5e5ca20c71",
+                "_value": "7658372039762148840"
               },
               "name": "Deposit"
             },
@@ -322,9 +322,9 @@ Format:  json
             "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
             "articulatedLog": {
               "inputs": {
-                "_amount": "7658372039762148840",
                 "_from": "0xe069cb01d06ba617bcdf789bf2ff0d5e5ca20c71",
-                "_to": "0xa478c2975ab1ea89e8196811f51a7b7ade33eb11"
+                "_to": "0xa478c2975ab1ea89e8196811f51a7b7ade33eb11",
+                "_value": "7658372039762148840"
               },
               "name": "Transfer"
             },
@@ -342,9 +342,9 @@ Format:  json
             "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
             "articulatedLog": {
               "inputs": {
-                "_amount": "7877000051530980936667",
                 "_from": "0xa478c2975ab1ea89e8196811f51a7b7ade33eb11",
-                "_to": "0xe069cb01d06ba617bcdf789bf2ff0d5e5ca20c71"
+                "_to": "0xe069cb01d06ba617bcdf789bf2ff0d5e5ca20c71",
+                "_value": "7877000051530980936667"
               },
               "name": "Transfer"
             },
@@ -402,9 +402,9 @@ Format:  json
             "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
             "articulatedLog": {
               "inputs": {
-                "_amount": "9194342981710012099",
                 "_from": "0xe069cb01d06ba617bcdf789bf2ff0d5e5ca20c71",
-                "_to": "0x910bf2d50fa5e014fd06666f456182d4ab7c8bd2"
+                "_to": "0x910bf2d50fa5e014fd06666f456182d4ab7c8bd2",
+                "_value": "9194342981710012099"
               },
               "name": "Transfer"
             },
@@ -422,9 +422,9 @@ Format:  json
             "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
             "articulatedLog": {
               "inputs": {
-                "_amount": "7867805708549270924568",
                 "_from": "0xe069cb01d06ba617bcdf789bf2ff0d5e5ca20c71",
-                "_to": "0x00de4b13153673bcae2616b67bf822500d325fc3"
+                "_to": "0x00de4b13153673bcae2616b67bf822500d325fc3",
+                "_value": "7867805708549270924568"
               },
               "name": "Transfer"
             },
