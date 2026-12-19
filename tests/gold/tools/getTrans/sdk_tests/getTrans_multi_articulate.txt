@@ -101,6 +101,15 @@ Format:  json
           },
           {
             "address": "0xd6878c9974359cbb67e8583e7a6cafb0fa20a286",
+            "articulatedLog": {
+              "inputs": {
+                "appId": "0xe3262375f45a6e2026b7e7b18c2b807434f2508fe1a2a3dfb493c7df8f4aad6a",
+                "isUpgradeable": true,
+                "proxy": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
+              },
+              "name": "NewAppProxy",
+              "source": "proxy"
+            },
             "data": "0x00000000000000000000000045fa853e10cfaad535c6984a39d32aab49ed682b0000000000000000000000000000000000000000000000000000000000000001e3262375f45a6e2026b7e7b18c2b807434f2508fe1a2a3dfb493c7df8f4aad6a",
             "date": "2019-10-01 20:38:02 UTC",
             "logIndex": 31,
@@ -259,6 +268,15 @@ Format:  json
           },
           {
             "address": "0xd6878c9974359cbb67e8583e7a6cafb0fa20a286",
+            "articulatedLog": {
+              "inputs": {
+                "appId": "0xddbcfd564f642ab5627cf68b9b7d374fb4f8a36e941a75d89c87998cef03bd61",
+                "isUpgradeable": false,
+                "proxy": "0xfc3528ff08d19b02b5b97bd231eda8eaf1c27b51"
+              },
+              "name": "NewAppProxy",
+              "source": "proxy"
+            },
             "data": "0x000000000000000000000000fc3528ff08d19b02b5b97bd231eda8eaf1c27b510000000000000000000000000000000000000000000000000000000000000000ddbcfd564f642ab5627cf68b9b7d374fb4f8a36e941a75d89c87998cef03bd61",
             "date": "2019-10-01 20:38:02 UTC",
             "logIndex": 39,
@@ -633,6 +651,15 @@ Format:  json
           },
           {
             "address": "0xd6878c9974359cbb67e8583e7a6cafb0fa20a286",
+            "articulatedLog": {
+              "inputs": {
+                "appId": "0x7e852e0fcfce6551c13800f1e7476f982525c2b5277ba14b24339c68416336d1",
+                "isUpgradeable": true,
+                "proxy": "0x25bb2115aeef1c27a01cbc3ddbb838bc12a3da0f"
+              },
+              "name": "NewAppProxy",
+              "source": "proxy"
+            },
             "data": "0x00000000000000000000000025bb2115aeef1c27a01cbc3ddbb838bc12a3da0f00000000000000000000000000000000000000000000000000000000000000017e852e0fcfce6551c13800f1e7476f982525c2b5277ba14b24339c68416336d1",
             "date": "2019-10-01 20:38:02 UTC",
             "logIndex": 58,
@@ -719,6 +746,15 @@ Format:  json
           },
           {
             "address": "0xd6878c9974359cbb67e8583e7a6cafb0fa20a286",
+            "articulatedLog": {
+              "inputs": {
+                "appId": "0xbf8491150dafc5dcaee5b861414dca922de09ccffa344964ae167212e8c673ae",
+                "isUpgradeable": true,
+                "proxy": "0x2d02aa3b424f305dddf26458b60cf9664428dc48"
+              },
+              "name": "NewAppProxy",
+              "source": "proxy"
+            },
             "data": "0x0000000000000000000000002d02aa3b424f305dddf26458b60cf9664428dc480000000000000000000000000000000000000000000000000000000000000001bf8491150dafc5dcaee5b861414dca922de09ccffa344964ae167212e8c673ae",
             "date": "2019-10-01 20:38:02 UTC",
             "logIndex": 63,
@@ -766,6 +802,15 @@ Format:  json
           },
           {
             "address": "0xd6878c9974359cbb67e8583e7a6cafb0fa20a286",
+            "articulatedLog": {
+              "inputs": {
+                "appId": "0x6b20a3010614eeebf2138ccec99f028a61c811b3b1a3343b6ff635985c75c91f",
+                "isUpgradeable": true,
+                "proxy": "0x6bc08156f405519fd5254b450c83995fc7bc620b"
+              },
+              "name": "NewAppProxy",
+              "source": "proxy"
+            },
             "data": "0x0000000000000000000000006bc08156f405519fd5254b450c83995fc7bc620b00000000000000000000000000000000000000000000000000000000000000016b20a3010614eeebf2138ccec99f028a61c811b3b1a3343b6ff635985c75c91f",
             "date": "2019-10-01 20:38:02 UTC",
             "logIndex": 66,
@@ -813,6 +858,15 @@ Format:  json
           },
           {
             "address": "0xd6878c9974359cbb67e8583e7a6cafb0fa20a286",
+            "articulatedLog": {
+              "inputs": {
+                "appId": "0x9fa3927f639745e587912d4b0fea7ef9013bf93fb907d29faeab57417ba6e1d4",
+                "isUpgradeable": true,
+                "proxy": "0xac104c988ff9c90dafc7754b2fb9072e25f93507"
+              },
+              "name": "NewAppProxy",
+              "source": "proxy"
+            },
             "data": "0x000000000000000000000000ac104c988ff9c90dafc7754b2fb9072e25f9350700000000000000000000000000000000000000000000000000000000000000019fa3927f639745e587912d4b0fea7ef9013bf93fb907d29faeab57417ba6e1d4",
             "date": "2019-10-01 20:38:02 UTC",
             "logIndex": 69,

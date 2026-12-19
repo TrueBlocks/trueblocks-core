@@ -598,7 +598,8 @@ Format:  json
         "name": "CREATE_PERMISSIONS_ROLE",
         "outputs": {
           "val_0": "0x0b719b33c83b8e5d300c521cb8b54ae9bd933996a14bef8c2f4e0285d2d2400a"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -733,6 +734,13 @@ Format:  json
         "input": "0x8ea8dc9d",
         "to": "0xd6878c9974359cbb67e8583e7a6cafb0fa20a286",
         "value": "0"
+      },
+      "articulatedTrace": {
+        "name": "APP_MANAGER_ROLE",
+        "outputs": {
+          "val_0": "0xb6d92708f3d4817afc106147d969e229ced5c46e65e0a5002a0d391287762bd0"
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -2060,7 +2068,8 @@ Format:  json
         "name": "REGISTRY_ADD_EXECUTOR_ROLE",
         "outputs": {
           "val_0": "0xc4e90f38eea8c4212a009ca7b8947943ba4d4a58d19b683417f65291d1cd9ed2"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -2850,7 +2859,8 @@ Format:  json
         "name": "REGISTRY_ADD_EXECUTOR_ROLE",
         "outputs": {
           "val_0": "0xc4e90f38eea8c4212a009ca7b8947943ba4d4a58d19b683417f65291d1cd9ed2"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -3063,7 +3073,8 @@ Format:  json
         "name": "REGISTRY_ADD_EXECUTOR_ROLE",
         "outputs": {
           "val_0": "0xc4e90f38eea8c4212a009ca7b8947943ba4d4a58d19b683417f65291d1cd9ed2"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -4187,7 +4198,8 @@ Format:  json
         "name": "APP_MANAGER_ROLE",
         "outputs": {
           "val_0": "0xb6d92708f3d4817afc106147d969e229ced5c46e65e0a5002a0d391287762bd0"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -7349,6 +7361,13 @@ Format:  json
         "to": "0x6bc08156f405519fd5254b450c83995fc7bc620b",
         "value": "0"
       },
+      "articulatedTrace": {
+        "name": "MINT_ROLE",
+        "outputs": {
+          "val_0": "0x154c00819833dac601ee5ddded6fda79d9d8b506b911b3dbd54cdb95fe6c3686"
+        },
+        "source": "proxy"
+      },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
       "date": "2019-10-01 20:38:02 UTC",
@@ -8314,7 +8333,8 @@ Format:  json
         "name": "MINT_ROLE",
         "outputs": {
           "val_0": "0x154c00819833dac601ee5ddded6fda79d9d8b506b911b3dbd54cdb95fe6c3686"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -8719,6 +8739,13 @@ Format:  json
         "input": "0x206b60f9",
         "to": "0x25bb2115aeef1c27a01cbc3ddbb838bc12a3da0f",
         "value": "0"
+      },
+      "articulatedTrace": {
+        "name": "TRANSFER_ROLE",
+        "outputs": {
+          "val_0": "0x8502233096d909befbda0999bb8ea2f3a6be3c138b9fbf003752a4c8bce86f6c"
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -9228,6 +9255,13 @@ Format:  json
         "input": "0x981cc342",
         "to": "0x2d02aa3b424f305dddf26458b60cf9664428dc48",
         "value": "0"
+      },
+      "articulatedTrace": {
+        "name": "EXECUTE_PAYMENTS_ROLE",
+        "outputs": {
+          "val_0": "0x563165d3eae48bcb0a092543ca070d989169c98357e9a1b324ec5da44bab75fd"
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -9742,7 +9776,8 @@ Format:  json
         "name": "MANAGE_PAYMENTS_ROLE",
         "outputs": {
           "val_0": "0x30597dd103acfaef0649675953d9cb22faadab7e9d9ed57acc1c429d04b80777"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -10257,7 +10292,8 @@ Format:  json
         "name": "CREATE_PAYMENTS_ROLE",
         "outputs": {
           "val_0": "0x5de467a460382d13defdc02aacddc9c7d6605d6d4e0b8bd2f70732cae8ea17bc"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -10983,7 +11019,8 @@ Format:  json
         "name": "REGISTRY_MANAGER_ROLE",
         "outputs": {
           "val_0": "0xf7a450ef335e1892cb42c8ca72e7242359d7711924b75db5717410da3f614aa3"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -11425,7 +11462,8 @@ Format:  json
         "name": "REGISTRY_ADD_EXECUTOR_ROLE",
         "outputs": {
           "val_0": "0xc4e90f38eea8c4212a009ca7b8947943ba4d4a58d19b683417f65291d1cd9ed2"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -11862,6 +11900,13 @@ Format:  json
         "input": "0x3c624c75",
         "to": "0xac104c988ff9c90dafc7754b2fb9072e25f93507",
         "value": "0"
+      },
+      "articulatedTrace": {
+        "name": "MODIFY_QUORUM_ROLE",
+        "outputs": {
+          "val_0": "0xad15e7261800b4bb73f1b69d3864565ffb1fd00cb93cf14fe48da8f1f2149f39"
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -12376,7 +12421,8 @@ Format:  json
         "name": "MODIFY_SUPPORT_ROLE",
         "outputs": {
           "val_0": "0xda3972983e62bdf826c4b807c4c9c2b8a941e1f83dfa76d53d6aeac11e1be650"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -12891,7 +12937,8 @@ Format:  json
         "name": "CREATE_VOTES_ROLE",
         "outputs": {
           "val_0": "0xe7dcd7275292e064d090fbc5f3bd7995be23b502c1fed5cd94cfddbbdcd32bbc"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -13406,7 +13453,8 @@ Format:  json
         "name": "MINT_ROLE",
         "outputs": {
           "val_0": "0x154c00819833dac601ee5ddded6fda79d9d8b506b911b3dbd54cdb95fe6c3686"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -13921,7 +13969,8 @@ Format:  json
         "name": "BURN_ROLE",
         "outputs": {
           "val_0": "0xe97b137254058bd94f28d2f3eb79e2d34074ffb488d042e3bc958e0a57d2fa22"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -14436,7 +14485,8 @@ Format:  json
         "name": "CREATE_PAYMENTS_ROLE",
         "outputs": {
           "val_0": "0x5de467a460382d13defdc02aacddc9c7d6605d6d4e0b8bd2f70732cae8ea17bc"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -14773,7 +14823,8 @@ Format:  json
         "name": "APP_MANAGER_ROLE",
         "outputs": {
           "val_0": "0xb6d92708f3d4817afc106147d969e229ced5c46e65e0a5002a0d391287762bd0"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -15250,7 +15301,8 @@ Format:  json
         "name": "CREATE_PERMISSIONS_ROLE",
         "outputs": {
           "val_0": "0x0b719b33c83b8e5d300c521cb8b54ae9bd933996a14bef8c2f4e0285d2d2400a"
-        }
+        },
+        "source": "proxy"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,

@@ -5132,7 +5132,7 @@ components:
         source:
           type: string
           format: string
-          description: "where the definition came from, if not the known definitions; verified means the contract's own verified ABI (calculated)"
+          description: "where the definition came from, if not the known definitions: verified (the contract's own verified ABI), proxy (decoded through a proxy's implementation), or verified-proxy (the implementation's verified ABI) (calculated)"
     parameter:
       description: "an input or output parameter to a Solidity function or event"
       type: object
