@@ -17,7 +17,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -94,12 +93,10 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "address",
               "name": "owner",
               "type": "address"
             },
             {
-              "internalType": "uint256",
               "name": "number",
               "type": "uint256"
             }
@@ -113,7 +110,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -124,7 +120,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -188,7 +183,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -244,7 +238,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -265,7 +258,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -286,7 +278,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -330,12 +321,10 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "address",
               "name": "owner",
               "type": "address"
             },
             {
-              "internalType": "uint256",
               "name": "number",
               "type": "uint256"
             }
@@ -353,12 +342,10 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "bool",
               "name": "sign",
               "type": "bool"
             },
             {
-              "internalType": "uint128",
               "name": "value",
               "type": "uint128"
             }
@@ -381,7 +368,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -426,7 +412,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -452,17 +437,14 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint96",
               "name": "borrow",
               "type": "uint96"
             },
             {
-              "internalType": "uint96",
               "name": "supply",
               "type": "uint96"
             },
             {
-              "internalType": "uint32",
               "name": "lastUpdate",
               "type": "uint32"
             }
@@ -504,7 +486,6 @@ Format:  json
             {
               "components": [
                 {
-                  "internalType": "uint256",
                   "name": "value",
                   "type": "uint256"
                 }
@@ -515,7 +496,6 @@ Format:  json
             {
               "components": [
                 {
-                  "internalType": "uint256",
                   "name": "value",
                   "type": "uint256"
                 }
@@ -526,7 +506,6 @@ Format:  json
             {
               "components": [
                 {
-                  "internalType": "uint256",
                   "name": "value",
                   "type": "uint256"
                 }
@@ -537,7 +516,6 @@ Format:  json
             {
               "components": [
                 {
-                  "internalType": "uint256",
                   "name": "value",
                   "type": "uint256"
                 }
@@ -560,12 +538,10 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "address",
               "name": "owner",
               "type": "address"
             },
             {
-              "internalType": "uint256",
               "name": "number",
               "type": "uint256"
             }
@@ -583,12 +559,10 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "bool",
               "name": "sign",
               "type": "bool"
             },
             {
-              "internalType": "uint128",
               "name": "value",
               "type": "uint128"
             }
@@ -599,12 +573,10 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "bool",
               "name": "sign",
               "type": "bool"
             },
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -634,7 +606,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -653,12 +624,10 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "address",
               "name": "operator",
               "type": "address"
             },
             {
-              "internalType": "bool",
               "name": "trusted",
               "type": "bool"
             }
@@ -686,7 +655,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -787,7 +755,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -798,7 +765,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -819,12 +785,10 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "address",
               "name": "owner",
               "type": "address"
             },
             {
-              "internalType": "uint256",
               "name": "number",
               "type": "uint256"
             }
@@ -835,34 +799,28 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint8",
               "name": "actionType",
               "type": "uint8"
             },
             {
-              "internalType": "uint256",
               "name": "accountId",
               "type": "uint256"
             },
             {
               "components": [
                 {
-                  "internalType": "bool",
                   "name": "sign",
                   "type": "bool"
                 },
                 {
-                  "internalType": "uint8",
                   "name": "denomination",
                   "type": "uint8"
                 },
                 {
-                  "internalType": "uint8",
                   "name": "ref",
                   "type": "uint8"
                 },
                 {
-                  "internalType": "uint256",
                   "name": "value",
                   "type": "uint256"
                 }
@@ -871,27 +829,22 @@ Format:  json
               "type": "tuple"
             },
             {
-              "internalType": "uint256",
               "name": "primaryMarketId",
               "type": "uint256"
             },
             {
-              "internalType": "uint256",
               "name": "secondaryMarketId",
               "type": "uint256"
             },
             {
-              "internalType": "address",
               "name": "otherAddress",
               "type": "address"
             },
             {
-              "internalType": "uint256",
               "name": "otherAccountId",
               "type": "uint256"
             },
             {
-              "internalType": "bytes",
               "name": "data",
               "type": "bytes"
             }
@@ -919,19 +872,16 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "address",
               "name": "token",
               "type": "address"
             },
             {
               "components": [
                 {
-                  "internalType": "uint128",
                   "name": "borrow",
                   "type": "uint128"
                 },
                 {
-                  "internalType": "uint128",
                   "name": "supply",
                   "type": "uint128"
                 }
@@ -942,17 +892,14 @@ Format:  json
             {
               "components": [
                 {
-                  "internalType": "uint96",
                   "name": "borrow",
                   "type": "uint96"
                 },
                 {
-                  "internalType": "uint96",
                   "name": "supply",
                   "type": "uint96"
                 },
                 {
-                  "internalType": "uint32",
                   "name": "lastUpdate",
                   "type": "uint32"
                 }
@@ -961,19 +908,16 @@ Format:  json
               "type": "tuple"
             },
             {
-              "internalType": "address",
               "name": "priceOracle",
               "type": "address"
             },
             {
-              "internalType": "address",
               "name": "interestSetter",
               "type": "address"
             },
             {
               "components": [
                 {
-                  "internalType": "uint256",
                   "name": "value",
                   "type": "uint256"
                 }
@@ -984,7 +928,6 @@ Format:  json
             {
               "components": [
                 {
-                  "internalType": "uint256",
                   "name": "value",
                   "type": "uint256"
                 }
@@ -993,7 +936,6 @@ Format:  json
               "type": "tuple"
             },
             {
-              "internalType": "bool",
               "name": "isClosing",
               "type": "bool"
             }
@@ -1004,17 +946,14 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint96",
               "name": "borrow",
               "type": "uint96"
             },
             {
-              "internalType": "uint96",
               "name": "supply",
               "type": "uint96"
             },
             {
-              "internalType": "uint32",
               "name": "lastUpdate",
               "type": "uint32"
             }
@@ -1025,7 +964,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -1036,7 +974,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -1055,7 +992,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -1078,7 +1014,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -1097,12 +1032,10 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "address",
               "name": "owner",
               "type": "address"
             },
             {
-              "internalType": "uint256",
               "name": "number",
               "type": "uint256"
             }
@@ -1120,12 +1053,10 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "bool",
               "name": "sign",
               "type": "bool"
             },
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -1151,12 +1082,10 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint128",
               "name": "borrow",
               "type": "uint128"
             },
             {
-              "internalType": "uint128",
               "name": "supply",
               "type": "uint128"
             }
@@ -1186,7 +1115,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -1212,12 +1140,10 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "bool",
               "name": "sign",
               "type": "bool"
             },
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -1243,17 +1169,14 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint96",
               "name": "borrow",
               "type": "uint96"
             },
             {
-              "internalType": "uint96",
               "name": "supply",
               "type": "uint96"
             },
             {
-              "internalType": "uint32",
               "name": "lastUpdate",
               "type": "uint32"
             }
@@ -1272,12 +1195,10 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "address",
               "name": "owner",
               "type": "address"
             },
             {
-              "internalType": "uint256",
               "name": "number",
               "type": "uint256"
             }
@@ -1305,7 +1226,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -1344,32 +1264,26 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint64",
               "name": "marginRatioMax",
               "type": "uint64"
             },
             {
-              "internalType": "uint64",
               "name": "liquidationSpreadMax",
               "type": "uint64"
             },
             {
-              "internalType": "uint64",
               "name": "earningsRateMax",
               "type": "uint64"
             },
             {
-              "internalType": "uint64",
               "name": "marginPremiumMax",
               "type": "uint64"
             },
             {
-              "internalType": "uint64",
               "name": "spreadPremiumMax",
               "type": "uint64"
             },
             {
-              "internalType": "uint128",
               "name": "minBorrowedValueMax",
               "type": "uint128"
             }
@@ -1395,19 +1309,16 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "address",
               "name": "token",
               "type": "address"
             },
             {
               "components": [
                 {
-                  "internalType": "uint128",
                   "name": "borrow",
                   "type": "uint128"
                 },
                 {
-                  "internalType": "uint128",
                   "name": "supply",
                   "type": "uint128"
                 }
@@ -1418,17 +1329,14 @@ Format:  json
             {
               "components": [
                 {
-                  "internalType": "uint96",
                   "name": "borrow",
                   "type": "uint96"
                 },
                 {
-                  "internalType": "uint96",
                   "name": "supply",
                   "type": "uint96"
                 },
                 {
-                  "internalType": "uint32",
                   "name": "lastUpdate",
                   "type": "uint32"
                 }
@@ -1437,19 +1345,16 @@ Format:  json
               "type": "tuple"
             },
             {
-              "internalType": "address",
               "name": "priceOracle",
               "type": "address"
             },
             {
-              "internalType": "address",
               "name": "interestSetter",
               "type": "address"
             },
             {
               "components": [
                 {
-                  "internalType": "uint256",
                   "name": "value",
                   "type": "uint256"
                 }
@@ -1460,7 +1365,6 @@ Format:  json
             {
               "components": [
                 {
-                  "internalType": "uint256",
                   "name": "value",
                   "type": "uint256"
                 }
@@ -1469,7 +1373,6 @@ Format:  json
               "type": "tuple"
             },
             {
-              "internalType": "bool",
               "name": "isClosing",
               "type": "bool"
             }
@@ -1538,12 +1441,10 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "address",
               "name": "owner",
               "type": "address"
             },
             {
-              "internalType": "uint256",
               "name": "number",
               "type": "uint256"
             }
@@ -1557,7 +1458,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -1568,7 +1468,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -1594,7 +1493,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }
@@ -1620,7 +1518,6 @@ Format:  json
         {
           "components": [
             {
-              "internalType": "uint256",
               "name": "value",
               "type": "uint256"
             }

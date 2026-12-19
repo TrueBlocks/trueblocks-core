@@ -153,17 +153,14 @@ abis?addrs=0x7d655c57f71464b6f83811c55d84009cd9f5221c&fmt=json&verbose
         {
           "components": [
             {
-              "internalType": "address",
               "name": "token",
               "type": "address"
             },
             {
-              "internalType": "uint256",
               "name": "amount",
               "type": "uint256"
             },
             {
-              "internalType": "address",
               "name": "dest",
               "type": "address"
             }
