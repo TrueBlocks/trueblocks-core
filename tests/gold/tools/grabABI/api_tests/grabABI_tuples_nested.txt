@@ -1,0 +1,1641 @@
+abis?addrs=0x1e0447b19bb6ecfdae1e4ae1694b0c3659614e4e&fmt=json&verbose
+{
+  "data": [
+    {
+      "encoding": "0x042069d6",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        },
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "spreadPremium",
+          "type": "tuple"
+        }
+      ],
+      "name": "ownerSetSpreadPremium",
+      "outputs": [],
+      "signature": "ownerSetSpreadPremium(uint256,(uint256))",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0x052f72d7",
+      "inputs": [
+        {
+          "name": "operator",
+          "type": "address"
+        }
+      ],
+      "name": "getIsGlobalOperator",
+      "outputs": [
+        {
+          "name": "val_0",
+          "type": "bool"
+        }
+      ],
+      "signature": "getIsGlobalOperator(address)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x062bd3e9",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getMarketTokenAddress",
+      "outputs": [
+        {
+          "name": "val_0",
+          "type": "address"
+        }
+      ],
+      "signature": "getMarketTokenAddress(uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x121fb72f",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        },
+        {
+          "name": "interestSetter",
+          "type": "address"
+        }
+      ],
+      "name": "ownerSetInterestSetter",
+      "outputs": [],
+      "signature": "ownerSetInterestSetter(uint256,address)",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0x124f914c",
+      "inputs": [
+        {
+          "components": [
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "number",
+              "type": "uint256"
+            }
+          ],
+          "name": "account",
+          "type": "tuple"
+        }
+      ],
+      "name": "getAccountValues",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        },
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_1",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getAccountValues((address,uint256))",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x13368364",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getMarketPriceOracle",
+      "outputs": [
+        {
+          "name": "val_0",
+          "type": "address"
+        }
+      ],
+      "signature": "getMarketPriceOracle(uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x197f0f05",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getMarketInterestSetter",
+      "outputs": [
+        {
+          "name": "val_0",
+          "type": "address"
+        }
+      ],
+      "signature": "getMarketInterestSetter(uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x1a7777bb",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getMarketSpreadPremium",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getMarketSpreadPremium(uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x295c39a5",
+      "inputs": [],
+      "name": "getNumMarkets",
+      "outputs": [
+        {
+          "name": "val_0",
+          "type": "uint256"
+        }
+      ],
+      "signature": "getNumMarkets()",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x2a560845",
+      "inputs": [
+        {
+          "name": "token",
+          "type": "address"
+        },
+        {
+          "name": "recipient",
+          "type": "address"
+        }
+      ],
+      "name": "ownerWithdrawUnsupportedTokens",
+      "outputs": [
+        {
+          "name": "val_0",
+          "type": "uint256"
+        }
+      ],
+      "signature": "ownerWithdrawUnsupportedTokens(address,address)",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0x2e822af3",
+      "inputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "minBorrowedValue",
+          "type": "tuple"
+        }
+      ],
+      "name": "ownerSetMinBorrowedValue",
+      "outputs": [],
+      "signature": "ownerSetMinBorrowedValue((uint256))",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0x3063bce2",
+      "inputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "spread",
+          "type": "tuple"
+        }
+      ],
+      "name": "ownerSetLiquidationSpread",
+      "outputs": [],
+      "signature": "ownerSetLiquidationSpread((uint256))",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0x387a498a",
+      "inputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "earningsRate",
+          "type": "tuple"
+        }
+      ],
+      "name": "ownerSetEarningsRate",
+      "outputs": [],
+      "signature": "ownerSetEarningsRate((uint256))",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0x3a031bf0",
+      "inputs": [
+        {
+          "name": "owner",
+          "type": "address"
+        },
+        {
+          "name": "operator",
+          "type": "address"
+        }
+      ],
+      "name": "getIsLocalOperator",
+      "outputs": [
+        {
+          "name": "val_0",
+          "type": "bool"
+        }
+      ],
+      "signature": "getIsLocalOperator(address,address)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x47d1b53c",
+      "inputs": [
+        {
+          "components": [
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "number",
+              "type": "uint256"
+            }
+          ],
+          "name": "account",
+          "type": "tuple"
+        },
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getAccountPar",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "bool",
+              "name": "sign",
+              "type": "bool"
+            },
+            {
+              "internalType": "uint128",
+              "name": "value",
+              "type": "uint128"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getAccountPar((address,uint256),uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x4be87414",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        },
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "marginPremium",
+          "type": "tuple"
+        }
+      ],
+      "name": "ownerSetMarginPremium",
+      "outputs": [],
+      "signature": "ownerSetMarginPremium(uint256,(uint256))",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0x4d7f317d2088d039c2a95a09fcbf9cc9191fad5905f883c937cc3d317c4a6327",
+      "inputs": [
+        {
+          "indexed": true,
+          "name": "owner",
+          "type": "address"
+        },
+        {
+          "name": "operator",
+          "type": "address"
+        },
+        {
+          "name": "trusted",
+          "type": "bool"
+        }
+      ],
+      "name": "LogOperatorSet",
+      "outputs": [],
+      "signature": "LogOperatorSet(address,address,bool)",
+      "type": "event"
+    },
+    {
+      "encoding": "0x4f3c1542",
+      "inputs": [],
+      "name": "getMarginRatio",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getMarginRatio()",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x56ea84b2",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getMarketCurrentIndex",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint96",
+              "name": "borrow",
+              "type": "uint96"
+            },
+            {
+              "internalType": "uint96",
+              "name": "supply",
+              "type": "uint96"
+            },
+            {
+              "internalType": "uint32",
+              "name": "lastUpdate",
+              "type": "uint32"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getMarketCurrentIndex(uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x5ac7d17c",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getMarketIsClosing",
+      "outputs": [
+        {
+          "name": "val_0",
+          "type": "bool"
+        }
+      ],
+      "signature": "getMarketIsClosing(uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x69794795",
+      "inputs": [],
+      "name": "getRiskParams",
+      "outputs": [
+        {
+          "components": [
+            {
+              "components": [
+                {
+                  "internalType": "uint256",
+                  "name": "value",
+                  "type": "uint256"
+                }
+              ],
+              "name": "marginRatio",
+              "type": "tuple"
+            },
+            {
+              "components": [
+                {
+                  "internalType": "uint256",
+                  "name": "value",
+                  "type": "uint256"
+                }
+              ],
+              "name": "liquidationSpread",
+              "type": "tuple"
+            },
+            {
+              "components": [
+                {
+                  "internalType": "uint256",
+                  "name": "value",
+                  "type": "uint256"
+                }
+              ],
+              "name": "earningsRate",
+              "type": "tuple"
+            },
+            {
+              "components": [
+                {
+                  "internalType": "uint256",
+                  "name": "value",
+                  "type": "uint256"
+                }
+              ],
+              "name": "minBorrowedValue",
+              "type": "tuple"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getRiskParams()",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x6a8194e7",
+      "inputs": [
+        {
+          "components": [
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "number",
+              "type": "uint256"
+            }
+          ],
+          "name": "account",
+          "type": "tuple"
+        }
+      ],
+      "name": "getAccountBalances",
+      "outputs": [
+        {
+          "name": "val_0",
+          "type": "address[]"
+        },
+        {
+          "components": [
+            {
+              "internalType": "bool",
+              "name": "sign",
+              "type": "bool"
+            },
+            {
+              "internalType": "uint128",
+              "name": "value",
+              "type": "uint128"
+            }
+          ],
+          "name": "val_1",
+          "type": "tuple[]"
+        },
+        {
+          "components": [
+            {
+              "internalType": "bool",
+              "name": "sign",
+              "type": "bool"
+            },
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_2",
+          "type": "tuple[]"
+        }
+      ],
+      "signature": "getAccountBalances((address,uint256))",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x715018a6",
+      "inputs": [],
+      "name": "renounceOwnership",
+      "outputs": [],
+      "signature": "renounceOwnership()",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0x7e9eaf41",
+      "inputs": [],
+      "name": "getMinBorrowedValue",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getMinBorrowedValue()",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x85b53fc8",
+      "inputs": [
+        {
+          "components": [
+            {
+              "internalType": "address",
+              "name": "operator",
+              "type": "address"
+            },
+            {
+              "internalType": "bool",
+              "name": "trusted",
+              "type": "bool"
+            }
+          ],
+          "name": "args",
+          "type": "tuple[]"
+        }
+      ],
+      "name": "setOperators",
+      "outputs": [],
+      "signature": "setOperators((address,bool)[])",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0x8928378e",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getMarketPrice",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getMarketPrice(uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+      "inputs": [
+        {
+          "indexed": true,
+          "name": "previousOwner",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "name": "newOwner",
+          "type": "address"
+        }
+      ],
+      "name": "OwnershipTransferred",
+      "outputs": [],
+      "signature": "OwnershipTransferred(address,address)",
+      "type": "event"
+    },
+    {
+      "encoding": "0x8da5cb5b",
+      "inputs": [],
+      "name": "owner",
+      "outputs": [
+        {
+          "name": "val_0",
+          "type": "address"
+        }
+      ],
+      "signature": "owner()",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x8f32d59b",
+      "inputs": [],
+      "name": "isOwner",
+      "outputs": [
+        {
+          "name": "val_0",
+          "type": "bool"
+        }
+      ],
+      "signature": "isOwner()",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x8f6bc659",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        },
+        {
+          "name": "recipient",
+          "type": "address"
+        }
+      ],
+      "name": "ownerWithdrawExcessTokens",
+      "outputs": [
+        {
+          "name": "val_0",
+          "type": "uint256"
+        }
+      ],
+      "signature": "ownerWithdrawExcessTokens(uint256,address)",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0x982f323c",
+      "inputs": [
+        {
+          "name": "token",
+          "type": "address"
+        },
+        {
+          "name": "priceOracle",
+          "type": "address"
+        },
+        {
+          "name": "interestSetter",
+          "type": "address"
+        },
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "marginPremium",
+          "type": "tuple"
+        },
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "spreadPremium",
+          "type": "tuple"
+        }
+      ],
+      "name": "ownerAddMarket",
+      "outputs": [],
+      "signature": "ownerAddMarket(address,address,address,(uint256),(uint256))",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0xa67a6a45",
+      "inputs": [
+        {
+          "components": [
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "number",
+              "type": "uint256"
+            }
+          ],
+          "name": "accounts",
+          "type": "tuple[]"
+        },
+        {
+          "components": [
+            {
+              "internalType": "uint8",
+              "name": "actionType",
+              "type": "uint8"
+            },
+            {
+              "internalType": "uint256",
+              "name": "accountId",
+              "type": "uint256"
+            },
+            {
+              "components": [
+                {
+                  "internalType": "bool",
+                  "name": "sign",
+                  "type": "bool"
+                },
+                {
+                  "internalType": "uint8",
+                  "name": "denomination",
+                  "type": "uint8"
+                },
+                {
+                  "internalType": "uint8",
+                  "name": "ref",
+                  "type": "uint8"
+                },
+                {
+                  "internalType": "uint256",
+                  "name": "value",
+                  "type": "uint256"
+                }
+              ],
+              "name": "amount",
+              "type": "tuple"
+            },
+            {
+              "internalType": "uint256",
+              "name": "primaryMarketId",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "secondaryMarketId",
+              "type": "uint256"
+            },
+            {
+              "internalType": "address",
+              "name": "otherAddress",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "otherAccountId",
+              "type": "uint256"
+            },
+            {
+              "internalType": "bytes",
+              "name": "data",
+              "type": "bytes"
+            }
+          ],
+          "name": "actions",
+          "type": "tuple[]"
+        }
+      ],
+      "name": "operate",
+      "outputs": [],
+      "signature": "operate((address,uint256)[],(uint8,uint256,(bool,uint8,uint8,uint256),uint256,uint256,address,uint256,bytes)[])",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0xb548b892",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getMarketWithInfo",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "address",
+              "name": "token",
+              "type": "address"
+            },
+            {
+              "components": [
+                {
+                  "internalType": "uint128",
+                  "name": "borrow",
+                  "type": "uint128"
+                },
+                {
+                  "internalType": "uint128",
+                  "name": "supply",
+                  "type": "uint128"
+                }
+              ],
+              "name": "totalPar",
+              "type": "tuple"
+            },
+            {
+              "components": [
+                {
+                  "internalType": "uint96",
+                  "name": "borrow",
+                  "type": "uint96"
+                },
+                {
+                  "internalType": "uint96",
+                  "name": "supply",
+                  "type": "uint96"
+                },
+                {
+                  "internalType": "uint32",
+                  "name": "lastUpdate",
+                  "type": "uint32"
+                }
+              ],
+              "name": "index",
+              "type": "tuple"
+            },
+            {
+              "internalType": "address",
+              "name": "priceOracle",
+              "type": "address"
+            },
+            {
+              "internalType": "address",
+              "name": "interestSetter",
+              "type": "address"
+            },
+            {
+              "components": [
+                {
+                  "internalType": "uint256",
+                  "name": "value",
+                  "type": "uint256"
+                }
+              ],
+              "name": "marginPremium",
+              "type": "tuple"
+            },
+            {
+              "components": [
+                {
+                  "internalType": "uint256",
+                  "name": "value",
+                  "type": "uint256"
+                }
+              ],
+              "name": "spreadPremium",
+              "type": "tuple"
+            },
+            {
+              "internalType": "bool",
+              "name": "isClosing",
+              "type": "bool"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        },
+        {
+          "components": [
+            {
+              "internalType": "uint96",
+              "name": "borrow",
+              "type": "uint96"
+            },
+            {
+              "internalType": "uint96",
+              "name": "supply",
+              "type": "uint96"
+            },
+            {
+              "internalType": "uint32",
+              "name": "lastUpdate",
+              "type": "uint32"
+            }
+          ],
+          "name": "val_1",
+          "type": "tuple"
+        },
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_2",
+          "type": "tuple"
+        },
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_3",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getMarketWithInfo(uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0xc0bb72b7",
+      "inputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "ratio",
+          "type": "tuple"
+        }
+      ],
+      "name": "ownerSetMarginRatio",
+      "outputs": [],
+      "signature": "ownerSetMarginRatio((uint256))",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0xc1460942",
+      "inputs": [],
+      "name": "getLiquidationSpread",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getLiquidationSpread()",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0xc190c2ec",
+      "inputs": [
+        {
+          "components": [
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "number",
+              "type": "uint256"
+            }
+          ],
+          "name": "account",
+          "type": "tuple"
+        },
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getAccountWei",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "bool",
+              "name": "sign",
+              "type": "bool"
+            },
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getAccountWei((address,uint256),uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0xcb04a34c",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getMarketTotalPar",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint128",
+              "name": "borrow",
+              "type": "uint128"
+            },
+            {
+              "internalType": "uint128",
+              "name": "supply",
+              "type": "uint128"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getMarketTotalPar(uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0xd24c48bc",
+      "inputs": [
+        {
+          "name": "heldMarketId",
+          "type": "uint256"
+        },
+        {
+          "name": "owedMarketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getLiquidationSpreadForPair",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getLiquidationSpreadForPair(uint256,uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0xd5ecf7c5",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getNumExcessTokens",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "bool",
+              "name": "sign",
+              "type": "bool"
+            },
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getNumExcessTokens(uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0xdeec053d",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getMarketCachedIndex",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint96",
+              "name": "borrow",
+              "type": "uint96"
+            },
+            {
+              "internalType": "uint96",
+              "name": "supply",
+              "type": "uint96"
+            },
+            {
+              "internalType": "uint32",
+              "name": "lastUpdate",
+              "type": "uint32"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getMarketCachedIndex(uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0xe51bfcb4",
+      "inputs": [
+        {
+          "components": [
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "number",
+              "type": "uint256"
+            }
+          ],
+          "name": "account",
+          "type": "tuple"
+        }
+      ],
+      "name": "getAccountStatus",
+      "outputs": [
+        {
+          "name": "val_0",
+          "type": "uint8"
+        }
+      ],
+      "signature": "getAccountStatus((address,uint256))",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0xe5520228",
+      "inputs": [],
+      "name": "getEarningsRate",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getEarningsRate()",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0xe8e72f75",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        },
+        {
+          "name": "priceOracle",
+          "type": "address"
+        }
+      ],
+      "name": "ownerSetPriceOracle",
+      "outputs": [],
+      "signature": "ownerSetPriceOracle(uint256,address)",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0xeb1c6e6b",
+      "inputs": [],
+      "name": "getRiskLimits",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint64",
+              "name": "marginRatioMax",
+              "type": "uint64"
+            },
+            {
+              "internalType": "uint64",
+              "name": "liquidationSpreadMax",
+              "type": "uint64"
+            },
+            {
+              "internalType": "uint64",
+              "name": "earningsRateMax",
+              "type": "uint64"
+            },
+            {
+              "internalType": "uint64",
+              "name": "marginPremiumMax",
+              "type": "uint64"
+            },
+            {
+              "internalType": "uint64",
+              "name": "spreadPremiumMax",
+              "type": "uint64"
+            },
+            {
+              "internalType": "uint128",
+              "name": "minBorrowedValueMax",
+              "type": "uint128"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getRiskLimits()",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0xeb44fdd3",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getMarket",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "address",
+              "name": "token",
+              "type": "address"
+            },
+            {
+              "components": [
+                {
+                  "internalType": "uint128",
+                  "name": "borrow",
+                  "type": "uint128"
+                },
+                {
+                  "internalType": "uint128",
+                  "name": "supply",
+                  "type": "uint128"
+                }
+              ],
+              "name": "totalPar",
+              "type": "tuple"
+            },
+            {
+              "components": [
+                {
+                  "internalType": "uint96",
+                  "name": "borrow",
+                  "type": "uint96"
+                },
+                {
+                  "internalType": "uint96",
+                  "name": "supply",
+                  "type": "uint96"
+                },
+                {
+                  "internalType": "uint32",
+                  "name": "lastUpdate",
+                  "type": "uint32"
+                }
+              ],
+              "name": "index",
+              "type": "tuple"
+            },
+            {
+              "internalType": "address",
+              "name": "priceOracle",
+              "type": "address"
+            },
+            {
+              "internalType": "address",
+              "name": "interestSetter",
+              "type": "address"
+            },
+            {
+              "components": [
+                {
+                  "internalType": "uint256",
+                  "name": "value",
+                  "type": "uint256"
+                }
+              ],
+              "name": "marginPremium",
+              "type": "tuple"
+            },
+            {
+              "components": [
+                {
+                  "internalType": "uint256",
+                  "name": "value",
+                  "type": "uint256"
+                }
+              ],
+              "name": "spreadPremium",
+              "type": "tuple"
+            },
+            {
+              "internalType": "bool",
+              "name": "isClosing",
+              "type": "bool"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getMarket(uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0xef6957d0",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        },
+        {
+          "name": "isClosing",
+          "type": "bool"
+        }
+      ],
+      "name": "ownerSetIsClosing",
+      "outputs": [],
+      "signature": "ownerSetIsClosing(uint256,bool)",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0xf2901ae2",
+      "inputs": [
+        {
+          "name": "operator",
+          "type": "address"
+        },
+        {
+          "name": "approved",
+          "type": "bool"
+        }
+      ],
+      "name": "ownerSetGlobalOperator",
+      "outputs": [],
+      "signature": "ownerSetGlobalOperator(address,bool)",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0xf2fde38b",
+      "inputs": [
+        {
+          "name": "newOwner",
+          "type": "address"
+        }
+      ],
+      "name": "transferOwnership",
+      "outputs": [],
+      "signature": "transferOwnership(address)",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0xf9416052",
+      "inputs": [
+        {
+          "components": [
+            {
+              "internalType": "address",
+              "name": "owner",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "number",
+              "type": "uint256"
+            }
+          ],
+          "name": "account",
+          "type": "tuple"
+        }
+      ],
+      "name": "getAdjustedAccountValues",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        },
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_1",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getAdjustedAccountValues((address,uint256))",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0xfd04b606",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getMarketMarginPremium",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getMarketMarginPremium(uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0xfd47eda6",
+      "inputs": [
+        {
+          "name": "marketId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getMarketInterestRate",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            }
+          ],
+          "name": "val_0",
+          "type": "tuple"
+        }
+      ],
+      "signature": "getMarketInterestRate(uint256)",
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

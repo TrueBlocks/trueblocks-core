@@ -1,0 +1,250 @@
+abis?addrs=0x7d655c57f71464b6f83811c55d84009cd9f5221c&verbose
+Args: [addrs=0x7d655c57f71464b6f83811c55d84009cd9f5221c verbose]
+Opts: {"addrs":["0x7d655c57f71464b6f83811c55d84009cd9f5221c"],"proxyFor":"0x0","verbose":true}
+Addrs:  [0x7d655c57f71464b6f83811c55d84009cd9f5221c]
+Verbose:  true
+Caps:  cache,decache
+Format:  json
+{
+  "data": [
+    {
+      "encoding": "0x3aeac4e1",
+      "inputs": [
+        {
+          "name": "_tokenAddress",
+          "type": "address"
+        },
+        {
+          "name": "_dest",
+          "type": "address"
+        }
+      ],
+      "name": "withdrawToken",
+      "outputs": [],
+      "signature": "withdrawToken(address,address)",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0x3bb7428b25f9bdad9bd2faa4c6a7a9e5d5882657e96c1d24cc41c1d6c1910a98",
+      "inputs": [
+        {
+          "indexed": true,
+          "name": "token",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "name": "amount",
+          "type": "uint256"
+        },
+        {
+          "name": "dest",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "name": "donor",
+          "type": "address"
+        }
+      ],
+      "name": "DonationSent",
+      "outputs": [],
+      "signature": "DonationSent(address,uint256,address,address)",
+      "type": "event"
+    },
+    {
+      "encoding": "0x3f4ba83a",
+      "inputs": [],
+      "name": "unpause",
+      "outputs": [],
+      "signature": "unpause()",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0x5c975abb",
+      "inputs": [],
+      "name": "paused",
+      "outputs": [
+        {
+          "name": "val_0",
+          "type": "bool"
+        }
+      ],
+      "signature": "paused()",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x5db9ee0a495bf2e6ff9c91a7834c1ba4fdd244a5e8aa4e537bd38aeae4b073aa",
+      "inputs": [
+        {
+          "name": "account",
+          "type": "address"
+        }
+      ],
+      "name": "Unpaused",
+      "outputs": [],
+      "signature": "Unpaused(address)",
+      "type": "event"
+    },
+    {
+      "encoding": "0x62e78cea01bee320cd4e420270b5ea74000d11b0c9f74754ebdbfc544b05a258",
+      "inputs": [
+        {
+          "name": "account",
+          "type": "address"
+        }
+      ],
+      "name": "Paused",
+      "outputs": [],
+      "signature": "Paused(address)",
+      "type": "event"
+    },
+    {
+      "encoding": "0x715018a6",
+      "inputs": [],
+      "name": "renounceOwnership",
+      "outputs": [],
+      "signature": "renounceOwnership()",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0x8456cb59",
+      "inputs": [],
+      "name": "pause",
+      "outputs": [],
+      "signature": "pause()",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+      "inputs": [
+        {
+          "indexed": true,
+          "name": "previousOwner",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "name": "newOwner",
+          "type": "address"
+        }
+      ],
+      "name": "OwnershipTransferred",
+      "outputs": [],
+      "signature": "OwnershipTransferred(address,address)",
+      "type": "event"
+    },
+    {
+      "encoding": "0x8da5cb5b",
+      "inputs": [],
+      "name": "owner",
+      "outputs": [
+        {
+          "name": "val_0",
+          "type": "address"
+        }
+      ],
+      "signature": "owner()",
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "encoding": "0x9120491c",
+      "inputs": [
+        {
+          "components": [
+            {
+              "internalType": "address",
+              "name": "token",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "amount",
+              "type": "uint256"
+            },
+            {
+              "internalType": "address",
+              "name": "dest",
+              "type": "address"
+            }
+          ],
+          "name": "_donations",
+          "type": "tuple[]"
+        }
+      ],
+      "name": "donate",
+      "outputs": [],
+      "signature": "donate((address,uint256,address)[])",
+      "stateMutability": "payable",
+      "type": "function"
+    },
+    {
+      "encoding": "0xa0524ee0fd8662d6c046d199da2a6d3dc49445182cec055873a5bb9c2843c8e0",
+      "inputs": [
+        {
+          "indexed": true,
+          "name": "token",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "name": "amount",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "name": "dest",
+          "type": "address"
+        }
+      ],
+      "name": "TokenWithdrawn",
+      "outputs": [],
+      "signature": "TokenWithdrawn(address,uint256,address)",
+      "type": "event"
+    },
+    {
+      "encoding": "0xaf933b57",
+      "inputs": [
+        {
+          "name": "_dest",
+          "type": "address"
+        }
+      ],
+      "name": "withdrawEther",
+      "outputs": [],
+      "signature": "withdrawEther(address)",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "encoding": "0xf2fde38b",
+      "inputs": [
+        {
+          "name": "newOwner",
+          "type": "address"
+        }
+      ],
+      "name": "transferOwnership",
+      "outputs": [],
+      "signature": "transferOwnership(address)",
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}
