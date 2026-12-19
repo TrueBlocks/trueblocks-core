@@ -1,0 +1,13 @@
+export?addrs=trueblocks.eth&strict&maxRecords=3
+Args: [addrs=trueblocks.eth strict maxRecords=3]
+Opts: {"addrs":["trueblocks.eth"],"strict":true,"maxRecords":3}
+Addrs:  [0xf503017d7baf7fbc0fff7492b751025c6a78179b]
+Strict:  true
+MaxRecords:  3
+Caps:  cache,decache,ether
+Format:  json
+{
+  "errors": [
+    "The --strict option is only available with the --articulate option."
+  ]
+}

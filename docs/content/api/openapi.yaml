@@ -5129,6 +5129,10 @@ components:
           items:
             $ref: "#/components/schemas/parameter"
           description: "the output parameters to the function, if any"
+        source:
+          type: string
+          format: string
+          description: "where the definition came from, if not the known definitions; verified means the contract's own verified ABI (calculated)"
     parameter:
       description: "an input or output parameter to a Solidity function or event"
       type: object

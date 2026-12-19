@@ -1,0 +1,6 @@
+export?addrs=trueblocks.eth&strict&maxRecords=3&fmt=json
+{
+  "errors": [
+    "The --strict option is only available with the --articulate option."
+  ]
+}

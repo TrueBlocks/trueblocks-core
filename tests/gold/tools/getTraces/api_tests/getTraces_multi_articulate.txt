@@ -60,7 +60,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "createCloneToken",
         "outputs": {
-          "ret_0": "0x04d702ebd0a77503b154865fe3e8da97255b931b"
+          "val_0": "0x04d702ebd0a77503b154865fe3e8da97255b931b"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -151,7 +151,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "newDAO",
         "outputs": {
-          "ret_0": "0xd6878c9974359cbb67e8583e7a6cafb0fa20a286"
+          "val_0": "0xd6878c9974359cbb67e8583e7a6cafb0fa20a286"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -207,8 +207,8 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
       },
       "articulatedTrace": {
         "inputs": {
-          "_admin": "0xb9da44c051c6cc9e04b7e0f95e95d69c6a6d8031",
-          "_tru": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "_token0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9",
+          "_token1": "0xb9da44c051c6cc9e04b7e0f95e95d69c6a6d8031"
         },
         "name": "initialize"
       },
@@ -239,8 +239,8 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
       },
       "articulatedTrace": {
         "inputs": {
-          "_admin": "0xb9da44c051c6cc9e04b7e0f95e95d69c6a6d8031",
-          "_tru": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "_token0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9",
+          "_token1": "0xb9da44c051c6cc9e04b7e0f95e95d69c6a6d8031"
         },
         "name": "initialize"
       },
@@ -305,7 +305,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -344,7 +344,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -417,7 +417,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -456,7 +456,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -526,7 +526,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
       "articulatedTrace": {
         "name": "acl",
         "outputs": {
-          "ret_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
+          "val_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -558,7 +558,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
       "articulatedTrace": {
         "name": "acl",
         "outputs": {
-          "ret_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
+          "val_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -627,7 +627,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -664,7 +664,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -827,7 +827,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -864,7 +864,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -970,7 +970,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1007,7 +1007,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1081,7 +1081,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1120,7 +1120,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1160,7 +1160,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1200,7 +1200,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1241,7 +1241,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1284,7 +1284,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1441,7 +1441,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1480,7 +1480,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1520,7 +1520,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1563,7 +1563,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1632,7 +1632,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xbf1ce0bc4edaad8e576b3b55e19c4c15cf6999eb"
+          "val_0": "0xbf1ce0bc4edaad8e576b3b55e19c4c15cf6999eb"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1672,7 +1672,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xbf1ce0bc4edaad8e576b3b55e19c4c15cf6999eb"
+          "val_0": "0xbf1ce0bc4edaad8e576b3b55e19c4c15cf6999eb"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1745,7 +1745,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xbf1ce0bc4edaad8e576b3b55e19c4c15cf6999eb"
+          "val_0": "0xbf1ce0bc4edaad8e576b3b55e19c4c15cf6999eb"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1785,7 +1785,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xbf1ce0bc4edaad8e576b3b55e19c4c15cf6999eb"
+          "val_0": "0xbf1ce0bc4edaad8e576b3b55e19c4c15cf6999eb"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1828,7 +1828,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1867,7 +1867,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1907,7 +1907,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1950,7 +1950,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -1986,7 +1986,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
       "articulatedTrace": {
         "name": "acl",
         "outputs": {
-          "ret_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
+          "val_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2019,7 +2019,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
       "articulatedTrace": {
         "name": "acl",
         "outputs": {
-          "ret_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
+          "val_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2159,7 +2159,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2197,7 +2197,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2273,7 +2273,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2313,7 +2313,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2354,7 +2354,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2395,7 +2395,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2437,7 +2437,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2481,7 +2481,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2597,7 +2597,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2637,7 +2637,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2678,7 +2678,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2719,7 +2719,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2761,7 +2761,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2805,7 +2805,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2948,7 +2948,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -2986,7 +2986,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -3160,7 +3160,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -3198,7 +3198,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -3304,7 +3304,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -3341,7 +3341,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -3445,7 +3445,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -3482,7 +3482,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -3586,7 +3586,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -3623,7 +3623,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -3728,7 +3728,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -3765,7 +3765,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -3870,7 +3870,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -3907,7 +3907,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4012,7 +4012,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4049,7 +4049,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4117,7 +4117,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
       "articulatedTrace": {
         "name": "acl",
         "outputs": {
-          "ret_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
+          "val_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4148,7 +4148,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
       "articulatedTrace": {
         "name": "acl",
         "outputs": {
-          "ret_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
+          "val_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4280,7 +4280,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4316,7 +4316,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4388,7 +4388,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4426,7 +4426,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4465,7 +4465,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4504,7 +4504,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4544,7 +4544,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4586,7 +4586,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4625,7 +4625,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "resolver",
         "outputs": {
-          "ret_0": "0x5ffc014343cd971b7eb70732021e26c35b744cc4"
+          "val_0": "0x5ffc014343cd971b7eb70732021e26c35b744cc4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4731,7 +4731,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
+          "val_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4767,7 +4767,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
+          "val_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4919,7 +4919,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4956,7 +4956,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -4994,7 +4994,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5035,7 +5035,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5100,7 +5100,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x03ad07802bba1b6fa293e593a42845e6569a7470"
+          "val_0": "0x03ad07802bba1b6fa293e593a42845e6569a7470"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5138,7 +5138,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x03ad07802bba1b6fa293e593a42845e6569a7470"
+          "val_0": "0x03ad07802bba1b6fa293e593a42845e6569a7470"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5209,7 +5209,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5246,7 +5246,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5284,7 +5284,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5325,7 +5325,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5362,7 +5362,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "resolver",
         "outputs": {
-          "ret_0": "0x5ffc014343cd971b7eb70732021e26c35b744cc4"
+          "val_0": "0x5ffc014343cd971b7eb70732021e26c35b744cc4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5468,7 +5468,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
+          "val_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5504,7 +5504,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
+          "val_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5656,7 +5656,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5693,7 +5693,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5731,7 +5731,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5772,7 +5772,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5837,7 +5837,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
+          "val_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5875,7 +5875,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
+          "val_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -5947,7 +5947,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "resolver",
         "outputs": {
-          "ret_0": "0x5ffc014343cd971b7eb70732021e26c35b744cc4"
+          "val_0": "0x5ffc014343cd971b7eb70732021e26c35b744cc4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -6053,7 +6053,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
+          "val_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -6089,7 +6089,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
+          "val_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -6239,7 +6239,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -6276,7 +6276,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -6314,7 +6314,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -6355,7 +6355,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -6420,7 +6420,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
+          "val_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -6458,7 +6458,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
+          "val_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -6559,7 +6559,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
+          "val_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -6595,7 +6595,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
+          "val_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -6762,7 +6762,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "resolver",
         "outputs": {
-          "ret_0": "0x5ffc014343cd971b7eb70732021e26c35b744cc4"
+          "val_0": "0x5ffc014343cd971b7eb70732021e26c35b744cc4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -6868,7 +6868,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
+          "val_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -6904,7 +6904,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
+          "val_0": "0x190de54345fdacbe5509ea112be053f6592a8d95"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7056,7 +7056,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7093,7 +7093,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7131,7 +7131,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7172,7 +7172,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7237,7 +7237,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
+          "val_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7275,7 +7275,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
+          "val_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7375,7 +7375,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
+          "val_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7411,7 +7411,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
+          "val_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7513,7 +7513,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7549,7 +7549,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7621,7 +7621,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7659,7 +7659,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7698,7 +7698,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7737,7 +7737,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7777,7 +7777,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7819,7 +7819,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7854,8 +7854,8 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
       },
       "articulatedTrace": {
         "inputs": {
-          "_issuer": "0x7944fc7bd79b25e6ffe24921d88a1f36f22be843",
-          "_quantity": "1"
+          "to": "0x7944fc7bd79b25e6ffe24921d88a1f36f22be843",
+          "tokenId": "1"
         },
         "name": "mint"
       },
@@ -7890,7 +7890,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
+          "val_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7926,7 +7926,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
+          "val_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7958,8 +7958,8 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
       },
       "articulatedTrace": {
         "inputs": {
-          "_issuer": "0x7944fc7bd79b25e6ffe24921d88a1f36f22be843",
-          "_quantity": "1"
+          "to": "0x7944fc7bd79b25e6ffe24921d88a1f36f22be843",
+          "tokenId": "1"
         },
         "name": "mint"
       },
@@ -7997,7 +7997,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8036,7 +8036,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8076,7 +8076,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8115,7 +8115,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8155,7 +8155,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8198,7 +8198,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8274,7 +8274,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "generateTokens",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8342,7 +8342,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
+          "val_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8378,7 +8378,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
+          "val_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8479,7 +8479,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8515,7 +8515,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8616,7 +8616,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8652,7 +8652,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8746,7 +8746,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x03ad07802bba1b6fa293e593a42845e6569a7470"
+          "val_0": "0x03ad07802bba1b6fa293e593a42845e6569a7470"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8782,7 +8782,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x03ad07802bba1b6fa293e593a42845e6569a7470"
+          "val_0": "0x03ad07802bba1b6fa293e593a42845e6569a7470"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8884,7 +8884,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8920,7 +8920,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -8992,7 +8992,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9030,7 +9030,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9069,7 +9069,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9108,7 +9108,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9148,7 +9148,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9190,7 +9190,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9255,7 +9255,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
+          "val_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9291,7 +9291,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
+          "val_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9393,7 +9393,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9429,7 +9429,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9501,7 +9501,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9539,7 +9539,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9578,7 +9578,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9617,7 +9617,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9657,7 +9657,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9699,7 +9699,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9770,7 +9770,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
+          "val_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9806,7 +9806,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
+          "val_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9908,7 +9908,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -9944,7 +9944,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10016,7 +10016,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10054,7 +10054,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10093,7 +10093,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10132,7 +10132,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10172,7 +10172,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10214,7 +10214,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10285,7 +10285,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
+          "val_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10321,7 +10321,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
+          "val_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10423,7 +10423,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10459,7 +10459,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10531,7 +10531,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10569,7 +10569,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10608,7 +10608,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10647,7 +10647,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10687,7 +10687,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10729,7 +10729,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10765,7 +10765,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
       "articulatedTrace": {
         "name": "getEVMScriptRegistry",
         "outputs": {
-          "ret_0": "0xfc3528ff08d19b02b5b97bd231eda8eaf1c27b51"
+          "val_0": "0xfc3528ff08d19b02b5b97bd231eda8eaf1c27b51"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10800,7 +10800,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10836,7 +10836,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10869,7 +10869,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
       "articulatedTrace": {
         "name": "getEVMScriptRegistry",
         "outputs": {
-          "ret_0": "0xfc3528ff08d19b02b5b97bd231eda8eaf1c27b51"
+          "val_0": "0xfc3528ff08d19b02b5b97bd231eda8eaf1c27b51"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10905,7 +10905,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xfc3528ff08d19b02b5b97bd231eda8eaf1c27b51"
+          "val_0": "0xfc3528ff08d19b02b5b97bd231eda8eaf1c27b51"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -10942,7 +10942,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xfc3528ff08d19b02b5b97bd231eda8eaf1c27b51"
+          "val_0": "0xfc3528ff08d19b02b5b97bd231eda8eaf1c27b51"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11076,7 +11076,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11112,7 +11112,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11184,7 +11184,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11222,7 +11222,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11261,7 +11261,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11300,7 +11300,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11340,7 +11340,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11382,7 +11382,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11518,7 +11518,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11554,7 +11554,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11626,7 +11626,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11664,7 +11664,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11703,7 +11703,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11742,7 +11742,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11782,7 +11782,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11824,7 +11824,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11889,7 +11889,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
+          "val_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -11925,7 +11925,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
+          "val_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12027,7 +12027,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12063,7 +12063,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12135,7 +12135,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12173,7 +12173,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12212,7 +12212,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12251,7 +12251,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12291,7 +12291,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12333,7 +12333,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12404,7 +12404,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
+          "val_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12440,7 +12440,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
+          "val_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12542,7 +12542,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12578,7 +12578,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12650,7 +12650,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12688,7 +12688,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12727,7 +12727,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12766,7 +12766,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12806,7 +12806,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12848,7 +12848,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12919,7 +12919,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
+          "val_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -12955,7 +12955,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
+          "val_0": "0xb935c3d80229d5d92f3761b17cd81dc2610e3a45"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13057,7 +13057,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13093,7 +13093,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13165,7 +13165,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13203,7 +13203,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13242,7 +13242,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13281,7 +13281,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13321,7 +13321,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13363,7 +13363,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13434,7 +13434,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
+          "val_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13470,7 +13470,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
+          "val_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13572,7 +13572,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13608,7 +13608,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13680,7 +13680,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13718,7 +13718,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13757,7 +13757,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13796,7 +13796,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13836,7 +13836,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13878,7 +13878,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13949,7 +13949,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
+          "val_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -13985,7 +13985,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
+          "val_0": "0xde3a93028f2283cc28756b3674bd657eafb992f4"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14087,7 +14087,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14123,7 +14123,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14195,7 +14195,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14233,7 +14233,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14272,7 +14272,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14311,7 +14311,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14351,7 +14351,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14393,7 +14393,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "hasPermission",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14464,7 +14464,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
+          "val_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14500,7 +14500,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
+          "val_0": "0x836835289a2e81b66ae5d95b7c8dbc0480dcf9da"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14601,7 +14601,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14637,7 +14637,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14703,7 +14703,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
       "articulatedTrace": {
         "name": "acl",
         "outputs": {
-          "ret_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
+          "val_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14734,7 +14734,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
       "articulatedTrace": {
         "name": "acl",
         "outputs": {
-          "ret_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
+          "val_0": "0x45fa853e10cfaad535c6984a39d32aab49ed682b"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14865,7 +14865,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -14901,7 +14901,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -15003,7 +15003,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -15039,7 +15039,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -15141,7 +15141,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -15177,7 +15177,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -15278,7 +15278,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -15314,7 +15314,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -15415,7 +15415,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -15451,7 +15451,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -15553,7 +15553,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -15589,7 +15589,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -15691,7 +15691,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -15727,7 +15727,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "getApp",
         "outputs": {
-          "ret_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
+          "val_0": "0x81f7564e413586f1f99fde55740ac52b43ca99c9"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -15925,7 +15925,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "supportsInterface",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -15992,7 +15992,7 @@ traces?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c86
         },
         "name": "owner",
         "outputs": {
-          "ret_0": "0x546aa2eae2514494eeadb7bbb35243348983c59d"
+          "val_0": "0x546aa2eae2514494eeadb7bbb35243348983c59d"
         }
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",

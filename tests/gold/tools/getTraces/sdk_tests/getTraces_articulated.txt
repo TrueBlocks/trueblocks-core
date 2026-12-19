@@ -348,7 +348,7 @@ Format:  json
       "articulatedTrace": {
         "name": "deposit",
         "outputs": {
-          "ret_0": null
+          "val_0": null
         }
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",

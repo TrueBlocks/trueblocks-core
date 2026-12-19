@@ -16,7 +16,7 @@ TEST[DATE|TIME] Format:  json
       },
       "articulatedTrace": {
         "inputs": {
-          "val_1": "0x00a3819199113fc6a6e6ba1298afde7377e2009b"
+          "val_0": "0x00a3819199113fc6a6e6ba1298afde7377e2009b"
         },
         "name": "sendWinnings"
       },

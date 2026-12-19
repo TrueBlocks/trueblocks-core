@@ -60,7 +60,7 @@ Format:  json
         },
         "name": "owner",
         "outputs": {
-          "ret_0": "0x6090a6e47849629b7245dfa1ca21d94cd15878ef"
+          "val_0": "0x6090a6e47849629b7245dfa1ca21d94cd15878ef"
         }
       },
       "blockHash": "0x836c4866ea68fbe3b9786cdb3c2c8a36fa0c689e77b0f9fc441d37fb85489fad",
@@ -96,7 +96,7 @@ Format:  json
         },
         "name": "owner",
         "outputs": {
-          "ret_0": "0x6090a6e47849629b7245dfa1ca21d94cd15878ef"
+          "val_0": "0x6090a6e47849629b7245dfa1ca21d94cd15878ef"
         }
       },
       "blockHash": "0x836c4866ea68fbe3b9786cdb3c2c8a36fa0c689e77b0f9fc441d37fb85489fad",
@@ -132,7 +132,7 @@ Format:  json
         },
         "name": "owner",
         "outputs": {
-          "ret_0": "0x6090a6e47849629b7245dfa1ca21d94cd15878ef"
+          "val_0": "0x6090a6e47849629b7245dfa1ca21d94cd15878ef"
         }
       },
       "blockHash": "0x836c4866ea68fbe3b9786cdb3c2c8a36fa0c689e77b0f9fc441d37fb85489fad",

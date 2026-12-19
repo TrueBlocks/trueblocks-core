@@ -21,7 +21,7 @@ TEST[DATE|TIME] Format:  json
         },
         "name": "split",
         "outputs": {
-          "ret_0": true
+          "val_0": true
         }
       },
       "blockHash": "0xcd4dbd459893241b0c21c91d64b445b1eb0579f7341afd17e7b797795a7f1d7e",

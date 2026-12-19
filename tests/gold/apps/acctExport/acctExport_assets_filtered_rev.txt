@@ -31,6 +31,7 @@ Flags:
   -b, --balances            traverse the transaction history and show each change in ETH balances
   -i, --withdrawals         export withdrawals for the given address
   -a, --articulate          articulate transactions, traces, logs, and outputs
+      --strict              with --articulate, decode with each contract's own verified ABI first, falling back to known definitions (hidden)
   -R, --cache_traces        force the transaction's traces into the cache
   -U, --count               for --appearances mode only, display only the count of records
   -c, --first_record uint   the first record to process

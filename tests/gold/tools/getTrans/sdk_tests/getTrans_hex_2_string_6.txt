@@ -10,7 +10,7 @@ Format:  json
     {
       "articulatedTx": {
         "inputs": {
-          "val_1": [
+          "val_0": [
             "0x0095606e197433406d7fc66304d8c15a0f05141c",
             "0x0095a20ac7bd980f4d6e19a0facc9e8da3afb797",
             "0x0095dac2715fd18605b4257bf4512e013f24c3d0",
@@ -62,7 +62,7 @@ Format:  json
             "0x00acc0bd13770679812fae76ceaada758781a5ee",
             "0x00acd53ca07fac06ef6cb4aec2a066e870f3777b"
           ],
-          "val_2": "7770000000000000000"
+          "val_1": "7770000000000000000"
         },
         "name": "sendTokensSingleValue"
       },

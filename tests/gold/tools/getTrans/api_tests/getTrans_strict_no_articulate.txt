@@ -1,0 +1,6 @@
+transactions?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c8694b04f&strict&fmt=json
+{
+  "errors": [
+    "The --strict option is only available with the --articulate option."
+  ]
+}

@@ -4,7 +4,7 @@ transactions?transactions=0x8324490c68e6268db9eadcb4ce8303ee1d256e480f7637853bb1
     {
       "articulatedTx": {
         "inputs": {
-          "val_1": "0x00a3819199113fc6a6e6ba1298afde7377e2009b"
+          "val_0": "0x00a3819199113fc6a6e6ba1298afde7377e2009b"
         },
         "name": "sendWinnings"
       },
