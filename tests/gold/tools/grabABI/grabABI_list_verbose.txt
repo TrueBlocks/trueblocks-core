@@ -6,7 +6,7 @@ TEST[DATE|TIME] Format:  txt
 address	addressName	name	lastModDate	fileSize	isKnown	isEmpty	nFunctions	nEvents	hasConstructor	hasFallback	path
 		erc_00020.json	--date--	3754	true	false	9	2	false	true	./abis/known-000/
 		erc_00721.json	--date--	8051	true	false	17	3	false	false	./abis/known-000/
-		gitcoin.json	--date--	4392	true	false	9	5	false	false	./abis/known-000/
+		gitcoin.json	--date--	4389	true	false	9	5	false	false	./abis/known-000/
 		openzeppelin.json	--date--	146421	true	false	327	50	false	false	./abis/known-000/
 		proxy.json	--date--	6974	true	false	19	3	false	false	./abis/known-000/
 		unchained.json	--date--	1748	true	false	4	2	true	false	./abis/known-000/

@@ -51,7 +51,7 @@ transactions?transactions=0x9ad65c86eb8e78fdfc46bdb75c309d41fe48ecb11b6abd70505e
                 ],
                 "description": "Public Goods Workstream Allocation [n]Through this proposal_ the Public Goods Funding workstream is requesting to ratify and execute its approved budget of 45_000 GTC to be deployed over Q3 2021 to help further the mission of GitcoinDAO by executing on the objectives in the proposal from Snapshot linked below:[n][n]https://snapshot.org/#/gitcoindao.eth/proposal/QmQWucgbue8uemNHXTDKvvEhRxfEcoB6B6Ci51TANkKaGU",
                 "endBlock": "13103538",
-                "id": "2",
+                "proposalId": "2",
                 "proposer": "0x4c0a466df0628fe8699051b3ac6506653191cc21",
                 "signatures": [
                   "transfer(address_uint256)"

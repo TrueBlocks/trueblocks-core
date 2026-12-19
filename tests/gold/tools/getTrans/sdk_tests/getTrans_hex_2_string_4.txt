@@ -57,7 +57,7 @@ Format:  json
                 ],
                 "description": "# MMM S13 - Funding request  [n]This proposal looks to ratify the allocation of 30_000 GTC from the Community Treasury to the MMM workstream.[n][n]The snapshot vote passed here:[n][n][n][n][https://snapshot.org/#/gitcoindao.eth/proposal/0xa6fa6cae4e3c341f4b65a580779e3e66430e02b8979e54c49536fce583cb3735](<https://snapshot.org/#/gitcoindao.eth/proposal/0xa6fa6cae4e3c341f4b65a580779e3e66430e02b8979e54c49536fce583cb3735>)[n][n][n][n]The funds will go to a multisig controlled by MMM_ which can be found here [https://gnosis-safe.io/app/eth:0xC23DA3Ca9300571B9CF43298228353cbb3E1b4c0/balances](<https://gnosis-safe.io/app/eth:0xC23DA3Ca9300571B9CF43298228353cbb3E1b4c0/balances>)[n][n]",
                 "endBlock": "14319067",
-                "id": "19",
+                "proposalId": "19",
                 "proposer": "0x7e052ef7b4bb7e5a45f331128afadb1e589deaf1",
                 "signatures": [
                   "transfer(address_uint256)"

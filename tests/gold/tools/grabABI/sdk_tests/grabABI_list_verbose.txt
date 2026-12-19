@@ -27,7 +27,7 @@ Format:  json
       "path": "./abis/known-000/"
     },
     {
-      "fileSize": 4392,
+      "fileSize": 4389,
       "isKnown": true,
       "lastModDate": "--date--",
       "nEvents": 5,

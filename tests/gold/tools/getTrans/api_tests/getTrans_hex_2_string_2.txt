@@ -51,7 +51,7 @@ transactions?transactions=0x178e2bcd2d2eb05002d4f7b3ae5f47731bddba6c8ef940738a69
                 ],
                 "description": "# Gitcoin DAO Ops workstream S14 funding request ratification[n]The S14 DAO Ops budget request has passed on Snapshot and this vote is to ratify those results on chain and to transfer their budget to them.[n][n]The snapshot vote is here for review: https://snapshot.org/#/gitcoindao.eth/proposal/0x8a801597d8b068d2b53fcff75f9b5f132a99aebfff3f8cdf433bd6e7e4a9cb63[n][n]The funds will go to a multisig controlled by DAO Ops and will be distributed as described in the original proposal. The Gnosis safe that funds will be transferred to can be found at: https://gnosis-safe.io/app/eth:0x5Dd4721bb322499616d827Be45c93F55D9181bC3/[n]",
                 "endBlock": "14854393",
-                "id": "27",
+                "proposalId": "27",
                 "proposer": "0x7e052ef7b4bb7e5a45f331128afadb1e589deaf1",
                 "signatures": [
                   "transfer(address_uint256)"

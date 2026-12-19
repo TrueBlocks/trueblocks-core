@@ -5,7 +5,7 @@ TEST[DATE|TIME] Format:  txt
 address	addressName	name	lastModDate	fileSize	isKnown
 		erc_00020.json	--date--	3754	true
 		erc_00721.json	--date--	8051	true
-		gitcoin.json	--date--	4392	true
+		gitcoin.json	--date--	4389	true
 		openzeppelin.json	--date--	146421	true
 		proxy.json	--date--	6974	true
 		unchained.json	--date--	1748	true

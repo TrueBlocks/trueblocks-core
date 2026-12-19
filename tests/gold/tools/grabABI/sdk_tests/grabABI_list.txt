@@ -19,7 +19,7 @@ Format:  json
       "name": "erc_00721.json"
     },
     {
-      "fileSize": 4392,
+      "fileSize": 4389,
       "isKnown": true,
       "lastModDate": "--date--",
       "name": "gitcoin.json"

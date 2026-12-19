@@ -51,7 +51,7 @@ transactions?transactions=0x1c7022f25f6a069083f112258ec8a9d2c46f648e563ef05a3eaa
                 ],
                 "description": "Public Goods Funding Workstream Budget Q1 2022 [n]This vote is looking to pass the Q1 budget for the Public Goods Funding Workstream (PGFW).[n][n]The top level KPI of the PGFW continues to be to increase the GMV of Gitcoin Grants and related public goods funding mechanisms_ both by scaling the right people into grants ops related roles_ and by forming relevant strategic partnerships to further solidify Gitcoin as a credibly neutral public goods funding mechanism.[n][n]The total amount requested is 100k GTC over these 3 key areas:[n][n]Grassroots Community Efforts (20k GTC)[n]Gitcoin Grants Operations (45k GTC)[n]Community Partnerships (35k GTC)[n][n]Gitcoin's main treasury currently has 5.3m GTC. For more details please see this post: https://gov.gitcoin.co/t/proposal-public-goods-are-good-pgf-q1-budget-request/9416",
                 "endBlock": "14045772",
-                "id": "13",
+                "proposalId": "13",
                 "proposer": "0x10d6d2e343281d388291a3e02f3293aaeda67178",
                 "signatures": [
                   "transfer(address_uint256)"
