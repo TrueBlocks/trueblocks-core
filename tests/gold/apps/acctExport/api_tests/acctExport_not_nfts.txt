@@ -5,8 +5,8 @@ export?addrs=trueblocks.eth&logs&articulate&firstBlock=8876230&lastBlock=9024186
       "address": "0xd53b50a6213ee7ff2fcc41a7cf69d22ded0a43b3",
       "articulatedLog": {
         "inputs": {
-          "_amount": "22500000000000000000000",
-          "_to": "0xf503017d7baf7fbc0fff7492b751025c6a78179b"
+          "_to": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+          "_value": "22500000000000000000000"
         },
         "name": "Transfer"
       },
@@ -50,8 +50,8 @@ export?addrs=trueblocks.eth&logs&articulate&firstBlock=8876230&lastBlock=9024186
       "address": "0x22c1f6050e56d2876009903609a2cc3fef83b415",
       "articulatedLog": {
         "inputs": {
-          "_amount": "5373",
-          "_to": "0xf503017d7baf7fbc0fff7492b751025c6a78179b"
+          "_to": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+          "_tokenId": "5373"
         },
         "name": "Transfer"
       },

@@ -67,9 +67,9 @@ TEST[DATE|TIME] Format:  json
             "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
             "articulatedLog": {
               "inputs": {
-                "_amount": "4750000000000000000",
                 "_from": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
-                "_to": "0xa735cf11ed1228feb7c7bb18673a868455ffb16f"
+                "_to": "0xa735cf11ed1228feb7c7bb18673a868455ffb16f",
+                "_value": "4750000000000000000"
               },
               "name": "Transfer"
             },
@@ -109,9 +109,9 @@ TEST[DATE|TIME] Format:  json
             "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
             "articulatedLog": {
               "inputs": {
-                "_amount": "250000000000000000",
                 "_from": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
-                "_to": "0x00de4b13153673bcae2616b67bf822500d325fc3"
+                "_to": "0x00de4b13153673bcae2616b67bf822500d325fc3",
+                "_value": "250000000000000000"
               },
               "name": "Transfer"
             },

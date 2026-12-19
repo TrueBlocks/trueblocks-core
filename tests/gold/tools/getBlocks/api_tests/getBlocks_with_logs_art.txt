@@ -5,8 +5,8 @@ blocks?blocks=4012000-4012001&logs&articulate
       "address": "0xfca47962d45adfdfd1ab2d972315db4ce7ccf094",
       "articulatedLog": {
         "inputs": {
-          "_amount": "3065000000000",
-          "_to": "0x4315706f57b388b3a0f6489f6f678bc181bfe9f3"
+          "_to": "0x4315706f57b388b3a0f6489f6f678bc181bfe9f3",
+          "_value": "3065000000000"
         },
         "name": "Transfer"
       },
@@ -90,9 +90,9 @@ blocks?blocks=4012000-4012001&logs&articulate
       "address": "0x86fa049857e0209aa7d9e616f7eb3b3b78ecfdb0",
       "articulatedLog": {
         "inputs": {
-          "_amount": "251920450000000000000",
           "_from": "0x69ea6b31ef305d6b99bb2d4c9d99456fa108b02a",
-          "_to": "0xabfadddc8e8c557e9adc473e83f5c8701a013e01"
+          "_to": "0xabfadddc8e8c557e9adc473e83f5c8701a013e01",
+          "_value": "251920450000000000000"
         },
         "name": "Transfer"
       },
@@ -114,9 +114,9 @@ blocks?blocks=4012000-4012001&logs&articulate
       "address": "0x7c5a0ce9267ed19b22f8cae653f198e3e8daf098",
       "articulatedLog": {
         "inputs": {
-          "_amount": "500000000000000000000",
           "_from": "0x59452cff9d54acf1820c10ae994ce4253c9eccfd",
-          "_to": "0x5e575279bf9f4acf0a130c186861454247394c06"
+          "_to": "0x5e575279bf9f4acf0a130c186861454247394c06",
+          "_value": "500000000000000000000"
         },
         "name": "Transfer"
       },
@@ -138,9 +138,9 @@ blocks?blocks=4012000-4012001&logs&articulate
       "address": "0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a",
       "articulatedLog": {
         "inputs": {
-          "_amount": "60000000000",
           "_from": "0x2cf26e61790c11e1f104eb03511cb28fe1fa1b16",
-          "_to": "0xcd463946a100039e1a17cdbc42d9c1a593db4092"
+          "_to": "0xcd463946a100039e1a17cdbc42d9c1a593db4092",
+          "_value": "60000000000"
         },
         "name": "Transfer"
       },
@@ -162,9 +162,9 @@ blocks?blocks=4012000-4012001&logs&articulate
       "address": "0xd26114cd6ee289accf82350c8d8487fedb8a0c07",
       "articulatedLog": {
         "inputs": {
-          "_amount": "100000000000000000000000",
           "_from": "0x02b1a1898e2f986b88c9a75e41786f4949567ced",
-          "_to": "0x66b68ebda88280ce5c821a9ccc38df078c3fd989"
+          "_to": "0x66b68ebda88280ce5c821a9ccc38df078c3fd989",
+          "_value": "100000000000000000000000"
         },
         "name": "Transfer"
       },
@@ -214,8 +214,8 @@ blocks?blocks=4012000-4012001&logs&articulate
       "address": "0xfca47962d45adfdfd1ab2d972315db4ce7ccf094",
       "articulatedLog": {
         "inputs": {
-          "_amount": "1185542000000",
-          "_to": "0x0ae2f15a44ffac4e7b15212ac00807f76b05a445"
+          "_to": "0x0ae2f15a44ffac4e7b15212ac00807f76b05a445",
+          "_value": "1185542000000"
         },
         "name": "Transfer"
       },
@@ -354,9 +354,9 @@ blocks?blocks=4012000-4012001&logs&articulate
       "address": "0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a",
       "articulatedLog": {
         "inputs": {
-          "_amount": "2728258324",
           "_from": "0x8d12a197cb00d4747a1fe03395095ce2a5cc6819",
-          "_to": "0x4df6c50c4ff072bda0a7618e544b3c17aa6e0b35"
+          "_to": "0x4df6c50c4ff072bda0a7618e544b3c17aa6e0b35",
+          "_value": "2728258324"
         },
         "name": "Transfer"
       },
@@ -401,9 +401,9 @@ blocks?blocks=4012000-4012001&logs&articulate
       "address": "0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a",
       "articulatedLog": {
         "inputs": {
-          "_amount": "100000000",
           "_owner": "0x8d71cd37bc1c715f6d4e9b5d68aa17a8b42cac87",
-          "_spender": "0x8d12a197cb00d4747a1fe03395095ce2a5cc6819"
+          "_spender": "0x8d12a197cb00d4747a1fe03395095ce2a5cc6819",
+          "_value": "100000000"
         },
         "name": "Approval"
       },
@@ -425,9 +425,9 @@ blocks?blocks=4012000-4012001&logs&articulate
       "address": "0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a",
       "articulatedLog": {
         "inputs": {
-          "_amount": "810700000",
           "_from": "0x8d12a197cb00d4747a1fe03395095ce2a5cc6819",
-          "_to": "0x9095b24ee684b232207153137da257beac85aaf1"
+          "_to": "0x9095b24ee684b232207153137da257beac85aaf1",
+          "_value": "810700000"
         },
         "name": "Transfer"
       },
@@ -535,9 +535,9 @@ blocks?blocks=4012000-4012001&logs&articulate
       "address": "0x86fa049857e0209aa7d9e616f7eb3b3b78ecfdb0",
       "articulatedLog": {
         "inputs": {
-          "_amount": "48300000000000000000",
           "_from": "0x69ea6b31ef305d6b99bb2d4c9d99456fa108b02a",
-          "_to": "0x7473f5a7f14d1ebcf87de4545cb1c24b1110d4cb"
+          "_to": "0x7473f5a7f14d1ebcf87de4545cb1c24b1110d4cb",
+          "_value": "48300000000000000000"
         },
         "name": "Transfer"
       },
@@ -559,9 +559,9 @@ blocks?blocks=4012000-4012001&logs&articulate
       "address": "0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a",
       "articulatedLog": {
         "inputs": {
-          "_amount": "100000000",
           "_from": "0x8d71cd37bc1c715f6d4e9b5d68aa17a8b42cac87",
-          "_to": "0x8d12a197cb00d4747a1fe03395095ce2a5cc6819"
+          "_to": "0x8d12a197cb00d4747a1fe03395095ce2a5cc6819",
+          "_value": "100000000"
         },
         "name": "Transfer"
       },

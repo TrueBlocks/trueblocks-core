@@ -5,8 +5,8 @@ export?addrs=trueblocks.eth&logs&articulate&nfts&firstBlock=8876230&lastBlock=90
       "address": "0x22c1f6050e56d2876009903609a2cc3fef83b415",
       "articulatedLog": {
         "inputs": {
-          "_amount": "5373",
-          "_to": "0xf503017d7baf7fbc0fff7492b751025c6a78179b"
+          "_to": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+          "_tokenId": "5373"
         },
         "name": "Transfer"
       },
