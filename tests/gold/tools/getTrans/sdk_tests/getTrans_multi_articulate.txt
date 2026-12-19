@@ -1,4 +1,10 @@
-transactions?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c8694b04f&articulate&fmt=json
+transactions?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c8694b04f&articulate
+Args: [transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c8694b04f articulate]
+Opts: {"transactions":["0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c8694b04f"],"articulate":true}
+Transactions:  [0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff022c8694b04f]
+Articulate:  true
+Caps:  cache,decache,ether
+Format:  json
 {
   "data": [
     {
@@ -879,8 +885,8 @@ transactions?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff
             "address": "0x04d702ebd0a77503b154865fe3e8da97255b931b",
             "articulatedLog": {
               "inputs": {
-                "_amount": "1",
-                "_to": "0x7944fc7bd79b25e6ffe24921d88a1f36f22be843"
+                "_to": "0x7944fc7bd79b25e6ffe24921d88a1f36f22be843",
+                "_value": "1"
               },
               "name": "Transfer"
             },
@@ -1580,9 +1586,9 @@ transactions?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff
             "address": "0x314159265dd8dbb310642f98f50c066173c1259b",
             "articulatedLog": {
               "inputs": {
-                "label": "0xbf8cbce81dacd189b51a821cb6949b7a2afd50bcbcf94147f69a24db2bf2ba47",
-                "node": "0x7e74a86b6e146964fb965db04dc2590516da77f720bb6759337bf5632415fd86",
-                "owner": "0x546aa2eae2514494eeadb7bbb35243348983c59d"
+                "_label": "0xbf8cbce81dacd189b51a821cb6949b7a2afd50bcbcf94147f69a24db2bf2ba47",
+                "_node": "0x7e74a86b6e146964fb965db04dc2590516da77f720bb6759337bf5632415fd86",
+                "_owner": "0x546aa2eae2514494eeadb7bbb35243348983c59d"
               },
               "name": "NewOwner"
             },
@@ -1600,8 +1606,8 @@ transactions?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff
             "address": "0x314159265dd8dbb310642f98f50c066173c1259b",
             "articulatedLog": {
               "inputs": {
-                "node": "0x8a3ffac7047ec6c043f4aa3d4fc1dba809a4062dafc889c9dec23af3666c37a4",
-                "resolver": "0x1da022710df5002339274aadee8d58218e9d6ab5"
+                "_node": "0x8a3ffac7047ec6c043f4aa3d4fc1dba809a4062dafc889c9dec23af3666c37a4",
+                "_resolver": "0x1da022710df5002339274aadee8d58218e9d6ab5"
               },
               "name": "NewResolver"
             },
@@ -1637,7 +1643,7 @@ transactions?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff
             "articulatedLog": {
               "inputs": {
                 "_node": "0x8a3ffac7047ec6c043f4aa3d4fc1dba809a4062dafc889c9dec23af3666c37a4",
-                "_owner": "0x000000000000000000000000d6878c9974359cbb67e8583e7a6cafb0fa20a286"
+                "_owner": "0xd6878c9974359cbb67e8583e7a6cafb0fa20a286"
               },
               "name": "Transfer"
             },
@@ -1690,8 +1696,5 @@ transactions?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff
     "chainId": 1,
     "networkId": 1,
     "chain": "mainnet"
-  },
-  "errors": [
-    "abi: cannot marshal in to go type: length insufficient 32 require 64"
-  ]
+  }
 }

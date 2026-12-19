@@ -12,12 +12,12 @@ Format:  json
     {
       "articulatedTx": {
         "inputs": {
-          "guy": "0x30f938fed5de6e06a9a7cd2ac3517131c317b1e7",
-          "wad": "500000000000000000000"
+          "_spender": "0x30f938fed5de6e06a9a7cd2ac3517131c317b1e7",
+          "_value": "500000000000000000000"
         },
         "name": "approve",
         "outputs": {
-          "val_0": null
+          "_success": null
         }
       },
       "blockHash": "0x4b2f8717f83b21a44e5c4076c8fc9573bfd26aaffcf859e7472c6af7e820eaec",
@@ -42,9 +42,9 @@ Format:  json
             "address": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
             "articulatedLog": {
               "inputs": {
-                "_amount": "500000000000000000000",
                 "_owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
-                "_spender": "0x30f938fed5de6e06a9a7cd2ac3517131c317b1e7"
+                "_spender": "0x30f938fed5de6e06a9a7cd2ac3517131c317b1e7",
+                "_value": "500000000000000000000"
               },
               "name": "Approval"
             },
@@ -70,12 +70,12 @@ Format:  json
     {
       "articulatedTx": {
         "inputs": {
-          "guy": "0x30f938fed5de6e06a9a7cd2ac3517131c317b1e7",
-          "wad": "7000000000000000000000"
+          "_spender": "0x30f938fed5de6e06a9a7cd2ac3517131c317b1e7",
+          "_value": "7000000000000000000000"
         },
         "name": "approve",
         "outputs": {
-          "val_0": null
+          "_success": null
         }
       },
       "blockHash": "0xe384c13e7991bcda44d06295943a724bebf8126b3c521637e2aec171b99ea7d1",
@@ -100,9 +100,9 @@ Format:  json
             "address": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
             "articulatedLog": {
               "inputs": {
-                "_amount": "7000000000000000000000",
                 "_owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
-                "_spender": "0x30f938fed5de6e06a9a7cd2ac3517131c317b1e7"
+                "_spender": "0x30f938fed5de6e06a9a7cd2ac3517131c317b1e7",
+                "_value": "7000000000000000000000"
               },
               "name": "Approval"
             },
@@ -128,12 +128,12 @@ Format:  json
     {
       "articulatedTx": {
         "inputs": {
-          "guy": "0xdf869fad6db91f437b59f1edefab319493d4c4ce",
-          "wad": "1000000000000000000"
+          "_spender": "0xdf869fad6db91f437b59f1edefab319493d4c4ce",
+          "_value": "1000000000000000000"
         },
         "name": "approve",
         "outputs": {
-          "val_0": null
+          "_success": null
         }
       },
       "blockHash": "0xdbbdfb0aa27a09854fe88cb989caf7b2aece565b2e2155897dec18a1a6b43a26",
@@ -158,9 +158,9 @@ Format:  json
             "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
             "articulatedLog": {
               "inputs": {
-                "_amount": "1000000000000000000",
                 "_owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
-                "_spender": "0xdf869fad6db91f437b59f1edefab319493d4c4ce"
+                "_spender": "0xdf869fad6db91f437b59f1edefab319493d4c4ce",
+                "_value": "1000000000000000000"
               },
               "name": "Approval"
             },

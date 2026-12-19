@@ -2,7 +2,7 @@ chifra transactions  0x3551dac5e91df7f27c78118daa0da81211ad38acc527c08c74c5a7724
 TEST[DATE|TIME] Transactions:  [0x3551dac5e91df7f27c78118daa0da81211ad38acc527c08c74c5a7724397d49c]
 TEST[DATE|TIME] Articulate:  true
 TEST[DATE|TIME] Traces:  true
-TEST[DATE|TIME] Caps:  cache,wei,ether
+TEST[DATE|TIME] Caps:  cache,decache,ether
 TEST[DATE|TIME] Format:  json
 {
   "data": [
@@ -28,9 +28,9 @@ TEST[DATE|TIME] Format:  json
             "address": "0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a",
             "articulatedLog": {
               "inputs": {
-                "_amount": "100000000",
                 "_from": "0xe81a6c6b733d52df5d6aa863d75aab78147a0f28",
-                "_to": "0x8ca1fec705f7060aaa3d8c6757e34d1e7cc61021"
+                "_to": "0x8ca1fec705f7060aaa3d8c6757e34d1e7cc61021",
+                "_value": "100000000"
               },
               "name": "Transfer"
             },
@@ -71,6 +71,7 @@ TEST[DATE|TIME] Format:  json
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 937473
           },
@@ -92,6 +93,7 @@ TEST[DATE|TIME] Format:  json
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 657,
             "output": "0x0000000000000000000000000000000000000000000000000000000000000001"
@@ -116,6 +118,7 @@ TEST[DATE|TIME] Format:  json
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 768,
             "output": "0x000000000000000000000000e81a6c6b733d52df5d6aa863d75aab78147a0f28"
@@ -140,6 +143,7 @@ TEST[DATE|TIME] Format:  json
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 768,
             "output": "0x000000000000000000000000e81a6c6b733d52df5d6aa863d75aab78147a0f28"
@@ -163,6 +167,7 @@ TEST[DATE|TIME] Format:  json
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "address": "0x8ca1fec705f7060aaa3d8c6757e34d1e7cc61021",
             "gasUsed": 717949
@@ -187,6 +192,7 @@ TEST[DATE|TIME] Format:  json
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "error": "Reverted",
           "result": {
             "gasUsed": 195
@@ -211,15 +217,16 @@ TEST[DATE|TIME] Format:  json
           },
           "articulatedTrace": {
             "inputs": {
-              "who": "0xc14830e53aa344e8c14603a91229a0b925b0b262"
+              "_owner": "0xc14830e53aa344e8c14603a91229a0b925b0b262"
             },
             "name": "balanceOf",
             "outputs": {
-              "ret_0": "0"
+              "_balance": "0"
             }
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 2845,
             "output": "0x0000000000000000000000000000000000000000000000000000000000000000"
@@ -244,15 +251,16 @@ TEST[DATE|TIME] Format:  json
           },
           "articulatedTrace": {
             "inputs": {
-              "who": "0xe81a6c6b733d52df5d6aa863d75aab78147a0f28"
+              "_owner": "0xe81a6c6b733d52df5d6aa863d75aab78147a0f28"
             },
             "name": "balanceOf",
             "outputs": {
-              "ret_0": "100000000"
+              "_balance": "0"
             }
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 727,
             "output": "0x0000000000000000000000000000000000000000000000000000000000000000"
@@ -278,15 +286,16 @@ TEST[DATE|TIME] Format:  json
           },
           "articulatedTrace": {
             "inputs": {
-              "who": "0xe81a6c6b733d52df5d6aa863d75aab78147a0f28"
+              "_owner": "0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a"
             },
             "name": "balanceOf",
             "outputs": {
-              "ret_0": "100000000"
+              "_balance": "100000000"
             }
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 3155,
             "output": "0x0000000000000000000000000000000000000000000000000000000005f5e100"
@@ -311,15 +320,16 @@ TEST[DATE|TIME] Format:  json
           },
           "articulatedTrace": {
             "inputs": {
-              "who": "0xe81a6c6b733d52df5d6aa863d75aab78147a0f28"
+              "_owner": "0xe81a6c6b733d52df5d6aa863d75aab78147a0f28"
             },
             "name": "balanceOf",
             "outputs": {
-              "ret_0": "100000000"
+              "_balance": "100000000"
             }
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 1037,
             "output": "0x0000000000000000000000000000000000000000000000000000000005f5e100"
@@ -345,15 +355,16 @@ TEST[DATE|TIME] Format:  json
           },
           "articulatedTrace": {
             "inputs": {
-              "who": "0xe81a6c6b733d52df5d6aa863d75aab78147a0f28"
+              "_owner": "0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a"
             },
             "name": "balanceOf",
             "outputs": {
-              "ret_0": "100000000"
+              "_balance": "100000000"
             }
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 3155,
             "output": "0x0000000000000000000000000000000000000000000000000000000005f5e100"
@@ -378,15 +389,16 @@ TEST[DATE|TIME] Format:  json
           },
           "articulatedTrace": {
             "inputs": {
-              "who": "0xe81a6c6b733d52df5d6aa863d75aab78147a0f28"
+              "_owner": "0xe81a6c6b733d52df5d6aa863d75aab78147a0f28"
             },
             "name": "balanceOf",
             "outputs": {
-              "ret_0": "100000000"
+              "_balance": "100000000"
             }
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 1037,
             "output": "0x0000000000000000000000000000000000000000000000000000000005f5e100"
@@ -413,13 +425,17 @@ TEST[DATE|TIME] Format:  json
           "articulatedTrace": {
             "inputs": {
               "_to": "0x8ca1fec705f7060aaa3d8c6757e34d1e7cc61021",
-              "_token": "0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a",
-              "_value": "100000000"
+              "_value": "100000000",
+              "populousTokenContract": "0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a"
             },
-            "name": "transfer"
+            "name": "transfer",
+            "outputs": {
+              "success": true
+            }
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 36709,
             "output": "0x0000000000000000000000000000000000000000000000000000000000000001"
@@ -444,6 +460,7 @@ TEST[DATE|TIME] Format:  json
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 657,
             "output": "0x0000000000000000000000000000000000000000000000000000000000000000"
@@ -469,6 +486,7 @@ TEST[DATE|TIME] Format:  json
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 547,
             "output": "0x0000000000000000000000000000000000000000000000000000000000000001"
@@ -494,16 +512,17 @@ TEST[DATE|TIME] Format:  json
           },
           "articulatedTrace": {
             "inputs": {
-              "to": "0x8ca1fec705f7060aaa3d8c6757e34d1e7cc61021",
-              "value": "100000000"
+              "_to": "0x8ca1fec705f7060aaa3d8c6757e34d1e7cc61021",
+              "_value": "100000000"
             },
             "name": "transfer",
             "outputs": {
-              "ret_0": true
+              "_success": true
             }
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 29257,
             "output": "0x0000000000000000000000000000000000000000000000000000000000000001"
@@ -529,6 +548,7 @@ TEST[DATE|TIME] Format:  json
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 114419,
             "output": "0x0000000000000000000000000000000000000000000000000000000000000001"
@@ -553,6 +573,7 @@ TEST[DATE|TIME] Format:  json
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 657,
             "output": "0x0000000000000000000000000000000000000000000000000000000000000000"
@@ -578,6 +599,7 @@ TEST[DATE|TIME] Format:  json
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 547,
             "output": "0x0000000000000000000000000000000000000000000000000000000000000001"
@@ -603,6 +625,7 @@ TEST[DATE|TIME] Format:  json
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 657,
             "output": "0x0000000000000000000000000000000000000000000000000000000000000000"
@@ -628,6 +651,7 @@ TEST[DATE|TIME] Format:  json
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 547,
             "output": "0x0000000000000000000000000000000000000000000000000000000000000001"
@@ -653,6 +677,7 @@ TEST[DATE|TIME] Format:  json
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 768,
             "output": "0x0000000000000000000000008ca1fec705f7060aaa3d8c6757e34d1e7cc61021"
@@ -675,8 +700,15 @@ TEST[DATE|TIME] Format:  json
             "to": "0x8ca1fec705f7060aaa3d8c6757e34d1e7cc61021",
             "value": "0"
           },
+          "articulatedTrace": {
+            "name": "getVersion",
+            "outputs": {
+              "val_0": "2"
+            }
+          },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
+          "date": "2018-12-13 01:26:32 UTC",
           "result": {
             "gasUsed": 499,
             "output": "0x0000000000000000000000000000000000000000000000000000000000000002"

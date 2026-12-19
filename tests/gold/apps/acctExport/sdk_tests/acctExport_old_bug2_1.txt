@@ -17,7 +17,7 @@ Format:  json
         },
         "name": "approve",
         "outputs": {
-          "success": null
+          "_success": null
         }
       },
       "blockHash": "0xff4bdfe31eb9f91b17ceebda12daf97352c21476f4c2b7cfac56fa19d7b55c94",
