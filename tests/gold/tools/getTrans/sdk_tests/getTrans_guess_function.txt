@@ -1,0 +1,75 @@
+transactions?transactions=0xd9bf8045fca325d2ca296d74597c3a2c851233f1d97b25cafad4f122629d4d12&articulate
+Args: [transactions=0xd9bf8045fca325d2ca296d74597c3a2c851233f1d97b25cafad4f122629d4d12 articulate]
+Opts: {"transactions":["0xd9bf8045fca325d2ca296d74597c3a2c851233f1d97b25cafad4f122629d4d12"],"articulate":true}
+Transactions:  [0xd9bf8045fca325d2ca296d74597c3a2c851233f1d97b25cafad4f122629d4d12]
+Articulate:  true
+Caps:  cache,decache,ether
+Format:  json
+{
+  "data": [
+    {
+      "articulatedTx": {
+        "inputs": {
+          "val_0": "0x01957911244e546ce519fbac6f798958fafadb41",
+          "val_1": "50"
+        },
+        "name": "sendCoin",
+        "source": "guess"
+      },
+      "blockHash": "0x830f77190cf9e2977ee750f2eef42cfa5d4ea8c5fb5f35e5fbf00710d9724866",
+      "blockNumber": 56293,
+      "date": "2015-08-09 01:48:51 UTC",
+      "ether": "0",
+      "from": "0xa1eec0a9b7c50b8e79a0d9b8760bc5681fb199ec",
+      "gas": 90000,
+      "gasCost": 2986208405532594,
+      "gasPrice": 59455429569,
+      "gasUsed": 50226,
+      "hash": "0xd9bf8045fca325d2ca296d74597c3a2c851233f1d97b25cafad4f122629d4d12",
+      "input": "0x90b98a1100000000000000000000000001957911244e546ce519fbac6f798958fafadb410000000000000000000000000000000000000000000000000000000000000032",
+      "nonce": 4,
+      "receipt": {
+        "contractAddress": "0x0",
+        "effectiveGasPrice": 59455429569,
+        "gasUsed": 50226,
+        "logs": [
+          {
+            "address": "0xb49180d443dc4ca6028de0031ac09337891fd8ce",
+            "articulatedLog": {
+              "inputs": {
+                "arg0": "0xa1eec0a9b7c50b8e79a0d9b8760bc5681fb199ec",
+                "arg1": "0x01957911244e546ce519fbac6f798958fafadb41",
+                "arg2": "50"
+              },
+              "name": "CoinTransfer",
+              "source": "guess"
+            },
+            "data": "0x000000000000000000000000a1eec0a9b7c50b8e79a0d9b8760bc5681fb199ec00000000000000000000000001957911244e546ce519fbac6f798958fafadb410000000000000000000000000000000000000000000000000000000000000032",
+            "date": "2015-08-09 01:48:51 UTC",
+            "logIndex": 0,
+            "timestamp": 1439084931,
+            "topics": [
+              "0x16cdf1707799c6655baac6e210f52b94b7cec08adcaf9ede7dfe8649da926146"
+            ]
+          }
+        ],
+        "status": null
+      },
+      "timestamp": 1439084931,
+      "to": "0xb49180d443dc4ca6028de0031ac09337891fd8ce",
+      "traces": [],
+      "transactionIndex": 0,
+      "value": "0"
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

@@ -1,0 +1,33 @@
+chifra logs  0x715e61fdc2b6970d3d1743821ba0d9bad2b200038030de919bee30529502e028 --topic 0x72015ace03712f361249380657b3d40777dd8f8a686664cab48afd9dbbe4499f --articulate --fmt json
+TEST[DATE|TIME] Transactions:  [0x715e61fdc2b6970d3d1743821ba0d9bad2b200038030de919bee30529502e028]
+TEST[DATE|TIME] Topic:  [0x72015ace03712f361249380657b3d40777dd8f8a686664cab48afd9dbbe4499f]
+TEST[DATE|TIME] Articulate:  true
+TEST[DATE|TIME] Caps:  cache,decache
+TEST[DATE|TIME] Format:  json
+{
+  "data": [
+    {
+      "address": "0x3328f7f4a1d1c57c35df56bbf0c9dcafca309c49",
+      "articulatedLog": {
+        "inputs": {
+          "arg0": "99502487562189",
+          "arg1": "0xd21375c09dba534caf1fc73c56e37012d96c269d",
+          "arg2": "0"
+        },
+        "name": "FeesCollected",
+        "source": "guess"
+      },
+      "blockHash": "0xeada67f9da8d3c83760f6a836aa8eb31472ddf0f76dc99c69c8221aadb7e570f",
+      "blockNumber": 18748000,
+      "data": "0x00000000000000000000000000000000000000000000000000005a7f3a6ce7cd000000000000000000000000d21375c09dba534caf1fc73c56e37012d96c269d0000000000000000000000000000000000000000000000000000000000000000",
+      "date": "2023-12-09 10:12:59 UTC",
+      "logIndex": 50,
+      "timestamp": 1702116779,
+      "topics": [
+        "0x72015ace03712f361249380657b3d40777dd8f8a686664cab48afd9dbbe4499f"
+      ],
+      "transactionHash": "0x715e61fdc2b6970d3d1743821ba0d9bad2b200038030de919bee30529502e028",
+      "transactionIndex": 5
+    }
+  ]
+}

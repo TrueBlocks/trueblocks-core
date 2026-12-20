@@ -1,0 +1,54 @@
+transactions?transactions=0xb400d197d00e89561e8e25ada76b98168235669ff4748c844f9a8b6b229c78c8&articulate
+Args: [transactions=0xb400d197d00e89561e8e25ada76b98168235669ff4748c844f9a8b6b229c78c8 articulate]
+Opts: {"transactions":["0xb400d197d00e89561e8e25ada76b98168235669ff4748c844f9a8b6b229c78c8"],"articulate":true}
+Transactions:  [0xb400d197d00e89561e8e25ada76b98168235669ff4748c844f9a8b6b229c78c8]
+Articulate:  true
+Caps:  cache,decache,ether
+Format:  json
+{
+  "data": [
+    {
+      "articulatedTx": {
+        "inputs": {
+          "val_0": "123456789012345678901234567890"
+        },
+        "name": "reveal",
+        "source": "guess"
+      },
+      "blockHash": "0x79181a9565b35c2d2813a709a756746431b7731fe3dc5590055d78818167a142",
+      "blockNumber": 62185,
+      "date": "2015-08-10 05:30:26 UTC",
+      "ether": "0",
+      "from": "0xb100987e77feba6f022dbd22b80b008e35d3ff2e",
+      "gas": 90000,
+      "gasCost": 2589627053308208,
+      "gasPrice": 59983949164,
+      "gasUsed": 43172,
+      "hash": "0xb400d197d00e89561e8e25ada76b98168235669ff4748c844f9a8b6b229c78c8",
+      "input": "0xc2ca0ac500000000000000000000000000000000000000018ee90ff6c373e0ee4e3f0ad2",
+      "nonce": 9,
+      "receipt": {
+        "contractAddress": "0x0",
+        "effectiveGasPrice": 59983949164,
+        "gasUsed": 43172,
+        "logs": [],
+        "status": null
+      },
+      "timestamp": 1439184626,
+      "to": "0x95a93b4d6cdf68235f3b68046d0f81e78d61572c",
+      "traces": [],
+      "transactionIndex": 0,
+      "value": "0"
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

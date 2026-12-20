@@ -1,0 +1,46 @@
+transactions?transactions=0x5ba3401ffd710e9e95b6b54bee377761539f930a9ff127ea8fa0790a732867fe&articulate&fmt=json
+{
+  "data": [
+    {
+      "articulatedTx": {
+        "name": "payout",
+        "source": "guess"
+      },
+      "blockHash": "0x6236969c869a3e912e8f97f7f21d8f15ffdeeae333447d3b9bc0b2d4282453a0",
+      "blockNumber": 56311,
+      "date": "2015-08-09 01:52:34 UTC",
+      "ether": "0",
+      "from": "0xfd2605a2bf58fdbb90db1da55df61628b47f9e8c",
+      "gas": 90000,
+      "gasCost": 5122087779780000,
+      "gasPrice": 56912086442,
+      "gasUsed": 90000,
+      "hash": "0x5ba3401ffd710e9e95b6b54bee377761539f930a9ff127ea8fa0790a732867fe",
+      "input": "0x63bd1d4a",
+      "isError": true,
+      "nonce": 30,
+      "receipt": {
+        "contractAddress": "0x0",
+        "effectiveGasPrice": 56912086442,
+        "gasUsed": 90000,
+        "logs": [],
+        "status": null
+      },
+      "timestamp": 1439085154,
+      "to": "0x3de43c2475a639f8b4cd8655ca7c395855274374",
+      "traces": [],
+      "transactionIndex": 1,
+      "value": "0"
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}
