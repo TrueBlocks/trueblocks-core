@@ -3441,6 +3441,7 @@ transactions?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff
             "value": "0"
           },
           "articulatedTrace": {
+            "extraBytes": "0x00000000000000000000000000000000000000000000000000000000",
             "name": "initialize"
           },
           "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -6908,6 +6909,7 @@ transactions?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff
             "value": "0"
           },
           "articulatedTrace": {
+            "extraBytes": "0x00000000000000000000000000000000000000000000000000000000",
             "name": "initialize"
           },
           "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
@@ -7644,6 +7646,7 @@ transactions?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff
             "value": "0"
           },
           "articulatedTrace": {
+            "extraBytes": "0x00000000000000000000000000000000000000000000000000000000",
             "inputs": {
               "_periodDuration": "2592000",
               "_vault": "0x25bb2115aeef1c27a01cbc3ddbb838bc12a3da0f"
@@ -9042,6 +9045,7 @@ transactions?transactions=0x5ca444001d797c50d46e077a245e563593cf313f960619b3deff
             "value": "0"
           },
           "articulatedTrace": {
+            "extraBytes": "0x00000000000000000000000000000000000000000000000000000000",
             "inputs": {
               "_minAcceptQuorumPct": "150000000000000000",
               "_supportRequiredPct": "500000000000000000",

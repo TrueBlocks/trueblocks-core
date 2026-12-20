@@ -9,6 +9,7 @@ TEST[DATE|TIME] Format:  json
   "data": [
     {
       "articulatedTx": {
+        "extraBytes": "6ACiUafE6Kk2Po",
         "inputs": {
           "data": "QmQ4N388Lsnw8NHnJrRoY2uagmPqsm3S",
           "recipient": "0xd31f381ad54386895852f311fc3be2008c88cb27",
@@ -69,6 +70,7 @@ TEST[DATE|TIME] Format:  json
             "value": "0"
           },
           "articulatedTrace": {
+            "extraBytes": "6ACiUafE6Kk2Po",
             "inputs": {
               "data": "QmQ4N388Lsnw8NHnJrRoY2uagmPqsm3S",
               "recipient": "0xd31f381ad54386895852f311fc3be2008c88cb27",

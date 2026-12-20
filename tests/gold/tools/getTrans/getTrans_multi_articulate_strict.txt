@@ -3558,6 +3558,7 @@ TEST[DATE|TIME] Format:  json
             "value": "0"
           },
           "articulatedTrace": {
+            "extraBytes": "0x00000000000000000000000000000000000000000000000000000000",
             "name": "initialize",
             "source": "verified"
           },
@@ -7108,6 +7109,7 @@ TEST[DATE|TIME] Format:  json
             "value": "0"
           },
           "articulatedTrace": {
+            "extraBytes": "0x00000000000000000000000000000000000000000000000000000000",
             "name": "initialize",
             "source": "verified"
           },
@@ -7857,6 +7859,7 @@ TEST[DATE|TIME] Format:  json
             "value": "0"
           },
           "articulatedTrace": {
+            "extraBytes": "0x00000000000000000000000000000000000000000000000000000000",
             "inputs": {
               "_periodDuration": "2592000",
               "_vault": "0x25bb2115aeef1c27a01cbc3ddbb838bc12a3da0f"
@@ -9276,6 +9279,7 @@ TEST[DATE|TIME] Format:  json
             "value": "0"
           },
           "articulatedTrace": {
+            "extraBytes": "0x00000000000000000000000000000000000000000000000000000000",
             "inputs": {
               "_minAcceptQuorumPct": "150000000000000000",
               "_supportRequiredPct": "500000000000000000",
