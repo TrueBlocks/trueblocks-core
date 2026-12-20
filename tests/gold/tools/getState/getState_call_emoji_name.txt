@@ -1,0 +1,9 @@
+chifra state  --call --calldata 'name()' 0x01ddc27a46027cb45e39e47cf9204e2e6b0c92cd 26600000
+TEST[DATE|TIME] Addrs:  [0x01ddc27a46027cb45e39e47cf9204e2e6b0c92cd]
+TEST[DATE|TIME] Blocks:  [26600000]
+TEST[DATE|TIME] Call:  true
+TEST[DATE|TIME] Calldata:  name()
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+blockNumber	address	signature	encoding	bytes	compressedResult
+26600000	0x01ddc27a46027cb45e39e47cf9204e2e6b0c92cd	name()	0x06fdde03		{val_0:🎇Floki Fireworks🎆}

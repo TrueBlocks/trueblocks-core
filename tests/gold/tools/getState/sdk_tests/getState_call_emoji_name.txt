@@ -1,0 +1,37 @@
+state?call&calldata='name()'&addrs=0x01ddc27a46027cb45e39e47cf9204e2e6b0c92cd&blocks=26600000
+Args: [call calldata='name()' addrs=0x01ddc27a46027cb45e39e47cf9204e2e6b0c92cd blocks=26600000]
+Opts: {"addrs":["0x01ddc27a46027cb45e39e47cf9204e2e6b0c92cd"],"blocks":["26600000"],"call":true,"calldata":"'name()'","proxyFor":"0x0"}
+Addrs:  [0x01ddc27a46027cb45e39e47cf9204e2e6b0c92cd]
+Blocks:  [26600000]
+Call:  true
+Calldata:  name()
+Caps:  cache,decache,ether
+Format:  json
+{
+  "data": [
+    {
+      "address": "0x01ddc27a46027cb45e39e47cf9204e2e6b0c92cd",
+      "blockNumber": 26600000,
+      "bytes": "",
+      "callResult": {
+        "encoding": "0x06fdde03",
+        "name": "name",
+        "outputs": {
+          "val_0": "🎇Floki Fireworks🎆"
+        },
+        "signature": "name()"
+      },
+      "encoding": "0x06fdde03"
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

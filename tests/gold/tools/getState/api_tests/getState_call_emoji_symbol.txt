@@ -1,0 +1,29 @@
+state?call&calldata='symbol()'&addrs=0x01d1a934129f208dfbe60ef31ca63f4ad2757d84&blocks=26600000
+{
+  "data": [
+    {
+      "address": "0x01d1a934129f208dfbe60ef31ca63f4ad2757d84",
+      "blockNumber": 26600000,
+      "bytes": "",
+      "callResult": {
+        "encoding": "0x95d89b41",
+        "name": "symbol",
+        "outputs": {
+          "val_0": "ECHERRY 🍒"
+        },
+        "signature": "symbol()"
+      },
+      "encoding": "0x95d89b41"
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

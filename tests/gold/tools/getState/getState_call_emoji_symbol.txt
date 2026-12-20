@@ -1,0 +1,9 @@
+chifra state  --call --calldata 'symbol()' 0x01d1a934129f208dfbe60ef31ca63f4ad2757d84 26600000
+TEST[DATE|TIME] Addrs:  [0x01d1a934129f208dfbe60ef31ca63f4ad2757d84]
+TEST[DATE|TIME] Blocks:  [26600000]
+TEST[DATE|TIME] Call:  true
+TEST[DATE|TIME] Calldata:  symbol()
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+blockNumber	address	signature	encoding	bytes	compressedResult
+26600000	0x01d1a934129f208dfbe60ef31ca63f4ad2757d84	symbol()	0x95d89b41		{val_0:ECHERRY 🍒}
