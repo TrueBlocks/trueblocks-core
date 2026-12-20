@@ -34,8 +34,13 @@ const (
 type entry map[string]any
 
 func main() {
+	if len(os.Args) == 3 && os.Args[1] == "guesses" {
+		runGuesses(os.Args[2])
+		return
+	}
 	if len(os.Args) != 2 {
 		fmt.Println("usage: freshenKnown <sample-folder>")
+		fmt.Println("       freshenKnown guesses <sample-folder>")
 		os.Exit(1)
 	}
 	sampleDir := os.Args[1]
