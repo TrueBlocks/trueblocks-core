@@ -1,7 +1,8 @@
-slurp?addrs=trueblocks.eth
-Args: [addrs=trueblocks.eth]
-Opts: {"addrs":["trueblocks.eth"]}
+slurp?addrs=trueblocks.eth&blocks=0-20924809
+Args: [addrs=trueblocks.eth blocks=0-20924809]
+Opts: {"addrs":["trueblocks.eth"],"blocks":["0-20924809"]}
 Addrs:  [0xf503017d7baf7fbc0fff7492b751025c6a78179b]
+Blocks:  [0-20924809]
 Parts:  [ext]
 Caps:  cache,decache,ether
 Format:  json

@@ -1,4 +1,4 @@
-chifra slurp  trueblocks.eth --wei
+chifra slurp  trueblocks.eth 0-20924809 --wei
 Error: 
   unknown flag: --wei
 

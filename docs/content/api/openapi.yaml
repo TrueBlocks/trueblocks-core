@@ -5133,6 +5133,14 @@ components:
           type: string
           format: string
           description: "where the definition came from, if not the known definitions: verified (the contract's own verified ABI), proxy (decoded through a proxy's implementation), verified-proxy (the implementation's verified ABI), or guess (a bare signature used because nothing else decoded it) (calculated)"
+        extraBytes:
+          type: string
+          format: string
+          description: "bytes left at the end of the input (or a log's data) by a definition that fits only with them left over; shown as text if they read as text, otherwise as hex (shortened in JSON unless --verbose); never decoded (calculated)"
+        extraOutputBytes:
+          type: string
+          format: string
+          description: "bytes left at the end of the output the same way, shown the same way (calculated)"
     parameter:
       description: "an input or output parameter to a Solidity function or event"
       type: object

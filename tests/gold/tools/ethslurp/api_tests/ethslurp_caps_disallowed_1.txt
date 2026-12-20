@@ -1,4 +1,4 @@
-slurp?addrs=trueblocks.eth&wei
+slurp?addrs=trueblocks.eth&blocks=0-20924809&wei
 {
   "errors": [
     "Invalid key (wei) in slurp route."
