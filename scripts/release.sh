@@ -4,26 +4,32 @@
 # Name:    release.sh
 # Purpose: Make a TrueBlocks release in two commands.
 #
+#   A full release (X.Y.0, where X or Y went up) builds a GitHub
+#   release. A tag-only version (only Z went up) tags every repo and
+#   moves main forward, but makes no GitHub release, no CHANGES.md
+#   section and no notes; the next full release covers it.
+#
 #   release.sh prepare X.Y.Z [--dry-run]
 #       Before: every repo is on develop, clean and in step with GitHub.
-#       Does:   if CHANGES.md has no "## vX.Y.Z" section, has claude
-#       write it (scripts/release-changes-prompt.md) and opens it for
-#       review; sets VERSION, runs make generate and make, writes the
-#       release notes to docs/releases/vX.Y.Z.md, then (after asking)
-#       commits and pushes every changed repo.
-#       After:  review docs/releases/vX.Y.Z.md, run make test-all,
-#       review gold, commit, then run publish.
+#       Does:   for a full release, if CHANGES.md has no "## vX.Y.Z"
+#       section, has claude write it (scripts/release-changes-prompt.md)
+#       and opens it for review. Sets VERSION, runs make generate and
+#       make, and for a full release writes the release notes to
+#       docs/releases/vX.Y.Z.md. Then (after asking) commits and pushes
+#       every changed repo.
+#       After:  run make test-all, review gold, commit, then run publish.
 #
 #   release.sh publish X.Y.Z "Release Name - Short Name" [--dry-run]
+#   release.sh publish X.Y.Z [--dry-run]       (tag only; no name needed)
 #       Before: prepare has run, the tests pass, everything is committed
 #       and pushed.
 #       Does:   in order chifra, sdk, khedra, examples, testRunner,
 #       goMaker, then the root: points go.mod at the tags just made,
 #       builds without go.work, commits on develop, moves main forward
-#       to develop, tags it and pushes. The root's tag carries the
-#       release name and starts the GitHub release. Never forces.
-#       If it stops, fix the problem and run it again: repos already
-#       tagged are skipped.
+#       to develop, tags it and pushes. For a full release, the root's
+#       tag carries the release name and starts the GitHub release.
+#       Never forces. If it stops, fix the problem and run it again:
+#       repos already tagged are skipped.
 #
 #   --dry-run checks everything and prints what it would change,
 #   but changes nothing.
@@ -52,7 +58,7 @@ run() {
 }
 
 show_help() {
-    sed -n '4,31p' "$0" | sed 's/^# \{0,1\}//'
+    sed -n '4,37p' "$0" | sed 's/^# \{0,1\}//'
 }
 
 #------------------------------------------------
@@ -75,13 +81,23 @@ TITLE=""
 
 [[ "$VER" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || die "the version must look like X.Y.Z (got '${ARGS[1]}')"
 
+# FULL: X.Y.0 is a full release with a GitHub release; anything else is
+# tag only. check_newer_than_last_tag makes sure X.Y.0 means X or Y went up.
+# .github/workflows/release.yml runs only on vX.Y.0 tags, to match.
+if [ "${VER##*.}" = 0 ]; then FULL=true; else FULL=false; fi
+
 case "$COMMAND" in
     prepare)
         [ ${#ARGS[@]} -eq 2 ] || die "prepare takes only a version" ;;
     publish)
-        [ ${#ARGS[@]} -eq 3 ] || die "publish takes a version and a title, e.g. publish $VER \"Luzerne - Short Name\""
-        TITLE="${ARGS[2]}"
-        [ -n "${TITLE// /}" ] || die "the title is empty" ;;
+        if $FULL; then
+            [ ${#ARGS[@]} -eq 3 ] || die "publish takes a version and a title, e.g. publish $VER \"Luzerne - Short Name\""
+            TITLE="${ARGS[2]}"
+            [ -n "${TITLE// /}" ] || die "the title is empty"
+        else
+            [ ${#ARGS[@]} -le 3 ] || die "publish takes a version, and a title only for a full release"
+            TITLE="${ARGS[2]:-$TAG (tag only)}"
+        fi ;;
     *)
         die "unknown command '$COMMAND' (use prepare or publish)" ;;
 esac
@@ -134,13 +150,31 @@ newest_other_tag() {
     git tag -l 'v[0-9]*.[0-9]*.[0-9]*' | grep -vx "$TAG" | sort -V | tail -1 || true
 }
 
+# The newest full release (vX.Y.0) other than this one
+newest_full_tag() {
+    git tag -l 'v[0-9]*.[0-9]*.0' | grep -vx "$TAG" | sort -V | tail -1 || true
+}
+
+# Sets LAST_TAG, and LAST_FULL_TAG: the full release a new full release's
+# CHANGES section and thanks start from, so they cover tag-only versions too.
 check_newer_than_last_tag() {
     say "Checking the version..."
     LAST_TAG="$(newest_other_tag)"
     [ -n "$LAST_TAG" ] || die "no earlier vX.Y.Z tag found in the root repo"
     [ "$(printf '%s\n%s\n' "$LAST_TAG" "$TAG" | sort -V | tail -1)" = "$TAG" ] \
         || die "$TAG is not newer than the last tag, $LAST_TAG"
-    say "  last tag $LAST_TAG, new version $VER"
+    local last="${LAST_TAG#v}"
+    if [ "${VER%.*}" != "${last%.*}" ]; then
+        # X or Y went up: a full release, which must start at .0
+        $FULL || die "$TAG raises the first or second number, so it is a full release and must end in .0 (${VER%.*}.0)"
+    fi
+    LAST_FULL_TAG="$(newest_full_tag)"
+    [ -n "$LAST_FULL_TAG" ] || LAST_FULL_TAG="$LAST_TAG"
+    if $FULL; then
+        say "  last tag $LAST_TAG, new version $VER: a full release (changes since $LAST_FULL_TAG)"
+    else
+        say "  last tag $LAST_TAG, new version $VER: tag only, no GitHub release"
+    fi
 }
 
 # check_repo path [ahead-ok]: on develop, clean, in step with GitHub,
@@ -244,11 +278,11 @@ write_changes_section() {
     [ -f "$CHANGES_PROMPT" ] || die "$CHANGES_PROMPT is missing"
 
     local since today prompt mig_before edit_rule reply
-    since="$(git log -1 --format=%cs "$LAST_TAG")"
+    since="$(git log -1 --format=%cs "$LAST_FULL_TAG")"
     today="$(date +%Y-%m-%d)"
     prompt="$(cat "$CHANGES_PROMPT")"
     prompt="${prompt//\{\{TAG\}\}/$TAG}"
-    prompt="${prompt//\{\{LAST_TAG\}\}/$LAST_TAG}"
+    prompt="${prompt//\{\{LAST_TAG\}\}/$LAST_FULL_TAG}"
     prompt="${prompt//\{\{SINCE\}\}/$since}"
     prompt="${prompt//\{\{TODAY\}\}/$today}"
     prompt="${prompt//\{\{TODAY_SLASHED\}\}/${today//-//}}"
@@ -345,10 +379,17 @@ do_prepare() {
 
     # The CHANGES.md section: claude writes it if it is missing, then the
     # person releasing reviews and edits it before anything else happens.
-    write_changes_section
-
+    # A tag-only version has none; the next full release covers it.
     local section=""
-    if grep -Eq "$HEADING_RE" "$CHANGES"; then
+    if $FULL; then
+        write_changes_section
+    else
+        say "Tag only: no CHANGES.md section and no release notes."
+    fi
+
+    if ! $FULL; then
+        :
+    elif grep -Eq "$HEADING_RE" "$CHANGES"; then
         section="$(awk -v re="$HEADING_RE" '
             $0 ~ re { on = 1; print; next }
             on && /^## v[0-9]/ { exit }
@@ -378,13 +419,20 @@ do_prepare() {
 
     $DRY_RUN || check_version_files
 
-    # The release notes: a short summary of the CHANGES section, a link
-    # to the full section, and thanks to everyone whose pull request was
-    # merged since the last tag (not bots, and not whoever makes the
-    # release).
-    say "Collecting pull-request authors merged since $LAST_TAG..."
+    $FULL && write_notes "$section"
+
+    commit_prepared "$section"
+}
+
+# write_notes section: the release notes, a short summary of the CHANGES
+# section, a link to the full section, and thanks to everyone whose pull
+# request was merged since the last full release (not bots, and not whoever
+# makes the release). Then they are opened for review.
+write_notes() {
+    local section="$1" p
+    say "Collecting pull-request authors merged since $LAST_FULL_TAG..."
     local since me authors="" slug found
-    since="$(git log -1 --format=%cs "$LAST_TAG")"
+    since="$(git log -1 --format=%cs "$LAST_FULL_TAG")"
     me="$(gh api user --jq .login)" || die "could not ask GitHub who is logged in"
     for p in "${REPO_PATHS[@]}"; do
         slug="$(slug_of "$p")"
@@ -436,9 +484,13 @@ do_prepare() {
         say "Its CHANGES.md link points at the $TAG tag, so it works only once publish makes the tag."
         open_for_review "$NOTES"
     fi
+}
 
-    # Commit and push: each changed submodule first, then the root, which
-    # records the new submodule commits.
+# commit_prepared section: shows what changed, asks once, then commits and
+# pushes each changed submodule first, then the root, which records the new
+# submodule commits.
+commit_prepared() {
+    local section="$1" p
     if $DRY_RUN; then
         for p in "${SUBMODULES[@]}"; do
             echo "    would commit and push $p if it changed"
@@ -493,12 +545,16 @@ do_prepare() {
 # one it was started with, so the command works from the same folder.
 prepare_next_steps() {
     local name
-    name="$(printf '%s\n' "$1" | head -1 | sed -E -e 's/^## v[0-9.]+ - //' -e 's/ \([^)]*\)$//')"
     say "Next:"
     echo "  1. Run make test-all in build/ and review the gold files; commit and push them."
     echo "  2. Publish (try --dry-run first):"
     echo
-    echo "     $0 publish $VER \"$name\""
+    if $FULL; then
+        name="$(printf '%s\n' "$1" | head -1 | sed -E -e 's/^## v[0-9.]+ - //' -e 's/ \([^)]*\)$//')"
+        echo "     $0 publish $VER \"$name\""
+    else
+        echo "     $0 publish $VER"
+    fi
     echo
 }
 
@@ -642,9 +698,11 @@ do_publish() {
     check_newer_than_last_tag
     check_version_files
 
-    say "Checking the release notes..."
-    [ -s "$NOTES" ] || die "$NOTES is missing or empty (prepare writes it)"
-    git ls-files --error-unmatch "$NOTES" > /dev/null 2>&1 || die "$NOTES is not committed"
+    if $FULL; then
+        say "Checking the release notes..."
+        [ -s "$NOTES" ] || die "$NOTES is missing or empty (prepare writes it)"
+        git ls-files --error-unmatch "$NOTES" > /dev/null 2>&1 || die "$NOTES is not committed"
+    fi
 
     say "Checking every repo (this fetches from GitHub)..."
     local states=() s seen_todo=0 all_done=1
@@ -685,7 +743,11 @@ do_publish() {
         i=$((i + 1))
     done
     echo "  The root's tag message is: $TITLE"
-    echo "  Pushing it starts the GitHub release, with notes from $NOTES."
+    if $FULL; then
+        echo "  Pushing it starts the GitHub release, with notes from $NOTES."
+    else
+        echo "  Tag only: GitHub makes no release."
+    fi
     echo
 
     if ! $DRY_RUN; then
@@ -745,7 +807,11 @@ do_publish() {
         ok "Dry run finished. Nothing was changed."
     else
         ok "Published $TAG."
-        watch_release
+        if $FULL; then
+            watch_release
+        else
+            say "Tag only: main has moved forward in every repo; there is no GitHub release to wait for."
+        fi
     fi
 }
 

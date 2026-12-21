@@ -1,8 +1,10 @@
 name: Production Release
 on:
   push:
+    # Only full releases (vX.Y.0). A version where only the last number goes
+    # up is tag only: scripts/release.sh tags it and makes no GitHub release.
     tags:
-      - 'v*.*.*'
+      - 'v*.*.0'
 jobs:
   goreleaser:
     runs-on: ubuntu-latest
