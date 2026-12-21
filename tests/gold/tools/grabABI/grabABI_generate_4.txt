@@ -5,9 +5,9 @@ TEST[DATE|TIME] Format:  json
 {
   "data": [
     {
-      "encoding": "0x57c9e989",
+      "encoding": "0xd0e59611",
       "name": "why_change_caps",
-      "signature": "why_change_caps(uint[],uint[],uint[])",
+      "signature": "why_change_caps(uint256[],uint256[],uint256[])",
       "stateMutability": "",
       "type": "function"
     }
