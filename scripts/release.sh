@@ -6,8 +6,8 @@
 #
 #   release.sh prepare X.Y.Z [--dry-run]
 #       Before: CHANGES.md has a "## vX.Y.Z" section (with what the
-#       release notes should say), every repo is clean, on its work
-#       branch and in step with GitHub.
+#       release notes should say); every repo is on develop, clean and
+#       in step with GitHub.
 #       Does:   sets VERSION, runs make generate and make, writes the
 #       release notes to docs/releases/vX.Y.Z.md, then (after asking)
 #       commits and pushes every changed repo.
@@ -15,7 +15,15 @@
 #       review gold, commit, then run publish.
 #
 #   release.sh publish X.Y.Z "Release Name - Short Name" [--dry-run]
-#       Not written yet (#4136).
+#       Before: prepare has run, the tests pass, everything is committed
+#       and pushed.
+#       Does:   in order chifra, sdk, khedra, examples, testRunner,
+#       goMaker, then the root: points go.mod at the tags just made,
+#       builds without go.work, commits on develop, moves main forward
+#       to develop, tags it and pushes. The root's tag carries the
+#       release name and starts the GitHub release. Never forces.
+#       If it stops, fix the problem and run it again: repos already
+#       tagged are skipped.
 #
 #   --dry-run checks everything and prints what it would change,
 #   but changes nothing.
@@ -35,14 +43,14 @@ DRY_RUN=false
 # run: does the command, or prints it in a dry run
 run() {
     if $DRY_RUN; then
-        echo "    would run: $*"
+        echo "    would run:$(printf ' %q' "$@")"
     else
         "$@"
     fi
 }
 
 show_help() {
-    sed -n '4,22p' "$0" | sed 's/^# \{0,1\}//'
+    sed -n '4,29p' "$0" | sed 's/^# \{0,1\}//'
 }
 
 #------------------------------------------------
@@ -61,13 +69,19 @@ COMMAND="${ARGS[0]}"
 VER="${ARGS[1]}"
 VER="${VER#v}"
 TAG="v$VER"
+TITLE=""
 
 [[ "$VER" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || die "the version must look like X.Y.Z (got '${ARGS[1]}')"
 
 case "$COMMAND" in
-    prepare) [ ${#ARGS[@]} -eq 2 ] || die "prepare takes only a version" ;;
-    publish) die "publish is not written yet (#4136)" ;;
-    *) die "unknown command '$COMMAND' (use prepare or publish)" ;;
+    prepare)
+        [ ${#ARGS[@]} -eq 2 ] || die "prepare takes only a version" ;;
+    publish)
+        [ ${#ARGS[@]} -eq 3 ] || die "publish takes a version and a title, e.g. publish $VER \"Luzerne - Short Name\""
+        TITLE="${ARGS[2]}"
+        [ -n "${TITLE// /}" ] || die "the title is empty" ;;
+    *)
+        die "unknown command '$COMMAND' (use prepare or publish)" ;;
 esac
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -79,13 +93,16 @@ CHANGES="${RELEASE_CHANGES_FILE:-CHANGES.md}"
 $DRY_RUN && say "Dry run: nothing will be changed."
 
 #------------------------------------------------
-# The repos: the root first, then each submodule. Every repo works on
-# develop; main is the stable branch that a release moves forward.
-REPO_PATHS=(".")
-for p in $(git submodule status | awk '{print $2}'); do
-    REPO_PATHS+=("$p")
-done
+# The repos. Every repo works on develop; main is the stable branch
+# that a release moves forward. PUBLISH_ORDER is the order publish
+# tags them in: a repo comes after every repo whose Go module it uses.
 WORK_BRANCH=develop
+SUBMODULES=()
+for p in $(git submodule status | awk '{print $2}'); do
+    SUBMODULES+=("$p")
+done
+REPO_PATHS=("." "${SUBMODULES[@]}")
+PUBLISH_ORDER=(chifra sdk khedra examples dev-tools/testRunner dev-tools/goMaker)
 
 name_of() {
     if [ "$1" = "." ]; then echo "the root repo"; else echo "$1"; fi
@@ -95,175 +112,460 @@ slug_of() {
     git -C "$1" remote get-url origin | sed -e 's#.*github.com[:/]##' -e 's#\.git$##'
 }
 
-#------------------------------------------------
-# Checks. Nothing below changes a file until every check has passed.
-say "Checking tools..."
-for t in git gh claude make go; do
-    command -v "$t" > /dev/null || die "'$t' is not installed"
-done
-gh auth status > /dev/null 2>&1 || die "gh is not logged in (run: gh auth login)"
-[ -d "$ROOT/build" ] || die "there is no build folder (run cmake ../src in build/ first)"
+# The commit a tag points at, on this machine or on GitHub (empty if none)
+local_tag_commit() {
+    git -C "$1" rev-parse -q --verify "refs/tags/$TAG^{commit}" 2> /dev/null || true
+}
+remote_tag_commit() {
+    local out
+    out="$(git -C "$1" ls-remote --tags origin "refs/tags/$TAG" "refs/tags/$TAG^{}")" \
+        || die "could not ask GitHub for the tags of $(name_of "$1")"
+    # an annotated tag's commit is on the ^{} line; a plain tag has only one line
+    if echo "$out" | grep -q '\^{}$'; then
+        echo "$out" | grep '\^{}$' | awk '{print $1}'
+    else
+        echo "$out" | awk '{print $1}'
+    fi
+}
 
-say "Checking the version..."
-LAST_TAG="$(git tag -l 'v[0-9]*.[0-9]*.[0-9]*' | sort -V | tail -1)"
-[ -n "$LAST_TAG" ] || die "no earlier vX.Y.Z tag found in the root repo"
-if [ "$LAST_TAG" = "$TAG" ] || [ "$(printf '%s\n%s\n' "$LAST_TAG" "$TAG" | sort -V | tail -1)" != "$TAG" ]; then
-    die "$TAG is not newer than the last tag, $LAST_TAG"
-fi
-say "  last tag $LAST_TAG, new version $VER"
+newest_other_tag() {
+    git tag -l 'v[0-9]*.[0-9]*.[0-9]*' | grep -vx "$TAG" | sort -V | tail -1 || true
+}
 
-say "Checking CHANGES.md..."
-HEADING_RE="^## v${VER//./\\.}( |\$)"
-grep -Eq "$HEADING_RE" "$CHANGES" || die "CHANGES.md has no '## $TAG' section. Write it first."
-SECTION="$(awk -v re="$HEADING_RE" '
-    $0 ~ re { on = 1; print; next }
-    on && /^## v[0-9]/ { exit }
-    on { print }
-' "$CHANGES")"
-[ "$(echo "$SECTION" | grep -c .)" -gt 1 ] || die "the '## $TAG' section in CHANGES.md is empty"
+check_newer_than_last_tag() {
+    say "Checking the version..."
+    LAST_TAG="$(newest_other_tag)"
+    [ -n "$LAST_TAG" ] || die "no earlier vX.Y.Z tag found in the root repo"
+    [ "$(printf '%s\n%s\n' "$LAST_TAG" "$TAG" | sort -V | tail -1)" = "$TAG" ] \
+        || die "$TAG is not newer than the last tag, $LAST_TAG"
+    say "  last tag $LAST_TAG, new version $VER"
+}
 
-say "Checking every repo (this fetches from GitHub)..."
-for p in "${REPO_PATHS[@]}"; do
+# check_repo path [ahead-ok]: on develop, clean, in step with GitHub,
+# with develop and main on GitHub. Fetches first. With ahead-ok (publish),
+# local commits not yet pushed are allowed (a publish that stopped before
+# pushing), but being behind GitHub is not; and the root's submodules may
+# have moved forward, since each submodule is checked on its own.
+check_repo() {
+    local p="$1" mode="${2:-}" n have ignore=""
     n="$(name_of "$p")"
     [ -d "$p" ] || die "$n is missing (run: git submodule update --init)"
-    want="$WORK_BRANCH"
     have="$(git -C "$p" branch --show-current)"
-    [ "$have" = "$want" ] || die "$n is on '$have', not '$want'"
-    [ -z "$(git -C "$p" status --porcelain)" ] || die "$n has uncommitted or untracked files"
+    [ "$have" = "$WORK_BRANCH" ] || die "$n is on '$have', not '$WORK_BRANCH'"
+    [ "$p" = "." ] && [ "$mode" = ahead-ok ] && ignore="--ignore-submodules=all"
+    [ -z "$(git -C "$p" status --porcelain $ignore)" ] || die "$n has uncommitted or untracked files"
     git -C "$p" fetch -q origin || die "could not fetch $n from GitHub"
-    git -C "$p" show-ref --verify -q "refs/remotes/origin/$want" \
-        || die "$n has no $want branch on GitHub"
+    git -C "$p" show-ref --verify -q "refs/remotes/origin/$WORK_BRANCH" \
+        || die "$n has no $WORK_BRANCH branch on GitHub"
     git -C "$p" show-ref --verify -q "refs/remotes/origin/main" \
         || die "$n has no main branch on GitHub"
-    [ "$(git -C "$p" rev-parse HEAD)" = "$(git -C "$p" rev-parse "origin/$want")" ] \
-        || die "$n is not in step with origin/$want (pull or push first)"
-    if git -C "$p" rev-parse -q --verify "refs/tags/$TAG" > /dev/null \
-        || [ -n "$(git -C "$p" ls-remote --tags origin "refs/tags/$TAG")" ]; then
-        die "$n already has a $TAG tag"
+    if [ "$(git -C "$p" rev-parse HEAD)" != "$(git -C "$p" rev-parse "origin/$WORK_BRANCH")" ]; then
+        if [ "$mode" = ahead-ok ] && git -C "$p" merge-base --is-ancestor "origin/$WORK_BRANCH" HEAD; then
+            say "  note: $n has commits not yet on GitHub; publish will push them"
+        else
+            die "$n is not in step with origin/$WORK_BRANCH (pull or push first)"
+        fi
     fi
-    say "  $n: on $want, clean, in step"
-done
+}
 
-ok "All checks passed."
-
-#------------------------------------------------
-# Set the version, regenerate and rebuild.
-say "Setting VERSION to $VER..."
-if $DRY_RUN; then
-    echo "    would write $VER to VERSION"
-else
-    printf '%s\n' "$VER" > VERSION
-fi
-
-say "Running make generate and make in build/ (this takes a while)..."
-run make -C build generate
-run make -C build
-
-if ! $DRY_RUN; then
-    say "Checking that every version file now says $VER..."
+check_version_files() {
+    say "Checking that every version file says $VER..."
+    [ "$(tr -d '[:space:]' < VERSION)" = "$VER" ] \
+        || die "VERSION does not say $VER"
     grep -q "\"GHC-TrueBlocks//$VER\"" chifra/pkg/version/string.go \
         || die "chifra/pkg/version/string.go does not say $VER"
     grep -q "\"version\": \"$VER\"" sdk/typescript/package.json \
         || die "sdk/typescript/package.json does not say $VER"
     [ "$(tr -d '[:space:]' < dev-tools/goMaker/VERSION)" = "$VER" ] \
         || die "dev-tools/goMaker/VERSION does not say $VER"
-fi
+}
 
-#------------------------------------------------
-# The release notes: a short summary of the CHANGES section, a link to
-# the full section, and thanks to everyone whose pull request was
-# merged since the last tag (not bots, and not whoever makes the release).
-say "Collecting pull-request authors merged since $LAST_TAG..."
-SINCE="$(git log -1 --format=%cs "$LAST_TAG")"
-ME="$(gh api user --jq .login)" || die "could not ask GitHub who is logged in"
-AUTHORS=""
-for p in "${REPO_PATHS[@]}"; do
-    slug="$(slug_of "$p")"
-    found="$(gh pr list -R "$slug" --state merged --search "merged:>=$SINCE" --limit 500 \
-        --json author --jq '.[] | select(.author.is_bot | not) | .author.login' 2> /dev/null)" \
-        || die "could not list the pull requests of $slug"
-    AUTHORS="$(printf '%s\n%s\n' "$AUTHORS" "$found")"
-done
-AUTHORS="$(echo "$AUTHORS" | grep -v '^$' | grep -v '^app/' | grep -vix "$ME" | sort -fu || true)"
-if [ -n "$AUTHORS" ]; then
-    say "  $(echo "$AUTHORS" | tr '\n' ' ')"
-else
-    say "  none"
-fi
-
-ANCHOR="$(echo "$SECTION" | head -1 | sed -e 's/^## //' | tr '[:upper:]' '[:lower:]' \
-    | sed -e 's/[^a-z0-9 -]//g' -e 's/ /-/g')"
-LINK="https://github.com/TrueBlocks/trueblocks-core/blob/$TAG/CHANGES.md#$ANCHOR"
-
-SYSTEM_PROMPT="You write the GitHub release notes for TrueBlocks $TAG. The input is this release's section of CHANGES.md. Write a short summary in Markdown for people deciding whether to upgrade: one opening sentence, then at most eight bullets with the changes that matter most to users. Call out breaking changes first, marked **Breaking**. Use only facts stated in the input; never add, guess or embellish. No heading, no link, no thanks, no closing remarks. Output only the notes."
-
-if [ -e "$NOTES" ]; then
-    say "$NOTES already exists; keeping it as it is."
-elif $DRY_RUN; then
-    echo "    would ask claude for a summary of the CHANGES section and write $NOTES"
-else
-    say "Asking claude for a summary of the CHANGES section..."
-    TMP="$(mktemp -d)"
-    SUMMARY="$(cd "$TMP" && printf '%s\n' "$SECTION" | claude -p --tools "" --no-session-persistence \
-        --system-prompt "$SYSTEM_PROMPT" "Write the release notes from this CHANGES section.")" \
-        || die "the claude call failed"
-    rmdir "$TMP"
-    [ -n "$SUMMARY" ] || die "claude returned nothing"
-    mkdir -p "$(dirname "$NOTES")"
-    {
-        printf '%s\n\n' "$SUMMARY"
-        printf 'The full list of changes is in [CHANGES.md](%s).\n' "$LINK"
-        if [ -n "$AUTHORS" ]; then
-            printf '\nThank you to everyone whose pull requests are in this release: %s.\n' \
-                "$(echo "$AUTHORS" | sed 's/^/@/' | paste -sd, - | sed 's/,/, /g')"
-        fi
-    } > "$NOTES"
-    ok "Wrote $NOTES"
-fi
-
-#------------------------------------------------
-# Commit and push: each changed submodule first, then the root, which
-# records the new submodule commits.
-if $DRY_RUN; then
-    for p in "${REPO_PATHS[@]}"; do
-        [ "$p" = "." ] && continue
-        echo "    would commit and push $(name_of "$p") if it changed"
+#================================================
+# prepare
+#================================================
+do_prepare() {
+    say "Checking tools..."
+    for t in git gh claude make go; do
+        command -v "$t" > /dev/null || die "'$t' is not installed"
     done
-    echo "    would commit and push the root repo"
-    ok "Dry run finished. Nothing was changed."
-    exit 0
-fi
+    gh auth status > /dev/null 2>&1 || die "gh is not logged in (run: gh auth login)"
+    [ -d "$ROOT/build" ] || die "there is no build folder (run cmake ../src in build/ first)"
 
-say "These files changed:"
-CHANGED=()
-for p in "${REPO_PATHS[@]}"; do
-    if [ -n "$(git -C "$p" status --porcelain)" ]; then
-        CHANGED+=("$p")
-        echo "  == $(name_of "$p")"
-        git -C "$p" status --short | sed 's/^/     /'
+    check_newer_than_last_tag
+
+    say "Checking CHANGES.md..."
+    local heading_re="^## v${VER//./\\.}( |\$)"
+    grep -Eq "$heading_re" "$CHANGES" || die "CHANGES.md has no '## $TAG' section. Write it first."
+    local section
+    section="$(awk -v re="$heading_re" '
+        $0 ~ re { on = 1; print; next }
+        on && /^## v[0-9]/ { exit }
+        on { print }
+    ' "$CHANGES")"
+    [ "$(echo "$section" | grep -c .)" -gt 1 ] || die "the '## $TAG' section in CHANGES.md is empty"
+
+    say "Checking every repo (this fetches from GitHub)..."
+    local p
+    for p in "${REPO_PATHS[@]}"; do
+        check_repo "$p"
+        local lt rt
+        lt="$(local_tag_commit "$p")"
+        rt="$(remote_tag_commit "$p")"
+        [ -z "$lt" ] && [ -z "$rt" ] || die "$(name_of "$p") already has a $TAG tag"
+        say "  $(name_of "$p"): on $WORK_BRANCH, clean, in step"
+    done
+
+    ok "All checks passed."
+
+    # Set the version, regenerate and rebuild.
+    say "Setting VERSION to $VER..."
+    if $DRY_RUN; then
+        echo "    would write $VER to VERSION"
+    else
+        printf '%s\n' "$VER" > VERSION
     fi
-done
-[ ${#CHANGED[@]} -gt 0 ] || die "nothing changed, which should not happen after a version change"
 
-read -p "Commit and push these on their work branches? (y/N): " -n 1 -r
-echo
-[[ $REPLY =~ ^[Yy]$ ]] || die "stopped before committing. The changes are still in your working copies."
+    say "Running make generate and make in build/ (this takes a while)..."
+    run make -C build generate
+    run make -C build
 
-for p in "${REPO_PATHS[@]}"; do
-    [ "$p" = "." ] && continue
-    [ -n "$(git -C "$p" status --porcelain)" ] || continue
-    git -C "$p" add -A
-    git -C "$p" commit -q -m "Bumps version to $VER"
-    git -C "$p" push -q origin HEAD || die "could not push $p. Nothing after it was pushed."
-    ok "  pushed $p"
-done
-git add -A
-git commit -q -m "Prepares release $TAG"
-git push -q origin HEAD || die "could not push the root repo. The submodules are pushed."
-ok "  pushed the root repo"
+    $DRY_RUN || check_version_files
 
-echo
-ok "Prepared $TAG. Next:"
-echo "  1. Read and fix $NOTES (commit your edits)."
-echo "  2. Run make test-all in build/ and review the gold files; commit them."
-echo "  3. Run: scripts/release.sh publish $VER \"Release Name - Short Name\""
+    # The release notes: a short summary of the CHANGES section, a link
+    # to the full section, and thanks to everyone whose pull request was
+    # merged since the last tag (not bots, and not whoever makes the
+    # release).
+    say "Collecting pull-request authors merged since $LAST_TAG..."
+    local since me authors="" slug found
+    since="$(git log -1 --format=%cs "$LAST_TAG")"
+    me="$(gh api user --jq .login)" || die "could not ask GitHub who is logged in"
+    for p in "${REPO_PATHS[@]}"; do
+        slug="$(slug_of "$p")"
+        found="$(gh pr list -R "$slug" --state merged --search "merged:>=$since" --limit 500 \
+            --json author --jq '.[] | select(.author.is_bot | not) | .author.login' 2> /dev/null)" \
+            || die "could not list the pull requests of $slug"
+        authors="$(printf '%s\n%s\n' "$authors" "$found")"
+    done
+    authors="$(echo "$authors" | grep -v '^$' | grep -v '^app/' | grep -vix "$me" | sort -fu || true)"
+    if [ -n "$authors" ]; then
+        say "  $(echo "$authors" | tr '\n' ' ')"
+    else
+        say "  none"
+    fi
+
+    local anchor link system_prompt summary tmp
+    anchor="$(echo "$section" | head -1 | sed -e 's/^## //' | tr '[:upper:]' '[:lower:]' \
+        | sed -e 's/[^a-z0-9 -]//g' -e 's/ /-/g')"
+    link="https://github.com/TrueBlocks/trueblocks-core/blob/$TAG/CHANGES.md#$anchor"
+    system_prompt="You write the GitHub release notes for TrueBlocks $TAG. The input is this release's section of CHANGES.md. Write a short summary in Markdown for people deciding whether to upgrade: one opening sentence, then at most eight bullets with the changes that matter most to users. Call out breaking changes first, marked **Breaking**. Use only facts stated in the input; never add, guess or embellish. No heading, no link, no thanks, no closing remarks. Output only the notes."
+
+    if [ -e "$NOTES" ]; then
+        say "$NOTES already exists; keeping it as it is."
+    elif $DRY_RUN; then
+        echo "    would ask claude for a summary of the CHANGES section and write $NOTES"
+    else
+        say "Asking claude for a summary of the CHANGES section..."
+        tmp="$(mktemp -d)"
+        summary="$(cd "$tmp" && printf '%s\n' "$section" | claude -p --tools "" --no-session-persistence \
+            --system-prompt "$system_prompt" "Write the release notes from this CHANGES section.")" \
+            || die "the claude call failed"
+        rmdir "$tmp"
+        [ -n "$summary" ] || die "claude returned nothing"
+        mkdir -p "$(dirname "$NOTES")"
+        {
+            printf '%s\n\n' "$summary"
+            printf 'The full list of changes is in [CHANGES.md](%s).\n' "$link"
+            if [ -n "$authors" ]; then
+                printf '\nThank you to everyone whose pull requests are in this release: %s.\n' \
+                    "$(echo "$authors" | sed 's/^/@/' | paste -sd, - | sed 's/,/, /g')"
+            fi
+        } > "$NOTES"
+        ok "Wrote $NOTES"
+    fi
+
+    # Commit and push: each changed submodule first, then the root, which
+    # records the new submodule commits.
+    if $DRY_RUN; then
+        for p in "${SUBMODULES[@]}"; do
+            echo "    would commit and push $p if it changed"
+        done
+        echo "    would commit and push the root repo"
+        ok "Dry run finished. Nothing was changed."
+        return
+    fi
+
+    say "These files changed:"
+    local changed=0
+    for p in "${REPO_PATHS[@]}"; do
+        if [ -n "$(git -C "$p" status --porcelain)" ]; then
+            changed=1
+            echo "  == $(name_of "$p")"
+            git -C "$p" status --short | sed 's/^/     /'
+        fi
+    done
+    [ "$changed" = 1 ] || die "nothing changed, which should not happen after a version change"
+
+    read -p "Commit and push these on $WORK_BRANCH? (y/N): " -n 1 -r
+    echo
+    [[ $REPLY =~ ^[Yy]$ ]] || die "stopped before committing. The changes are still in your working copies."
+
+    for p in "${SUBMODULES[@]}"; do
+        [ -n "$(git -C "$p" status --porcelain)" ] || continue
+        git -C "$p" add -A
+        git -C "$p" commit -q -m "Bumps version to $VER"
+        git -C "$p" push -q origin HEAD || die "could not push $p. Nothing after it was pushed."
+        ok "  pushed $p"
+    done
+    git add -A
+    git commit -q -m "Prepares release $TAG"
+    git push -q origin HEAD || die "could not push the root repo. The submodules are pushed."
+    ok "  pushed the root repo"
+
+    echo
+    ok "Prepared $TAG. Next:"
+    echo "  1. Read and fix $NOTES (commit and push your edits)."
+    echo "  2. Run make test-all in build/ and review the gold files; commit and push them."
+    echo "  3. Run: scripts/release.sh publish $VER \"Release Name - Short Name\""
+}
+
+#================================================
+# publish
+#================================================
+
+# Go settings for publish: build each module on its own (no go.work).
+# Downloads go through the normal Go proxy, which fetches a new tag from
+# GitHub the first time it is asked and serves old tags exactly as they
+# were first recorded. (Fetching straight from GitHub fails on tags that
+# were moved after the proxy saw them, such as the sdk's v6.7.0.) Only the
+# checksum database is skipped for TrueBlocks modules, because it may not
+# know a tag made seconds ago; go.sum still records every checksum.
+go_env() {
+    GOWORK=off GONOSUMDB="github.com/TrueBlocks/*" GOFLAGS=-mod=mod "$@"
+}
+
+# The go.mod files of a repo
+go_mods_of() {
+    find "$1" -name go.mod -not -path '*/node_modules/*' -not -path '*/vendor/*' | sort
+}
+
+# repo_state path: done (tag on GitHub at HEAD), pushtag (tag only on this
+# machine, at HEAD), todo (no tag anywhere). Anything else stops.
+repo_state() {
+    local p="$1" n head lt rt
+    n="$(name_of "$p")"
+    head="$(git -C "$p" rev-parse HEAD)"
+    lt="$(local_tag_commit "$p")"
+    rt="$(remote_tag_commit "$p")"
+    if [ -n "$rt" ]; then
+        [ "$rt" = "$head" ] || die "$n has a $TAG tag on GitHub that is not at its $WORK_BRANCH"
+        [ -z "$lt" ] || [ "$lt" = "$head" ] || die "$n has a local $TAG tag that is not at its $WORK_BRANCH"
+        echo done
+    elif [ -n "$lt" ]; then
+        [ "$lt" = "$head" ] || die "$n has a local $TAG tag that is not at its $WORK_BRANCH"
+        echo pushtag
+    else
+        echo todo
+    fi
+}
+
+# Points every go.mod in a repo at the TrueBlocks modules tagged so far.
+point_go_mods() {
+    local p="$1" mod dir m
+    shift
+    for mod in $(go_mods_of "$p"); do
+        dir="$(dirname "$mod")"
+        local changed=0
+        for m in "$@"; do
+            if grep -Eq "^[[:space:]]*(require[[:space:]]+)?$m[[:space:]]" "$mod"; then
+                if $DRY_RUN; then
+                    echo "    would run in $dir: go get $m@$TAG"
+                else
+                    (cd "$dir" && go_env go get "$m@$TAG") \
+                        || die "go get $m@$TAG failed in $dir"
+                fi
+                changed=1
+            fi
+        done
+        if [ "$changed" = 1 ]; then
+            if $DRY_RUN; then
+                echo "    would run in $dir: go mod tidy"
+            else
+                (cd "$dir" && go_env go mod tidy) || die "go mod tidy failed in $dir"
+            fi
+        fi
+    done
+}
+
+# Builds every Go module in a repo on its own, without go.work.
+build_alone() {
+    local p="$1" mod dir
+    for mod in $(go_mods_of "$p"); do
+        dir="$(dirname "$mod")"
+        if $DRY_RUN; then
+            echo "    would build $dir without go.work"
+        else
+            (cd "$dir" && go_env go build -o /dev/null ./... > /dev/null) \
+                || die "$dir does not build on its own. Nothing in $(name_of "$p") was committed or tagged; any go.mod changes are left uncommitted for you to look at."
+        fi
+    done
+}
+
+# Moves main forward to HEAD, tags it and pushes. git refuses to move
+# main unless it only moves forward; nothing is ever forced.
+release_repo() {
+    local p="$1" n="$2" state="$3"
+    if [ "$state" != pushtag ]; then
+        run git -C "$p" push -q origin "HEAD:refs/heads/$WORK_BRANCH" \
+            || die "could not push the $WORK_BRANCH branch of $n"
+        run git -C "$p" push -q origin HEAD:refs/heads/main \
+            || die "could not move main forward to $WORK_BRANCH in $n (does main have commits that $WORK_BRANCH lacks?)"
+        run git -C "$p" tag -a "$TAG" -m "$TITLE" HEAD \
+            || die "could not tag $n"
+    fi
+    run git -C "$p" push -q origin "refs/tags/$TAG" \
+        || die "could not push the tag of $n. It exists on this machine; run publish again."
+    # keep a local main branch in step, but only if that moves it forward
+    if ! $DRY_RUN && git -C "$p" show-ref --verify -q refs/heads/main; then
+        if git -C "$p" merge-base --is-ancestor main HEAD; then
+            git -C "$p" update-ref refs/heads/main HEAD
+        else
+            say "  note: $n's local main has commits that are not released; left as it is"
+        fi
+    fi
+}
+
+do_publish() {
+    say "Checking tools..."
+    for t in git go; do
+        command -v "$t" > /dev/null || die "'$t' is not installed"
+    done
+
+    # every submodule must have a place in the order
+    local p q found
+    for p in "${SUBMODULES[@]}"; do
+        found=0
+        for q in "${PUBLISH_ORDER[@]}"; do [ "$p" = "$q" ] && found=1; done
+        [ "$found" = 1 ] || die "the submodule $p is not in PUBLISH_ORDER in this script"
+    done
+    for q in "${PUBLISH_ORDER[@]}"; do
+        [ -d "$q" ] || die "$q is in PUBLISH_ORDER but is not a submodule"
+    done
+
+    # the Go modules other repos ask for, and their major version
+    local chifra_mod sdk_mod major
+    chifra_mod="$(awk '/^module /{print $2}' chifra/go.mod)"
+    sdk_mod="$(awk '/^module /{print $2}' sdk/go.mod)"
+    major="${VER%%.*}"
+    [[ "$chifra_mod" == */v"$major" ]] && [[ "$sdk_mod" == */v"$major" ]] \
+        || die "the module paths ($chifra_mod, $sdk_mod) do not end in /v$major. A new major version needs work by hand."
+
+    check_newer_than_last_tag
+    check_version_files
+
+    say "Checking the release notes..."
+    [ -s "$NOTES" ] || die "$NOTES is missing or empty (prepare writes it)"
+    git ls-files --error-unmatch "$NOTES" > /dev/null 2>&1 || die "$NOTES is not committed"
+
+    say "Checking every repo (this fetches from GitHub)..."
+    local states=() s seen_todo=0 all_done=1
+    for p in "${PUBLISH_ORDER[@]}" "."; do
+        check_repo "$p" ahead-ok
+        s="$(repo_state "$p")"
+        if [ "$s" = done ]; then
+            [ "$seen_todo" = 0 ] || die "$(name_of "$p") is tagged but a repo before it is not. Look before going on."
+        else
+            seen_todo=1
+            all_done=0
+            git -C "$p" merge-base --is-ancestor origin/main HEAD \
+                || die "$(name_of "$p")'s main has commits that $WORK_BRANCH lacks. Merge them into $WORK_BRANCH first."
+        fi
+        states+=("$s")
+        say "  $(name_of "$p"): on $WORK_BRANCH, clean, in step, $s"
+    done
+    if [ "$all_done" = 1 ]; then
+        ok "Every repo already has $TAG. Nothing to do."
+        return
+    fi
+
+    ok "All checks passed."
+    echo
+    say "The plan, in this order:"
+    local i=0
+    for p in "${PUBLISH_ORDER[@]}" "."; do
+        case "${states[$i]}" in
+            done)    echo "  $(name_of "$p"): already released, skipped" ;;
+            pushtag) echo "  $(name_of "$p"): push the $TAG tag made earlier" ;;
+            todo)
+                if [ "$p" = "." ]; then
+                    echo "  $(name_of "$p"): record the new submodule commits, move main forward, tag $TAG, push"
+                else
+                    echo "  $(name_of "$p"): point go.mod at new tags, build alone, commit, move main forward, tag $TAG, push"
+                fi ;;
+        esac
+        i=$((i + 1))
+    done
+    echo "  The root's tag message is: $TITLE"
+    echo "  Pushing it starts the GitHub release, with notes from $NOTES."
+    echo
+
+    if ! $DRY_RUN; then
+        read -p "Did make test-all pass on this code? (y/N): " -n 1 -r
+        echo
+        [[ $REPLY =~ ^[Yy]$ ]] || die "stopped. Run the tests first."
+        read -p "Publish $TAG as above? (y/N): " -n 1 -r
+        echo
+        [[ $REPLY =~ ^[Yy]$ ]] || die "stopped. Nothing was changed."
+    fi
+
+    # The submodules, in order. TAGGED is the Go modules tagged so far,
+    # which the repos after them are pointed at.
+    local tagged=() n
+    i=0
+    for p in "${PUBLISH_ORDER[@]}"; do
+        n="$(name_of "$p")"
+        s="${states[$i]}"
+        i=$((i + 1))
+        if [ "$s" = done ]; then
+            say "$n: already released"
+        else
+            say "$n:"
+            if [ "$s" = todo ]; then
+                [ ${#tagged[@]} -eq 0 ] || point_go_mods "$p" "${tagged[@]}"
+                build_alone "$p"
+                if ! $DRY_RUN && [ -n "$(git -C "$p" status --porcelain)" ]; then
+                    git -C "$p" add -A
+                    git -C "$p" commit -q -m "Points go.mod at $TAG"
+                fi
+            fi
+            release_repo "$p" "$n" "$s"
+            ok "  $n: released $TAG"
+        fi
+        [ "$p" = chifra ] && tagged+=("$chifra_mod")
+        [ "$p" = sdk ] && tagged+=("$sdk_mod")
+    done
+
+    # The root last: record the submodule commits, then the same steps.
+    n="$(name_of ".")"
+    s="${states[$i]}"
+    say "$n:"
+    if [ "$s" = todo ] && ! $DRY_RUN && [ -n "$(git status --porcelain)" ]; then
+        git add -A
+        git commit -q -m "Points the submodules at $TAG"
+    fi
+    release_repo "." "$n" "$s"
+    ok "  $n: released $TAG"
+
+    echo
+    if $DRY_RUN; then
+        ok "Dry run finished. Nothing was changed."
+    else
+        ok "Published $TAG. The GitHub release is building:"
+        echo "  gh run list --workflow \"Production Release\""
+        echo "  Then check the release page: title, notes and the six downloads."
+    fi
+}
+
+case "$COMMAND" in
+    prepare) do_prepare ;;
+    publish) do_publish ;;
+esac
