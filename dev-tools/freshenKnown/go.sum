@@ -2,8 +2,8 @@ github.com/0xPolygonHermez/zisk/ziskasm/lang/go v0.0.0-20261103142117-f557332704
 github.com/0xPolygonHermez/zisk/ziskasm/lang/go v0.0.0-20261103142117-f557332704da/go.mod h1:MkugAeT3E1UshcRX9u5F6/z5QLIZMZ+Z7FCTA6rhGCs=
 github.com/ProjectZKM/Ziren/crates/go-runtime/zkvm_runtime v0.0.0-20261218101444-82f394b110a9 h1:Q9zRM/O12Lkw08SSeKJgsQDCDwLy6rDPWwulttRgmy0=
 github.com/ProjectZKM/Ziren/crates/go-runtime/zkvm_runtime v0.0.0-20261218101444-82f394b110a9/go.mod h1:uO5tzF6zbEbGmzjjDjqrYuAdGqqGJYYYSGijnBePEeg=
-github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.0 h1:Rc2zIp8Hjzz15M1N+69zIvvhQFi44fWEOuq3D7G+FIs=
-github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.0/go.mod h1:p69kflN6R/SFefCRhu/Ggd6JgwC6CEexGMKgHHnaX2I=
+github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.1 h1:CYVhdFgv+CrR6DwuIK6bNXFzW1df5FDwIfhG5hHW5QQ=
+github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.1/go.mod h1:lQDBVmiZ+0Xmdbdx6ApylLqKBvrQw6nOjPD6lhYTd5o=
 github.com/blang/semver/v4 v4.0.0 h1:1PFHFE6yCCTv8C1TeyNNarDzntLi7wMI5i/pzqYIsAM=
 github.com/blang/semver/v4 v4.0.0/go.mod h1:IbckMUScFkM3pff0VJDNKRiT6TG/YpiHIM2yvyW5YoQ=
 github.com/bykof/gostradamus v1.1.2 h1:R25lYcHk1yawbwfef1KMZELjR5h2T9DbhGEV3LrcAVY=
