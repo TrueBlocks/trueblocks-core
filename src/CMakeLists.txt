@@ -125,6 +125,12 @@ add_custom_target(test-all
     WORKING_DIRECTORY ${REPO_DIR}/build)
 
 # ----------------------------------------------------------------------------
+# Only the Go tests (chifra, then khedra), after installing the config files
+add_custom_target(test-go
+    COMMAND bash -c "make -C other/install && ${SCRIPTS_DIR}/test-go.sh"
+    WORKING_DIRECTORY ${REPO_DIR}/build)
+
+# ----------------------------------------------------------------------------
 # Only build examples if the submodule is present
 if(EXISTS "${REPO_DIR}/examples/.git" OR EXISTS "${REPO_DIR}/examples/simple/go.mod")
     add_custom_target(examples ALL
