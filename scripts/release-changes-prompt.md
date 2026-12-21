@@ -59,10 +59,14 @@ its entries in the new section where the commits back them up, and say so in the
 
 ## The questions file
 
+Ask rather than guess. Right after you finish, the person releasing reviews the section and this
+questions file side by side. So ask about anything that would make the section more accurate or
+more useful: how to proceed, what to include or leave out, how to word something.
+
 Write every open question, numbered from 1, to {{QUESTIONS}} (a local file that is not committed):
 the three short names, unclear commits, closed issues no commit names, facts you could not find
-(such as how long a refetch takes), and anything you left out on purpose. Write the file even when
-there is nothing to ask; then it says so.
+(such as how long a refetch takes), anything you left out on purpose, and anything you are unsure
+how to handle. Write the file even when there is nothing to ask; then it says so.
 
 ## Do not
 

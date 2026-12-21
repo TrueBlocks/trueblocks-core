@@ -212,11 +212,18 @@ open_for_review() {
 # claude writes it (and a MIGRATIONS.md entry if anything must be done by
 # hand), following scripts/release-changes-prompt.md. Its open questions go
 # to ai/changes-vX.Y.Z-questions.md, which is not committed. Then the
-# section is opened for review. A section already there is kept as it is.
+# section and the questions are opened for review side by side. A section
+# already there is kept as it is, and opened the same way.
 write_changes_section() {
     if grep -Eq "$HEADING_RE" "$CHANGES"; then
         say "$CHANGES already has a '## $TAG' section; keeping it as it is."
-        $DRY_RUN || open_for_review "$CHANGES"
+        if ! $DRY_RUN; then
+            if [ -f "$QUESTIONS" ]; then
+                open_for_review "$CHANGES" "$QUESTIONS"
+            else
+                open_for_review "$CHANGES"
+            fi
+        fi
         return
     fi
     if $DRY_RUN; then
@@ -260,17 +267,26 @@ write_changes_section() {
             < /dev/null)" || die "the claude call failed"
     echo "$reply" | sed 's/^/    /'
 
-    [ -f "$QUESTIONS" ] && say "Claude's open questions are in $QUESTIONS"
-    grep -Eq "$HEADING_RE" "$CHANGES" \
-        || die "claude did not write a '## $TAG' section in $CHANGES (see $QUESTIONS for why)"
+    if ! grep -Eq "$HEADING_RE" "$CHANGES"; then
+        [ -f "$QUESTIONS" ] && open_for_review "$QUESTIONS"
+        die "claude did not write a '## $TAG' section in $CHANGES (see $QUESTIONS for why)"
+    fi
     ok "Wrote the '## $TAG' section of $CHANGES"
 
+    # Review the section and claude's questions side by side, and the
+    # MIGRATIONS.md entry if there is one.
+    local files=("$CHANGES")
+    if [ -f "$QUESTIONS" ]; then
+        say "Claude's open questions are in $QUESTIONS"
+        files+=("$QUESTIONS")
+    else
+        say "Claude wrote no questions file."
+    fi
     if [ "$(git hash-object MIGRATIONS.md)" != "$mig_before" ]; then
         say "Claude also added a MIGRATIONS.md entry."
-        open_for_review "$CHANGES" MIGRATIONS.md
-    else
-        open_for_review "$CHANGES"
+        files+=(MIGRATIONS.md)
     fi
+    open_for_review "${files[@]}"
 }
 
 #================================================
