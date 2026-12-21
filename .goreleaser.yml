@@ -1,6 +1,7 @@
 version: 2
 builds:
   - dir: chifra
+    binary: chifra
     env:
       - CGO_ENABLED=0
     goos:
@@ -21,15 +22,7 @@ release:
   github:
     owner: trueblocks
     name: trueblocks-core
+  # The root tag is annotated; its message ("Release Name - Short Name") is the subject.
   name_template: "{{ .Tag }} - {{ .TagSubject }}"
-changelog:
-  use: github
-  sort: asc
-  filters:
-    exclude:
-      - "^Merge"
-      - "^merge"
-      - "^docs:"
-      - "^test:"
-      - "^ci:"
-      - "^chore:"
+# The release notes come from docs/releases/<tag>.md, passed by the workflow
+# with --release-notes, so GoReleaser writes no changelog of its own.
