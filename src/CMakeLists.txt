@@ -127,7 +127,8 @@ add_custom_target(test-all
 # ----------------------------------------------------------------------------
 # Only the Go tests (chifra, then khedra), after installing the config files
 add_custom_target(test-go
-    COMMAND bash -c "make -C other/install && ${SCRIPTS_DIR}/test-go.sh"
+    COMMAND make -C other/install
+    COMMAND bash ${SCRIPTS_DIR}/test-go.sh
     WORKING_DIRECTORY ${REPO_DIR}/build)
 
 # ----------------------------------------------------------------------------
