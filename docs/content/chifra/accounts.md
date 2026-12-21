@@ -316,8 +316,13 @@ for ABIs, sequentially, in the following locations:
 
 - the current working folder,
 - the TrueBlocks local cache,
-- Etherscan,
-- (in the future) ENS and Sourcify.
+- Sourcify,
+- Etherscan, if you have an Etherscan API key.
+
+Sourcify needs no API key. An Etherscan key is optional, but it may find more contracts, since some
+are verified on one service and not the other. If neither has the ABI on the chain you are using,
+both are asked about the same address on mainnet. A contract neither has is remembered and not
+asked about again; `chifra abis --decache` forgets those.
 
 While this tool may be used from the command line, its primary purpose is in support of
 the `--articulate` option for tools such as `chifra export` and `chifra logs`.
@@ -353,6 +358,7 @@ Flags:
   -f, --find strings       search for function or event declarations given a four- or 32-byte code(s)
   -n, --hint strings       for the --find option only, provide hints to speed up the search
   -e, --encode string      generate the 32-byte encoding for a given canonical function or event signature
+      --clean              an alias for the --decache option
   -o, --cache              force the results of the query into the cache
   -D, --decache            removes related items from the cache
   -x, --fmt string         export format, one of [none|json*|txt|csv]
