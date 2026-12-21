@@ -1,2 +1,2 @@
 chifra names  --version
-names version GHC-TrueBlocks//6.9.1
+names version GHC-TrueBlocks//6.9.2
