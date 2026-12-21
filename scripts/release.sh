@@ -5,10 +5,10 @@
 # Purpose: Make a TrueBlocks release in two commands.
 #
 #   release.sh prepare X.Y.Z [--dry-run]
-#       Before: CHANGES.md has a "## vX.Y.Z" section (with what the
-#       release notes should say); every repo is on develop, clean and
-#       in step with GitHub.
-#       Does:   sets VERSION, runs make generate and make, writes the
+#       Before: every repo is on develop, clean and in step with GitHub.
+#       Does:   if CHANGES.md has no "## vX.Y.Z" section, has claude
+#       write it (scripts/release-changes-prompt.md) and opens it for
+#       review; sets VERSION, runs make generate and make, writes the
 #       release notes to docs/releases/vX.Y.Z.md, then (after asking)
 #       commits and pushes every changed repo.
 #       After:  review docs/releases/vX.Y.Z.md, run make test-all,
@@ -182,6 +182,97 @@ check_version_files() {
         || die "dev-tools/goMaker/VERSION does not say $VER"
 }
 
+#------------------------------------------------
+# The CHANGES.md section
+HEADING_RE="^## v${VER//./\\.}( |\$)"
+CHANGES_PROMPT="scripts/release-changes-prompt.md"
+QUESTIONS="ai/changes-$TAG-questions.md"
+
+# open_for_review file...: opens each file and waits until the person
+# releasing says they are done
+open_for_review() {
+    local f opener=""
+    if command -v open > /dev/null; then
+        opener=open
+    elif command -v xdg-open > /dev/null; then
+        opener=xdg-open
+    fi
+    for f in "$@"; do
+        if [ -n "$opener" ]; then
+            "$opener" "$f" || say "  could not open $f; open it yourself"
+        else
+            say "  open $f yourself"
+        fi
+    done
+    echo
+    read -r -p "Review and edit $*, save, then press Enter to go on (Ctrl-C stops here): "
+}
+
+# write_changes_section: if CHANGES.md has no section for this version,
+# claude writes it (and a MIGRATIONS.md entry if anything must be done by
+# hand), following scripts/release-changes-prompt.md. Its open questions go
+# to ai/changes-vX.Y.Z-questions.md, which is not committed. Then the
+# section is opened for review. A section already there is kept as it is.
+write_changes_section() {
+    if grep -Eq "$HEADING_RE" "$CHANGES"; then
+        say "$CHANGES already has a '## $TAG' section; keeping it as it is."
+        $DRY_RUN || open_for_review "$CHANGES"
+        return
+    fi
+    if $DRY_RUN; then
+        echo "    would ask claude to write the '## $TAG' section of $CHANGES (questions to $QUESTIONS)"
+        echo "    would open $CHANGES for review and wait"
+        return
+    fi
+    [ -f "$CHANGES_PROMPT" ] || die "$CHANGES_PROMPT is missing"
+
+    local since today prompt mig_before edit_rule reply
+    since="$(git log -1 --format=%cs "$LAST_TAG")"
+    today="$(date +%Y-%m-%d)"
+    prompt="$(cat "$CHANGES_PROMPT")"
+    prompt="${prompt//\{\{TAG\}\}/$TAG}"
+    prompt="${prompt//\{\{LAST_TAG\}\}/$LAST_TAG}"
+    prompt="${prompt//\{\{SINCE\}\}/$since}"
+    prompt="${prompt//\{\{TODAY\}\}/$today}"
+    prompt="${prompt//\{\{TODAY_SLASHED\}\}/${today//-//}}"
+    prompt="${prompt//\{\{CHANGES\}\}/$CHANGES}"
+    prompt="${prompt//\{\{QUESTIONS\}\}/$QUESTIONS}"
+
+    # claude may edit only these files and run only these read-only commands
+    case "$CHANGES" in
+        /*) edit_rule="Edit(/$CHANGES)" ;;
+        *)  edit_rule="Edit(./$CHANGES)" ;;
+    esac
+    mkdir -p "$(dirname "$QUESTIONS")"
+    mig_before="$(git hash-object MIGRATIONS.md)"
+
+    say "Asking claude to write the '## $TAG' section of $CHANGES (this takes several minutes)..."
+    reply="$(claude -p "$prompt" --no-session-persistence \
+        --allowedTools "Read" "Grep" "Glob" "$edit_rule" "Edit(./MIGRATIONS.md)" \
+            "Write(./$QUESTIONS)" "Edit(./$QUESTIONS)" \
+            "Bash(git log *)" "Bash(git -C * log *)" \
+            "Bash(git diff *)" "Bash(git -C * diff *)" \
+            "Bash(git show *)" "Bash(git -C * show *)" \
+            "Bash(git tag -l *)" "Bash(git -C * tag -l *)" "Bash(git tag -l)" \
+            "Bash(git submodule status)" "Bash(git rev-parse *)" "Bash(git -C * rev-parse *)" \
+            "Bash(gh issue list *)" "Bash(gh issue view *)" \
+            "Bash(grep *)" "Bash(head *)" "Bash(tail *)" "Bash(wc *)" "Bash(sort *)" \
+            < /dev/null)" || die "the claude call failed"
+    echo "$reply" | sed 's/^/    /'
+
+    [ -f "$QUESTIONS" ] && say "Claude's open questions are in $QUESTIONS"
+    grep -Eq "$HEADING_RE" "$CHANGES" \
+        || die "claude did not write a '## $TAG' section in $CHANGES (see $QUESTIONS for why)"
+    ok "Wrote the '## $TAG' section of $CHANGES"
+
+    if [ "$(git hash-object MIGRATIONS.md)" != "$mig_before" ]; then
+        say "Claude also added a MIGRATIONS.md entry."
+        open_for_review "$CHANGES" MIGRATIONS.md
+    else
+        open_for_review "$CHANGES"
+    fi
+}
+
 #================================================
 # prepare
 #================================================
@@ -195,17 +286,6 @@ do_prepare() {
 
     check_newer_than_last_tag
 
-    say "Checking CHANGES.md..."
-    local heading_re="^## v${VER//./\\.}( |\$)"
-    grep -Eq "$heading_re" "$CHANGES" || die "CHANGES.md has no '## $TAG' section. Write it first."
-    local section
-    section="$(awk -v re="$heading_re" '
-        $0 ~ re { on = 1; print; next }
-        on && /^## v[0-9]/ { exit }
-        on { print }
-    ' "$CHANGES")"
-    [ "$(echo "$section" | grep -c .)" -gt 1 ] || die "the '## $TAG' section in CHANGES.md is empty"
-
     say "Checking every repo (this fetches from GitHub)..."
     local p
     for p in "${REPO_PATHS[@]}"; do
@@ -218,6 +298,23 @@ do_prepare() {
     done
 
     ok "All checks passed."
+
+    # The CHANGES.md section: claude writes it if it is missing, then the
+    # person releasing reviews and edits it before anything else happens.
+    write_changes_section
+
+    local section=""
+    if grep -Eq "$HEADING_RE" "$CHANGES"; then
+        section="$(awk -v re="$HEADING_RE" '
+            $0 ~ re { on = 1; print; next }
+            on && /^## v[0-9]/ { exit }
+            on { print }
+        ' "$CHANGES")"
+        [ "$(echo "$section" | grep -c .)" -gt 1 ] || die "the '## $TAG' section in $CHANGES is empty"
+    else
+        $DRY_RUN || die "$CHANGES has no '## $TAG' section."
+        section="## $TAG"
+    fi
 
     # Set the version, regenerate and rebuild.
     say "Setting VERSION to $VER..."

@@ -1,6 +1,6 @@
 # Making a release
 
-A release is three commands and one review. Write the release's section in `CHANGES.md`, run `scripts/release.sh prepare`, test, then run `scripts/release.sh publish`. The scripts do everything else in every repo: the root and its six submodules (chifra, sdk, khedra, examples, dev-tools/testRunner, dev-tools/goMaker).
+A release is two commands and two reviews. Run `scripts/release.sh prepare`, which writes the release's section in `CHANGES.md` and opens it for you to review; test; then run `scripts/release.sh publish`. The scripts do everything else in every repo: the root and its six submodules (chifra, sdk, khedra, examples, dev-tools/testRunner, dev-tools/goMaker).
 
 Every repo works on `develop`. `main` is the stable branch for users, and only `publish` moves it.
 
@@ -15,7 +15,6 @@ Every repo works on `develop`. `main` is the stable branch for users, and only `
   ```
 
 - **Close what you can** of the open bugs, and look over the TODO comments.
-- **Write the `CHANGES.md` section.** It starts with a heading of the form `## vX.Y.Z - ...` and covers every change in every repo, including what the release notes should say. `prepare` refuses to start without it.
 - **Get every repo onto `develop`, clean and pulled.** `scripts/pull-all.sh` pulls them all.
 
 ## 2. Prepare
@@ -25,14 +24,15 @@ scripts/release.sh prepare X.Y.Z --dry-run    # shows what it would do
 scripts/release.sh prepare X.Y.Z
 ```
 
-It checks before it changes anything: the tools it needs (`git`, `gh` logged in, `claude`, `make`, `go`), that `X.Y.Z` is newer than the last tag, that the `CHANGES.md` section exists, and that every repo is on `develop`, clean, in step with GitHub, and has no `vX.Y.Z` tag yet.
+It checks before it changes anything: the tools it needs (`git`, `gh` logged in, `claude`, `make`, `go`), that `X.Y.Z` is newer than the last tag, and that every repo is on `develop`, clean, in step with GitHub, and has no `vX.Y.Z` tag yet.
 
 Then it:
 
-1. writes `X.Y.Z` to `VERSION`, the only version number edited by hand;
-2. runs `make generate` and `make` in `build/`, which carry the version into the other files (table below), and checks that they all agree;
-3. writes the GitHub release notes to `docs/releases/vX.Y.Z.md`: a short summary of the `CHANGES.md` section made by `claude -p`, a link to the full section, and thanks to everyone whose pull request was merged since the last tag (bots and the person releasing are left out);
-4. shows every changed file, asks once, then commits and pushes each changed submodule, then the root.
+1. writes the `## vX.Y.Z` section of `CHANGES.md` if there is none. `claude -p` follows [scripts/release-changes-prompt.md](scripts/release-changes-prompt.md): it reads every commit since the last tag in every repo, the issues closed since then, and the data model, option and cache changes, and writes the section straight into `CHANGES.md` (and an entry in `MIGRATIONS.md` if anything must be done by hand). Its open questions go to `ai/changes-vX.Y.Z-questions.md`, which is not committed. It never changes older sections, and writes nothing if it finds a section for an untagged version. `prepare` then opens `CHANGES.md` (and `MIGRATIONS.md`, if it changed) and waits while you review and edit it; the release notes below are made from what you leave. A section already there is kept, and opened for review the same way. To change what the section says, change the prompt;
+2. writes `X.Y.Z` to `VERSION`, the only version number edited by hand;
+3. runs `make generate` and `make` in `build/`, which carry the version into the other files (table below), and checks that they all agree;
+4. writes the GitHub release notes to `docs/releases/vX.Y.Z.md`: a short summary of the `CHANGES.md` section made by `claude -p`, a link to the full section, and thanks to everyone whose pull request was merged since the last tag (bots and the person releasing are left out);
+5. shows every changed file, asks once, then commits and pushes each changed submodule, then the root.
 
 | File | How it follows `VERSION` |
 | --- | --- |
@@ -81,7 +81,7 @@ For the root, step 1 is instead recording the new submodule commits. Pushing the
 | `... is on 'main', not 'develop'` | `git checkout develop` in that repo |
 | `... has uncommitted or untracked files` | commit, or set aside, what is there |
 | `... is not in step with origin/develop` | pull (or push) that repo |
-| `CHANGES.md has no '## vX.Y.Z' section` | write it first |
+| `claude did not write a '## vX.Y.Z' section` | read `ai/changes-vX.Y.Z-questions.md` for why (usually a section for an untagged version); fix that, run `prepare` again |
 | `... main has commits that develop lacks` | merge `main` into `develop`, push, test again |
 | `... has a vX.Y.Z tag ... not at its develop` | a tag with this version already exists elsewhere; look before doing anything |
 | `... does not build on its own` | fix the build; the `go.mod` changes are left uncommitted to look at |
