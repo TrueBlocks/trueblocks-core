@@ -160,7 +160,7 @@ check_repo() {
     # A prepare that stopped after writing VERSION leaves it changed to the
     # new version, and cmake may have copied it into goMaker's VERSION. With
     # nothing else changed, a rerun carries on from there.
-    if [ "$mode" = version-ok ] && [ "$(tr -d '[:space:]' < "$p/VERSION" 2>/dev/null)" = "$VER" ] \
+    if [ "$mode" = version-ok ] && [ -f "$p/VERSION" ] && [ "$(tr -d '[:space:]' < "$p/VERSION")" = "$VER" ] \
         && { { [ "$p" = "." ] && [ -z "$(printf '%s\n' "$dirty" | grep -v -x -e ' M VERSION' -e ' M dev-tools/goMaker')" ] \
                  && git diff --quiet --ignore-submodules=dirty -- dev-tools/goMaker; } \
           || { [ "$p" = dev-tools/goMaker ] && [ "$dirty" = " M VERSION" ]; }; }; then
