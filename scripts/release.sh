@@ -155,7 +155,16 @@ check_repo() {
     have="$(git -C "$p" branch --show-current)"
     [ "$have" = "$WORK_BRANCH" ] || die "$n is on '$have', not '$WORK_BRANCH'"
     [ "$p" = "." ] && [ "$mode" = ahead-ok ] && ignore="--ignore-submodules=all"
-    [ -z "$(git -C "$p" status --porcelain $ignore)" ] || die "$n has uncommitted or untracked files"
+    local dirty
+    dirty="$(git -C "$p" status --porcelain $ignore)"
+    # A prepare that stopped after writing VERSION leaves it changed to the
+    # new version and nothing else: a rerun carries on from there.
+    if [ "$p" = "." ] && [ "$mode" = version-ok ] && [ "$dirty" = " M VERSION" ] \
+        && [ "$(tr -d '[:space:]' < "$ROOT/VERSION")" = "$VER" ]; then
+        say "  note: VERSION already says $VER (from a run that stopped); carrying on"
+        dirty=""
+    fi
+    [ -z "$dirty" ] || die "$n has uncommitted or untracked files"
     git -C "$p" fetch -q origin || die "could not fetch $n from GitHub"
     git -C "$p" show-ref --verify -q "refs/remotes/origin/$WORK_BRANCH" \
         || die "$n has no $WORK_BRANCH branch on GitHub"
@@ -304,13 +313,17 @@ do_prepare() {
     done
     gh auth status > /dev/null 2>&1 || die "gh is not logged in (run: gh auth login)"
     [ -d "$ROOT/build" ] || die "there is no build folder (run cmake ../src in build/ first)"
+    # A build folder made by a cmake that has since been removed or upgraded
+    # fails here, before anything is changed, rather than after VERSION is set.
+    make -C "$ROOT/build" cmake_check_build_system > /dev/null 2>&1 \
+        || die "build/ does not work with this machine's cmake (in build/, run: cmake ../src)"
 
     check_newer_than_last_tag
 
     say "Checking every repo (this fetches from GitHub)..."
     local p
     for p in "${REPO_PATHS[@]}"; do
-        check_repo "$p"
+        check_repo "$p" version-ok
         local lt rt
         lt="$(local_tag_commit "$p")"
         rt="$(remote_tag_commit "$p")"
