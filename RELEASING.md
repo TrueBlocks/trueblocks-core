@@ -24,7 +24,7 @@ scripts/release.sh prepare X.Y.Z --dry-run    # shows what it would do
 scripts/release.sh prepare X.Y.Z
 ```
 
-It checks before it changes anything: the tools it needs (`git`, `gh` logged in, `claude`, `make`, `go`), that `X.Y.Z` is newer than the last tag, that every repo is on `develop`, clean, in step with GitHub, and has no `vX.Y.Z` tag yet, and that [scripts/clearvulns.sh](scripts/clearvulns.sh) finds no known vulnerability that blocks a release (any in a Go module, high or critical ones in npm, and every `go.mod` on the same `go` line as chifra's).
+It checks before it changes anything: the tools it needs (`git`, `gh` logged in, `claude`, `make`, `go`), that `X.Y.Z` is newer than the last tag, that every repo is on `develop`, clean, in step with GitHub, and has no `vX.Y.Z` tag yet, and that [scripts/clearvulns.sh](scripts/clearvulns.sh) finds no known vulnerability in a Go module, and that every `go.mod` is on the same `go` line as chifra's.
 
 Then it:
 

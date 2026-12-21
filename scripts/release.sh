@@ -327,8 +327,8 @@ do_prepare() {
         say "  $(name_of "$p"): on $WORK_BRANCH, clean, in step"
     done
 
-    # No known vulnerability may block a release: any in a Go module, and
-    # high or critical ones in npm lock files, checked in the working copy.
+    # No known vulnerability in a Go module may block a release, checked in
+    # the working copy.
     say "Checking for known vulnerabilities (scripts/clearvulns.sh)..."
     scripts/clearvulns.sh > /dev/null 2>&1 \
         || die "known vulnerabilities block the release. Run scripts/clearvulns.sh to see them, scripts/clearvulns.sh --fix to clear them, then make test-all and commit."

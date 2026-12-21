@@ -3,7 +3,6 @@ title: "TrueBlocks Applications (mini-dApps)"
 description: "TrueBlocks mini-dApps for blockchain analysis"
 lead: "Get perfectly private, super fast local desktop applications giving you direct, permissionless access to any blockchain. Know what's happening without anyone knowing you know."
 date: 2025-11-09T00:00:00-00:00
-draft: true
 ---
 
 <div class="app-section">

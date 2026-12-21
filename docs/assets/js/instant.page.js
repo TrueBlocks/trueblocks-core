@@ -1,1 +1,1 @@
-import 'instant.page';
+import '../vendor/instant.page/instantpage.js';

@@ -1,12 +1,12 @@
-import hljs from 'highlight.js/lib/core';
+import hljs from '../vendor/highlight.js/lib/core.js';
 
-import javascript from 'highlight.js/lib/languages/javascript';
-import json from 'highlight.js/lib/languages/json';
-import bash from 'highlight.js/lib/languages/bash';
-import xml from 'highlight.js/lib/languages/xml';
-import ini from 'highlight.js/lib/languages/ini';
-import yaml from 'highlight.js/lib/languages/yaml';
-import markdown from 'highlight.js/lib/languages/markdown';
+import javascript from '../vendor/highlight.js/lib/languages/javascript.js';
+import json from '../vendor/highlight.js/lib/languages/json.js';
+import bash from '../vendor/highlight.js/lib/languages/bash.js';
+import xml from '../vendor/highlight.js/lib/languages/xml.js';
+import ini from '../vendor/highlight.js/lib/languages/ini.js';
+import yaml from '../vendor/highlight.js/lib/languages/yaml.js';
+import markdown from '../vendor/highlight.js/lib/languages/markdown.js';
 
 hljs.registerLanguage('javascript', javascript);
 hljs.registerLanguage('json', json);
@@ -18,7 +18,7 @@ hljs.registerLanguage('yaml', yaml);
 hljs.registerLanguage('md', markdown);
 
 document.addEventListener('DOMContentLoaded', () => {
-  document.querySelectorAll('pre code:not(.language-mermaid)').forEach((block) => {
+  document.querySelectorAll('pre code').forEach((block) => {
     hljs.highlightElement(block);
   });
 });

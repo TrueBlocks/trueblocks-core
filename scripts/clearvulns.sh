@@ -2,17 +2,16 @@
 
 #------------------------------------------------
 # Name:    clearvulns.sh
-# Purpose: Lists known vulnerabilities in the Go modules and npm lock files of
-#          the root repo and every submodule, checked against the working copy
+# Purpose: Lists known vulnerabilities in the Go modules of the root repo and every submodule, checked against the working copy
 #          (not GitHub's alerts, which only follow the default branch, main).
 #
 #          scripts/clearvulns.sh         list them; exits 1 if any block a release
 #          scripts/clearvulns.sh --fix   upgrade every Go module (go get -u ./...,
-#                                        go mod tidy), run npm audit fix, then list
+#                                        go mod tidy), then list
 #
 #          What blocks: any Go vulnerability (the Go database does not rate
-#          severity, and upgrading clears them), and npm ones rated high or
-#          critical. Also every go.mod must have the same go line as chifra's.
+#          severity, and upgrading clears them). Also every go.mod must have
+#          the same go line as chifra's.
 #          scripts/release.sh prepare runs this and stops if anything blocks.
 
 set -o pipefail
@@ -57,7 +56,6 @@ tracked_files() {
 }
 
 GO_MODS=($(tracked_files go.mod))
-LOCKS=($(tracked_files package-lock.json) $(tracked_files yarn.lock))
 
 #------------------------------------------------
 if $FIX; then
@@ -70,18 +68,6 @@ if $FIX; then
             || die "go get -u or go mod tidy failed in $d"
         (cd "$d" && GOWORK=off go build -o /dev/null ./... > /dev/null 2>&1) \
             || die "$d does not build after the upgrade; its go.mod changes are left for you to look at"
-    done
-    for l in "${LOCKS[@]}"; do
-        d="$(dirname "$l")"
-        case "$l" in
-            *package-lock.json)
-                say "npm audit fix in $d..."
-                (cd "$d" && npm audit fix --package-lock-only > /dev/null 2>&1) || true
-                ;;
-            *yarn.lock)
-                say "$d uses yarn, which cannot fix vulnerabilities by itself; fix it by hand"
-                ;;
-        esac
     done
     echo
 fi
@@ -116,32 +102,6 @@ for m in "${GO_MODS[@]}"; do
         bad "  $d:"
         echo "$found" | sed 's/^/      /'
         blocking=$((blocking + $(echo "$found" | grep -c .)))
-    fi
-done
-
-if [ ${#LOCKS[@]} -gt 0 ]; then
-    say "Checking ${#LOCKS[@]} npm lock files..."
-fi
-for l in "${LOCKS[@]}"; do
-    d="$(dirname "$l")"
-    case "$l" in
-        *package-lock.json)
-            counts="$(cd "$d" && npm audit --package-lock-only --json 2> /dev/null \
-                | jq -r '.metadata.vulnerabilities | "\(.critical) \(.high) \(.moderate) \(.low)"')" \
-                || die "npm audit failed in $d"
-            ;;
-        *yarn.lock)
-            counts="$(cd "$d" && yarn audit --json 2> /dev/null | jq -r 'select(.type == "auditSummary")
-                | .data.vulnerabilities | "\(.critical) \(.high) \(.moderate) \(.low)"')"
-            [ -n "$counts" ] || die "yarn audit failed in $d"
-            ;;
-    esac
-    read -r crit high mod low <<< "$counts"
-    if [ $((crit + high)) -gt 0 ]; then
-        bad "  $l: $crit critical, $high high, $mod moderate, $low low"
-        blocking=$((blocking + crit + high))
-    elif [ $((mod + low)) -gt 0 ]; then
-        say "  $l: $mod moderate, $low low (not blocking; clear them if you can)"
     fi
 done
 

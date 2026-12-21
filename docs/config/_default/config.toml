@@ -21,6 +21,10 @@ ignoreFiles = [
 [pagination]
 pagerSize = 10
 
+# Hugo refuses .html files under content/ by default; content/api/index.html is one
+[security]
+  allowContent = ['.*']
+
 # add redirects/headers
 [outputs]
 home = ["HTML", "RSS"]
@@ -72,30 +76,6 @@ rel  = "sitemap"
   blog = "/blog/:title/"
 
 [module]
-  [[module.mounts]]
-    source = "node_modules/@hyas/doks/archetypes"
-    target = "archetypes"
-#  [[module.mounts]]
-#    source = "node_modules/@hyas/doks/assets"
-#    target = "assets"
-#  [[module.mounts]]
-#    source = "node_modules/@hyas/doks/content"
-#    target = "content"
-  [[module.mounts]]
-    source = "node_modules/@hyas/doks/data"
-    target = "data"
-#  [[module.mounts]]
-#    source = "node_modules/@hyas/doks/layouts"
-#    target = "layouts"
-  [[module.mounts]]
-    source = "node_modules/@hyas/doks/static"
-    target = "static"
-  [[module.mounts]]
-    source = "node_modules/flexsearch"
-    target = "assets/js/vendor/flexsearch"
-  [[module.mounts]]
-    source = "node_modules/katex"
-    target = "assets/js/vendor/katex"
   [[module.mounts]]
     source = "assets"
     target = "assets"

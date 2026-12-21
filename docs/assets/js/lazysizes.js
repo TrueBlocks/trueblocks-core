@@ -1,1 +1,1 @@
-import 'lazysizes';
+import '../vendor/lazysizes/lazysizes.js';
