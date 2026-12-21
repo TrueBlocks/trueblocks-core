@@ -364,9 +364,13 @@ do_prepare() {
         printf '%s\n' "$VER" > VERSION
     fi
 
-    say "Running make generate and make in build/ (this takes a while)..."
+    # This exact order builds everything properly; do not shorten it.
+    say "Running make and make generate in build/ (this takes a while)..."
+    run make -C build -j 12
     run make -C build generate
-    run make -C build
+    run make -C build generate
+    run make -C build -j 12
+    run make -C build generate
 
     $DRY_RUN || check_version_files
 
