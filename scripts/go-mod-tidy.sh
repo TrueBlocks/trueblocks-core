@@ -15,7 +15,7 @@ REPO_ROOT="$(git rev-parse --show-toplevel)"
 cd "$REPO_ROOT"
 
 #------------------------------------------------
-find . -type f -name 'go.mod' | while read -r modfile; do
+find . -path ./ai -prune -o -type f -name 'go.mod' -print | while read -r modfile; do
     moddir=$(dirname "$modfile")
     echo -e "  ${CYAN}[go-mod-tidy]${NC} $moddir"
     cd "$moddir" ; go mod tidy ; cd - >/dev/null

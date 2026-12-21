@@ -1,5 +1,5 @@
 # Go Version
-FROM golang:1.25.1-bookworm
+FROM golang:1.26.12-bookworm
 
 # Declare build arguments so they're visible inside the Dockerfile
 ARG repo

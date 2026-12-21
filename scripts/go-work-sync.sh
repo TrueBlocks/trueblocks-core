@@ -40,13 +40,13 @@ GO_WORK_FILE="go.work"
 rm -f "$GO_WORK_FILE"
 if [ ! -f "$GO_WORK_FILE" ]; then
     echo "// Go Version" > "$GO_WORK_FILE"
-    echo "go 1.25.1" >> "$GO_WORK_FILE"
+    echo "go 1.26.12" >> "$GO_WORK_FILE"
 fi
 
 #------------------------------------------------
 # Find all go.mod files and add their directories to go.work
 echo -e "${BLUE}[go-work-sync]${NC} Updating module dependencies..."
-find . -type f -name 'go.mod' | while read -r modfile; do
+find . -path ./ai -prune -o -type f -name 'go.mod' -print | while read -r modfile; do
     moddir=$(dirname "$modfile")
     go work use "$moddir"
 
