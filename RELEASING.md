@@ -38,7 +38,6 @@ Then it:
 | --- | --- |
 | `chifra/pkg/version/string.go` (`LibraryVersion`) | `make generate` |
 | `docs/content/api/openapi.yaml` | `make generate` |
-| `sdk/typescript/package.json` | `make generate` |
 | `dev-tools/goMaker/VERSION` | `make` |
 | the `go.mod` files' requirements on chifra and the sdk | `publish` |
 
@@ -71,7 +70,6 @@ For the root, step 1 points its own go.mod files (such as `dev-tools/freshenKnow
 
 - `publish` opens the GitHub run that builds the release, waits for it, and then opens the release page (Ctrl-C only stops the waiting). If it cannot find the run, it opens the list of release runs instead. The run uses GoReleaser, which builds chifra for Linux, macOS and Windows on amd64 and arm64.
 - On the [releases page](https://github.com/TrueBlocks/trueblocks-core/releases), check the title (`vX.Y.Z - Release Name - Short Name`), the notes (from `docs/releases/vX.Y.Z.md`) and the six downloads, each holding a `chifra` program.
-- Optional: publish the TypeScript SDK to npm with `cd sdk && make publish`. Decide first; it is public and not easily undone.
 
 ## What goes wrong, and what to do
 

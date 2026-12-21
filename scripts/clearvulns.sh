@@ -38,9 +38,6 @@ esac
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT" || die "cannot enter $ROOT"
 
-# Retired, so never checked or fixed (#4142)
-SKIP_RE='^sdk/typescript/'
-
 #------------------------------------------------
 command -v go > /dev/null || die "go is not installed"
 command -v jq > /dev/null || die "jq is not installed"
@@ -48,7 +45,7 @@ command -v govulncheck > /dev/null \
     || die "govulncheck is not installed (run: go install golang.org/x/vuln/cmd/govulncheck@latest)"
 
 # tracked_files pattern: files of that name tracked by the root or a submodule,
-# as paths from the root, never under ai/ and never under SKIP_RE
+# as paths from the root, never under ai/
 tracked_files() {
     local name="$1" r
     {
@@ -56,7 +53,7 @@ tracked_files() {
         for r in $(git submodule status | awk '{print $2}'); do
             git -C "$r" ls-files -- "*$name" | sed "s|^|$r/|"
         done
-    } | grep -E "(^|/)$name\$" | grep -v -e '^ai/' -e '/node_modules/' | grep -Ev "$SKIP_RE" | sort
+    } | grep -E "(^|/)$name\$" | grep -v -e '^ai/' -e '/node_modules/' | sort
 }
 
 GO_MODS=($(tracked_files go.mod))

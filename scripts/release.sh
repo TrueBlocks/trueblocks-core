@@ -188,8 +188,6 @@ check_version_files() {
         || die "VERSION does not say $VER"
     grep -q "\"GHC-TrueBlocks//$VER\"" chifra/pkg/version/string.go \
         || die "chifra/pkg/version/string.go does not say $VER"
-    grep -q "\"version\": \"$VER\"" sdk/typescript/package.json \
-        || die "sdk/typescript/package.json does not say $VER"
     [ "$(tr -d '[:space:]' < dev-tools/goMaker/VERSION)" = "$VER" ] \
         || die "dev-tools/goMaker/VERSION does not say $VER"
 }

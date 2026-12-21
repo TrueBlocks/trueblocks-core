@@ -56,5 +56,4 @@ py-ext/dist/
 *.egg-info
 
 node_modules
-sdk/typescript/dist
 .claude/
