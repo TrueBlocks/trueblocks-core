@@ -329,6 +329,12 @@ do_prepare() {
         say "  $(name_of "$p"): on $WORK_BRANCH, clean, in step"
     done
 
+    # No known vulnerability may block a release: any in a Go module, and
+    # high or critical ones in npm lock files, checked in the working copy.
+    say "Checking for known vulnerabilities (scripts/clearvulns.sh)..."
+    scripts/clearvulns.sh > /dev/null 2>&1 \
+        || die "known vulnerabilities block the release. Run scripts/clearvulns.sh to see them, scripts/clearvulns.sh --fix to clear them, then make test-all and commit."
+
     # A build folder made by a cmake that has since been removed or upgraded
     # fails here, before anything is changed, rather than after VERSION is set.
     # It runs after the repo checks because it may re-run cmake, which copies

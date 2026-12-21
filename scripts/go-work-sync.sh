@@ -50,8 +50,9 @@ find . -path ./ai -prune -o -type f -name 'go.mod' -print | while read -r modfil
     moddir=$(dirname "$modfile")
     go work use "$moddir"
 
-    echo "    Updated $moddir/go.mod"
     cd "$moddir" || exit
+    # Remember go.mod and go.sum, to report the folder only if they change
+    before="$(cat go.mod go.sum 2> /dev/null | cksum)"
 
     if [ "$moddir" = "./sdk" ]; then isSdk=true; else isSdk=false; fi
     if [ "$moddir" = "./chifra" ]; then isChifra=true; else isChifra=false; fi
@@ -87,6 +88,9 @@ find . -path ./ai -prune -o -type f -name 'go.mod' -print | while read -r modfil
     fi
 
     go mod tidy >/dev/null 2>&1
+    if [ "$(cat go.mod go.sum 2> /dev/null | cksum)" != "$before" ]; then
+        echo "    Updated $moddir/go.mod"
+    fi
     cd - > /dev/null
 done
 
