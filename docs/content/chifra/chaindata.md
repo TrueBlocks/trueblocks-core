@@ -53,6 +53,7 @@ Flags:
   -B, --topic strings     for the --logs option only, filter logs to show only those with this topic(s)
   -i, --withdrawals       export the withdrawals from the block as opposed to the block data
   -a, --articulate        for the --logs option only, articulate the retrieved data if ABIs can be found
+      --strict            with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
   -U, --count             display only the count of appearances for --addrs or --uniq
   -X, --cache_txs         force a write of the block's transactions to the cache (slow)
   -R, --cache_traces      force a write of the block's traces to the cache (slower)
@@ -122,6 +123,7 @@ Arguments:
 
 Flags:
   -a, --articulate        articulate the retrieved data if ABIs can be found
+      --strict            with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
   -t, --traces            include the transaction's traces in the results
   -u, --uniq              display a list of uniq addresses found in the transaction
   -f, --flow string       for the uniq option only, export only from or to (including trace from or to)
@@ -187,6 +189,7 @@ Arguments:
 
 Flags:
   -a, --articulate   articulate the retrieved data if ABIs can be found
+      --strict       with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
   -o, --cache        force the results of the query into the cache
   -D, --decache      removes related items from the cache
   -x, --fmt string   export format, one of [none|json*|txt|csv]
@@ -232,6 +235,7 @@ Flags:
   -m, --emitter strings   filter logs to show only those logs emitted by the given address(es)
   -B, --topic strings     filter logs to show only those with this topic(s)
   -a, --articulate        articulate the retrieved data if ABIs can be found
+      --strict            with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
   -o, --cache             force the results of the query into the cache
   -D, --decache           removes related items from the cache
   -x, --fmt string        export format, one of [none|json*|txt|csv]
@@ -280,6 +284,7 @@ Arguments:
 
 Flags:
   -a, --articulate      articulate the retrieved data if ABIs can be found
+      --strict          with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
   -f, --filter string   call the node's trace_filter routine with bang-separated filter
   -U, --count           display only the number of traces for the transaction (fast)
   -H, --ether           specify value in ether

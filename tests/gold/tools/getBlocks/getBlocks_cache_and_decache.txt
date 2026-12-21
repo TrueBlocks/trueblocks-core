@@ -23,7 +23,7 @@ Flags:
   -B, --topic strings     for the --logs option only, filter logs to show only those with this topic(s)
   -i, --withdrawals       export the withdrawals from the block as opposed to the block data
   -a, --articulate        for the --logs option only, articulate the retrieved data if ABIs can be found
-      --strict            with --articulate, decode with each contract's own verified ABI first, falling back to known definitions (hidden)
+      --strict            with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
   -U, --count             display only the count of appearances for --addrs or --uniq
   -X, --cache_txs         force a write of the block's transactions to the cache (slow)
   -R, --cache_traces      force a write of the block's traces to the cache (slower)

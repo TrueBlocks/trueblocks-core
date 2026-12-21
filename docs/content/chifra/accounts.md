@@ -118,6 +118,7 @@ Flags:
   -b, --balances            traverse the transaction history and show each change in ETH balances
   -i, --withdrawals         export withdrawals for the given address
   -a, --articulate          articulate transactions, traces, logs, and outputs
+      --strict              with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
   -R, --cache_traces        force the transaction's traces into the cache
   -U, --count               for --appearances mode only, display only the count of records
   -c, --first_record uint   the first record to process
@@ -321,8 +322,18 @@ for ABIs, sequentially, in the following locations:
 
 Sourcify needs no API key. An Etherscan key is optional, but it may find more contracts, since some
 are verified on one service and not the other. If neither has the ABI on the chain you are using,
-both are asked about the same address on mainnet. A contract neither has is remembered and not
-asked about again; `chifra abis --decache` forgets those.
+both are asked about the same address on mainnet.
+
+When no source has a contract's ABI, chifra saves a "no ABI" note in its place, so it does not ask
+again. The note names the sources that said no, and only a source not named is ever asked:
+
+- notes saved by older versions of chifra, when Etherscan was the only source, are asked of Sourcify
+  once;
+- if you add an Etherscan key later, Etherscan is asked once about every note that does not name it.
+
+`chifra abis --decache` with no addresses removes every "no ABI" note on the chain; with addresses,
+it removes the saved ABI (or note) for each one. `--clean` does the same. Both ask "are you sure?"
+before removing anything, so a script that runs them must answer the question. The API does not ask.
 
 While this tool may be used from the command line, its primary purpose is in support of
 the `--articulate` option for tools such as `chifra export` and `chifra logs`.
@@ -383,6 +394,14 @@ Links:
 ### further information
 
 Without the --verbose option, the result is a compacted form of the ABI. Add --verbose for full details.
+
+**What chifra tells Sourcify and Etherscan.** Each request names the client as
+`chifra/<version> (+https://trueblocks.io)`, as Sourcify's fair-use rules ask, so these services
+can tell that a request came from chifra and which version.
+
+**Pacing and limits.** chifra sends at most 5 requests a second to Etherscan and 10 a second to
+Sourcify. When a service says it is being asked too fast, chifra slows down and tries again, up to
+four times. Any single request that takes longer than 20 seconds is treated as a failure.
 
 The `chifra abis --find` option scans the cross product of two sets. The first set contains more than 100,000 function and event
 names. The second set contains approximately 700 function signatures. The cross product of these two sets creates 70,000,000

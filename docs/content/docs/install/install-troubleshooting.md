@@ -140,10 +140,11 @@ The format of that file is documented [TODO: PLACE_HOLDER](#).
 
 #### How do I add a EtherScan key?
 
-Some small part of TrueBlocks requires an EtherScan API key. In particular
-this is the [`--articulate` option](/chifra/chaindata/). We are working
-hard to remove this centralized dependency, but in the mean time you
-may get a warning of a missing key.
+An Etherscan API key is optional. The [`--articulate` option](/chifra/chaindata/)
+and [`chifra abis`](/chifra/accounts/#chifra-abis) look for ABIs on Sourcify first,
+which needs no key, and then on Etherscan if you have a key. Adding a key may
+find more contracts, since some are verified on one service and not the other.
+[`chifra slurp`](/chifra/other/#chifra-slurp) does need a key for the provider it uses.
 
 Here’s an example of a remote RPC for Infura and an EtherScan API key.
 ***Warning: see the note below***

@@ -382,6 +382,14 @@ paths:
           explode: true
           schema:
             type: boolean
+        - name: strict
+          description: with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
+          required: false
+          style: form
+          in: query
+          explode: true
+          schema:
+            type: boolean
         - name: cacheTraces
           description: force the transaction's traces into the cache
           required: false
@@ -1315,6 +1323,14 @@ paths:
           explode: true
           schema:
             type: boolean
+        - name: strict
+          description: with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
+          required: false
+          style: form
+          in: query
+          explode: true
+          schema:
+            type: boolean
         - name: count
           description: display only the count of appearances for --addrs or --uniq
           required: false
@@ -1444,6 +1460,14 @@ paths:
               format: tx_id
         - name: articulate
           description: articulate the retrieved data if ABIs can be found
+          required: false
+          style: form
+          in: query
+          explode: true
+          schema:
+            type: boolean
+        - name: strict
+          description: with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
           required: false
           style: form
           in: query
@@ -1654,6 +1678,14 @@ paths:
           explode: true
           schema:
             type: boolean
+        - name: strict
+          description: with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
+          required: false
+          style: form
+          in: query
+          explode: true
+          schema:
+            type: boolean
         - name: chain
           description: the chain to use
           required: false
@@ -1791,6 +1823,14 @@ paths:
           explode: true
           schema:
             type: boolean
+        - name: strict
+          description: with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
+          required: false
+          style: form
+          in: query
+          explode: true
+          schema:
+            type: boolean
         - name: chain
           description: the chain to use
           required: false
@@ -1890,6 +1930,14 @@ paths:
               format: tx_id
         - name: articulate
           description: articulate the retrieved data if ABIs can be found
+          required: false
+          style: form
+          in: query
+          explode: true
+          schema:
+            type: boolean
+        - name: strict
+          description: with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
           required: false
           style: form
           in: query
@@ -2239,6 +2287,14 @@ paths:
             type: string
         - name: articulate
           description: for commands only, articulate the retrieved data if ABIs can be found
+          required: false
+          style: form
+          in: query
+          explode: true
+          schema:
+            type: boolean
+        - name: strict
+          description: with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
           required: false
           style: form
           in: query
@@ -3046,6 +3102,14 @@ paths:
             type: boolean
         - name: articulate
           description: articulate the retrieved data if ABIs can be found
+          required: false
+          style: form
+          in: query
+          explode: true
+          schema:
+            type: boolean
+        - name: strict
+          description: with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
           required: false
           style: form
           in: query

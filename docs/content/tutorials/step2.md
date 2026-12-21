@@ -109,7 +109,7 @@ chifra when 2001001                                                       # by b
 <!-- chifra when 1664656944                                                    # by timestmap
 chifra when 2022-10-01T20:42:24                                           # by date -->
 chifra when 2000000-4000000:weekly                                        # time period ranges
-chifra abis --chain mainnet 0x6b175474e89094c44da98b954eedeac495271d0f    # requires an Etherscan key
+chifra abis --chain mainnet 0x6b175474e89094c44da98b954eedeac495271d0f    # no key needed; an Etherscan key may find more
 ```
 
 ### What's next?

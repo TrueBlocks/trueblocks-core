@@ -21,7 +21,7 @@ Flags:
                          One or more of [ ext | int | token | nfts | 1155 | miner | uncles | withdrawals | some | all ]
   -p, --appearances      show only the blocknumber.tx_id appearances of the exported transactions
   -a, --articulate       articulate the retrieved data if ABIs can be found
-      --strict           with --articulate, decode with each contract's own verified ABI first, falling back to known definitions (hidden)
+      --strict           with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
   -S, --source string    the source of the slurped data
                          One of [ etherscan | covalent | alchemy ] (default "etherscan")
   -U, --count            for --appearances mode only, display only the count of records

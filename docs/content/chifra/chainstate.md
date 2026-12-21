@@ -54,6 +54,7 @@ Flags:
   -l, --call               write-only call (a query) to a smart contract
   -d, --calldata string    for commands (--call or --send), provides the call data (in various forms) for the command (may be empty for --send)
   -a, --articulate         for commands only, articulate the retrieved data if ABIs can be found
+      --strict             with --articulate, decode with each contract's own verified ABI first, falling back to known definitions
   -r, --proxy_for string   for commands only, redirects calls to this implementation
   -H, --ether              specify value in ether
   -o, --cache              force the results of the query into the cache
