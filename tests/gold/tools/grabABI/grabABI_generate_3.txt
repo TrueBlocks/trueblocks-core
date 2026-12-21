@@ -1,6 +1,6 @@
-chifra abis  --encode --"function accept_these_ask_requests_and_b_u_y(uint[] _keys, uint[] _token_amounts, uint[] _dollar_prices) external not_paused payable " --fmt csv
-TEST[DATE|TIME] Encode:  --function accept_these_ask_requests_and_b_u_y(uint[] _keys, uint[] _token_amounts, uint[] _dollar_prices) external not_paused payable 
+chifra abis  --encode 'function acceptTheseAskRequestsAndBUY(uint[] _keys, uint[] _tokenAmounts, uint[] _dollarPrices) external notPaused payable ' --fmt csv
+TEST[DATE|TIME] Encode:  function acceptTheseAskRequestsAndBUY(uint[] _keys, uint[] _tokenAmounts, uint[] _dollarPrices) external notPaused payable 
 TEST[DATE|TIME] Caps:  cache,decache
 TEST[DATE|TIME] Format:  csv
 encoding,type,name,signature
-0xe6066f4e,function,accept_these_ask_requests_and_b_u_y,"accept_these_ask_requests_and_b_u_y(uint256[],uint256[],uint256[])"
+0x9775fc80,function,acceptTheseAskRequestsAndBUY,"acceptTheseAskRequestsAndBUY(uint256[],uint256[],uint256[])"

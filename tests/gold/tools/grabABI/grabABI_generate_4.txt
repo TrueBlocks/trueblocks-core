@@ -1,13 +1,13 @@
-chifra abis  --encode --"function why_change_caps(uint[] _keys, uint[] _token_amounts, uint[] _dollar_prices) external not_paused payable " --fmt json
-TEST[DATE|TIME] Encode:  --function why_change_caps(uint[] _keys, uint[] _token_amounts, uint[] _dollar_prices) external not_paused payable 
+chifra abis  --encode 'function whyChangeCaps(uint[] _keys, uint[] _tokenAmounts, uint[] _dollarPrices) external notPaused payable ' --fmt json
+TEST[DATE|TIME] Encode:  function whyChangeCaps(uint[] _keys, uint[] _tokenAmounts, uint[] _dollarPrices) external notPaused payable 
 TEST[DATE|TIME] Caps:  cache,decache
 TEST[DATE|TIME] Format:  json
 {
   "data": [
     {
-      "encoding": "0xd0e59611",
-      "name": "why_change_caps",
-      "signature": "why_change_caps(uint256[],uint256[],uint256[])",
+      "encoding": "0xa07b5131",
+      "name": "whyChangeCaps",
+      "signature": "whyChangeCaps(uint256[],uint256[],uint256[])",
       "stateMutability": "",
       "type": "function"
     }
