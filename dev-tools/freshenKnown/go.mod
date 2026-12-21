@@ -3,7 +3,7 @@ module github.com/TrueBlocks/trueblocks-core/dev-tools/freshenKnown
 go 1.26.12
 
 require (
-	github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.1
+	github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.2
 	github.com/ethereum/go-ethereum v1.17.11
 )
 
