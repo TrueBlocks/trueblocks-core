@@ -52,6 +52,13 @@ its entries in the new section where the commits back them up, and say so in the
   first use and what that costs in time. If anything must be done by hand, also add a
   "## How to migrate to {{TAG}}" entry to MIGRATIONS.md, above the newest existing one; otherwise
   leave MIGRATIONS.md alone and write "Nothing must be done by hand" in Upgrading.
+- Mark the changes that already shipped in a tag-only release. Every tag after {{LAST_TAG}}
+  (`git tag -l`) is a tag-only release: it had no section of its own, so its changes are in this
+  one. For each entry, find the earliest tag that holds any of its commits
+  (`git tag -l --contains <commit> | sort -V | head -1`, or `git -C <repo> tag -l --contains <commit>`
+  for a submodule's commit). If that tag is a tag-only release, append a space and `(vX.Y.Z).` after
+  the entry's last period, for example `Fixes the retry loop in chifra blocks (#1234). (v6.9.1).`
+  Entries first shipped in {{TAG}} get no marker, and neither does the summary paragraph.
 - Leave out purely internal changes (refactors, test-only changes, chores) unless they change
   behavior.
 - Use only facts from the commits, issues and diffs. Never guess. Where a commit is unclear, leave

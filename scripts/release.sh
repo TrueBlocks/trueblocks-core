@@ -489,7 +489,7 @@ write_notes() {
     anchor="$(echo "$section" | head -1 | sed -e 's/^## //' | tr '[:upper:]' '[:lower:]' \
         | sed -e 's/[^a-z0-9 -]//g' -e 's/ /-/g')"
     link="https://github.com/TrueBlocks/trueblocks-core/blob/$TAG/CHANGES.md#$anchor"
-    system_prompt="You write the GitHub release notes for TrueBlocks $TAG. The input is this release's section of CHANGES.md. Write a short summary in Markdown for people deciding whether to upgrade: one opening sentence, then at most eight bullets with the changes that matter most to users. Call out breaking changes first, marked **Breaking**. Use only facts stated in the input; never add, guess or embellish. No heading, no link, no thanks, no closing remarks. Output only the notes."
+    system_prompt="You write the GitHub release notes for TrueBlocks $TAG. The input is this release's section of CHANGES.md. Write a short summary in Markdown for people deciding whether to upgrade: one opening sentence, then at most eight bullets with the changes that matter most to users. Call out breaking changes first, marked **Breaking**. Use only facts stated in the input; never add, guess or embellish. Some entries end in a version marker such as (v6.9.1).; leave those markers out. No heading, no link, no thanks, no closing remarks. Output only the notes."
 
     if [ -e "$NOTES" ]; then
         say "$NOTES already exists; keeping it as it is."
