@@ -440,16 +440,23 @@ do_prepare() {
         return
     fi
 
-    say "These files changed:"
     local changed=0
     for p in "${REPO_PATHS[@]}"; do
         if [ -n "$(git -C "$p" status --porcelain)" ]; then
+            [ "$changed" = 1 ] || say "These files changed:"
             changed=1
             echo "  == $(name_of "$p")"
             git -C "$p" status --short | sed 's/^/     /'
         fi
     done
-    [ "$changed" = 1 ] || die "nothing changed, which should not happen after a version change"
+    if [ "$changed" = 0 ]; then
+        # A rerun after a finished prepare: the version, the build, CHANGES.md
+        # and the notes are all committed already.
+        echo
+        ok "$TAG is already prepared; nothing to commit."
+        prepare_next_steps
+        return
+    fi
 
     read -p "Commit and push these on $WORK_BRANCH? (y/N): " -n 1 -r
     echo
@@ -468,10 +475,14 @@ do_prepare() {
     ok "  pushed the root repo"
 
     echo
-    ok "Prepared $TAG. Next:"
-    echo "  1. Read and fix $NOTES (commit and push your edits)."
-    echo "  2. Run make test-all in build/ and review the gold files; commit and push them."
-    echo "  3. Run: scripts/release.sh publish $VER \"Release Name - Short Name\""
+    ok "Prepared $TAG."
+    prepare_next_steps
+}
+
+prepare_next_steps() {
+    say "Next:"
+    echo "  1. Run make test-all in build/ and review the gold files; commit and push them."
+    echo "  2. Run: scripts/release.sh publish $VER \"Release Name - Short Name\""
 }
 
 #================================================
