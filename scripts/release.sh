@@ -253,17 +253,22 @@ write_changes_section() {
     mkdir -p "$(dirname "$QUESTIONS")"
     mig_before="$(git hash-object MIGRATIONS.md)"
 
+    # The git rules name each submodule folder exactly. A "*" before the git
+    # subcommand (git -C * log *) would also approve options slipped in there,
+    # such as -c or --exec-path, which can run any command.
+    local rules=("Read" "Grep" "Glob" "$edit_rule" "Edit(./MIGRATIONS.md)" "Edit(./$QUESTIONS)"
+        "Bash(git log *)" "Bash(git diff *)" "Bash(git show *)"
+        "Bash(git tag -l)" "Bash(git tag -l *)" "Bash(git rev-parse *)" "Bash(git submodule status)"
+        "Bash(gh issue list *)" "Bash(gh issue view *)"
+        "Bash(grep *)" "Bash(head *)" "Bash(tail *)" "Bash(wc *)" "Bash(sort *)")
+    local p
+    for p in "${SUBMODULES[@]}"; do
+        rules+=("Bash(git -C $p log *)" "Bash(git -C $p diff *)" "Bash(git -C $p show *)"
+            "Bash(git -C $p tag -l)" "Bash(git -C $p tag -l *)" "Bash(git -C $p rev-parse *)")
+    done
+
     say "Asking claude to write the '## $TAG' section of $CHANGES (this takes several minutes)..."
-    reply="$(claude -p "$prompt" --no-session-persistence \
-        --allowedTools "Read" "Grep" "Glob" "$edit_rule" "Edit(./MIGRATIONS.md)" \
-            "Write(./$QUESTIONS)" "Edit(./$QUESTIONS)" \
-            "Bash(git log *)" "Bash(git -C * log *)" \
-            "Bash(git diff *)" "Bash(git -C * diff *)" \
-            "Bash(git show *)" "Bash(git -C * show *)" \
-            "Bash(git tag -l *)" "Bash(git -C * tag -l *)" "Bash(git tag -l)" \
-            "Bash(git submodule status)" "Bash(git rev-parse *)" "Bash(git -C * rev-parse *)" \
-            "Bash(gh issue list *)" "Bash(gh issue view *)" \
-            "Bash(grep *)" "Bash(head *)" "Bash(tail *)" "Bash(wc *)" "Bash(sort *)" \
+    reply="$(claude -p "$prompt" --no-session-persistence --allowedTools "${rules[@]}" \
             < /dev/null)" || die "the claude call failed"
     echo "$reply" | sed 's/^/    /'
 
