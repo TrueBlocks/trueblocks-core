@@ -4,7 +4,7 @@
 
 [Commit Message Guidelines](https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53)
 
-[Branching Conventions](https://github.com/TrueBlocks/trueblocks-core/blob/master/docs/BRANCHING.md)
+Branches: work happens on `develop` in every repo; `main` holds the latest release. Open pull requests against `develop`.
 
 ## Did you find a bug?
 
@@ -16,7 +16,7 @@
 
 - Open a pull request with the patch.
 - Ensure the PR description clearly describes the problem and solution. Include the relevant issue number if applicable.
-- Before submitting, read [Contributing](https://github.com/TrueBlocks/trueblocks-core/blob/master/CONTRIBUTING.md). Please use our coding and testing guidelines.
+- Before submitting, read [Contributing](https://github.com/TrueBlocks/trueblocks-core/blob/main/CONTRIBUTING.md). Please use our coding and testing guidelines.
 
 ## Did you make a formatting or cosmetic change?
 

@@ -42,7 +42,7 @@ cmake ../src
 make
 ```
 
-- Switch to the `master` branch if you want a more stable version.
+- `develop` holds the latest work. For the latest release instead, clone with `--branch main`.
 
 - The build may be faster with `make -j <nproc>`.
 

@@ -27,6 +27,8 @@
 #
 #   --dry-run checks everything and prints what it would change,
 #   but changes nothing.
+#
+#   The full guide is RELEASING.md at the repo root.
 
 set -euo pipefail
 
@@ -50,7 +52,7 @@ run() {
 }
 
 show_help() {
-    sed -n '4,29p' "$0" | sed 's/^# \{0,1\}//'
+    sed -n '4,31p' "$0" | sed 's/^# \{0,1\}//'
 }
 
 #------------------------------------------------

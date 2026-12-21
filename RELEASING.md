@@ -1,0 +1,94 @@
+# Making a release
+
+A release is three commands and one review. Write the release's section in `CHANGES.md`, run `scripts/release.sh prepare`, test, then run `scripts/release.sh publish`. The scripts do everything else in every repo: the root and its six submodules (chifra, sdk, khedra, examples, dev-tools/testRunner, dev-tools/goMaker).
+
+Every repo works on `develop`. `main` is the stable branch for users, and only `publish` moves it.
+
+## 1. Before you start
+
+- **Pick the version** `X.Y.Z`. A change to a cache file format needs a new version: `LibraryVersion` is stamped into every cache file, and that is how old caches are recognized.
+- **Pick the release name and short name.** Names are Pennsylvania counties, used in alphabetical order. The list is [trueblocks-manage #85](https://github.com/TrueBlocks/trueblocks-manage/issues/85): take the first one not crossed off, and cross it off. The short name is a few words that say what the release is about. Together they make the title, for example `Luzerne - Faster Decoding`.
+- **Consider a newer Go.** Every place that sets the Go version carries the words `Go Version`:
+
+  ```shell
+  grep -rn "Go Version" -I . | grep -v node_modules
+  ```
+
+- **Close what you can** of the open bugs, and look over the TODO comments.
+- **Write the `CHANGES.md` section.** It starts with a heading of the form `## vX.Y.Z - ...` and covers every change in every repo, including what the release notes should say. `prepare` refuses to start without it.
+- **Get every repo onto `develop`, clean and pulled.** `scripts/pull-all.sh` pulls them all.
+
+## 2. Prepare
+
+```shell
+scripts/release.sh prepare X.Y.Z --dry-run    # shows what it would do
+scripts/release.sh prepare X.Y.Z
+```
+
+It checks before it changes anything: the tools it needs (`git`, `gh` logged in, `claude`, `make`, `go`), that `X.Y.Z` is newer than the last tag, that the `CHANGES.md` section exists, and that every repo is on `develop`, clean, in step with GitHub, and has no `vX.Y.Z` tag yet.
+
+Then it:
+
+1. writes `X.Y.Z` to `VERSION`, the only version number edited by hand;
+2. runs `make generate` and `make` in `build/`, which carry the version into the other files (table below), and checks that they all agree;
+3. writes the GitHub release notes to `docs/releases/vX.Y.Z.md`: a short summary of the `CHANGES.md` section made by `claude -p`, a link to the full section, and thanks to everyone whose pull request was merged since the last tag (bots and the person releasing are left out);
+4. shows every changed file, asks once, then commits and pushes each changed submodule, then the root.
+
+| File | How it follows `VERSION` |
+| --- | --- |
+| `chifra/pkg/version/string.go` (`LibraryVersion`) | `make generate` |
+| `docs/content/api/openapi.yaml` | `make generate` |
+| `sdk/typescript/package.json` | `make generate` |
+| `dev-tools/goMaker/VERSION` | `make` |
+| the `go.mod` files' requirements on chifra and the sdk | `publish` |
+
+## 3. Review and test
+
+- **Read `docs/releases/vX.Y.Z.md` and fix it by hand.** It is published word for word. Commit and push your edits.
+- **Run the tests** in `build/`: `make test-all`. Review the gold-file differences (the version shows up in a few), copy working to gold only after reviewing, then commit and push.
+
+## 4. Publish
+
+```shell
+scripts/release.sh publish X.Y.Z "Release Name - Short Name" --dry-run
+scripts/release.sh publish X.Y.Z "Release Name - Short Name"
+```
+
+It checks before it changes anything: every version file says `X.Y.Z`; the notes file exists and is committed; every repo is on `develop`, clean and in step with GitHub; no repo's `main` has commits that its `develop` lacks; no stray `vX.Y.Z` tag exists. It prints the plan and asks whether the tests passed, then whether to publish.
+
+Then, in this order: chifra, sdk, khedra, examples, testRunner, goMaker, and the root last. For each repo it:
+
+1. points every `go.mod` at the tags made earlier in this run (the sdk at chifra's, khedra at both, and so on), so every tagged repo asks for the matching release of the others;
+2. builds every Go module on its own, without `go.work`; a repo that does not build is never tagged;
+3. commits on `develop` and pushes;
+4. moves `main` forward to `develop`. Git refuses anything but a forward move, and nothing is ever forced;
+5. tags `main` with `vX.Y.Z`, an annotated tag whose message is the title, and pushes the tag.
+
+For the root, step 1 is instead recording the new submodule commits. Pushing the root's tag starts the GitHub release.
+
+**If it stops**, it says which repo it stopped at and why. Fix the problem and run the same command again: repos already tagged are skipped, and anything left half done (a commit not pushed, a tag not pushed) is finished.
+
+## 5. Check the release
+
+- `gh run list --workflow "Production Release"` shows the release build. It runs GoReleaser, which builds chifra for Linux, macOS and Windows on amd64 and arm64.
+- On the [releases page](https://github.com/TrueBlocks/trueblocks-core/releases), check the title (`vX.Y.Z - Release Name - Short Name`), the notes (from `docs/releases/vX.Y.Z.md`) and the six downloads, each holding a `chifra` program.
+- Optional: publish the TypeScript SDK to npm with `cd sdk && make publish`. Decide first; it is public and not easily undone.
+
+## What goes wrong, and what to do
+
+| Message | What to do |
+| --- | --- |
+| `... is on 'main', not 'develop'` | `git checkout develop` in that repo |
+| `... has uncommitted or untracked files` | commit, or set aside, what is there |
+| `... is not in step with origin/develop` | pull (or push) that repo |
+| `CHANGES.md has no '## vX.Y.Z' section` | write it first |
+| `... main has commits that develop lacks` | merge `main` into `develop`, push, test again |
+| `... has a vX.Y.Z tag ... not at its develop` | a tag with this version already exists elsewhere; look before doing anything |
+| `... does not build on its own` | fix the build; the `go.mod` changes are left uncommitted to look at |
+| `could not push ...` | fix the cause and run `publish` again |
+
+## Rules
+
+- **Never move or delete a pushed tag.** Go's module proxy records every tag the first time anyone asks for it and keeps that copy forever. A moved tag leaves GitHub and the proxy disagreeing, and anyone fetching from GitHub gets a checksum error. To fix a bad release, make a new one.
+- **The tag must match `VERSION`.** Both scripts check this.
+- **Nothing is forced.** If a script cannot move a branch forward or finds an unexpected tag, it stops.
