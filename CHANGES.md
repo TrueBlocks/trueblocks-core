@@ -2,6 +2,174 @@
 
 This file details changes made to TrueBlocks over time. All version prior to version 3.0.0 are now no longer supported.
 
+## v6.9.0 - Luzerne - Blob Fees, Withdrawals, and Neighbors (2026/12/21)
+
+This release makes accounting correct for three things it got wrong: EIP-4844 blob fees are now counted as money spent, staking withdrawals are counted as money received, and block rewards after London no longer count the burned base fee as income. Decoding with `--articulate` was rebuilt: transactions, traces and logs are decoded by one routine, the built-in ABIs were refreshed (in a 23,499-block sample, decoded calls rose from 58% to 86% and decoded logs from 71% to 92%), calls to proxies decode through their implementation, ABIs come from Sourcify first and then Etherscan, and an Etherscan key is no longer required. `chifra export --neighbors` now works, with a new `--summary` option, and `chifra monitors --truncate` and `khedra rescrape` are new. Upgrade if you use accounting on post-Dencun or post-Shanghai blocks or rely on decoded output. Read the breaking changes first: text and csv output has new columns, and parts of the cache are fetched again on first use. If you have scripts that use chifra, see "How to migrate to v6.9.0" in MIGRATIONS.md.
+
+### Breaking changes
+
+**Output columns (text and csv).** New columns were added in the middle of the rows of four types. Scripts that read columns by position must be changed.
+
+- Blocks: `blobGasUsed` and `excessBlobGas` follow `gasUsed` (#4053).
+- Receipts: `blobGasUsed` and `blobGasPrice` follow `gasUsed` (#4053).
+- Transactions: `blobGasPrice`, `blobGasUsed` and `blobGasCost` follow `gasCost` (#4053).
+- Statements: `withdrawalIn` follows `prefundIn` and `blobGasOut` follows `gasOut`; with `--ether`, `withdrawalInEth` follows `prefundInEth` and `blobGasOutEth` follows `gasOutEth` (#4053, #4087).
+- In JSON, each of these fields appears only when it is not zero, so JSON for blocks before Dencun is unchanged.
+
+**Accounting values.** Statements for blob transactions, staking withdrawals and post-London block rewards have different (correct) amounts (#3537, #4087, #4089). `chifra export --assets` reports `isErc20` as false for ETH (it was true) (#4103).
+
+**Options and commands.**
+
+- `--articulate` no longer turns on the cache. Add `--cache` if you want the data cached (#4102).
+- `chifra status maps` is now `chifra status reverse` (#4068).
+- `chifra abis --decache` asks for confirmation before removing anything, except through the API (#4129).
+- `chifra when --timestamps --truncate` asks for confirmation, rejects a block past the end, and is refused through the API (#3914).
+- `chifra chunks manifest --remote` no longer overwrites the local manifest. Add `--rewrite` to save it (#3753).
+- `chifra init` refuses to run while khedra is running, and fails when downloads still fail after retries.
+- New rules say which options of `chifra monitors`, `chifra names` and `chifra chunks` may be used together, so some error messages changed (#4060).
+
+**SDK.**
+
+- The export options `Flow` and `Relevant` are removed from the Go SDK (#4092, #4097).
+- `StatusMaps` is now `StatusReverse` (#4068).
+
+### Deprecated
+
+Deprecated options are hidden from `--help`, warn when used, keep working in this release, and are removed in the next one (#4100).
+
+- `chifra export --accounting`: use `--statements` (#4092).
+- `chifra export --flow`: no replacement. It has done nothing since the Go port (#4092).
+- `chifra export --relevant`: no replacement (#4097).
+
+### Data model changes
+
+- **Block** and **LightBlock**: added `blobGasUsed` and `excessBlobGas` (#4051).
+- **Receipt**: added `blobGasUsed` and `blobGasPrice` (#4051).
+- **Transaction**: added `maxFeePerBlobGas`; text and csv output also gain the calculated `blobGasPrice`, `blobGasUsed` and `blobGasCost` (#4051, #4053).
+- **Statement**: added `withdrawalIn` (staking withdrawals received) and `blobGasOut` (blob fees paid by the sender). Both are included in the totals (#4051, #4087).
+- **Transfer**: added `withdrawalIn` and `blobGasOut` (#4051, #4087).
+- **Function**: added three calculated fields. `source` says where a definition came from when it is not a known definition: `verified`, `proxy`, `verified-proxy` or `guess`. `extraBytes` and `extraOutputBytes` hold bytes the definition left over (#4112, #4122, #4124).
+- **Neighbor** (new): one row for each address that appears in a transaction with the export address: `address`, `blockNumber`, `transactionIndex`, `traceIndex`, `reason`, `timestamp`, `date`, `neighborOf` (#4080).
+- **NeighborCount** (new): how often each neighbor appears: `role`, `address`, `count`, `neighborOf` (#4072).
+- **Appearance**: an empty `reason` is left out of JSON (#4068).
+- **Abi**: no longer a cacheable type. Nothing ever wrote it to the cache (#4102).
+
+### chifra export
+
+- Blob fees (EIP-4844) are counted as money spent in statements and transfers, so blob transactions reconcile (#3537, #4046).
+- Staking withdrawals are counted as money received. Several withdrawals to one address in one block are all listed and reconciled (#4087, #4088).
+- A block producer's fee income after London no longer includes the burned base fee, so block rewards reconcile without a correcting entry (#4089).
+- A failed first try at reconciling ETH no longer produces made-up balances marked as reconciled (#4045).
+- `--neighbors` finds every other address in each of the address's transactions, and works with `--count` (#4067, #4069).
+- `--neighbors --verbose` labels how each neighbor took part: from, to, creation, log, trace, miner, withdrawal and so on (#4070).
+- New `--summary` counts how often each neighbor appears, busiest first, with names; `--verbose` counts by role (#4072).
+- With several addresses, `--neighbors` and `--summary` add a `neighborOf` column naming whose neighbor each row is (#4073).
+- Topics given after the addresses and with `--topic` are one list. Topic filtering now works through the API and the SDK, and with `--receipts` (#4099, #4097).
+- The help and docs list the rules for the accounting options, and the one-address error says why (#4092).
+- Two processes can no longer change the same monitor at the same time: monitors are locked while they change (#4093).
+
+### Decoding (--articulate)
+
+- Transactions, traces and logs are decoded by one routine, with the known definitions first (#4105, #4109).
+- The known ABIs were refreshed: full ABIs of 125 historically important contracts, and the 600 functions and 600 events most used in a sample of blocks that the set lacked (#4108).
+- When several definitions share a four-byte code or topic, the one that fits the data exactly is used (#4108).
+- A call to a proxy is decoded with its implementation's ABI (#4105).
+- A record that nothing else decodes is tried against a list of guessed signatures, and is marked `source: guess` when exactly one fits (#4112).
+- Records aimed at a contract that later destroyed itself are now decoded (#4109).
+- One log that fits no definition no longer stops the rest of the receipt from being decoded (#4123).
+- ABIs are downloaded from Sourcify first, then from Etherscan if there is a key. `--articulate` no longer requires an Etherscan key (#4111).
+- A rate limit from Etherscan no longer saves a permanent "no ABI" note for a contract; the contract is asked about again on the next run.
+- All Etherscan calls in a run share one pacer that slows down when rate limited (#4131).
+- Text in any language, and emoji, are kept whole in decoded strings.
+- Decoding is faster: each record is decoded once, and addresses and numbers are formatted with less work (#4127).
+- ERC-20 `Transfer` and `Approval` logs label the amount `_value` (was `_amount`); an NFT `Transfer` labels the token `_tokenId` (was `_amount`) (#4109).
+- A parameter name may now come from the known definition instead of the contract's own ABI, since known definitions are tried first (#4109).
+- An unnamed parameter is always labeled `val_N` by its position, even when an ABI file names it `ret_N` or `val_N`.
+- A definition that does not fit the data is never used. Records decoded with an ill-fitting definition before are now left undecoded, or are decoded by another definition (#4123, #4124).
+- Bytes left over at the end of a call's input, a log's data or a call's output are shown in the new `extraBytes` and `extraOutputBytes` fields (#4124).
+- Fields inside a structure show `internalType` only when it is set and differs from `type` (#4120).
+- Contract creation code is shortened unless `--verbose` is given, on every command; `chifra transactions --traces` printed it in full before.
+- Pricing calls (Uniswap, Maker) use known ABIs only, never downloaded ones (#4115).
+- Reading a local ABI file no longer saves an empty copy into the ABI folder (#4107).
+
+### Other chifra commands
+
+- `chifra monitors`: new `--truncate <block>`, with `--all` and `--dry_run`, cuts monitors back to a block so the next export rebuilds the rest (#3449).
+- `chifra abis`: new `--clean`, another name for `--decache` (#4129).
+- `chifra abis --encode` writes canonical signatures, so `uint` is hashed as `uint256` and the codes are correct; an invalid declaration is refused (#4118).
+- `chifra slurp` no longer crashes on a network error, and no longer returns a silently shortened list when rate limited (#4130).
+- `chifra traces --count` counts nested traces correctly, and faster (#4058).
+- `chifra traces`, `chifra export --traces`, `chifra blocks --traces` and `chifra transactions --traces`: a transaction from the fall 2016 DDoS attack with more than 250 traces is shown as one placeholder trace (#4031, #4084).
+- `chifra chunks`: `--check` reports index and bloom sizes separately; new `--sample` checks a random percentage of chunks with `--deep`.
+- `chifra chunks index --check` names the right array in its messages and counts every failure (#4079).
+- `chifra scrape`: empty blocks are kept in the chunk before them, so chunks follow each other with no gap (#4075, #4077).
+- `chifra scrape`: the scraper refuses to write a chunk that leaves a gap or overlaps the last one (#4078).
+- `chifra scrape`: the target of a call that failed for insufficient balance is left out of the index, matching the published index. Set `TB_INDEX_FAILED_TRANSFERS=true` to keep it.
+- `chifra when`: `--timestamps --truncate` is protected (see breaking changes) (#3914).
+- `chifra when`: future block numbers, timestamps and dates are estimated from the newest block and the chain's block time, not from 13-second blocks.
+- ENS names are resolved through the ENS v2 Universal Resolver.
+- The archive-node check asks the node for historical state (#4044).
+- Timestamp download progress no longer spins forever.
+- Sepolia's Dencun block is known (#4056).
+
+### SDK
+
+- New: `ExportSummary`, `MonitorsTruncate`, `StatusReverse`, and the `Sample` and `Clean` options (#3449, #4068, #4072, #4129).
+- The Go and TypeScript types carry the new blob, withdrawal, Function, Neighbor and NeighborCount fields (#4052, #4080, #4087, #4124).
+- The scraper service takes a block count for each chain, and can stop a chain at a given block.
+- The IPFS service takes its repository folder from the caller, then `IPFS_PATH`, then `~/.ipfs`.
+- Programs that embed chifra can replace the start of each log line with `logger.SetPrefixFormatter` (#4009).
+
+### khedra
+
+- New `khedra rescrape --chain <chain> <block,...>` rebuilds the chunks containing the given blocks, and builds a missing chunk. It fails while khedra is running (#4064).
+- New `khedra daemon --stop-at <chain>:<block>` stops scraping a chain at a block; it takes a comma separated list, one per chain.
+- A chain can set its own `batchSize`, replacing the scraper's for that chain.
+- New config value `services.ipfs.path` sets the IPFS repository folder.
+- The scraper honors `strategy` and `detail`: `scratch` downloads nothing, `download` fetches the blooms or the full index.
+- A config whose mainnet RPC is unreachable at startup still counts as configured; the daemon uses it and never the defaults.
+
+### Build and tools
+
+- Go 1.26.0 and updated Go dependencies in every repo.
+- `make` works on Linux without sudo: goMaker is built into the repo's `bin` folder, not `/usr/local/bin`.
+- `make` rebuilds a Go program when its sources change (#4048).
+- Every version file follows the root `VERSION` file (#4049).
+- `make generate` no longer builds goMaker twice or prints yarn and npm noise (#4083).
+- goMaker writes `validate.go` for every command, and option rules (which options may be used together) are declared in `cmd-line-options.csv` (#4060, #4062).
+- `go-work-sync.sh` no longer downgrades a newer chifra or sdk pin to the latest tag (#4066).
+- Releases are made with `scripts/release.sh prepare` and `scripts/release.sh publish`; `RELEASING.md` is the guide (#4135, #4136, #4138).
+- The release workflow builds chifra with its submodules for Linux, macOS and Windows (#4134).
+- The program inside each release archive is now named `chifra`, not `trueblocks-core` (#4134).
+- New tool `freshenKnown` rebuilds the known-020 and known-025 ABI sets and the guessed-signature list from a sample of blocks (#4108, #4112).
+- New example `traceCounter`: trace-count histograms over a block range.
+- The docs state the deprecation policy (#4100).
+
+### Other closed issues
+
+- Etherscan API V1 has been deprecated (#4016)
+- Analytics integration guide (#4015)
+- Bug in GetBalanceAt (#3993)
+- Simple compatibility change to .gorelease.yml (#3987)
+- Allow for earliest to latest chifra init (#3986)
+- chifra when 0-latest:monthly fails (#3946)
+- chifra export - unreconciled txs II (#2572)
+- Just for fun (#3943)
+- --neighbors --verbose shows each neighbor's name (#4071)
+- Find out why the published chunks end at the empty block (#4076)
+- Extract what is useful from the wiki's release page (#4137)
+
+### Upgrading
+
+Scripts that use chifra may need changes: see "How to migrate to v6.9.0" in MIGRATIONS.md. Nothing else must be done by hand. The cache is brought up to date on its own, the first time each item is read:
+
+- **Blocks, transactions, receipts and statements at or after Dencun.** A cached copy written by an earlier version lacks the blob fields. It is removed and fetched from the node again. On mainnet this applies from block 19,426,587 and on Sepolia from block 5,187,023. On every other chain the Dencun block is not known to chifra, so every cached block, transaction, receipt and statement written by an earlier version is fetched again. Cached data before Dencun on mainnet and Sepolia is kept (#4050, #4053, #4056).
+- **Withdrawals and block rewards.** Cached withdrawal, block reward and uncle reward transactions and their statements written by an earlier version are thrown away and rebuilt, on every chain (#4087, #4089).
+- **ABIs.** The file of known definitions (`known.bin`) is rebuilt on first use. A saved "no ABI" note is asked of Sourcify once (#4109, #4111). The new known ABI files (known-020, known-025 and the guessed signatures) are installed by a build from source; the download archive holds only the `chifra` program.
+- **Neighbors.** `chifra export --neighbors` builds a reverse chunk for each index chunk on first use and keeps it under `cache/<chain>/reverse` (#4068).
+
+Refetching takes a few seconds and is not worth worrying about. After that the cache is as fast as before.
+
 ## v6.4.5 - MAJOR REWORKING OF GO MODULES - BREAKING
 
 **See the [MIGRATIONS.md](./MIGRATIONS.md) file for detailed migration instructions.**

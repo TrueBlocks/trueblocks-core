@@ -4,6 +4,41 @@ There was a near complete re-write of the entire repo between version 5.9.3 and 
 
 **Don't want to migrate?** See [Not Migrating](#not-migrating) for how to stay on the older versions.
 
+## How to migrate to v6.9.0
+
+Nothing must be done to your data: the cache is brought up to date on its own (see the v6.9.0 section of CHANGES.md). Only scripts and programs that use chifra may need changes.
+
+### Text and csv output
+
+New columns sit in the middle of the rows of four types. If a script reads columns by position, read them by header name instead, or move its positions:
+
+- **blocks**: `blobGasUsed`, `excessBlobGas` follow `gasUsed`.
+- **receipts**: `blobGasUsed`, `blobGasPrice` follow `gasUsed`.
+- **transactions**: `blobGasPrice`, `blobGasUsed`, `blobGasCost` follow `gasCost`.
+- **statements**: `withdrawalIn` follows `prefundIn`, `blobGasOut` follows `gasOut` (with `--ether`, `withdrawalInEth` and `blobGasOutEth` likewise).
+
+JSON is unaffected for blocks before Dencun: the new fields appear only when they are not zero.
+
+### Commands and options
+
+| If your script uses | Change it to |
+| --- | --- |
+| `chifra status maps` | `chifra status reverse` |
+| `--articulate` and counts on it caching | add `--cache` |
+| `chifra chunks manifest --remote` to save the manifest | add `--rewrite` |
+| `chifra abis --decache` unattended | answer its "are you sure?" question, or call it through the API, which does not ask |
+| `chifra when --timestamps --truncate` unattended | answer its question; it is refused through the API |
+| `chifra init` while khedra runs | stop khedra first |
+| `chifra export --accounting` | `--statements` (`--accounting` still works, but is removed in the next release) |
+| `chifra export --flow` or `--relevant` | remove them (they still work, but are removed in the next release) |
+
+Some combinations of options for `chifra monitors`, `chifra names` and `chifra chunks` are now refused, with new error messages. `chifra export --assets` reports `isErc20` as false for ETH.
+
+### Go SDK
+
+- `StatusMaps` is now `StatusReverse`.
+- The export options `Flow` and `Relevant` are removed.
+
 ## How to migrate to v6.4.5
 
 ### Update Import Paths and Dependencies
