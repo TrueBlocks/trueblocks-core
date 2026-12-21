@@ -121,7 +121,7 @@ endif()
 
 # ----------------------------------------------------------------------------
 add_custom_target(test-all
-    COMMAND bash -c "TB_NO_KHEDRA_TEST=true ${SCRIPTS_DIR}/test-all.sh"
+    COMMAND bash -c "${SCRIPTS_DIR}/test-all.sh"
     WORKING_DIRECTORY ${REPO_DIR}/build)
 
 # ----------------------------------------------------------------------------
