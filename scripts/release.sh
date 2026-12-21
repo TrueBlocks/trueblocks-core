@@ -157,6 +157,11 @@ newest_full_tag() {
 
 # Sets LAST_TAG, and LAST_FULL_TAG: the full release a new full release's
 # CHANGES section and thanks start from, so they cover tag-only versions too.
+# VERSION_TEXT is how chifra prints its version (chifra names --version);
+# OLD_VERSION_TEXT is the same for the last tag.
+VERSION_TEXT="GHC-TrueBlocks//$VER"
+OLD_VERSION_TEXT=""
+
 check_newer_than_last_tag() {
     say "Checking the version..."
     LAST_TAG="$(newest_other_tag)"
@@ -170,6 +175,7 @@ check_newer_than_last_tag() {
     fi
     LAST_FULL_TAG="$(newest_full_tag)"
     [ -n "$LAST_FULL_TAG" ] || LAST_FULL_TAG="$LAST_TAG"
+    OLD_VERSION_TEXT="GHC-TrueBlocks//$last"
     if $FULL; then
         say "  last tag $LAST_TAG, new version $VER: a full release (changes since $LAST_FULL_TAG)"
     else
@@ -192,11 +198,13 @@ check_repo() {
     local dirty
     dirty="$(git -C "$p" status --porcelain $ignore)"
     # A prepare that stopped after writing VERSION leaves it changed to the
-    # new version, and cmake may have copied it into goMaker's VERSION. With
-    # nothing else changed, a rerun carries on from there.
+    # new version, the version changed in gold (only that line), and cmake
+    # may have copied VERSION into goMaker's. With nothing else changed, a
+    # rerun carries on from there.
     if [ "$mode" = version-ok ] && [ -f "$p/VERSION" ] && [ "$(tr -d '[:space:]' < "$p/VERSION")" = "$VER" ] \
-        && { { [ "$p" = "." ] && [ -z "$(printf '%s\n' "$dirty" | grep -v -x -e ' M VERSION' -e ' M dev-tools/goMaker')" ] \
-                 && git diff --quiet --ignore-submodules=dirty -- dev-tools/goMaker; } \
+        && { { [ "$p" = "." ] && [ -z "$(printf '%s\n' "$dirty" | grep -v -x -e ' M VERSION' -e ' M dev-tools/goMaker' -e ' M tests/gold/.*')" ] \
+                 && git diff --quiet --ignore-submodules=dirty -- dev-tools/goMaker \
+                 && [ -z "$(git diff -U0 -- tests/gold | grep -E '^[-+]' | grep -v -E '^(---|\+\+\+) ' | grep -v -F "$VERSION_TEXT")" ]; } \
           || { [ "$p" = dev-tools/goMaker ] && [ "$dirty" = " M VERSION" ]; }; }; then
         say "  note: VERSION already says $VER (from a run that stopped); carrying on"
         dirty=""
@@ -408,6 +416,7 @@ do_prepare() {
     else
         printf '%s\n' "$VER" > VERSION
     fi
+    update_gold_version
 
     # This exact order builds everything properly; do not shorten it.
     say "Running make and make generate in build/ (this takes a while)..."
@@ -422,6 +431,34 @@ do_prepare() {
     $FULL && write_notes "$section"
 
     commit_prepared "$section"
+}
+
+# update_gold_version: the one thing a new version changes in the test
+# output is the version chifra prints (tools/ethNames/ethNames_show_version).
+# Every tracked gold file holding the last tag's version text gets the new
+# one in its place, and nothing else in it changes, so make test-all passes
+# without copying working to gold. prepare shows the file before committing.
+update_gold_version() {
+    local f files
+    files="$(git ls-files -z -- tests/gold | xargs -0 grep -l -F -- "$OLD_VERSION_TEXT" 2> /dev/null || true)"
+    if [ -z "$files" ]; then
+        say "  no gold file holds $OLD_VERSION_TEXT"
+        return
+    fi
+    for f in $files; do
+        if $DRY_RUN; then
+            echo "    would change $OLD_VERSION_TEXT to $VERSION_TEXT in $f"
+        else
+            local tmp
+            tmp="$(mktemp)"
+            awk -v old="$OLD_VERSION_TEXT" -v new="$VERSION_TEXT" '
+                { out = ""; s = $0
+                  while ((i = index(s, old)) > 0) { out = out substr(s, 1, i - 1) new; s = substr(s, i + length(old)) }
+                  print out s }' "$f" > "$tmp" && cat "$tmp" > "$f"
+            rm -f "$tmp"
+            say "  $f now says $VERSION_TEXT"
+        fi
+    done
 }
 
 # write_notes section: the release notes, a short summary of the CHANGES

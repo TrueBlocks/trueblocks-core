@@ -31,7 +31,7 @@ It checks before it changes anything: the tools it needs (`git`, `gh` logged in,
 Then it:
 
 1. for a full release, writes the `## vX.Y.Z` section of `CHANGES.md` if there is none. `claude -p` follows [scripts/release-changes-prompt.md](scripts/release-changes-prompt.md): it reads every commit since the last full release in every repo, the issues closed since then, and the data model, option and cache changes, and writes the section straight into `CHANGES.md` (and an entry in `MIGRATIONS.md` if anything must be done by hand). Its open questions go to `ai/changes-vX.Y.Z-questions.md`, which is not committed. It never changes older sections, and writes nothing if it finds a section for an untagged version. `prepare` then opens `CHANGES.md` and the questions file side by side (and `MIGRATIONS.md`, if it changed) and waits while you review and edit it; the release notes below are made from what you leave. A section already there is kept, and opened for review the same way. To change what the section says, change the prompt;
-2. writes `X.Y.Z` to `VERSION`, the only version number edited by hand;
+2. writes `X.Y.Z` to `VERSION`, the only version number edited by hand, and puts the new version in place of the old one in the gold files that print it (only `tools/ethNames/ethNames_show_version.txt` today). This is the one gold change made without copying working to gold by hand; it changes only that text, and you see the file before the commit;
 3. runs `make -j 12 && make generate && make generate && make -j 12 && make generate` in `build/` (this exact order builds everything properly), which carry the version into the other files (table below), and checks that they all agree;
 4. for a full release, writes the GitHub release notes to `docs/releases/vX.Y.Z.md`: a short summary of the `CHANGES.md` section made by `claude -p`, a link to the full section, and thanks to everyone whose pull request was merged since the last full release (bots and the person releasing are left out). It then opens the notes and waits while you review and edit them; they are published word for word. The link to CHANGES.md points at the new tag, so it works only after `publish`. A notes file already there is kept, and opened for review the same way;
 5. shows every changed file, asks once, then commits and pushes each changed submodule, then the root.
@@ -45,7 +45,7 @@ Then it:
 
 ## 3. Review and test
 
-- **Run the tests** in `build/`: `make test-all`. Review the gold-file differences (the version shows up in a few), copy working to gold only after reviewing, then commit and push.
+- **Run the tests** in `build/`: `make test-all`. `prepare` already put the new version in gold, so a version change alone leaves no differences. Review any others, copy working to gold only after reviewing, then commit and push.
 
 ## 4. Publish
 
