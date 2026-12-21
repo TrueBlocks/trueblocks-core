@@ -454,7 +454,7 @@ do_prepare() {
         # and the notes are all committed already.
         echo
         ok "$TAG is already prepared; nothing to commit."
-        prepare_next_steps
+        prepare_next_steps "$section"
         return
     fi
 
@@ -476,13 +476,22 @@ do_prepare() {
 
     echo
     ok "Prepared $TAG."
-    prepare_next_steps
+    prepare_next_steps "$section"
 }
 
+# prepare_next_steps section: prints what to do next, with the publish
+# command ready to copy. The release name comes from the CHANGES.md heading
+# (## vX.Y.Z - Release Name - Short Name (date)), and the script path is the
+# one it was started with, so the command works from the same folder.
 prepare_next_steps() {
+    local name
+    name="$(printf '%s\n' "$1" | head -1 | sed -E -e 's/^## v[0-9.]+ - //' -e 's/ \([^)]*\)$//')"
     say "Next:"
     echo "  1. Run make test-all in build/ and review the gold files; commit and push them."
-    echo "  2. Run: scripts/release.sh publish $VER \"Release Name - Short Name\""
+    echo "  2. Publish (try --dry-run first):"
+    echo
+    echo "     $0 publish $VER \"$name\""
+    echo
 }
 
 #================================================
