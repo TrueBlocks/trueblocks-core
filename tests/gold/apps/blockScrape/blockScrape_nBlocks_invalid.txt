@@ -1,6 +1,6 @@
 chifra scrape  --block_cnt -12
 Error: 
-  invalid argument "-12" for "-n, --block_cnt" flag: strconv.ParseUint: parsing "-12": invalid syntax
+  invalid argument "-12" for "-n, --block_cnt" flag: must be a non-negative integer
 
 Usage:
   chifra scrape [flags]

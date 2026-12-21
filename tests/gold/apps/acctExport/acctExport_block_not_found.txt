@@ -1,6 +1,6 @@
 chifra export  0xf503017d7baf7fbc0fff7492b751025c6a78179b --first_block 0x0f1217b92276cd17608d4212879739e6a5ec388bd7a03bef9798655234afd2b2
 Error: 
-  invalid argument "0x0f1217b92276cd17608d4212879739e6a5ec388bd7a03bef9798655234afd2b2" for "-F, --first_block" flag: strconv.ParseUint: parsing "0x0f1217b92276cd17608d4212879739e6a5ec388bd7a03bef9798655234afd2b2": value out of range
+  invalid argument "0x0f1217b92276cd17608d4212879739e6a5ec388bd7a03bef9798655234afd2b2" for "-F, --first_block" flag: must be a non-negative integer
 
 Usage:
   chifra export [flags] <address> [address...] [topics...] [fourbytes...]

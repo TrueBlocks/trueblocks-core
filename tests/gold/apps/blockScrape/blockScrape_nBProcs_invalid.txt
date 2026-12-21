@@ -1,6 +1,6 @@
 chifra scrape  --channel_count -12
 Error: 
-  invalid argument "-12" for "--channel_count" flag: strconv.ParseUint: parsing "-12": invalid syntax
+  invalid argument "-12" for "--channel_count" flag: must be a non-negative integer
 
 Usage:
   chifra scrape [flags]
