@@ -48,3 +48,10 @@ Purpose:
 ```
 
 Click on the links to the left for more information on each command
+
+## Deprecated options
+
+From time to time an option is deprecated, usually because it no longer does anything or because a
+better option has replaced it. A deprecated option is hidden from `--help`, prints a warning when you
+use it, and is no longer offered by the Go SDK, but it keeps working until the next release. The next
+release removes it.
