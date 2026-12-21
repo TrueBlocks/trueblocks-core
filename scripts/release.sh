@@ -729,9 +729,51 @@ do_publish() {
     if $DRY_RUN; then
         ok "Dry run finished. Nothing was changed."
     else
-        ok "Published $TAG. The GitHub release is building:"
-        echo "  gh run list --workflow \"Production Release\""
-        echo "  Then check the release page: title, notes and the six downloads."
+        ok "Published $TAG."
+        watch_release
+    fi
+}
+
+# open_url url: opens a web page, or says to open it
+open_url() {
+    if command -v open > /dev/null; then
+        open "$1" || say "  open $1"
+    elif command -v xdg-open > /dev/null; then
+        xdg-open "$1" || say "  open $1"
+    else
+        say "  open $1"
+    fi
+}
+
+# watch_release: opens the GitHub run that builds the release, waits for it,
+# then opens the release page. Everything is pushed by now, so Ctrl-C here
+# only stops the watching.
+watch_release() {
+    local gh_repo="TrueBlocks/trueblocks-core" url="https://github.com/TrueBlocks/trueblocks-core"
+    local run_id="" tries=0
+    say "Waiting for GitHub to start the release workflow..."
+    while [ -z "$run_id" ] && [ "$tries" -lt 36 ]; do
+        run_id="$(gh run list -R "$gh_repo" --workflow release.yml --branch "$TAG" --limit 1 \
+            --json databaseId --jq '.[0].databaseId // empty' 2> /dev/null || true)"
+        if [ -z "$run_id" ]; then
+            sleep 5
+            tries=$((tries + 1))
+        fi
+    done
+    if [ -z "$run_id" ]; then
+        say "Could not find the release workflow run; look for it here:"
+        open_url "$url/actions/workflows/release.yml"
+        say "  The release will be at $url/releases/tag/$TAG"
+        return
+    fi
+    open_url "$url/actions/runs/$run_id"
+    say "Waiting for the release to build (several minutes; Ctrl-C only stops the waiting)..."
+    if gh run watch "$run_id" -R "$gh_repo" --exit-status --interval 15 > /dev/null 2>&1; then
+        ok "The release is built."
+        open_url "$url/releases/tag/$TAG"
+        say "Check the title, the notes, the CHANGES.md link and the six downloads."
+    else
+        die "the release workflow failed: $url/actions/runs/$run_id"
     fi
 }
 

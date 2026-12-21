@@ -69,7 +69,7 @@ For the root, step 1 is instead recording the new submodule commits. Pushing the
 
 ## 5. Check the release
 
-- `gh run list --workflow "Production Release"` shows the release build. It runs GoReleaser, which builds chifra for Linux, macOS and Windows on amd64 and arm64.
+- `publish` opens the GitHub run that builds the release, waits for it, and then opens the release page (Ctrl-C only stops the waiting). If it cannot find the run, it opens the list of release runs instead. The run uses GoReleaser, which builds chifra for Linux, macOS and Windows on amd64 and arm64.
 - On the [releases page](https://github.com/TrueBlocks/trueblocks-core/releases), check the title (`vX.Y.Z - Release Name - Short Name`), the notes (from `docs/releases/vX.Y.Z.md`) and the six downloads, each holding a `chifra` program.
 - Optional: publish the TypeScript SDK to npm with `cd sdk && make publish`. Decide first; it is public and not easily undone.
 
