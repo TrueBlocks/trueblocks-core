@@ -27,10 +27,9 @@ and Event signatures for a given smart contract. Along with [Names](/data-model/
 use of ABIs goes a very long way towards making your Ethereum data much more understandable.
 
 Similar to names of addresses, ABI files are not available on-chain which means they must be
-acquired somewhere. Unfortunately, the Ethereum community has not yet understood that Etherscan
-is not a good place to store this very important information. For this reason, TrueBlocks uses
-Etherscan to acquire ABI files and therefore one needs to get an Etherscan API key to use this
-function.
+acquired somewhere. TrueBlocks asks Sourcify first, which needs no API key, and then Etherscan,
+if you have an Etherscan API key. A key is optional, but it may find more contracts, since some
+are verified on one service and not the other.
 
 The following commands produce and manage Abis:
 
