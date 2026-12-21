@@ -79,21 +79,13 @@ CHANGES="${RELEASE_CHANGES_FILE:-CHANGES.md}"
 $DRY_RUN && say "Dry run: nothing will be changed."
 
 #------------------------------------------------
-# The repos: the root first, then each submodule. A repo whose GitHub
-# copy has a develop branch works on develop; one without (goMaker)
-# works on main.
+# The repos: the root first, then each submodule. Every repo works on
+# develop; main is the stable branch that a release moves forward.
 REPO_PATHS=(".")
 for p in $(git submodule status | awk '{print $2}'); do
     REPO_PATHS+=("$p")
 done
-
-branch_of() {
-    if git -C "$1" show-ref --verify -q refs/remotes/origin/develop; then
-        echo develop
-    else
-        echo main
-    fi
-}
+WORK_BRANCH=develop
 
 name_of() {
     if [ "$1" = "." ]; then echo "the root repo"; else echo "$1"; fi
@@ -134,11 +126,15 @@ say "Checking every repo (this fetches from GitHub)..."
 for p in "${REPO_PATHS[@]}"; do
     n="$(name_of "$p")"
     [ -d "$p" ] || die "$n is missing (run: git submodule update --init)"
-    want="$(branch_of "$p")"
+    want="$WORK_BRANCH"
     have="$(git -C "$p" branch --show-current)"
     [ "$have" = "$want" ] || die "$n is on '$have', not '$want'"
     [ -z "$(git -C "$p" status --porcelain)" ] || die "$n has uncommitted or untracked files"
     git -C "$p" fetch -q origin || die "could not fetch $n from GitHub"
+    git -C "$p" show-ref --verify -q "refs/remotes/origin/$want" \
+        || die "$n has no $want branch on GitHub"
+    git -C "$p" show-ref --verify -q "refs/remotes/origin/main" \
+        || die "$n has no main branch on GitHub"
     [ "$(git -C "$p" rev-parse HEAD)" = "$(git -C "$p" rev-parse "origin/$want")" ] \
         || die "$n is not in step with origin/$want (pull or push first)"
     if git -C "$p" rev-parse -q --verify "refs/tags/$TAG" > /dev/null \
@@ -230,8 +226,10 @@ fi
 # records the new submodule commits.
 if $DRY_RUN; then
     for p in "${REPO_PATHS[@]}"; do
+        [ "$p" = "." ] && continue
         echo "    would commit and push $(name_of "$p") if it changed"
     done
+    echo "    would commit and push the root repo"
     ok "Dry run finished. Nothing was changed."
     exit 0
 fi
