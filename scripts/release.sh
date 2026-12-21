@@ -158,9 +158,11 @@ check_repo() {
     local dirty
     dirty="$(git -C "$p" status --porcelain $ignore)"
     # A prepare that stopped after writing VERSION leaves it changed to the
-    # new version and nothing else: a rerun carries on from there.
-    if [ "$p" = "." ] && [ "$mode" = version-ok ] && [ "$dirty" = " M VERSION" ] \
-        && [ "$(tr -d '[:space:]' < "$ROOT/VERSION")" = "$VER" ]; then
+    # new version, and cmake may have copied it into goMaker's VERSION. With
+    # nothing else changed, a rerun carries on from there.
+    if [ "$mode" = version-ok ] && [ "$(tr -d '[:space:]' < "$p/VERSION" 2>/dev/null)" = "$VER" ] \
+        && { { [ "$p" = "." ] && [ -z "$(printf '%s\n' "$dirty" | grep -v -x -e ' M VERSION' -e ' m dev-tools/goMaker')" ]; } \
+          || { [ "$p" = dev-tools/goMaker ] && [ "$dirty" = " M VERSION" ]; }; }; then
         say "  note: VERSION already says $VER (from a run that stopped); carrying on"
         dirty=""
     fi
@@ -313,11 +315,6 @@ do_prepare() {
     done
     gh auth status > /dev/null 2>&1 || die "gh is not logged in (run: gh auth login)"
     [ -d "$ROOT/build" ] || die "there is no build folder (run cmake ../src in build/ first)"
-    # A build folder made by a cmake that has since been removed or upgraded
-    # fails here, before anything is changed, rather than after VERSION is set.
-    make -C "$ROOT/build" cmake_check_build_system > /dev/null 2>&1 \
-        || die "build/ does not work with this machine's cmake (in build/, run: cmake ../src)"
-
     check_newer_than_last_tag
 
     say "Checking every repo (this fetches from GitHub)..."
@@ -330,6 +327,14 @@ do_prepare() {
         [ -z "$lt" ] && [ -z "$rt" ] || die "$(name_of "$p") already has a $TAG tag"
         say "  $(name_of "$p"): on $WORK_BRANCH, clean, in step"
     done
+
+    # A build folder made by a cmake that has since been removed or upgraded
+    # fails here, before anything is changed, rather than after VERSION is set.
+    # It runs after the repo checks because it may re-run cmake, which copies
+    # VERSION into goMaker.
+    say "Checking the build folder..."
+    make -C "$ROOT/build" cmake_check_build_system > /dev/null 2>&1 \
+        || die "build/ does not work with this machine's cmake (in build/, run: cmake ../src)"
 
     ok "All checks passed."
 
