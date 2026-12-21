@@ -514,8 +514,14 @@ go_env() {
 }
 
 # The go.mod files of a repo
+# go_mods_of repo: the go.mod files that belong to a repo. For the root,
+# only its own (such as dev-tools/freshenKnown), not those of its submodules.
 go_mods_of() {
-    find "$1" -name go.mod -not -path '*/node_modules/*' -not -path '*/vendor/*' | sort
+    if [ "$1" = "." ]; then
+        git ls-files -- '*go.mod' | grep -v -e '/node_modules/' -e '/vendor/' | sort
+    else
+        find "$1" -name go.mod -not -path '*/node_modules/*' -not -path '*/vendor/*' | sort
+    fi
 }
 
 # repo_state path: done (tag on GitHub at HEAD), pushtag (tag only on this
@@ -714,13 +720,18 @@ do_publish() {
         [ "$p" = sdk ] && tagged+=("$sdk_mod")
     done
 
-    # The root last: record the submodule commits, then the same steps.
+    # The root last: point its own go.mods at the new tags, record the
+    # submodule commits, then the same steps.
     n="$(name_of ".")"
     s="${states[$i]}"
     say "$n:"
-    if [ "$s" = todo ] && ! $DRY_RUN && [ -n "$(git status --porcelain)" ]; then
-        git add -A
-        git commit -q -m "Points the submodules at $TAG"
+    if [ "$s" = todo ]; then
+        point_go_mods "." "${tagged[@]}"
+        build_alone "."
+        if ! $DRY_RUN && [ -n "$(git status --porcelain)" ]; then
+            git add -A
+            git commit -q -m "Points go.mod and the submodules at $TAG"
+        fi
     fi
     release_repo "." "$n" "$s"
     ok "  $n: released $TAG"

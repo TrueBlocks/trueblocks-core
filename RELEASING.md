@@ -63,7 +63,7 @@ Then, in this order: chifra, sdk, khedra, examples, testRunner, goMaker, and the
 4. moves `main` forward to `develop`. Git refuses anything but a forward move, and nothing is ever forced;
 5. tags `main` with `vX.Y.Z`, an annotated tag whose message is the title, and pushes the tag.
 
-For the root, step 1 is instead recording the new submodule commits. Pushing the root's tag starts the GitHub release.
+For the root, step 1 points its own go.mod files (such as `dev-tools/freshenKnown`) at the new tags and records the new submodule commits. Pushing the root's tag starts the GitHub release.
 
 **If it stops**, it says which repo it stopped at and why. Fix the problem and run the same command again: repos already tagged are skipped, and anything left half done (a commit not pushed, a tag not pushed) is finished.
 
