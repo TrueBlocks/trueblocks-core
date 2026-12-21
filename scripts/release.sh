@@ -422,6 +422,13 @@ do_prepare() {
         ok "Wrote $NOTES"
     fi
 
+    # The person releasing reviews the notes before anything is committed:
+    # GitHub publishes them word for word.
+    if ! $DRY_RUN; then
+        say "Its CHANGES.md link points at the $TAG tag, so it works only once publish makes the tag."
+        open_for_review "$NOTES"
+    fi
+
     # Commit and push: each changed submodule first, then the root, which
     # records the new submodule commits.
     if $DRY_RUN; then
