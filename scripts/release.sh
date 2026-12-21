@@ -176,9 +176,10 @@ fi
 #------------------------------------------------
 # The release notes: a short summary of the CHANGES section, a link to
 # the full section, and thanks to everyone whose pull request was
-# merged since the last tag.
+# merged since the last tag (not bots, and not whoever makes the release).
 say "Collecting pull-request authors merged since $LAST_TAG..."
 SINCE="$(git log -1 --format=%cs "$LAST_TAG")"
+ME="$(gh api user --jq .login)" || die "could not ask GitHub who is logged in"
 AUTHORS=""
 for p in "${REPO_PATHS[@]}"; do
     slug="$(slug_of "$p")"
@@ -187,7 +188,7 @@ for p in "${REPO_PATHS[@]}"; do
         || die "could not list the pull requests of $slug"
     AUTHORS="$(printf '%s\n%s\n' "$AUTHORS" "$found")"
 done
-AUTHORS="$(echo "$AUTHORS" | grep -v '^$' | grep -v '^app/' | sort -fu || true)"
+AUTHORS="$(echo "$AUTHORS" | grep -v '^$' | grep -v '^app/' | grep -vix "$ME" | sort -fu || true)"
 if [ -n "$AUTHORS" ]; then
     say "  $(echo "$AUTHORS" | tr '\n' ' ')"
 else
