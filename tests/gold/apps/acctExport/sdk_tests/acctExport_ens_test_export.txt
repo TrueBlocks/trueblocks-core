@@ -85,42 +85,7 @@ Format:  json
         "contractAddress": "0x0",
         "effectiveGasPrice": 4000000000,
         "gasUsed": 5975175,
-        "logs": [
-          {
-            "address": "0x5deda52dc2b3a565d77e10f0f8d4bd738401d7d3",
-            "data": "0x",
-            "date": "2017-07-27 15:00:45 UTC",
-            "logIndex": 6,
-            "timestamp": 1501167645,
-            "topics": [
-              "0xc0ba8fe4b176c1714197d43b9cc6bcf797a4a7461c5fe8d0ef6e184ae7601e51",
-              "0x0000000000000000000000000000000000000000000000000000000000000011"
-            ]
-          },
-          {
-            "address": "0x5deda52dc2b3a565d77e10f0f8d4bd738401d7d3",
-            "data": "0x",
-            "date": "2017-07-27 15:00:45 UTC",
-            "logIndex": 7,
-            "timestamp": 1501167645,
-            "topics": [
-              "0x4a504a94899432a9846e1aa406dceb1bcfd538bb839071d49d1e5e23f5be30ef",
-              "0x000000000000000000000000374bd185ee19fd9f8682eb875e5d0546a8d58cdd",
-              "0x0000000000000000000000000000000000000000000000000000000000000011"
-            ]
-          },
-          {
-            "address": "0x5deda52dc2b3a565d77e10f0f8d4bd738401d7d3",
-            "data": "0x",
-            "date": "2017-07-27 15:00:45 UTC",
-            "logIndex": 8,
-            "timestamp": 1501167645,
-            "topics": [
-              "0x526441bb6c1aba3c9a4a6ca1d6545da9c2333c8c48343ef398eb858d72b79236",
-              "0x0000000000000000000000000000000000000000000000000000000000000011"
-            ]
-          }
-        ],
+        "logs": [],
         "status": null
       },
       "timestamp": 1501167645,

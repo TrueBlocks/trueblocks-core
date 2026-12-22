@@ -15,7 +15,8 @@ TEST[DATE|TIME] Format:  json
           "_to": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
           "_value": "22500000000000000000000"
         },
-        "name": "Transfer"
+        "name": "Transfer",
+        "source": "known"
       },
       "blockHash": "0xbc569aebde6ae2c368d3ddfe4be93e2e1abb8b0fcefeb2ce53d2418c7d994213",
       "blockNumber": 8876232,
@@ -38,7 +39,8 @@ TEST[DATE|TIME] Format:  json
           "executor": "0x5ceb19e1890f677c3676d5ecdf7c501eba01a054",
           "script": "0x00000001696e40ba67d890422421886633195013b62c9c440000004440c10f19000000000000000000000000f503017d7baf7fbc0fff7492b751025c6a78179b0000000000000000000000000000000000000000000004c3ba39c5e411100000"
         },
-        "name": "ScriptResult"
+        "name": "ScriptResult",
+        "source": "known"
       },
       "blockHash": "0xbc569aebde6ae2c368d3ddfe4be93e2e1abb8b0fcefeb2ce53d2418c7d994213",
       "blockNumber": 8876232,
@@ -60,7 +62,8 @@ TEST[DATE|TIME] Format:  json
           "_to": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
           "_tokenId": "5373"
         },
-        "name": "Transfer"
+        "name": "Transfer",
+        "source": "known"
       },
       "blockHash": "0xa928f675c3a673df0a304e68f73332782fe912d765b680a7bad92b5a8500bd8c",
       "blockNumber": 9000998,

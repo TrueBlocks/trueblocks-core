@@ -432,6 +432,14 @@ paths:
           explode: true
           schema:
             type: boolean
+        - name: allLogs
+          description: show every log in each transaction, not only the logs that mention one of the exported addresses
+          required: false
+          style: form
+          in: query
+          explode: true
+          schema:
+            type: boolean
         - name: emitter
           description: for the --logs and --approvals options only, filter logs to show only those logs emitted by the given address(es)
           required: false
@@ -5204,7 +5212,7 @@ components:
         source:
           type: string
           format: string
-          description: "where the definition came from, if not the known definitions: verified (the contract's own verified ABI), proxy (decoded through a proxy's implementation), verified-proxy (the implementation's verified ABI), or guess (a bare signature used because nothing else decoded it) (calculated)"
+          description: "where the definition came from: known (the known set), abi (a contract's ABI, from the ABI cache or downloaded), proxy (decoded through a proxy's implementation), verified (the contract's own verified ABI, with --strict), verified-proxy (the implementation's verified ABI, with --strict), or guess (a bare signature used because nothing else decoded it) (calculated)"
         extraBytes:
           type: string
           format: string

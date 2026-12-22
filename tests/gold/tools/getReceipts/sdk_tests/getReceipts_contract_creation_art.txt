@@ -19,7 +19,8 @@ Format:  json
               "addr": "0xbb9bc244d798123fde783fcc1c72d3bb8c189413",
               "name": "0x54686544414f0000000000000000000000000000000000000000000000000000"
             },
-            "name": "PrimaryChanged"
+            "name": "PrimaryChanged",
+            "source": "abi"
           },
           "blockHash": "0xa79635d63957a98d59cfb2c9e472e73c4c38d1107dffa28c02ce02e3b260189f",
           "blockNumber": 1428968,
@@ -40,7 +41,8 @@ Format:  json
             "inputs": {
               "name": "0x54686544414f0000000000000000000000000000000000000000000000000000"
             },
-            "name": "Changed"
+            "name": "Changed",
+            "source": "abi"
           },
           "blockHash": "0xa79635d63957a98d59cfb2c9e472e73c4c38d1107dffa28c02ce02e3b260189f",
           "blockNumber": 1428968,

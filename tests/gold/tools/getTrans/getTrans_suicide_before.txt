@@ -10,7 +10,8 @@ TEST[DATE|TIME] Format:  json
         "inputs": {
           "val_0": "0x00a3819199113fc6a6e6ba1298afde7377e2009b"
         },
-        "name": "sendWinnings"
+        "name": "sendWinnings",
+        "source": "known"
       },
       "blockHash": "0xe599cf766e0e3999bf80aa43535b67474ad58ecb0729d730e7ca06ba8fee1bca",
       "blockNumber": 3189951,

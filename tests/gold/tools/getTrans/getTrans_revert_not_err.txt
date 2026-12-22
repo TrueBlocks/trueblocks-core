@@ -32,7 +32,8 @@ TEST[DATE|TIME] Format:  json
                 "_to": "0x8ca1fec705f7060aaa3d8c6757e34d1e7cc61021",
                 "_value": "100000000"
               },
-              "name": "Transfer"
+              "name": "Transfer",
+              "source": "known"
             },
             "data": "0x0000000000000000000000000000000000000000000000000000000005f5e100",
             "date": "2018-12-13 01:26:32 UTC",
@@ -226,7 +227,8 @@ TEST[DATE|TIME] Format:  json
             "name": "balanceOf",
             "outputs": {
               "_balance": "0"
-            }
+            },
+            "source": "known"
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
@@ -260,7 +262,8 @@ TEST[DATE|TIME] Format:  json
             "name": "balanceOf",
             "outputs": {
               "_balance": "0"
-            }
+            },
+            "source": "known"
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
@@ -295,7 +298,8 @@ TEST[DATE|TIME] Format:  json
             "name": "balanceOf",
             "outputs": {
               "_balance": "100000000"
-            }
+            },
+            "source": "known"
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
@@ -329,7 +333,8 @@ TEST[DATE|TIME] Format:  json
             "name": "balanceOf",
             "outputs": {
               "_balance": "100000000"
-            }
+            },
+            "source": "known"
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
@@ -364,7 +369,8 @@ TEST[DATE|TIME] Format:  json
             "name": "balanceOf",
             "outputs": {
               "_balance": "100000000"
-            }
+            },
+            "source": "known"
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
@@ -398,7 +404,8 @@ TEST[DATE|TIME] Format:  json
             "name": "balanceOf",
             "outputs": {
               "_balance": "100000000"
-            }
+            },
+            "source": "known"
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
@@ -435,7 +442,8 @@ TEST[DATE|TIME] Format:  json
             "name": "transfer",
             "outputs": {
               "success": true
-            }
+            },
+            "source": "abi"
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
@@ -522,7 +530,8 @@ TEST[DATE|TIME] Format:  json
             "name": "transfer",
             "outputs": {
               "_success": true
-            }
+            },
+            "source": "known"
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
@@ -708,7 +717,8 @@ TEST[DATE|TIME] Format:  json
             "name": "getVersion",
             "outputs": {
               "val_0": "2"
-            }
+            },
+            "source": "abi"
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,

@@ -15,7 +15,8 @@ TEST[DATE|TIME] Format:  json
         "value": "0"
       },
       "articulatedTrace": {
-        "name": "openTrading"
+        "name": "openTrading",
+        "source": "abi"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -43,7 +44,8 @@ TEST[DATE|TIME] Format:  json
         "name": "factory",
         "outputs": {
           "val_0": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f"
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -74,7 +76,8 @@ TEST[DATE|TIME] Format:  json
         "name": "WETH",
         "outputs": {
           "val_0": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -109,7 +112,8 @@ TEST[DATE|TIME] Format:  json
         "name": "createPair",
         "outputs": {
           "pair": "0xea0be20914783d6b538539795069ca333f820bc5"
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -167,7 +171,8 @@ TEST[DATE|TIME] Format:  json
           "_token0": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
           "_token1": "0xfa247066958637af6b4cc04bccecad2b6b107200"
         },
-        "name": "initialize"
+        "name": "initialize",
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -209,6 +214,7 @@ TEST[DATE|TIME] Format:  json
           "amountToken": "8000000000000000000000",
           "liquidity": "148323969741913257974"
         },
+        "source": "known",
         "stateMutability": "payable"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
@@ -244,7 +250,8 @@ TEST[DATE|TIME] Format:  json
         "name": "getPair",
         "outputs": {
           "pair": "0xea0be20914783d6b538539795069ca333f820bc5"
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -278,7 +285,8 @@ TEST[DATE|TIME] Format:  json
           "_blockTimestampLast": "0",
           "_reserve0": "0",
           "_reserve1": "0"
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -315,7 +323,8 @@ TEST[DATE|TIME] Format:  json
         "name": "transferFrom",
         "outputs": {
           "_success": true
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -347,7 +356,8 @@ TEST[DATE|TIME] Format:  json
         "name": "deposit",
         "outputs": {
           "val_0": null
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -382,7 +392,8 @@ TEST[DATE|TIME] Format:  json
         "name": "transfer",
         "outputs": {
           "_success": true
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -417,7 +428,8 @@ TEST[DATE|TIME] Format:  json
         "name": "mint",
         "outputs": {
           "liquidity": "148323969741913257974"
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -452,7 +464,8 @@ TEST[DATE|TIME] Format:  json
         "name": "balanceOf",
         "outputs": {
           "_balance": "2750000000000000000"
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -488,7 +501,8 @@ TEST[DATE|TIME] Format:  json
         "name": "balanceOf",
         "outputs": {
           "_balance": "8000000000000000000000"
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -519,7 +533,8 @@ TEST[DATE|TIME] Format:  json
       },
       "articulatedTrace": {
         "name": "feeTo",
-        "outputs": {}
+        "outputs": {},
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -556,7 +571,8 @@ TEST[DATE|TIME] Format:  json
         "name": "approve",
         "outputs": {
           "_success": true
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,

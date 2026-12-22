@@ -8,7 +8,8 @@ logs?transactions=0x88423e26da2fd630a2c6c9666cbbb35e85f171f6436de0ccef016fe69d67
           "expires": "1775500611",
           "id": "70203494473185011749162917261093001292032343422501773942763791298769033156657"
         },
-        "name": "NameRenewed"
+        "name": "NameRenewed",
+        "source": "known"
       },
       "blockHash": "0x14d1da5fb39c39fe6bb03f86eb780ed3691a3c020e01b5f84a2be88880438453",
       "blockNumber": 15203968,
@@ -32,7 +33,8 @@ logs?transactions=0x88423e26da2fd630a2c6c9666cbbb35e85f171f6436de0ccef016fe69d67
           "label": "0x9b35c50eff33af343d29ba3a0e5024fa8bd5e9f71a07972b9a6bb4db7c38d831",
           "name": "❤‍🔥"
         },
-        "name": "NameRenewed"
+        "name": "NameRenewed",
+        "source": "known"
       },
       "blockHash": "0x14d1da5fb39c39fe6bb03f86eb780ed3691a3c020e01b5f84a2be88880438453",
       "blockNumber": 15203968,

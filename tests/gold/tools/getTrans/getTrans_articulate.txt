@@ -15,7 +15,8 @@ TEST[DATE|TIME] Format:  json
         "name": "split",
         "outputs": {
           "val_0": true
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0xcd4dbd459893241b0c21c91d64b445b1eb0579f7341afd17e7b797795a7f1d7e",
       "blockNumber": 2001002,
@@ -55,7 +56,8 @@ TEST[DATE|TIME] Format:  json
             "name": "split",
             "outputs": {
               "val_0": true
-            }
+            },
+            "source": "known"
           },
           "blockHash": "0xcd4dbd459893241b0c21c91d64b445b1eb0579f7341afd17e7b797795a7f1d7e",
           "blockNumber": 2001002,
@@ -84,7 +86,8 @@ TEST[DATE|TIME] Format:  json
             "name": "forked",
             "outputs": {
               "val_0": true
-            }
+            },
+            "source": "abi"
           },
           "blockHash": "0xcd4dbd459893241b0c21c91d64b445b1eb0579f7341afd17e7b797795a7f1d7e",
           "blockNumber": 2001002,
@@ -137,7 +140,8 @@ TEST[DATE|TIME] Format:  json
         "name": "transferFrom",
         "outputs": {
           "_success": null
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0x10a610f712557f961e854be9b19561eea3c9c19ab7b302027877181935789da8",
       "blockNumber": 6513870,
@@ -181,7 +185,8 @@ TEST[DATE|TIME] Format:  json
             "name": "transferFrom",
             "outputs": {
               "_success": null
-            }
+            },
+            "source": "known"
           },
           "blockHash": "0x10a610f712557f961e854be9b19561eea3c9c19ab7b302027877181935789da8",
           "blockNumber": 6513870,
@@ -204,7 +209,8 @@ TEST[DATE|TIME] Format:  json
         "inputs": {
           "_key": "1"
         },
-        "name": "cancelExistingRequest"
+        "name": "cancelExistingRequest",
+        "source": "abi"
       },
       "blockHash": "0x9a06b1e8e7249a36a5e532997882429805c7a6510e91b05fd9b5ad6e367acb13",
       "blockNumber": 6687987,
@@ -232,7 +238,8 @@ TEST[DATE|TIME] Format:  json
                 "_key": "1",
                 "_sender": "0x752c71a68e4e0ea308c6e4209b7802d135c49292"
               },
-              "name": "CancelRequest"
+              "name": "CancelRequest",
+              "source": "abi"
             },
             "data": "0x000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000004432e910757d1000000000000000000000000000000000000000000000000015af1d78b58c40000",
             "date": "2018-11-12 01:45:21 UTC",
@@ -262,7 +269,8 @@ TEST[DATE|TIME] Format:  json
             "inputs": {
               "_key": "1"
             },
-            "name": "cancelExistingRequest"
+            "name": "cancelExistingRequest",
+            "source": "abi"
           },
           "blockHash": "0x9a06b1e8e7249a36a5e532997882429805c7a6510e91b05fd9b5ad6e367acb13",
           "blockNumber": 6687987,

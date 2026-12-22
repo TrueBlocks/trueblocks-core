@@ -11,7 +11,8 @@ TEST[DATE|TIME] Format:  json
         "name": "deposit",
         "outputs": {
           "val_0": "1"
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0x12804134060126a2b62a3db6d37facc47622624dd055e98f309fd624f1a12ae8",
       "blockNumber": 1545347,
@@ -37,7 +38,8 @@ TEST[DATE|TIME] Format:  json
                 "_sender": "0xd8da6bf26964af9d7eed9e03e53415d37aa96045",
                 "_value": "1000000000000000000"
               },
-              "name": "Deposit"
+              "name": "Deposit",
+              "source": "known"
             },
             "data": "0x0000000000000000000000000000000000000000000000000de0b6b3a7640000",
             "date": "2016-05-19 10:19:53 UTC",
@@ -67,7 +69,8 @@ TEST[DATE|TIME] Format:  json
             "name": "deposit",
             "outputs": {
               "val_0": "1"
-            }
+            },
+            "source": "known"
           },
           "blockHash": "0x12804134060126a2b62a3db6d37facc47622624dd055e98f309fd624f1a12ae8",
           "blockNumber": 1545347,

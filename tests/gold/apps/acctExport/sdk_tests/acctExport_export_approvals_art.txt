@@ -18,7 +18,8 @@ Format:  json
         "name": "approve",
         "outputs": {
           "_success": null
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0x4b2f8717f83b21a44e5c4076c8fc9573bfd26aaffcf859e7472c6af7e820eaec",
       "blockNumber": 8860511,
@@ -46,7 +47,8 @@ Format:  json
                 "_spender": "0x30f938fed5de6e06a9a7cd2ac3517131c317b1e7",
                 "_value": "500000000000000000000"
               },
-              "name": "Approval"
+              "name": "Approval",
+              "source": "known"
             },
             "data": "0x00000000000000000000000000000000000000000000001b1ae4d6e2ef500000",
             "date": "2019-11-02 18:41:43 UTC",
@@ -76,7 +78,8 @@ Format:  json
         "name": "approve",
         "outputs": {
           "_success": null
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0xe384c13e7991bcda44d06295943a724bebf8126b3c521637e2aec171b99ea7d1",
       "blockNumber": 8860529,
@@ -104,7 +107,8 @@ Format:  json
                 "_spender": "0x30f938fed5de6e06a9a7cd2ac3517131c317b1e7",
                 "_value": "7000000000000000000000"
               },
-              "name": "Approval"
+              "name": "Approval",
+              "source": "known"
             },
             "data": "0x00000000000000000000000000000000000000000000017b7883c06916600000",
             "date": "2019-11-02 18:45:58 UTC",
@@ -134,7 +138,8 @@ Format:  json
         "name": "approve",
         "outputs": {
           "_success": null
-        }
+        },
+        "source": "known"
       },
       "blockHash": "0xdbbdfb0aa27a09854fe88cb989caf7b2aece565b2e2155897dec18a1a6b43a26",
       "blockNumber": 9279447,
@@ -162,7 +167,8 @@ Format:  json
                 "_spender": "0xdf869fad6db91f437b59f1edefab319493d4c4ce",
                 "_value": "1000000000000000000"
               },
-              "name": "Approval"
+              "name": "Approval",
+              "source": "known"
             },
             "data": "0x0000000000000000000000000000000000000000000000000de0b6b3a7640000",
             "date": "2020-01-14 13:26:24 UTC",
