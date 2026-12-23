@@ -5212,7 +5212,7 @@ components:
         source:
           type: string
           format: string
-          description: "where the definition came from: known (the known set), abi (a contract's ABI, from the ABI cache or downloaded), proxy (decoded through a proxy's implementation), verified (the contract's own verified ABI, with --strict), verified-proxy (the implementation's verified ABI, with --strict), or guess (a bare signature used because nothing else decoded it) (calculated)"
+          description: "where the definition came from: abi (the contract's own ABI, from the ABI cache or downloaded), proxy (the implementation's own ABI, for a contract that is a proxy), known (the known set), borrowed (another contract's ABI loaded earlier in the run, used because none of those decoded it), or guess (a bare signature used because nothing else decoded it) (calculated)"
         extraBytes:
           type: string
           format: string

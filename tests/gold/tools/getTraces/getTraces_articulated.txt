@@ -16,7 +16,7 @@ TEST[DATE|TIME] Format:  json
       },
       "articulatedTrace": {
         "name": "openTrading",
-        "source": "known"
+        "source": "abi"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -113,7 +113,7 @@ TEST[DATE|TIME] Format:  json
         "outputs": {
           "pair": "0xea0be20914783d6b538539795069ca333f820bc5"
         },
-        "source": "known"
+        "source": "abi"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -244,14 +244,14 @@ TEST[DATE|TIME] Format:  json
       },
       "articulatedTrace": {
         "inputs": {
-          "tokenA": "0xfa247066958637af6b4cc04bccecad2b6b107200",
-          "tokenB": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+          "val_0": "0xfa247066958637af6b4cc04bccecad2b6b107200",
+          "val_1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
         },
         "name": "getPair",
         "outputs": {
-          "pair": "0xea0be20914783d6b538539795069ca333f820bc5"
+          "val_0": "0xea0be20914783d6b538539795069ca333f820bc5"
         },
-        "source": "known"
+        "source": "abi"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -316,15 +316,15 @@ TEST[DATE|TIME] Format:  json
       },
       "articulatedTrace": {
         "inputs": {
-          "_from": "0xfa247066958637af6b4cc04bccecad2b6b107200",
-          "_to": "0xea0be20914783d6b538539795069ca333f820bc5",
-          "_value": "8000000000000000000000"
+          "amount": "8000000000000000000000",
+          "recipient": "0xea0be20914783d6b538539795069ca333f820bc5",
+          "sender": "0xfa247066958637af6b4cc04bccecad2b6b107200"
         },
         "name": "transferFrom",
         "outputs": {
-          "_success": true
+          "val_0": true
         },
-        "source": "known"
+        "source": "abi"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -354,10 +354,8 @@ TEST[DATE|TIME] Format:  json
       },
       "articulatedTrace": {
         "name": "deposit",
-        "outputs": {
-          "val_0": null
-        },
-        "source": "known"
+        "source": "abi",
+        "stateMutability": "payable"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -386,14 +384,14 @@ TEST[DATE|TIME] Format:  json
       },
       "articulatedTrace": {
         "inputs": {
-          "_to": "0xea0be20914783d6b538539795069ca333f820bc5",
-          "_value": "2750000000000000000"
+          "dst": "0xea0be20914783d6b538539795069ca333f820bc5",
+          "wad": "2750000000000000000"
         },
         "name": "transfer",
         "outputs": {
-          "_success": true
+          "val_0": true
         },
-        "source": "known"
+        "source": "abi"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -459,13 +457,13 @@ TEST[DATE|TIME] Format:  json
       },
       "articulatedTrace": {
         "inputs": {
-          "_owner": "0xea0be20914783d6b538539795069ca333f820bc5"
+          "val_0": "0xea0be20914783d6b538539795069ca333f820bc5"
         },
         "name": "balanceOf",
         "outputs": {
-          "_balance": "2750000000000000000"
+          "val_0": "2750000000000000000"
         },
-        "source": "known"
+        "source": "abi"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -496,13 +494,13 @@ TEST[DATE|TIME] Format:  json
       },
       "articulatedTrace": {
         "inputs": {
-          "_owner": "0xea0be20914783d6b538539795069ca333f820bc5"
+          "account": "0xea0be20914783d6b538539795069ca333f820bc5"
         },
         "name": "balanceOf",
         "outputs": {
-          "_balance": "8000000000000000000000"
+          "val_0": "8000000000000000000000"
         },
-        "source": "known"
+        "source": "abi"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -534,7 +532,7 @@ TEST[DATE|TIME] Format:  json
       "articulatedTrace": {
         "name": "feeTo",
         "outputs": {},
-        "source": "known"
+        "source": "abi"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,

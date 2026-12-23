@@ -132,14 +132,14 @@ Format:  json
     {
       "articulatedTx": {
         "inputs": {
-          "_spender": "0xdf869fad6db91f437b59f1edefab319493d4c4ce",
-          "_value": "1000000000000000000"
+          "usr": "0xdf869fad6db91f437b59f1edefab319493d4c4ce",
+          "wad": "1000000000000000000"
         },
         "name": "approve",
         "outputs": {
-          "_success": null
+          "val_0": null
         },
-        "source": "known"
+        "source": "abi"
       },
       "blockHash": "0xdbbdfb0aa27a09854fe88cb989caf7b2aece565b2e2155897dec18a1a6b43a26",
       "blockNumber": 9279447,
@@ -163,12 +163,12 @@ Format:  json
             "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
             "articulatedLog": {
               "inputs": {
-                "_owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
-                "_spender": "0xdf869fad6db91f437b59f1edefab319493d4c4ce",
-                "_value": "1000000000000000000"
+                "guy": "0xdf869fad6db91f437b59f1edefab319493d4c4ce",
+                "src": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+                "wad": "1000000000000000000"
               },
               "name": "Approval",
-              "source": "known"
+              "source": "abi"
             },
             "data": "0x0000000000000000000000000000000000000000000000000de0b6b3a7640000",
             "date": "2020-01-14 13:26:24 UTC",

@@ -109,9 +109,9 @@ TEST[DATE|TIME] Format:  json
         },
         "name": "transferFrom",
         "outputs": {
-          "_success": null
+          "success": null
         },
-        "source": "known"
+        "source": "abi"
       },
       "blockHash": "0x10a610f712557f961e854be9b19561eea3c9c19ab7b302027877181935789da8",
       "blockNumber": 6513870,

@@ -5,12 +5,12 @@
       "addressName": "TheDAO (L1)",
       "articulatedLog": {
         "inputs": {
+          "_amount": "666666666600000000",
           "_from": "0x306b79fc32fb1561480102e032844bb36ea97102",
-          "_to": "0xdf21fa922215b1a56f5a6d6294e6e36c85a0acfb",
-          "_value": "666666666600000000"
+          "_to": "0xdf21fa922215b1a56f5a6d6294e6e36c85a0acfb"
         },
         "name": "Transfer",
-        "source": "known"
+        "source": "abi"
       },
       "blockHash": "0x54d23f1cc3807a6772964e751f3ac6295635399c8776fb82eb9afcfec13ebc8d",
       "blockNumber": 1599319,
