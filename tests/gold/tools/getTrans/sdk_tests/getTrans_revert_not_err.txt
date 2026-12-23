@@ -238,13 +238,13 @@ Format:  json
           },
           "articulatedTrace": {
             "inputs": {
-              "populousTokenContract": "0xc14830e53aa344e8c14603a91229a0b925b0b262"
+              "_owner": "0xc14830e53aa344e8c14603a91229a0b925b0b262"
             },
             "name": "balanceOf",
             "outputs": {
-              "val_0": "0"
+              "_balance": "0"
             },
-            "source": "abi"
+            "source": "known"
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
@@ -309,13 +309,13 @@ Format:  json
           },
           "articulatedTrace": {
             "inputs": {
-              "populousTokenContract": "0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a"
+              "_owner": "0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a"
             },
             "name": "balanceOf",
             "outputs": {
-              "val_0": "100000000"
+              "_balance": "100000000"
             },
-            "source": "abi"
+            "source": "known"
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
@@ -380,13 +380,13 @@ Format:  json
           },
           "articulatedTrace": {
             "inputs": {
-              "populousTokenContract": "0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a"
+              "_owner": "0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a"
             },
             "name": "balanceOf",
             "outputs": {
-              "val_0": "100000000"
+              "_balance": "100000000"
             },
-            "source": "abi"
+            "source": "known"
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,

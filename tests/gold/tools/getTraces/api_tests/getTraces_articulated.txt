@@ -12,7 +12,7 @@ traces?transactions=0xbd5d20e6920eef711db55bf36995a3ee538926318e3d33bfb8c45c4d47
       },
       "articulatedTrace": {
         "name": "openTrading",
-        "source": "abi"
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -109,7 +109,7 @@ traces?transactions=0xbd5d20e6920eef711db55bf36995a3ee538926318e3d33bfb8c45c4d47
         "outputs": {
           "pair": "0xea0be20914783d6b538539795069ca333f820bc5"
         },
-        "source": "abi"
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -240,14 +240,14 @@ traces?transactions=0xbd5d20e6920eef711db55bf36995a3ee538926318e3d33bfb8c45c4d47
       },
       "articulatedTrace": {
         "inputs": {
-          "val_0": "0xfa247066958637af6b4cc04bccecad2b6b107200",
-          "val_1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+          "tokenA": "0xfa247066958637af6b4cc04bccecad2b6b107200",
+          "tokenB": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
         },
         "name": "getPair",
         "outputs": {
-          "val_0": "0xea0be20914783d6b538539795069ca333f820bc5"
+          "pair": "0xea0be20914783d6b538539795069ca333f820bc5"
         },
-        "source": "abi"
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -312,15 +312,15 @@ traces?transactions=0xbd5d20e6920eef711db55bf36995a3ee538926318e3d33bfb8c45c4d47
       },
       "articulatedTrace": {
         "inputs": {
-          "amount": "8000000000000000000000",
-          "recipient": "0xea0be20914783d6b538539795069ca333f820bc5",
-          "sender": "0xfa247066958637af6b4cc04bccecad2b6b107200"
+          "_from": "0xfa247066958637af6b4cc04bccecad2b6b107200",
+          "_to": "0xea0be20914783d6b538539795069ca333f820bc5",
+          "_value": "8000000000000000000000"
         },
         "name": "transferFrom",
         "outputs": {
-          "val_0": true
+          "_success": true
         },
-        "source": "abi"
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -350,8 +350,10 @@ traces?transactions=0xbd5d20e6920eef711db55bf36995a3ee538926318e3d33bfb8c45c4d47
       },
       "articulatedTrace": {
         "name": "deposit",
-        "source": "abi",
-        "stateMutability": "payable"
+        "outputs": {
+          "val_0": null
+        },
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -380,14 +382,14 @@ traces?transactions=0xbd5d20e6920eef711db55bf36995a3ee538926318e3d33bfb8c45c4d47
       },
       "articulatedTrace": {
         "inputs": {
-          "dst": "0xea0be20914783d6b538539795069ca333f820bc5",
-          "wad": "2750000000000000000"
+          "_to": "0xea0be20914783d6b538539795069ca333f820bc5",
+          "_value": "2750000000000000000"
         },
         "name": "transfer",
         "outputs": {
-          "val_0": true
+          "_success": true
         },
-        "source": "abi"
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -453,13 +455,13 @@ traces?transactions=0xbd5d20e6920eef711db55bf36995a3ee538926318e3d33bfb8c45c4d47
       },
       "articulatedTrace": {
         "inputs": {
-          "val_0": "0xea0be20914783d6b538539795069ca333f820bc5"
+          "_owner": "0xea0be20914783d6b538539795069ca333f820bc5"
         },
         "name": "balanceOf",
         "outputs": {
-          "val_0": "2750000000000000000"
+          "_balance": "2750000000000000000"
         },
-        "source": "abi"
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -490,13 +492,13 @@ traces?transactions=0xbd5d20e6920eef711db55bf36995a3ee538926318e3d33bfb8c45c4d47
       },
       "articulatedTrace": {
         "inputs": {
-          "account": "0xea0be20914783d6b538539795069ca333f820bc5"
+          "_owner": "0xea0be20914783d6b538539795069ca333f820bc5"
         },
         "name": "balanceOf",
         "outputs": {
-          "val_0": "8000000000000000000000"
+          "_balance": "8000000000000000000000"
         },
-        "source": "abi"
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,
@@ -528,7 +530,7 @@ traces?transactions=0xbd5d20e6920eef711db55bf36995a3ee538926318e3d33bfb8c45c4d47
       "articulatedTrace": {
         "name": "feeTo",
         "outputs": {},
-        "source": "abi"
+        "source": "known"
       },
       "blockHash": "0x6869adf7dd49827d43a6b8563cc6a00ef202aec121c96dee1c2e1b06ce101cec",
       "blockNumber": 12655579,

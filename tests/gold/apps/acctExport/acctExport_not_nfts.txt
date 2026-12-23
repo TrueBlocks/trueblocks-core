@@ -40,7 +40,7 @@ TEST[DATE|TIME] Format:  json
           "script": "0x00000001696e40ba67d890422421886633195013b62c9c440000004440c10f19000000000000000000000000f503017d7baf7fbc0fff7492b751025c6a78179b0000000000000000000000000000000000000000000004c3ba39c5e411100000"
         },
         "name": "ScriptResult",
-        "source": "proxy"
+        "source": "known"
       },
       "blockHash": "0xbc569aebde6ae2c368d3ddfe4be93e2e1abb8b0fcefeb2ce53d2418c7d994213",
       "blockNumber": 8876232,
