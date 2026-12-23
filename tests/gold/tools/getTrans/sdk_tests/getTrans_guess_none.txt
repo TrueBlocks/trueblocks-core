@@ -8,6 +8,13 @@ Format:  json
 {
   "data": [
     {
+      "articulatedTx": {
+        "inputs": {
+          "val_0": "123456789"
+        },
+        "name": "submitSecret",
+        "source": "guess"
+      },
       "blockHash": "0x9b389f63729ad1add5d7b16914e327cbcb9262bf957be1e6de3356b098ff8f28",
       "blockNumber": 56287,
       "date": "2015-08-09 01:47:27 UTC",

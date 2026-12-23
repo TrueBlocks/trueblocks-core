@@ -8,6 +8,16 @@ TEST[DATE|TIME] Format:  json
   "data": [
     {
       "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+      "articulatedLog": {
+        "inputs": {
+          "cToken": "0xf650c3d88d12db855b8bf7d11be6c55a4e07dcc9",
+          "compDelta": "0",
+          "compSupplyIndex": "10741562756373373559622018431985400048125",
+          "supplier": "0x5beb7353c4382217d3eeaba2a61e117f6cbe1f63"
+        },
+        "name": "DistributedSupplierComp",
+        "source": "known"
+      },
       "blockHash": "0x220edf65f83f8534500808c7c3c2aa5e5d8a87e645a6a2d9924efcf111e35e17",
       "blockNumber": 10282000,
       "data": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001f910dbc77b2338466e85c845f779e69fd",

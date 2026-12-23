@@ -725,7 +725,7 @@ TEST[DATE|TIME] Format:  json
                 "appProxy": "0x25bb2115aeef1c27a01cbc3ddbb838bc12a3da0f"
               },
               "name": "InstalledApp",
-              "source": "abi"
+              "source": "known"
             },
             "data": "0x00000000000000000000000025bb2115aeef1c27a01cbc3ddbb838bc12a3da0f7e852e0fcfce6551c13800f1e7476f982525c2b5277ba14b24339c68416336d1",
             "date": "2019-10-01 20:38:02 UTC",
@@ -803,7 +803,7 @@ TEST[DATE|TIME] Format:  json
                 "appProxy": "0x2d02aa3b424f305dddf26458b60cf9664428dc48"
               },
               "name": "InstalledApp",
-              "source": "abi"
+              "source": "known"
             },
             "data": "0x0000000000000000000000002d02aa3b424f305dddf26458b60cf9664428dc48bf8491150dafc5dcaee5b861414dca922de09ccffa344964ae167212e8c673ae",
             "date": "2019-10-01 20:38:02 UTC",
@@ -861,7 +861,7 @@ TEST[DATE|TIME] Format:  json
                 "appProxy": "0x6bc08156f405519fd5254b450c83995fc7bc620b"
               },
               "name": "InstalledApp",
-              "source": "abi"
+              "source": "known"
             },
             "data": "0x0000000000000000000000006bc08156f405519fd5254b450c83995fc7bc620b6b20a3010614eeebf2138ccec99f028a61c811b3b1a3343b6ff635985c75c91f",
             "date": "2019-10-01 20:38:02 UTC",
@@ -919,7 +919,7 @@ TEST[DATE|TIME] Format:  json
                 "appProxy": "0xac104c988ff9c90dafc7754b2fb9072e25f93507"
               },
               "name": "InstalledApp",
-              "source": "abi"
+              "source": "known"
             },
             "data": "0x000000000000000000000000ac104c988ff9c90dafc7754b2fb9072e25f935079fa3927f639745e587912d4b0fea7ef9013bf93fb907d29faeab57417ba6e1d4",
             "date": "2019-10-01 20:38:02 UTC",

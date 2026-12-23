@@ -807,7 +807,7 @@ TEST[DATE|TIME] Format:  json
           "appProxy": "0x25bb2115aeef1c27a01cbc3ddbb838bc12a3da0f"
         },
         "name": "InstalledApp",
-        "source": "abi"
+        "source": "known"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -901,7 +901,7 @@ TEST[DATE|TIME] Format:  json
           "appProxy": "0x2d02aa3b424f305dddf26458b60cf9664428dc48"
         },
         "name": "InstalledApp",
-        "source": "abi"
+        "source": "known"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -971,7 +971,7 @@ TEST[DATE|TIME] Format:  json
           "appProxy": "0x6bc08156f405519fd5254b450c83995fc7bc620b"
         },
         "name": "InstalledApp",
-        "source": "abi"
+        "source": "known"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,
@@ -1041,7 +1041,7 @@ TEST[DATE|TIME] Format:  json
           "appProxy": "0xac104c988ff9c90dafc7754b2fb9072e25f93507"
         },
         "name": "InstalledApp",
-        "source": "abi"
+        "source": "known"
       },
       "blockHash": "0xc06e16bba70cb977ebe78cbdee84b50c8ddffcb33bb5e34fbd6aea619dcb96be",
       "blockNumber": 8658677,

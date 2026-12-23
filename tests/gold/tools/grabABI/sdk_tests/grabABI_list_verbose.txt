@@ -1554,11 +1554,11 @@ Format:  json
       "path": "./abis/known-020/"
     },
     {
-      "fileSize": 796733,
+      "fileSize": 4274212,
       "isKnown": true,
       "lastModDate": "--date--",
-      "nEvents": 600,
-      "nFunctions": 600,
+      "nEvents": 3815,
+      "nFunctions": 3687,
       "name": "freshened.json",
       "path": "./abis/known-025/"
     }

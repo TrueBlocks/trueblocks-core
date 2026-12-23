@@ -63,7 +63,7 @@ TEST[DATE|TIME] Format:  json
           "weiAmount": "25000000000000000000"
         },
         "name": "Invested",
-        "source": "abi"
+        "source": "known"
       },
       "blockHash": "0xf9f855a933a8e8ab26688b406d1a6308a6f06863895e1cf00fccfb4702fb968c",
       "blockNumber": 4012000,
@@ -280,7 +280,7 @@ TEST[DATE|TIME] Format:  json
           "weiAmount": "9670000000000000000"
         },
         "name": "Invested",
-        "source": "abi"
+        "source": "known"
       },
       "blockHash": "0xf9f855a933a8e8ab26688b406d1a6308a6f06863895e1cf00fccfb4702fb968c",
       "blockNumber": 4012000,

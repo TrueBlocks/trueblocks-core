@@ -159,4 +159,4 @@ address	addressName	name	lastModDate	fileSize	isKnown	isEmpty	nFunctions	nEvents
 		weth9.json	--date--	4612	true	false	11	4	false	true	./abis/known-020/
 		withdrawdao-dao-refund-contract.json	--date--	604	true	false	4	0	false	false	./abis/known-020/
 		yfi.json	--date--	7462	true	false	17	2	true	false	./abis/known-020/
-		freshened.json	--date--	796733	true	false	600	600	false	false	./abis/known-025/
+		freshened.json	--date--	4274212	true	false	3687	3815	false	false	./abis/known-025/

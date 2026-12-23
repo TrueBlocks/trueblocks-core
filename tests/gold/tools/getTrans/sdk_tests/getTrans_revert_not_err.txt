@@ -119,6 +119,13 @@ Format:  json
             "to": "0xcd565ca18f06e2e4d251b55dc49a4fe456c72052",
             "value": "0"
           },
+          "articulatedTrace": {
+            "inputs": {
+              "val_0": "0x6d3666666e574245453978595178726d32000000000000000000000000000000"
+            },
+            "name": "getDepositAddress",
+            "source": "guess"
+          },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
           "date": "2018-12-13 01:26:32 UTC",
@@ -143,6 +150,13 @@ Format:  json
             "input": "0x2a01a4516d3666666e574245453978595178726d32000000000000000000000000000000",
             "to": "0xcd565ca18f06e2e4d251b55dc49a4fe456c72052",
             "value": "0"
+          },
+          "articulatedTrace": {
+            "inputs": {
+              "val_0": "0x6d3666666e574245453978595178726d32000000000000000000000000000000"
+            },
+            "name": "getDepositAddress",
+            "source": "guess"
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,
@@ -689,6 +703,13 @@ Format:  json
             "input": "0x2a01a4516d3666666e574245453978595178726d32000000000000000000000000000000",
             "to": "0xcd565ca18f06e2e4d251b55dc49a4fe456c72052",
             "value": "0"
+          },
+          "articulatedTrace": {
+            "inputs": {
+              "val_0": "0x6d3666666e574245453978595178726d32000000000000000000000000000000"
+            },
+            "name": "getDepositAddress",
+            "source": "guess"
           },
           "blockHash": "0xd2b9c8119a1e615046cd83abe333c6cf2c3cfb2773149911339c67ab660c1b06",
           "blockNumber": 6876231,

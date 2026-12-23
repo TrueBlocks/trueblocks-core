@@ -158,4 +158,4 @@ address	addressName	name	lastModDate	fileSize	isKnown
 		weth9.json	--date--	4612	true
 		withdrawdao-dao-refund-contract.json	--date--	604	true
 		yfi.json	--date--	7462	true
-		freshened.json	--date--	796733	true
+		freshened.json	--date--	4274212	true

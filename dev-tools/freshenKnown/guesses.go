@@ -63,7 +63,7 @@ func runGuesses(sampleDir string) {
 
 	// 3. The sample: how often each code is seen, and the lengths of its data
 	selCount, selLens := map[string]int{}, map[string]map[int]int{}
-	eachLine(filepath.Join(sampleDir, "traces.tsv"), func(f []string) {
+	eachSampleLine(sampleDir, "traces.tsv", func(_ string, f []string) {
 		// block, txIndex, error, callType, to, input[:10], input length, ...
 		if len(f) < 7 || len(f[5]) != 10 {
 			return
@@ -80,7 +80,7 @@ func runGuesses(sampleDir string) {
 		selLens[sel][(n-10)/2]++
 	})
 	topCount, topShapes := map[string]int{}, map[string]map[[2]int]bool{}
-	eachLine(filepath.Join(sampleDir, "logs.tsv"), func(f []string) {
+	eachSampleLine(sampleDir, "logs.tsv", func(_ string, f []string) {
 		// block, address, topic0, indexed-topic count, data length
 		if len(f) < 5 || len(f[2]) != 66 {
 			return

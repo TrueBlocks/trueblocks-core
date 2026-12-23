@@ -8,11 +8,14 @@ TEST[DATE|TIME] Format:  json
     {
       "articulatedTx": {
         "inputs": {
-          "val_0": "0x01957911244e546ce519fbac6f798958fafadb41",
-          "val_1": "50"
+          "amount": "50",
+          "receiver": "0x01957911244e546ce519fbac6f798958fafadb41"
         },
         "name": "sendCoin",
-        "source": "guess"
+        "outputs": {
+          "sufficient": null
+        },
+        "source": "known"
       },
       "blockHash": "0x830f77190cf9e2977ee750f2eef42cfa5d4ea8c5fb5f35e5fbf00710d9724866",
       "blockNumber": 56293,
@@ -35,12 +38,12 @@ TEST[DATE|TIME] Format:  json
             "address": "0xb49180d443dc4ca6028de0031ac09337891fd8ce",
             "articulatedLog": {
               "inputs": {
-                "arg0": "0xa1eec0a9b7c50b8e79a0d9b8760bc5681fb199ec",
-                "arg1": "0x01957911244e546ce519fbac6f798958fafadb41",
-                "arg2": "50"
+                "amount": "50",
+                "receiver": "0x01957911244e546ce519fbac6f798958fafadb41",
+                "sender": "0xa1eec0a9b7c50b8e79a0d9b8760bc5681fb199ec"
               },
               "name": "CoinTransfer",
-              "source": "guess"
+              "source": "known"
             },
             "data": "0x000000000000000000000000a1eec0a9b7c50b8e79a0d9b8760bc5681fb199ec00000000000000000000000001957911244e546ce519fbac6f798958fafadb410000000000000000000000000000000000000000000000000000000000000032",
             "date": "2015-08-09 01:48:51 UTC",

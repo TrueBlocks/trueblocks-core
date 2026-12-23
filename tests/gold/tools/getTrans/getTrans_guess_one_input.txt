@@ -8,10 +8,10 @@ TEST[DATE|TIME] Format:  json
     {
       "articulatedTx": {
         "inputs": {
-          "val_0": "123456789012345678901234567890"
+          "secret": "123456789012345678901234567890"
         },
         "name": "reveal",
-        "source": "guess"
+        "source": "known"
       },
       "blockHash": "0x79181a9565b35c2d2813a709a756746431b7731fe3dc5590055d78818167a142",
       "blockNumber": 62185,

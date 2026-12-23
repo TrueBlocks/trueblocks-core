@@ -8,7 +8,10 @@ TEST[DATE|TIME] Format:  json
     {
       "articulatedTx": {
         "name": "payout",
-        "source": "guess"
+        "outputs": {
+          "reward": null
+        },
+        "source": "known"
       },
       "blockHash": "0x6236969c869a3e912e8f97f7f21d8f15ffdeeae333447d3b9bc0b2d4282453a0",
       "blockNumber": 56311,

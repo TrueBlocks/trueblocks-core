@@ -21,10 +21,12 @@ import (
 )
 
 const (
-	perKind     = 500 // functions to add, and events to add, ranked by how often they are used
-	perKindWide = 100 // more of each, ranked by how many contracts use them (see pick)
-	triesPerSig = 10  // contracts to try for each missing signature, most used first; the rest are asked
-	firstTries  = 3   // about only when this many fail (counted in the progress report)
+	depthByUse  = 5000 // missing functions, and missing events, to ask about, in ranked order; every one found is added
+	perKindWide = 100  // more of each, ranked by how many contracts use them (see pick)
+	depthWide   = 1000 // how far down that second list to ask
+	triesPerSig = 3    // contracts to try for each missing signature, most used first
+	firstTries  = 1    // found only past the first contract tried (counted in the progress report)
+	askEvery    = time.Second
 	sourcifyURL = "https://sourcify.dev/server/v2/contract/1/"
 	historyDir  = "known-020" // one file per contract on the history list
 	freshDir    = "known-025" // the most-used signatures the rest of the set lacks
@@ -75,18 +77,19 @@ func main() {
 		writeAbi(filepath.Join(knownDir, historyDir, slug(h.name)+".json"), entries)
 	}
 
-	// 3. The sample: the signatures the known set still lacks, most used first
-	funcs, events := readSample(sampleDir, known)
-	fmt.Printf("Sample: %d missing functions, %d missing events\n", len(funcs), len(events))
+	// 3. The sample: the signatures the known set still lacks, ranked with an equal vote per month
+	funcs, events, nMonths := readSample(sampleDir, known)
+	fmt.Printf("Sample: %d months, %d missing functions, %d missing events\n", nMonths, len(funcs), len(events))
 
-	// 4. For each, take the definition from a verified contract that uses it. First the most used,
-	// which names the most activity; then those on the most contracts, which catches standards that
-	// are used a little on each of many contracts (smart wallets, for example) and so rank low by use.
+	// 4. For each, take the definition from a verified contract that uses it. First down the ranking,
+	// adding every one found, since a definition costs little in known.bin; then those on the most
+	// contracts, which catches standards used a little on each of many contracts (smart wallets, for
+	// example) and so rank low by use.
 	added := []entry{}
-	added = append(added, pick("functions by use", funcs, perKind, src, known)...)
-	added = append(added, pick("functions by contracts", byContracts(funcs), perKindWide, src, known)...)
-	added = append(added, pick("events by use", events, perKind, src, known)...)
-	added = append(added, pick("events by contracts", byContracts(events), perKindWide, src, known)...)
+	added = append(added, pick("functions by use", funcs, depthByUse, 0, src, known)...)
+	added = append(added, pick("functions by contracts", byContracts(funcs), depthWide, perKindWide, src, known)...)
+	added = append(added, pick("events by use", events, depthByUse, 0, src, known)...)
+	added = append(added, pick("events by contracts", byContracts(events), depthWide, perKindWide, src, known)...)
 	must(resetDir(filepath.Join(knownDir, freshDir)))
 	writeAbi(filepath.Join(knownDir, freshDir, "freshened.json"), added)
 
@@ -212,53 +215,105 @@ func readHistory(path string) []historyItem {
 
 type candidate struct {
 	key        string
+	score      float64  // its share of each month's calls (or events), averaged over the months
 	count      int      // times used in the sample
 	nContracts int      // distinct contracts that used it
 	contracts  []string // the most-used few, most used first, to try for a definition
+	inputBytes int      // functions only: the most common input length after the selector, in bytes
 }
 
-func readSample(sampleDir string, known *keySet) (funcs, events []candidate) {
-	// traces.tsv: block, txIndex, error, callType, to, input[:10], input length, output, output length
-	fCount, fBy := map[string]int{}, map[string]map[string]int{}
-	eachLine(filepath.Join(sampleDir, "traces.tsv"), func(f []string) {
-		if len(f) < 9 {
+// tally counts one kind of record (calls or events) across the months of a sample
+type tally struct {
+	count   map[string]int            // key -> times used
+	by      map[string]map[string]int // key -> contract -> times used
+	inMonth map[string]map[string]int // month -> key -> times used
+	total   map[string]int            // month -> every record of the kind, known or not
+}
+
+func newTally() *tally {
+	return &tally{count: map[string]int{}, by: map[string]map[string]int{}, inMonth: map[string]map[string]int{}, total: map[string]int{}}
+}
+
+// add counts one record; missing says whether the known set lacks it (only those become candidates)
+func (t *tally) add(month, key, addr string, missing bool) {
+	t.total[month]++
+	if !missing {
+		return
+	}
+	t.count[key]++
+	if t.by[key] == nil {
+		t.by[key] = map[string]int{}
+	}
+	t.by[key][addr]++
+	if t.inMonth[month] == nil {
+		t.inMonth[month] = map[string]int{}
+	}
+	t.inMonth[month][key]++
+}
+
+// scores gives each key an equal vote per month: its share of the month's records, averaged over
+// every month that has any. A key that dominates a few months cannot outweigh one used steadily for
+// years (#4148).
+func (t *tally) scores() map[string]float64 {
+	out := map[string]float64{}
+	months := 0
+	for _, n := range t.total {
+		if n > 0 {
+			months++
+		}
+	}
+	for month, keys := range t.inMonth {
+		for key, n := range keys {
+			out[key] += float64(n) / float64(t.total[month]) / float64(months)
+		}
+	}
+	return out
+}
+
+func readSample(sampleDir string, known *keySet) (funcs, events []candidate, nMonths int) {
+	// traces.tsv: block, txIndex, error, callType, to, input[:10], input length, ...
+	fn := newTally()
+	lens := map[string]map[int]int{} // selector -> input length after the selector, in bytes -> times seen
+	eachSampleLine(sampleDir, "traces.tsv", func(month string, f []string) {
+		if len(f) < 7 {
 			return
 		}
-		if n, _ := strconv.Atoi(f[6]); n < 10 {
+		n, _ := strconv.Atoi(f[6])
+		if n < 10 {
 			return
 		}
 		sel, to := strings.ToLower(f[5]), strings.ToLower(f[4])
-		if known.funcs[sel] {
-			return
+		missing := !known.funcs[sel]
+		fn.add(month, sel, to, missing)
+		if missing {
+			if lens[sel] == nil {
+				lens[sel] = map[int]int{}
+			}
+			lens[sel][(n-10)/2]++
 		}
-		fCount[sel]++
-		if fBy[sel] == nil {
-			fBy[sel] = map[string]int{}
-		}
-		fBy[sel][to]++
 	})
 
 	// logs.tsv: block, address, topic0, indexed count, data length
-	eCount, eBy := map[string]int{}, map[string]map[string]int{}
-	eachLine(filepath.Join(sampleDir, "logs.tsv"), func(f []string) {
+	ev := newTally()
+	eachSampleLine(sampleDir, "logs.tsv", func(month string, f []string) {
 		if len(f) < 4 || f[2] == "" {
 			return
 		}
 		key, addr := strings.ToLower(f[2])+"\t"+f[3], strings.ToLower(f[1])
-		if known.events[key] {
-			return
-		}
-		eCount[key]++
-		if eBy[key] == nil {
-			eBy[key] = map[string]int{}
-		}
-		eBy[key][addr]++
+		ev.add(month, key, addr, !known.events[key])
 	})
 
-	return rank(fCount, fBy), rank(eCount, eBy)
+	funcs = rank(fn)
+	for i := range funcs {
+		funcs[i].inputBytes = commonLength(lens[funcs[i].key])
+	}
+	return funcs, rank(ev), len(sampleMonths(sampleDir))
 }
 
-func rank(counts map[string]int, by map[string]map[string]int) []candidate {
+// rank orders the missing keys by their equal-vote score, then by use, then by key
+func rank(t *tally) []candidate {
+	scores := t.scores()
+	counts, by := t.count, t.by
 	out := make([]candidate, 0, len(counts))
 	for key, n := range counts {
 		addrs := make([]string, 0, len(by[key]))
@@ -275,9 +330,12 @@ func rank(counts map[string]int, by map[string]map[string]int) []candidate {
 		if len(addrs) > triesPerSig {
 			addrs = addrs[:triesPerSig]
 		}
-		out = append(out, candidate{key, n, nContracts, addrs})
+		out = append(out, candidate{key: key, score: scores[key], count: n, nContracts: nContracts, contracts: addrs})
 	}
 	sort.Slice(out, func(i, j int) bool {
+		if out[i].score != out[j].score {
+			return out[i].score > out[j].score
+		}
 		if out[i].count != out[j].count {
 			return out[i].count > out[j].count
 		}
@@ -301,19 +359,24 @@ func byContracts(cands []candidate) []candidate {
 	return out
 }
 
-// pick walks the candidates in the order given and keeps the definitions found in verified
-// contracts, until it has limit of them. Unverified contracts (most bots) drop out here, and so
-// does anything an earlier pick already added.
-func pick(kind string, cands []candidate, limit int, src *sourcify, known *keySet) []entry {
+// pick walks the first depth candidates in the order given and keeps the definitions found in
+// verified contracts, stopping early once it has limit of them (0 means no limit). Unverified
+// contracts (most bots) drop out here, and so does anything an earlier pick already added.
+func pick(kind string, cands []candidate, depth, limit int, src *sourcify, known *keySet) []entry {
 	picked := []entry{}
-	deeper := 0 // found only past the first few contracts tried
+	deeper := 0    // found only past the first few contracts tried
+	elsewhere := 0 // found only on another verified contract (see fromElsewhere)
+	if len(cands) > depth {
+		cands = cands[:depth]
+	}
 	for i, c := range cands {
-		if len(picked) >= limit {
+		if limit > 0 && len(picked) >= limit {
 			break
 		}
 		if known.has(c.key) {
 			continue
 		}
+		found := false
 		for n, addr := range c.contracts {
 			if e, ok := src.keyed(addr)[c.key]; ok {
 				picked = append(picked, e)
@@ -321,15 +384,24 @@ func pick(kind string, cands []candidate, limit int, src *sourcify, known *keySe
 				if n >= firstTries {
 					deeper++
 				}
+				found = true
 				break
 			}
 		}
-		if (i+1)%25 == 0 {
-			fmt.Printf("%s: checked %d of %d, added %d of %d (Sourcify requests so far: %d)\n",
-				kind, i+1, len(cands), len(picked), limit, src.requests)
+		if !found {
+			if e := src.fromElsewhere(c); e != nil {
+				picked = append(picked, e)
+				known.add(e)
+				elsewhere++
+			}
+		}
+		if (i+1)%100 == 0 {
+			fmt.Printf("%s: checked %d of %d, added %d (Sourcify requests so far: %d)\n",
+				kind, i+1, len(cands), len(picked), src.requests)
 		}
 	}
-	fmt.Printf("%s: added %d (%d found only past the first %d contracts tried)\n", kind, len(picked), deeper, firstTries)
+	fmt.Printf("%s: added %d (%d found only past the first %d contracts tried, %d only on another verified contract)\n",
+		kind, len(picked), deeper, firstTries, elsewhere)
 	return picked
 }
 
@@ -339,6 +411,63 @@ type sourcify struct {
 	cacheDir string
 	requests int
 	byKey    map[string]map[string]entry // address -> signature key -> definition
+	anyKey   map[string]entry            // signature key -> a definition from any cached verified ABI
+}
+
+// fromElsewhere is the fallback when none of the contracts that use a code is verified: the same
+// definition from any other verified contract already in the cache, so it asks Sourcify nothing.
+// The code must match exactly; an event's key also carries its indexed count, so the layout
+// matches the data, and a function must fit the input length the sample saw most for its code,
+// which guards against a different function that happens to share the four-byte selector.
+func (s *sourcify) fromElsewhere(c candidate) entry {
+	if s.anyKey == nil {
+		s.indexCache()
+	}
+	e, ok := s.anyKey[c.key]
+	if !ok {
+		return nil
+	}
+	if typ, _ := e["type"].(string); typ == "function" || typ == "" {
+		if c.inputBytes < 0 || !guessFits(entryTypes(e), c.inputBytes) {
+			return nil
+		}
+	}
+	return e
+}
+
+// indexCache reads every cached Sourcify answer once and keeps the first definition seen for each
+// key, in address order, so a rerun picks the same one
+func (s *sourcify) indexCache() {
+	s.anyKey = map[string]entry{}
+	files, _ := filepath.Glob(filepath.Join(s.cacheDir, "0x*.json"))
+	sort.Strings(files)
+	for _, fn := range files {
+		var resp sourcifyResponse
+		data, err := os.ReadFile(fn)
+		if err != nil || json.Unmarshal(data, &resp) != nil {
+			continue
+		}
+		for _, e := range resp.Abi {
+			if key, _, ok := keyOf(e); ok {
+				if _, seen := s.anyKey[key]; !seen {
+					s.anyKey[key] = e
+				}
+			}
+		}
+	}
+	fmt.Printf("Indexed %d cached Sourcify answers: %d distinct definitions to fall back on\n", len(files), len(s.anyKey))
+}
+
+// entryTypes returns a definition's input types, tuples written out
+func entryTypes(e entry) []string {
+	ins, _ := e["inputs"].([]any)
+	out := make([]string, 0, len(ins))
+	for _, in := range ins {
+		if m, ok := in.(map[string]any); ok {
+			out = append(out, canonicalType(m))
+		}
+	}
+	return out
 }
 
 // keyed returns a contract's functions and events by signature key, worked out once per address
@@ -392,7 +521,7 @@ func (s *sourcify) get(addr string) sourcifyResponse {
 
 	body := []byte("{}")
 	for attempt := 0; attempt < 4; attempt++ {
-		time.Sleep(250 * time.Millisecond)
+		time.Sleep(askEvery) // at most one request a second, to be gentle with Sourcify
 		s.requests++
 		req, _ := http.NewRequest("GET", sourcifyURL+addr+"?fields=abi,proxyResolution", nil)
 		req.Header.Set("User-Agent", "trueblocks-freshenKnown")
