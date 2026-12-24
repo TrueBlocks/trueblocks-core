@@ -109,6 +109,8 @@ CopyIgnorePresent (${INSTALL_SOURCE}/per-chain/gnosis   "specials.csv"          
 CopyIgnorePresent (${INSTALL_SOURCE}/per-chain/sepolia  "specials.csv"            ${INSTALL_DEST}/config/sepolia/)
 CopyIgnorePresent (${INSTALL_SOURCE}/per-chain/optimism "specials.csv"            ${INSTALL_DEST}/config/optimism/)
 
+CopyIgnorePresent (${INSTALL_SOURCE}/per-chain/mainnet  "shanghai.csv"            ${INSTALL_DEST}/config/mainnet/)
+
 CopyNotPresent    (${INSTALL_SOURCE}/names/             "names_custom.tab"        ${INSTALL_DEST}/config/mainnet/)
 
 CopyFolder        (${INSTALL_SOURCE}/abis/known-000/                              ${INSTALL_DEST}/abis/known-000/)
