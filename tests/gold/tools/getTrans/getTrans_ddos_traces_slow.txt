@@ -1,0 +1,2 @@
+chifra transactions  2283417.1 --traces --fmt json
+TIMED OUT after 3 seconds

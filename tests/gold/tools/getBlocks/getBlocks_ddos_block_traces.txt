@@ -1,0 +1,2 @@
+chifra blocks  2283417 --traces --fmt json
+TIMED OUT after 3 seconds

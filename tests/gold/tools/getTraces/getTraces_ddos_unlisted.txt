@@ -1,0 +1,27 @@
+chifra traces  2688786.0 --fmt json
+TEST[DATE|TIME] Transactions:  [2688786.0]
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+{
+  "data": [
+    {
+      "action": {
+        "callType": "call",
+        "from": "0xea674fdde714fd979de3edf0f56aa9716b898ec8",
+        "gas": 69000,
+        "to": "0x6790e81f08390d7196d3a02f5e8519ce6af073a1",
+        "value": "1005825234878224000"
+      },
+      "blockHash": "0x9a80789c21271b65230bb1cc99f148f777a73da16d7b25d5895289ca845de696",
+      "blockNumber": 2688786,
+      "date": "2016-11-25 00:39:00 UTC",
+      "result": {},
+      "subtraces": 0,
+      "timestamp": 1480034340,
+      "traceAddress": [],
+      "transactionHash": "0x4251c395211aed122e8d6675f41b594317b6b7d57081270fa3ac9ce600172c65",
+      "transactionIndex": 0,
+      "type": "call"
+    }
+  ]
+}

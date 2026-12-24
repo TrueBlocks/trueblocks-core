@@ -1,0 +1,8 @@
+blocks?blocks=2283417&traces
+Args: [blocks=2283417 traces]
+Opts: {"blocks":["2283417"],"traces":true}
+Blocks:  [2283417]
+Traces:  true
+Caps:  cache,decache,ether
+Format:  json
+TIMED OUT after 3 seconds

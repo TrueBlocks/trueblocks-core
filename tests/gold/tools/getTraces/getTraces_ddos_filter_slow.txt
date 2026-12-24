@@ -1,0 +1,2 @@
+chifra traces  --fmt json --filter 0x22d799!0x22d79a!!!!
+TIMED OUT after 3 seconds
