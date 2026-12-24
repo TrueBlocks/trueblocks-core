@@ -9,7 +9,7 @@
 #
 # It samples two sets of blocks, merged and with duplicates removed:
 #   - all of history: every 2,000th block from 2,000 to <head-block>   (about 13,000 blocks),
-#     skipping the fall 2016 attack blocks 2,280,000 to 2,720,000
+#     skipping the fall 2016 attack blocks 2,283,416 to 2,718,436
 #   - the last two years: every 400th block over the last 5,200,000     (about 13,000 blocks)
 #
 # For each batch of blocks it asks chifra for the logs and the traces, keeps only the columns
@@ -43,9 +43,10 @@ touch "$OUT/done.txt" "$OUT/failed.txt" "$OUT/logs.tsv" "$OUT/traces.tsv"
 RECENT_START=$(( HEAD_BLOCK - RECENT_SPAN ))
 RECENT_START=$(( RECENT_START - RECENT_START % 400 + 400 ))
 # Blocks of the fall 2016 denial-of-service attack are skipped: tracing them takes minutes per
-# block, and the attack's junk calls say nothing about which ABIs matter.
-DDOS_FIRST=2280000
-DDOS_LAST=2720000
+# block, and the attack's junk calls say nothing about which ABIs matter. These are chifra's
+# numbers (ddosFirstBlock and ddosLastBlock in chifra/pkg/types/trace_ddos.go); keep them equal.
+DDOS_FIRST=2283416
+DDOS_LAST=2718436
 { seq -f %.0f 2000 2000 "$HEAD_BLOCK"; seq -f %.0f "$RECENT_START" 400 "$HEAD_BLOCK"; } |
     awk -v a=$DDOS_FIRST -v b=$DDOS_LAST '$1 < a || $1 > b' | sort -n -u > "$OUT/all.txt"
 sort -n -u "$OUT/done.txt" > "$OUT/done.sorted"
