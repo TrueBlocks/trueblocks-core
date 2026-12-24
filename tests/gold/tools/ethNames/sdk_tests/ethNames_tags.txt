@@ -144,7 +144,19 @@ Format:  json
       "tags": "80-Malicious:DaoDrain"
     },
     {
-      "tags": "80-Malicious:Shanghai"
+      "tags": "80-Malicious:Shanghai:Cleanup"
+    },
+    {
+      "tags": "80-Malicious:Shanghai:Contract"
+    },
+    {
+      "tags": "80-Malicious:Shanghai:Creator"
+    },
+    {
+      "tags": "80-Malicious:Shanghai:Funder"
+    },
+    {
+      "tags": "80-Malicious:Shanghai:Sender"
     },
     {
       "tags": "91-Early:Addresses"

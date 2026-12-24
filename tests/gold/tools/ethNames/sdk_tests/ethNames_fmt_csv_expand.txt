@@ -39,6 +39,7 @@ Format:  json
     },
     {
       "address": "0x893d80144d0a439bbe29bc74024a29f361560c64",
+      "isContract": true,
       "name": "Grant 3504 - Web3 Kotlin Multiplatform",
       "source": "https://gitcoin.co/grants/3504/web3-kotlin-multiplatform",
       "tags": "31-Gitcoin:Grants"

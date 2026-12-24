@@ -356,6 +356,7 @@ names?terms=etwork&expand&noHeader
     },
     {
       "address": "0x301605c95acbed7a1fd9c2c0deee964e2afbd0c3",
+      "isContract": true,
       "name": "Grant 1353 - Synapsis. Network 🌌🌱",
       "source": "https://gitcoin.co/grants/1353/synapsis-network",
       "tags": "31-Gitcoin:Grants"
@@ -590,6 +591,7 @@ names?terms=etwork&expand&noHeader
     },
     {
       "address": "0x5219ffb88175588510e9752a1ecaa3cd217ca783",
+      "isContract": true,
       "name": "Bloom Network",
       "source": "Tokenomics",
       "tags": "31-Giveth:Project"

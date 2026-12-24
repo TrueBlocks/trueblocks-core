@@ -44,7 +44,7 @@ TEST[DATE|TIME] Format:  txt
 50-Tokens:ERC20	0x2e68dfb3f50ea302c88f8db74096d57565d9970a	Amino Intelligent Network	AMIO	Rotki	18	false	false	false	true	true	false
 60-Rotki	0x2ed9a5c8c13b93955103b9a7c167b67ef4d568a3	Mask Network	MASK	Rotki	18	false	false	false	false	false	false
 31-Gitcoin:Grants	0x2fefe22dbb33670a13039039982cd3d12b1a4b6f	Grant 1875 Garuda Network (dmrd)		https://gitcoin.co/grants/1875/garuda-network-dmrd		false	false	false	false	false	false
-31-Gitcoin:Grants	0x301605c95acbed7a1fd9c2c0deee964e2afbd0c3	Grant 1353 - Synapsis. Network 🌌🌱		https://gitcoin.co/grants/1353/synapsis-network		false	false	false	false	false	false
+31-Gitcoin:Grants	0x301605c95acbed7a1fd9c2c0deee964e2afbd0c3	Grant 1353 - Synapsis. Network 🌌🌱		https://gitcoin.co/grants/1353/synapsis-network		false	false	false	true	false	false
 31-Gitcoin:Grants	0x30755d3e65c0cf46c35b72d11e52d941c5fc3a3e	Grant 0026 Peepeth: Social Network for a Better World		https://gitcoin.co/grants/26/peepeth-social-network-for-a-better-world		false	false	false	false	false	false
 30-Contracts	0x32a3256a4b15badd4a6e072a03d23404d925a5cf	Celsius Network: Contract		EtherScan.io		false	false	false	true	false	false
 55-Defi	0x3390108e913824b8ead638444cc52b9abdf63798	Mask Network (L2)	MASK	https://docs.optimism.io/chain/tokenlist?utm_source=chatgpt.com		false	false	false	false	false	false
@@ -72,7 +72,7 @@ TEST[DATE|TIME] Format:  txt
 30-Contracts	0x4e4856e74c51f45ebf5c730c045f678f4598488c	Caribbean Network Token	CBN	Etherscan 	18	false	false	false	true	true	false
 60-Rotki	0x50b728d8d964fd00c2d0aad81718b71311fef68a	Synthetix Network Token (PoS)	SNX	Rotki	18	false	false	false	false	false	false
 30-Contracts:Kyber Network	0x52166528fcc12681af996e409ee3a421a4e128a3	Kyber Fee Burner		TrueBlocks.io		false	false	false	true	false	false
-31-Giveth:Project	0x5219ffb88175588510e9752a1ecaa3cd217ca783	Bloom Network		Tokenomics		false	false	false	false	false	false
+31-Giveth:Project	0x5219ffb88175588510e9752a1ecaa3cd217ca783	Bloom Network		Tokenomics		false	false	false	true	false	false
 30-Contracts	0x521d32f3d23f1fc82b1dbe306edc3ef668e5d973	Clovers Network Related		EtherScan.io		false	false	false	true	false	false
 50-Tokens:ERC20	0x53066cddbc0099eb6c96785d9b3df2aaeede5da3	Penta Network Token	PNT	On chain	18	false	false	false	true	true	false
 30-Contracts	0x5346d0f80e2816fad329f2c140c870ffc3c3e2ef	EtherRouter: Colony Network		EtherScan.io		false	false	false	true	false	false

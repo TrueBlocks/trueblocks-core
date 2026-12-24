@@ -48,7 +48,11 @@ tags
 78-DaoOther
 80-Malicious
 80-Malicious:DaoDrain
-80-Malicious:Shanghai
+80-Malicious:Shanghai:Cleanup
+80-Malicious:Shanghai:Contract
+80-Malicious:Shanghai:Creator
+80-Malicious:Shanghai:Funder
+80-Malicious:Shanghai:Sender
 91-Early:Addresses
 91-Early:Miners
 95-EF
