@@ -1,2 +1,15 @@
 chifra blocks  2283417 --count --traces --fmt json
-TIMED OUT after 3 seconds
+TEST[DATE|TIME] Blocks:  [2283417]
+TEST[DATE|TIME] Traces:  true
+TEST[DATE|TIME] Count:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+{
+  "data": [
+    {
+      "blockNumber": 2283417,
+      "tracesCnt": 5,
+      "transactionsCnt": 2
+    }
+  ]
+}

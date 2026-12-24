@@ -1,2 +1,26 @@
 chifra traces  0x0f5d5dbb913d6223f1e15306631d2f65400ccc36e64f5a4502e682c3b6f21a7e --fmt json
-TIMED OUT after 3 seconds
+TEST[DATE|TIME] Transactions:  [0x0f5d5dbb913d6223f1e15306631d2f65400ccc36e64f5a4502e682c3b6f21a7e]
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+{
+  "data": [
+    {
+      "action": {
+        "callType": "ddos",
+        "from": "0xdd05dd05dd05dd05dd05dd05dd05dd05dd05dd05",
+        "input": "0xdd05",
+        "to": "0xdd05dd05dd05dd05dd05dd05dd05dd05dd05dd05",
+        "value": "0"
+      },
+      "blockHash": "0xc71986e9d7b7b17234ee8601009bdb7e3d2c1cbf0a24ce3d48375dba663c649f",
+      "blockNumber": 2421507,
+      "date": "2016-10-11 15:55:16 UTC",
+      "result": {},
+      "subtraces": 0,
+      "timestamp": 1476201316,
+      "traceAddress": [],
+      "transactionHash": "0x0f5d5dbb913d6223f1e15306631d2f65400ccc36e64f5a4502e682c3b6f21a7e",
+      "transactionIndex": 3
+    }
+  ]
+}

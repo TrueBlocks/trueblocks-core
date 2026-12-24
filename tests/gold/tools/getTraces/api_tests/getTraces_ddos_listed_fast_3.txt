@@ -3,84 +3,21 @@ traces?transactions=2688786.2&fmt=json
   "data": [
     {
       "action": {
-        "callType": "call",
-        "from": "0x2d4ab186ade8396e2753c6adb05671c12bcddc20",
-        "gas": 2896,
-        "input": "0x53f11cb3000000000000000000000000000000000000000000000000002bd2319d74545a0000000000000000000000000000000000000000000000000000000000000578",
-        "to": "0xa43ebd8939d8328f5858119a3fb65f65c864c6dd",
+        "callType": "ddos",
+        "from": "0xdd05dd05dd05dd05dd05dd05dd05dd05dd05dd05",
+        "input": "0xdd05",
+        "to": "0xdd05dd05dd05dd05dd05dd05dd05dd05dd05dd05",
         "value": "0"
       },
       "blockHash": "0x9a80789c21271b65230bb1cc99f148f777a73da16d7b25d5895289ca845de696",
       "blockNumber": 2688786,
       "date": "2016-11-25 00:39:00 UTC",
-      "error": "Out of gas",
       "result": {},
-      "subtraces": 3,
+      "subtraces": 0,
       "timestamp": 1480034340,
       "traceAddress": [],
       "transactionHash": "0x040f222cb664e1883bf355eca547f7797e991e2dccde4e308cec742a51ec07c3",
-      "transactionIndex": 2,
-      "type": "call"
-    },
-    {
-      "action": {
-        "callType": "call",
-        "from": "0xa43ebd8939d8328f5858119a3fb65f65c864c6dd",
-        "to": "0x0",
-        "value": "0"
-      },
-      "blockHash": "0x9a80789c21271b65230bb1cc99f148f777a73da16d7b25d5895289ca845de696",
-      "blockNumber": 2688786,
-      "date": "2016-11-25 00:39:00 UTC",
-      "result": {},
-      "subtraces": 0,
-      "timestamp": 1480034340,
-      "traceAddress": [
-        0
-      ],
-      "transactionHash": "0x040f222cb664e1883bf355eca547f7797e991e2dccde4e308cec742a51ec07c3",
-      "transactionIndex": 2,
-      "type": "call"
-    },
-    {
-      "action": {
-        "callType": "call",
-        "from": "0xa43ebd8939d8328f5858119a3fb65f65c864c6dd",
-        "to": "0x0",
-        "value": "0"
-      },
-      "blockHash": "0x9a80789c21271b65230bb1cc99f148f777a73da16d7b25d5895289ca845de696",
-      "blockNumber": 2688786,
-      "date": "2016-11-25 00:39:00 UTC",
-      "result": {},
-      "subtraces": 0,
-      "timestamp": 1480034340,
-      "traceAddress": [
-        1
-      ],
-      "transactionHash": "0x040f222cb664e1883bf355eca547f7797e991e2dccde4e308cec742a51ec07c3",
-      "transactionIndex": 2,
-      "type": "call"
-    },
-    {
-      "action": {
-        "callType": "call",
-        "from": "0xa43ebd8939d8328f5858119a3fb65f65c864c6dd",
-        "to": "0x0",
-        "value": "0"
-      },
-      "blockHash": "0x9a80789c21271b65230bb1cc99f148f777a73da16d7b25d5895289ca845de696",
-      "blockNumber": 2688786,
-      "date": "2016-11-25 00:39:00 UTC",
-      "result": {},
-      "subtraces": 0,
-      "timestamp": 1480034340,
-      "traceAddress": [
-        2
-      ],
-      "transactionHash": "0x040f222cb664e1883bf355eca547f7797e991e2dccde4e308cec742a51ec07c3",
-      "transactionIndex": 2,
-      "type": "call"
+      "transactionIndex": 2
     }
   ],
   "meta": {

@@ -1,2 +1,53 @@
 chifra transactions  2283417.1 --traces --fmt json
-TIMED OUT after 3 seconds
+TEST[DATE|TIME] Transactions:  [2283417.1]
+TEST[DATE|TIME] Traces:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+{
+  "data": [
+    {
+      "blockHash": "0xed79995075da2db4533378754ad84a2452fb7b996aef929373949107287ade6d",
+      "blockNumber": 2283417,
+      "date": "2016-09-18 18:05:45 UTC",
+      "ether": "0",
+      "from": "0x0c35a2e957e8f88027bc7b2779b9f95f0848992d",
+      "gas": 4500000,
+      "gasCost": 85874120000000000,
+      "gasPrice": 20000000000,
+      "gasUsed": 4293706,
+      "hash": "0xa458af0330fd3312538b4ae4c5f05f7654dffd1bfd7881dd2567d78f69ff4db2",
+      "nonce": 108,
+      "receipt": {
+        "contractAddress": "0x0",
+        "effectiveGasPrice": 20000000000,
+        "gasUsed": 4293706,
+        "logs": [],
+        "status": null
+      },
+      "timestamp": 1474221945,
+      "to": "0xd6a64d7e8c8a94fa5068ca33229d88436a743b14",
+      "traces": [
+        {
+          "action": {
+            "callType": "ddos",
+            "from": "0xdd05dd05dd05dd05dd05dd05dd05dd05dd05dd05",
+            "input": "0xdd05",
+            "to": "0xdd05dd05dd05dd05dd05dd05dd05dd05dd05dd05",
+            "value": "0"
+          },
+          "blockHash": "0xed79995075da2db4533378754ad84a2452fb7b996aef929373949107287ade6d",
+          "blockNumber": 2283417,
+          "date": "2016-09-18 18:05:45 UTC",
+          "result": {},
+          "subtraces": 0,
+          "timestamp": 1474221945,
+          "traceAddress": [],
+          "transactionHash": "0xa458af0330fd3312538b4ae4c5f05f7654dffd1bfd7881dd2567d78f69ff4db2",
+          "transactionIndex": 1
+        }
+      ],
+      "transactionIndex": 1,
+      "value": "0"
+    }
+  ]
+}

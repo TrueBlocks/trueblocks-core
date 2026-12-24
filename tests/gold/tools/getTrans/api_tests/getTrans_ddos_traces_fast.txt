@@ -26,25 +26,21 @@ transactions?transactions=2327653.0&traces&fmt=json
       "traces": [
         {
           "action": {
-            "from": "0xf9110f7f0191317eb4bcd96e80d86946eb5426c5",
-            "gas": 1390924,
-            "init": "0x61006061000f6...0141561001e5750",
-            "to": "0x0",
+            "callType": "ddos",
+            "from": "0xdd05dd05dd05dd05dd05dd05dd05dd05dd05dd05",
+            "input": "0xdd05",
+            "to": "0xdd05dd05dd05dd05dd05dd05dd05dd05dd05dd05",
             "value": "0"
           },
           "blockHash": "0x09390273a0551d77789cf4078ee4985b337859bbee3abc3d0bb58a71d03f62ec",
           "blockNumber": 2327653,
           "date": "2016-09-26 01:45:41 UTC",
-          "result": {
-            "address": "0x70b5765327473a10d27a9734024841f0745fe5de",
-            "gasUsed": 19236
-          },
+          "result": {},
           "subtraces": 0,
           "timestamp": 1474854341,
           "traceAddress": [],
           "transactionHash": "0xc7bf7d14f9c02e52bd65f5a247170aacebdfa8af896a20462dce6a19d436625b",
-          "transactionIndex": 0,
-          "type": "create"
+          "transactionIndex": 0
         }
       ],
       "transactionIndex": 0,

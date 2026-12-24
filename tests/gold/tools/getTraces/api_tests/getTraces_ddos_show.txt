@@ -1,4 +1,4 @@
-traces?transactions=0x343ba476313771d4431018d7d2e935eba2bfe26d5be3e6cb84af6817fd0e4309&maxTraces=1000&fmt=json
+traces?transactions=0x343ba476313771d4431018d7d2e935eba2bfe26d5be3e6cb84af6817fd0e4309&fmt=json
 {
   "data": [
     {

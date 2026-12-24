@@ -1,2 +1,21 @@
 chifra transactions  2283417.1 --uniq --fmt json
-TIMED OUT after 3 seconds
+TEST[DATE|TIME] Transactions:  [2283417.1]
+TEST[DATE|TIME] Uniq:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+{
+  "data": [
+    {
+      "address": "0x0c35a2e957e8f88027bc7b2779b9f95f0848992d",
+      "blockNumber": 2283417,
+      "reason": "from",
+      "transactionIndex": 1
+    },
+    {
+      "address": "0xd6a64d7e8c8a94fa5068ca33229d88436a743b14",
+      "blockNumber": 2283417,
+      "reason": "to",
+      "transactionIndex": 1
+    }
+  ]
+}
