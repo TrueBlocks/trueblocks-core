@@ -547,7 +547,7 @@ names?fmt=json
     {
       "address": "0x006e61aa7e7ce25b8dad331d5181f2fbe5c23a54",
       "isContract": true,
-      "name": "Shanghai Cleaner Contract",
+      "name": "Shanghai Cleaner 0x006e",
       "source": "TrueBlocks.io",
       "tags": "80-Malicious:Shanghai:Cleanup"
     },

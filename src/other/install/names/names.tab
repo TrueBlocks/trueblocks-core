@@ -101,7 +101,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0x006bea43baa3f7a6f765f14f10a1a1b08334ef45	Stox	STX	On chain	18	false	false	false	true	true	false
 31-Giveth:Project	0x006cfc89e7f521ce3290b200df9530dce911b896	St. Ignatius Martyr Catholic Church		Tokenomics		false	false	false	false	false	false
 90-Individuals:Twitter	0x006e50e4bd5915dbdf57f90dfaa983489df6271c	tangpin7777		banteg on twitter		false	false	false	false	false	false
-80-Malicious:Shanghai:Cleanup	0x006e61aa7e7ce25b8dad331d5181f2fbe5c23a54	Shanghai Cleaner Contract		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Cleanup	0x006e61aa7e7ce25b8dad331d5181f2fbe5c23a54	Shanghai Cleaner 0x006e		TrueBlocks.io		false	false	false	true	false	false
 55-Defi	0x007174732705604bbbf77038332dc52fd5a5000c	BlockTrades Exchange		https://chartalist.org/eth/TaskTypePrediction.html		false	false	false	false	false	false
 31-Giveth:Project	0x0072d5887bc9979168835d8ac37ca1c2f6a4dac9	Ultimate Unicorns		Tokenomics		false	false	false	false	false	false
 50-Tokens:ERC20	0x0077cd5eca22e86177cc465633227652ff02f32d	BrightID_Main_DAO	BMAIN	On chain	18	false	false	false	true	true	false
@@ -441,7 +441,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Gitcoin Grants	0x03b45f0f660adcaa24fbacffd45e171464ec63a8	plur9		Gitcoin Website		false	false	false	false	false	false
 60-SmolAssets	0x03b82e4070ca32ff63a03f2ecfc16c0165689a9d	CurveAVAXyVault	yvAVAX	SmolAssets	18	false	false	false	false	false	false
 90-Individuals:Gitcoin Grants	0x03b85b333c99ec60a6d540e4277d71d3a4c0975d	maneeshrao		Gitcoin Website		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x03b904c8b912194464ae97eaa0381e5518446d25	Possibly Malicious 0x03b		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x03b904c8b912194464ae97eaa0381e5518446d25	Shanghai Oct 5 Contract 0x03b9		TrueBlocks.io		false	false	false	true	false	false
 31-Giveth:Project	0x03bc0c4b986457b20a0afcedd2537912bc1b0532	Test with native token on new project		Tokenomics		false	false	false	false	false	false
 55-Defi	0x03bdf69b1322d623836afbd27679a1c0afa067e9	Bitmax 1		https://chartalist.org/eth/TaskTypePrediction.html		false	false	false	false	false	false
 50-Tokens:ERC20	0x03be5c903c727ee2c8c4e9bc0acc860cca4715e2	Capsule Coin	CAPS	Rotki	18	false	false	false	true	true	false
@@ -986,7 +986,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 31-Giveth:Project	0x0970fd24648ab2fa078d40baf6bc77717f40eead	Crossroads Christian Church		Tokenomics		false	false	false	false	false	false
 90-Individuals:Twitter	0x0973587601a7065e10813eb8fe666222c19d81b7	adamdelphantom		banteg on twitter		false	false	false	false	false	false
 90-Individuals:Twitter	0x0976824ba22a73e53be9e63428461d4db8811bcf	wombatsignal		banteg on twitter		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x0978b496a1635e4a0b4ff867569cf43ee030e967	Possibly Malicious 0x097		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x0978b496a1635e4a0b4ff867569cf43ee030e967	Shanghai Oct 4 Contract 0x0978		TrueBlocks.io		false	false	false	true	false	false
 31-Gitcoin:Grants	0x097b7feb64d0b272efc3092f833b0e18bd4d1521	Grant 1668 Coin Center is Educating Policy Makers About Public Blockchains		https://gitcoin.co/grants/1668/coin-center-is-educating-policy-makers-about-publ		false	false	false	false	false	false
 90-Individuals:Twitter	0x097da42008c521cda1a027ece4d8396019c53dad	MyersZombie1		banteg on twitter		false	false	false	false	false	false
 90-Individuals:Twitter	0x097fbfb8927261ac23a5e6e474fe4ec9c5d8b08c	0xBotwin		banteg on twitter		false	false	false	false	false	false
@@ -1469,7 +1469,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Twitter	0x0e82623c08e873abc86fa42e0e7eb66e23cd7828	0xTwareg		banteg on twitter		false	false	false	false	false	false
 90-Individuals:Twitter	0x0e8335193864533b28ed88608ac559e17f9b4988	functi0nZer0		banteg on twitter		false	false	false	false	false	false
 91-Early:Miners	0x0e858640eb9cbeee16b74124658815bb2b5c0686	Miner_0068_88		OnChain		false	false	false	false	false	false
-80-Malicious:Shanghai:Cleanup	0x0e879ae28cdddeb31a405a9db354505a5560b0bd	Shanghai Cleaner 0x0e8		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Cleanup	0x0e879ae28cdddeb31a405a9db354505a5560b0bd	Shanghai Cleaner 0x0e87		TrueBlocks.io		false	false	false	true	false	false
 50-Tokens:ERC20	0x0e880118c29f095143dda28e64d95333a9e75a47	eCRV yVault	yveCRV	Rotki	18	false	false	false	true	true	false
 90-Individuals:Twitter	0x0e8877205151c9bed06ebcc7eb38a35972a293ed	billmondays		banteg on twitter		false	false	false	false	false	false
 90-Individuals:Twitter	0x0e88cb9cfe4349bff6af46be441e3265732bb32e	DJ_Wright_		banteg on twitter		false	false	false	false	false	false
@@ -1549,7 +1549,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0x0f5d2fb29fb7d3cfee444a200298f468908cc942	Decentraland MANA	MANA	Giveth website	18	false	false	false	true	true	false
 55-Defi	0x0f5d45a7023612e9e244fe84fac5fcf3740d1492	Staked Lyra (L2)	stkLYRA	https://docs.optimism.io/chain/tokenlist?utm_source=chatgpt.com		false	false	false	false	false	false
 60-Rotki	0x0f5d8cd195a4539bcf2ec6118c6da50287c6d5f5	Gold Fever Native Gold [via ChainPort.io]	NGL	Rotki	18	false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x0f600992da5dbbe0aebf01ba1da0daef1c912bbf	Possibly Malicious 0x0f6		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x0f600992da5dbbe0aebf01ba1da0daef1c912bbf	Shanghai Oct 5 Contract 0x0f60		TrueBlocks.io		false	false	false	true	false	false
 50-Tokens:ERC20	0x0f6121fb28c7c42916d663171063c62684598f9f	HBTC yVault	yvHBTC	Rotki	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x0f612a09ead55bb81b6534e80ed5a21bf0a27b16	EUNOMIA	ENTS	On chain	8	false	false	false	true	true	false
 50-Tokens:ERC20	0x0f644658510c95cb46955e55d7ba9dda9e9fbec6	Ubiquity Algorithmic Dollar	uAD	Rotki	18	false	false	false	true	true	false
@@ -1587,7 +1587,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 60-SmolAssets	0x0fbbf9848d969776a5eb842edafaf29ef4467698	BOOyVault	yvBOO	SmolAssets	18	false	false	false	false	false	false
 75-DaoGovernor	0x0fbd92ea11e23d959e1489a9abb84ae2e4778d31	MAHAXGovernor		Tally-Claude		false	false	false	true	true	false
 60-SmolAssets	0x0fbea11f39be912096cec5ce22f46908b5375c19	sUSDyVault	yvsUSD	SmolAssets	18	false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x0fc599f7cfe83bf2e9e549212b8aa1b73137fcf0	Possibly Malicious 0x0fc		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x0fc599f7cfe83bf2e9e549212b8aa1b73137fcf0	Shanghai Oct 5 Contract 0x0fc5		TrueBlocks.io		false	false	false	true	false	false
 50-Tokens:ERC20	0x0fcbc31c503b4a9ed90e87f8ff46c318a4a14260	Quantfury Token	QTF	Rotki	8	false	false	false	true	true	false
 21-Twitter:Individuals	0x0fcbeff1d53e065bcc45f2c4e3ff7a267a4772ed	Twitter User - jano.eth (jano.eth)		https://twitter.com/jacksondame/status/1469489930426621958		false	false	false	false	false	false
 50-Tokens:ERC20	0x0fcdaedfb8a7dfda2e9838564c5a1665d856afdf	yearn Curve.fi MUSD/3Crv	yvmusd3CRV	SmolAssets	18	false	false	false	true	true	false
@@ -1710,7 +1710,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Twitter	0x10f782e6d213a0a2806dd161770bf4016c9f1895	hhhtdymn		banteg on twitter		false	false	false	false	false	false
 90-Individuals:Twitter	0x10f91473285ee22a7e46953cf69044c6cafd0585	lianyi.eth		Twitter: Sepolia ETH drop, Mar 2023 (@lianyi68)		false	false	false	false	false	false
 90-Individuals:Twitter	0x10f952d4224dbd5e71fe85998364d93c888a1ff3	dylanorrelI		banteg on twitter		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x10fa9f37f646bb353945fe90d41a44e1c60745fb	Possibly Malicious 0x10f		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x10fa9f37f646bb353945fe90d41a44e1c60745fb	Shanghai Oct 14 Contract 0x10fa		TrueBlocks.io		false	false	false	true	false	false
 31-Giveth:Project	0x1100d5647582a89614204dc790e3ee000770220f	Chef Ann Foundation		Tokenomics		false	false	false	false	false	false
 90-Individuals:Gitcoin Grants	0x110211c254e5c8098ffad524312b1dd4bc6aa616	decentralistdan		Gitcoin Website		false	false	false	false	false	false
 31-Giveth:Project	0x110397ef0fa6809b8e0ed2c6ee6c079be02ad400	GAZ X Arbitration DAO about Tonga Donation Airdrop		Tokenomics		false	false	false	false	false	false
@@ -2160,7 +2160,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Twitter	0x156b29f74af6491f1e9e28a4c4a107767737c08c	_via_getty_		banteg on twitter		false	false	false	false	false	false
 50-Tokens:ERC20	0x156b36ec68fdbf84a925230ba96cb1ca4c4bde45	Wrapped MNT Token	MNT	On chain	18	false	false	false	true	true	false
 60-SmolAssets	0x1574564fcfd15bccb3fe04e9818f61131ea74066	JARVIS	JARVIS	SmolAssets	18	false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x157ddd802ab7831a2e1966baf2cc804bc7f95bd8	Possibly Malicious 0x157		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x157ddd802ab7831a2e1966baf2cc804bc7f95bd8	Shanghai Oct 5 Contract 0x157d		TrueBlocks.io		false	false	false	true	false	false
 50-Tokens:ERC20	0x157f771be097a781b1b57fcc112ddf5a78d16b0b	GoofyDoge Coin	GOOFYDOGE	On chain	18	false	false	false	true	true	false
 90-Individuals:Twitter	0x157fd84c93d4899d3b8fb729a2bdfeaceae7682f	Afyok81N		banteg on twitter		false	false	false	false	false	false
 50-Tokens:ERC20	0x158079ee67fce2f58472a96584a73c7ab9ac95c1	Compound Augur	cREP	On chain	8	false	false	false	true	true	false
@@ -2225,7 +2225,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Kickback	0x15ffa925295c1a79a3748349eb7361fc2e9879da	tomerweiss		https://kickback.events/		false	false	false	false	false	false
 50-Tokens:ERC20	0x16024a7b14f7389fc060ebf23ada67df8875fbb5	Samurai Inu	SAMI	On chain	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x1602af2c782cc03f9241992e243290fccf73bb13	Qubitica	QBIT	On chain	18	false	false	false	true	true	false
-80-Malicious:Shanghai:Contract	0x16035d97f70e8bd620f32ce831ea8bc7d0338ef3	Possibly Malicious 0x160		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x16035d97f70e8bd620f32ce831ea8bc7d0338ef3	Shanghai Oct 5 Contract 0x1603		TrueBlocks.io		false	false	false	true	false	false
 90-Individuals:Twitter	0x1603d7fb4936cb85100b538cecff36c319e515b9	MSilb7		banteg on twitter		false	false	false	false	false	false
 31-Giveth:Project	0x1606ae3c3d2ab35c2bd66fa687f104519d403cd8	The Roman Catholic Archbishop of San Francisco		Tokenomics		false	false	false	false	false	false
 31-Giveth:Project	0x160707bb3890f96a1e74da9d6c8855f1ac30c53b	The Catholic Foundation of Northern CO		Tokenomics		false	false	false	false	false	false
@@ -2547,7 +2547,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Twitter	0x198e3b990cff3baa581b57403e123f4c4dfb0cc1	turddoteth		banteg on twitter		false	false	false	false	false	false
 91-Early:Addresses	0x198ef1ec325a96cc354c7266a038be8b5c558f67	Dao Whale 100 (Prefund_0876)		Genesis SlackNation Ethereum Tip Jar WhaleWatch.io		false	false	true	false	false	false
 31-Giveth:Project	0x19910e174dc5c297e7f6e2dd40bfecfbe2274264	Berkeley-East Bay Humane Society		Tokenomics		false	false	false	false	false	false
-80-Malicious:Shanghai:Sender	0x1992764a6fd30ad0ad6ec665b3483838acb02fba	Possibly Malicious 0x199		TrueBlocks.io		false	false	false	false	false	false
+80-Malicious:Shanghai:Sender	0x1992764a6fd30ad0ad6ec665b3483838acb02fba	Shanghai Attack Sender 0x1992		TrueBlocks.io		false	false	false	false	false	false
 37-SelfDestructed	0x1992eb9b8b50883f0a744b3d221b9fa17dcb3f41	TESTABC	ABC	On chain	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x1995d1ed392b4e41552992d9419eaf68a0a9d694	Fusa Inu	FINU	On chain	18	false	false	false	true	true	false
 90-Individuals:Kickback	0x19985dd60a5534bf6201f188ceae8256d6ee7a6e	wolverine		https://kickback.events/		false	false	false	false	false	false
@@ -2606,7 +2606,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Twitter	0x1a205d269f4cee2c2cfddc8b93e2b1ebf3b335ff	Cryptomed6		banteg on twitter		false	false	false	false	false	false
 31-Gitcoin:Grants	0x1a207beefc754735871ceeb4c506686f044b1c41	Grant 0366 Eth Memes Twitter		https://gitcoin.co/grants/366/eth-memes-twitter		false	false	false	false	false	false
 50-Tokens:ERC20	0x1a2277c83930b7a64c3e3d5544eaa8c4f946b1b7	ECHAT TOKEN	ECHT	On chain	18	false	false	false	true	true	false
-80-Malicious:Shanghai:Sender	0x1a2a44a10624bea74988d877e770d56a14a258b4	Possibly Malicious 0x1a2		TrueBlocks.io		false	false	false	false	false	false
+80-Malicious:Shanghai:Sender	0x1a2a44a10624bea74988d877e770d56a14a258b4	Shanghai Attack Sender 0x1a2a		TrueBlocks.io		false	false	false	false	false	false
 50-Tokens:ERC20	0x1a2df43ae7dee5e7a1915a4125a0c3875757bd5a	CoinDev.io	ANAL	On chain	18	false	false	false	true	true	false
 50-Tokens:ERC721	0x1a2f71468f656e97c2f86541e57189f59951efe7	CryptoMories	CRYPTOMORIES	On chain	18	false	false	false	true	true	true
 90-Individuals:Twitter	0x1a313e21c62070b9d0f5b1987a85de035abee7f2	theynine		banteg on twitter		false	false	false	false	false	false
@@ -2976,7 +2976,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 75-DaoGovernor	0x1da732f0ca1ec8145f72a28a4b30a8bbdf7106a1	DreamByt3 Governor		Tally-Claude		false	false	false	true	true	false
 55-Defi	0x1da87b114f35e1dc91f72bf57fc07a768ad40bb0	Equalizer (L1)	EQZ	https://docs.optimism.io/chain/tokenlist?utm_source=chatgpt.com	18	false	false	false	true	true	false
 90-Individuals:Gitcoin Grants	0x1dac51886d5b461fccc784ad3813a5969dd42e6f	darrenrm		Gitcoin Website		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x1dacf33da596a743be75933ce066f9c6e142a460	Possibly Malicious 0x1da		TrueBlocks.io		false	false	false	false	false	false
+80-Malicious:Shanghai:Contract	0x1dacf33da596a743be75933ce066f9c6e142a460	Shanghai Attack Contract (long-lived) 0x1dac		TrueBlocks.io		false	false	false	false	false	false
 90-Individuals:Twitter	0x1dad6915e6faf3b73aa77594516d593845ded010	aang020		banteg on twitter		false	false	false	false	false	false
 50-Tokens:ERC20	0x1daed74ed1dd7c9dabbe51361ac90a69d851234d	Sashimi Swap: Staking Pool		EtherScan.io		false	false	false	true	false	false
 50-Tokens:ERC20	0x1db232f7be250d7f3204ffd9e43911e94f615da9	$WHACKD TOKEN	WHACKD	On chain	18	false	false	false	true	true	false
@@ -3333,7 +3333,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0x212dd60d4bf0da8372fe8116474602d429e5735f	Stobox Token	STBU	Rotki	18	false	false	false	true	true	false
 37-SelfDestructed	0x212e2c256aa9bc4d3336a3e9723339b9f3b880d0	Token Engineering Commons TEST Token	TESTTEC	On chain	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x212e8391b785a54adc7e70c8bd27fe4cbffc3efa	Hydro Pool WBTC	pWBTC	On chain	8	false	false	false	true	true	false
-80-Malicious:Shanghai:Contract	0x212f10280567e7d74b1e230723607c3bf637b532	Possibly Malicious 0x212		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x212f10280567e7d74b1e230723607c3bf637b532	Shanghai Oct 4 Contract 0x212f		TrueBlocks.io		false	false	false	true	false	false
 91-Early:Miners	0x2134e2a2b718dca96580ecac31e653ea1fdd58da	Miner_0054_124		OnChain		false	false	false	false	false	false
 50-Tokens:ERC20	0x21381e026ad6d8266244f2a583b35f9e4413fa2a	Formation Finance	FORM	Rotki	18	false	false	false	true	true	false
 60-SmolAssets	0x213a8dc524e37be4c908702340c6eaad3670023d	AugmentAERO	aAERO	SmolAssets	18	false	false	false	false	false	false
@@ -3429,7 +3429,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 55-Defi	0x220bda5c8994804ac96ebe4df184d25e5c2196d4	1inch: Aggregation Executor()		alphacore		false	false	false	true	false	false
 90-Individuals:Twitter	0x220d0168e54ce1b069631898ed35dc4ad3dc404e	teemojoshi		banteg on twitter		false	false	false	false	false	false
 50-Tokens:ERC20	0x221074fbd9513545da9441fa473bf2021199a1eb	Cyber Viking	CVK	On chain	18	false	false	false	true	true	false
-80-Malicious:Shanghai:Contract	0x2213d4738bfec14a2f98df5e428f48ebbde33e12	Possibly Malicious 0x221		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x2213d4738bfec14a2f98df5e428f48ebbde33e12	Shanghai Oct 4 Contract 0x2213		TrueBlocks.io		false	false	false	true	false	false
 31-Gitcoin:Grants	0x221457ca59d33168dad241cd547006d563dbf84f	Grant 2978 - Incubating Governauts 👨🏽‍🚀👩🏿‍🚀		https://gitcoin.co/grants/2978/incubating-governauts		false	false	false	false	false	false
 50-Tokens:ERC20	0x221657776846890989a759ba2973e427dff5c9bb	Reputation	REPv2	On chain	18	false	false	false	true	true	false
 60-Rotki	0x22168882276e5d5e1da694343b41dd7726eeb288	WSB Token	WSB	Rotki	18	false	false	false	true	false	false
@@ -3775,7 +3775,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 60-SmolAssets	0x255707b70bf90aa112006e1b07b9aea6de021424	TETURewardToken	TETU	SmolAssets	18	false	false	false	true	false	false
 50-Tokens:ERC20	0x255aa6df07540cb5d3d297f0d0d4d84cb52bc8e6	Raiden Token	RDN	On chain	18	false	false	false	true	true	false
 90-Individuals:Twitter	0x255f80d2793ce60c10154403bca4fc43fdc372f0	0xGypsy		banteg on twitter		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x25612c41773cb96167854ff72b1c2d7dc8973e2f	Possibly Malicious 0x256		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x25612c41773cb96167854ff72b1c2d7dc8973e2f	Shanghai Attack Contract 0x2561		TrueBlocks.io		false	false	false	true	false	false
 55-Defi	0x2561aa2bb1d2eb6629edd7b0938d7679b8b49f9e	Ocean Token (L2)	OCEAN	https://docs.optimism.io/chain/tokenlist?utm_source=chatgpt.com		false	false	false	false	false	false
 50-Tokens:ERC20	0x2565ae0385659badcada1031db704442e1b69982	ASSEMBLE	ASM	Rotki	18	false	false	false	true	true	false
 90-Individuals:Humanity DAO	0x2566190503393b80bded55228c61a175f40e4d42	richmcateer		https://www.humanitydao.org/humans		false	false	false	false	false	false
@@ -4956,7 +4956,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:dAppNode	0x316491706f03b049587b32ce8cdeedac6472d611	f1mx13xi		dAppNode Sale		false	false	false	false	false	false
 50-Tokens:ERC20	0x3166c570935a7d8554c8f4ea792ff965d2efe1f2	Q DAO Governance token v1.0	QDAO	On chain	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x31687c45011bde01ddf9677ffe3be06da9865e18	DOGElonX	ELNX	On chain	18	false	false	false	true	true	false
-80-Malicious:Shanghai:Contract	0x316ba6125feaa91fed84e86d7c0f407afb5fd83e	Possibly Malicious 0x316		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x316ba6125feaa91fed84e86d7c0f407afb5fd83e	Shanghai Oct 5 Contract 0x316b		TrueBlocks.io		false	false	false	true	false	false
 31-Giveth:Project	0x317236e9d9aaad04f4c84babcfece768c17ead51	Chesapeake Bay Foundation		Tokenomics		false	false	false	false	false	false
 50-Tokens:ERC20	0x3174c1e1bbcfb3fe8e9be3ec9b4177a5cfbe5966	Agora	AGR	On chain	18	false	false	false	true	true	false
 90-Individuals:Twitter	0x3175df083add1086881ddb73762632239d95f325	yunyuliart		banteg on twitter		false	false	false	false	false	false
@@ -5657,7 +5657,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0x3893b9422cd5d70a81edeffe3d5a1c6a978310bb	Mithril Token	MITH	On chain	18	false	false	false	true	true	false
 31-Giveth:Project	0x389523195832f82fe13f4f4a0a49012640e62b9b	More Too Life		Tokenomics		false	false	false	false	false	false
 30-Contracts	0x389715f05658c4644b2089ec0557fbadd5805053	alco.network	ALCONET	Etherscan 	18	false	false	false	true	true	false
-80-Malicious:Shanghai:Sender	0x3898d7580aa5b8ad8a56fcd7f7af690e97112419	Possibly Malicious 0x389		TrueBlocks.io		false	false	false	false	false	false
+80-Malicious:Shanghai:Sender	0x3898d7580aa5b8ad8a56fcd7f7af690e97112419	Shanghai Attack Sender (long-lived) 0x3898		TrueBlocks.io		false	false	false	false	false	false
 30-Contracts	0x389999216860ab8e0175387a0c90e5c52522c945	FEGtoken	FEG	Etherscan 	9	false	false	false	true	true	false
 50-Tokens:ERC20	0x389fb29230d02e67eb963c1f5a00f2b16f95beb7	LP Pirex CVX	lpxCvx	Rotki	18	false	false	false	true	true	false
 90-Individuals:Twitter	0x38a08ce0aed288455303868e1ed922079952cec8	Youlingpro		banteg on twitter		false	false	false	false	false	false
@@ -7433,7 +7433,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0x493c57c4763932315a328269e1adad09653b9081	Fulcrum DAI iToken	iDAI	On chain	18	false	false	false	true	true	false
 31-Giveth:Project	0x493f40a8949afd00296eaf5cba0c555bd581cb64	Soles4Souls, Inc.		Tokenomics		false	false	false	false	false	false
 76-DaoToken	0x49428f057dd9d20a8e4c6873e98afd8cd7146e3b	Signata DAO	dSATA	Tally-Claude	18	false	false	false	true	true	false
-80-Malicious:Shanghai:Contract	0x4943e4bd90d7ff8bafe1bd202e08907903ebdb66	Possibly Malicious 0x494		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x4943e4bd90d7ff8bafe1bd202e08907903ebdb66	Shanghai Oct 14 Contract 0x4943		TrueBlocks.io		false	false	false	true	false	false
 60-SmolAssets	0x49448d2b94fb9c4e41a30ad8315d32f46004a34b	2CRVyVault	yv2CRV	SmolAssets	18	false	false	false	false	false	false
 90-Individuals:Kickback	0x494531425508c4bc95e522b24fd571461583e916	kare		https://kickback.events/		false	false	false	false	false	false
 50-Tokens:ERC20	0x4946583c5b86e01ccd30c71a05617d06e3e73060	Foresting Token	PTON	Rotki	18	false	false	false	true	true	false
@@ -7691,7 +7691,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 30-Contracts	0x4b88bc304fb8560f64a25a4a0599e5182c42b65a	ExtremeDAO token	XDT	Etherscan 	18	false	false	false	true	true	false
 30-Contracts	0x4b8ccd6faf1b8bdd8ec0f808d9b504f283c37cfc	ETH	ETH	Etherscan 	18	false	false	false	true	true	false
 91-Early:Addresses	0x4b8e1ad58657f8b4b036ad12afbcef54d24ac9ba	Basicsign		EtherScan.io		false	false	false	true	false	false
-80-Malicious:Shanghai:Contract	0x4b8f3b2e935a341929c0a4efe5110314f39dea73	Possibly Malicious 0x4b8		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x4b8f3b2e935a341929c0a4efe5110314f39dea73	Shanghai Attack Contract 0x4b8f		TrueBlocks.io		false	false	false	true	false	false
 90-Individuals:Twitter	0x4b8fa9979850a88fc5c197dbc30918c697d54c1c	wisol.eth		Twitter: Sepolia ETH drop, Mar 2023 (@winter4soldier)		false	false	false	false	false	false
 76-DaoToken,50-Tokens:ERC20	0x4b9278b94a1112cad404048903b8d343a810b07e	Hifi Finance	HIFI	Tally-Claude,Rotki	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x4b92d19c11435614cd49af1b589001b7c08cd4d5	Badger WBTC yVault	byvWBTC	On chain	8	false	false	false	true	true	false
@@ -7740,7 +7740,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 21-Twitter:Individuals	0x4be8fe54bcc2a4ef2b6ae0ada0b4b5eea56961b2	Twitter User - bhaggs.eth (bhaggs.eth)		https://twitter.com/jacksondame/status/1469489930426621958		false	false	false	false	false	false
 37-SelfDestructed	0x4bee761229ad815cc64461783580f629da0f0350	Garden DRGIV3	gDRGIV3	On chain	18	false	false	false	true	true	false
 90-Individuals:Twitter	0x4bf1882b4b27392db6119d1124bdb018441334fc	terramaxi		banteg on twitter		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x4bf317ca5fdd5f18828e85822c7d75209f5d1eb8	Possibly Malicious 0x4bf		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x4bf317ca5fdd5f18828e85822c7d75209f5d1eb8	Shanghai Oct 5 Contract 0x4bf3		TrueBlocks.io		false	false	false	true	false	false
 31-Giveth:Project	0x4bf452a5020ebf93fbb2c2b8a29385ff22e04aa7	Boys and Girls Clubs of Greater Houston, Inc		Tokenomics		false	false	false	false	false	false
 30-Contracts	0x4bf4660f95a7a1489cc5f6c20e95e6ad7d4f88c1	Keep3r	KPR	Etherscan 	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x4bf4f2ea258bf5cb69e9dc0ddb4a7a46a7c10c53	Rapids	RPD	On chain	18	false	false	false	true	true	false
@@ -8526,7 +8526,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 30-Contracts	0x52d4a7906b15ce48d39eb8c7c962394b3aa2b42c	BabyLlama	LLAMA	Etherscan 		false	false	false	true	false	true
 50-Tokens:ERC20	0x52d5b9d0e01211dadbbee74546785193b33ad1f7	INUSWAP	INUSWAP	On chain	18	false	false	false	true	true	false
 90-Individuals:Humanity DAO	0x52d5ee93519aaa07166a6b717225c00e10e39bef	wsnbbxy		https://www.humanitydao.org/humans		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x52d77b07e65697551d4b1ade631546b89be6260f	Possibly Malicious 0x52d		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x52d77b07e65697551d4b1ade631546b89be6260f	Shanghai Oct 4 Contract 0x52d7		TrueBlocks.io		false	false	false	true	false	false
 90-Individuals:Twitter	0x52ddb97ac9ffd47e3a1f9d51766e9133e04643c1	0xxghost		banteg on twitter		false	false	false	false	false	false
 50-Tokens:ERC20	0x52ddda10eb0abdb34528329c4af16d218ab95bd1	dfxSGD	dfxSGD	Rotki	18	false	false	false	true	true	false
 90-Individuals:Twitter	0x52e19cc4ee4236f43811b4a35a526ef4c4b4ec0c	japanhonda		banteg on twitter		false	false	false	false	false	false
@@ -9179,7 +9179,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0x5945c1c16f3723c88c9c211f7f2846658c04604d	TestToken	TEST	On chain	18	false	false	false	true	true	false
 31-Gitcoin:Grants	0x59471d7505c0a351973b24271817fec70b85c5ee	Grant 0294 Fiona Kobayashi - Software Engineer		https://gitcoin.co/grants/294/fiona-kobayashi-software-engineer		false	false	false	false	false	false
 60-Rotki	0x5947bb275c521040051d82396192181b413227a3	Chainlink Token	LINK.e	Rotki	18	false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x59493d3fc7a8522253b8be0d168b8ad22ff85177	Possibly Malicious 0x594		TrueBlocks.io		false	false	false	false	false	false
+80-Malicious:Shanghai:Contract	0x59493d3fc7a8522253b8be0d168b8ad22ff85177	Shanghai Oct 14 Contract 0x5949		TrueBlocks.io		false	false	false	false	false	false
 50-Tokens:ERC20	0x59518884eebfb03e90a18adbaaab770d4666471e	Curve ibJPY Pool yVault	yvCurve-ibJPY	SmolAssets	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x595832f8fc6bf59c85c527fec3740a1b7a361269	PowerLedger	POWR	Giveth website	6	false	false	false	true	true	false
 50-Tokens:ERC20	0x595a68a8c9d5c230001848b69b1947ee2a607164	Curve ibGBP Pool yVault	yvCurve-ibGBP	SmolAssets	18	false	false	false	true	true	false
@@ -10927,7 +10927,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 60-SmolAssets	0x68f0a05fdc8773d9a5fd1304ca411acc234ce22c	TetuV2tUSDbC	tUSDbC	SmolAssets	6	false	false	false	false	false	false
 55-Defi	0x68f180fcce6836688e9084f035309e29bf0a2095	Wrapped BTC (L2)	WBTC	https://docs.optimism.io/chain/tokenlist?utm_source=chatgpt.com		false	false	false	false	false	false
 60-SmolAssets	0x68f2b1db2da6204489279a8fc681f83728bb9622	Velodromev2MAI-DOLAFactoryyVault	yvVelo-MAI-DOLA-f	SmolAssets	18	false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x68f5b2aa03c6ea72d329e6313cdb43905b486f17	Possibly Malicious 0x68f		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x68f5b2aa03c6ea72d329e6313cdb43905b486f17	Shanghai Oct 5 Contract 0x68f5		TrueBlocks.io		false	false	false	true	false	false
 31-Giveth:Project	0x68f7054ba40b82a88e053d527cc8141987a3566c	Remote Area Medical - RAM		Tokenomics		false	false	false	false	false	false
 30-Contracts	0x68fa181c720c07b7ff7412220e2431ce90a65a14	Uniswap V2	UNI-V2	Etherscan 	18	false	false	false	true	true	false
 31-Giveth:Project	0x68fa4ea5c8969122375f149889730756b195b158	A Just Harvest		Tokenomics		false	false	false	false	false	false
@@ -12888,7 +12888,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 30-Contracts	0x7b123f53421b1bf8533339bfbdc7c98aa94163db	dfohub	buidl	Etherscan 	18	false	false	false	true	true	false
 90-Individuals:Twitter	0x7b1424d6fab50d03c7eaec8dab1eaf2ef8152115	heitaoke		banteg on twitter		false	false	false	false	false	false
 31-Giveth:Project	0x7b1428151f78de91d88d945d988a888591861814	TEST11111111111111		Tokenomics		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x7b15969d8fddd4ff6cba445924976c54eb5578d7	Possibly Malicious 0x7b1		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x7b15969d8fddd4ff6cba445924976c54eb5578d7	Shanghai Oct 5 Contract 0x7b15		TrueBlocks.io		false	false	false	true	false	false
 31-Gitcoin:Grants	0x7b187f598b910374109222bac494f508a49bd209	Grant 1274 Banklessfr & the DAIly Gwei Fr		https://gitcoin.co/grants/1274/banklessfr-the-daily-gwei-fr		false	false	false	false	false	false
 90-Individuals:Twitter	0x7b18b639ae7a9059bf80d3f405eab22ffc876d1c	minifish2021		banteg on twitter		false	false	false	false	false	false
 90-Individuals:DevCon2	0x7b21ab2dbd980b448ef52e741b9a25b8af512d94	Rudi Steenkamp		DevCon2 Token Contract		false	false	false	false	false	false
@@ -13009,7 +13009,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 31-Giveth:Project	0x7c1885f63dda7e24e05db0caf6e84b57a3e40cf2	Humanity Rises		Tokenomics		false	false	false	false	false	false
 50-Tokens:ERC20	0x7c19252abedce09724bfc3549925d3ea12770156	CLR 5 Test Token	CLR5	On chain	18	false	false	false	true	true	false
 90-Individuals:Twitter	0x7c1acfcb397f5a6842a9b0ae421109efce5b6e5a	serbobross		banteg on twitter		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x7c1cf1f9809c527e5a6becaab56bc34fbe6f2023	Possibly Malicious 0x7c1		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x7c1cf1f9809c527e5a6becaab56bc34fbe6f2023	Shanghai Oct 4 Contract 0x7c1c		TrueBlocks.io		false	false	false	true	false	false
 80-Malicious:Shanghai:Contract	0x7c20218efc2e07c8fe2532ff860d4a5d8287cb31	Shanghai CREATE Empty Account Contract		TrueBlocks.io		false	false	false	true	false	false
 31-Gitcoin:Grants	0x7c25bb1dd0fb91c69664c461909161a14dee9782	Grant 0253 Sablier		https://gitcoin.co/grants/253/sablier		false	false	false	false	false	false
 90-Individuals:Twitter	0x7c29008b8a56ab4af33ed0349502ca320ec80e7e	firdinay		banteg on twitter		false	false	false	false	false	false
@@ -13364,7 +13364,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0x7fba4b8dc5e7616e59622806932dbea72537a56b	Uniswap V2: ETH/USDC UNI Pool		EtherScan.io		false	false	false	true	false	false
 30-Contracts	0x7fbb0e8cbc339219df2a64d13932873d67bb4c70	GooseFeathersX	DOWN	Etherscan 	18	false	false	false	true	true	false
 60-Rotki	0x7fbc10850cae055b27039af31bd258430e714c62	UniBright	UBT	Rotki	8	false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x7fc03bd9e44c37bc2d111dc2154da781dbba7c24	Malicious 0x7fc		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x7fc03bd9e44c37bc2d111dc2154da781dbba7c24	Shanghai Attack Contract 0x7fc0		TrueBlocks.io		false	false	false	true	false	false
 55-Defi	0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9	Aave Token (L1)	AAVE	https://docs.optimism.io/chain/tokenlist?utm_source=chatgpt.com	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x7fc77b5c7614e1533320ea6ddc2eb61fa00a9714	Curve.fi: sBTC Swap		EtherScan.io		false	false	false	true	false	false
 30-Contracts	0x7fc7ae92e1f531ba4da70823d24771392f5fd62b	TunaChum	TUNA	Etherscan 		false	false	false	true	false	true
@@ -13610,7 +13610,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Twitter	0x82193c8ac7fc61edf15a28daabb803d23ba7f26f	eastalwj		banteg on twitter		false	false	false	false	false	false
 90-Individuals:Humanity DAO	0x82195047910c3874731a8e285ebcce4fdc6ffc53	TuncayAcuner		https://www.humanitydao.org/humans		false	false	false	true	false	false
 31-Giveth:Project	0x821f350e38be67600fb368514052152c7b46b3ed	Dian Fossey Gorilla Fund		Tokenomics		false	false	false	false	false	false
-80-Malicious:Shanghai:Sender	0x822f505e0174ef22d2a774cb80a855ffd27ae3bf	Possibly Malicious 0x822		TrueBlocks.io		false	false	false	false	false	false
+80-Malicious:Shanghai:Sender	0x822f505e0174ef22d2a774cb80a855ffd27ae3bf	Shanghai Attack Sender (long-lived) 0x822f		TrueBlocks.io		false	false	false	false	false	false
 31-Gitcoin:Grants	0x82338b1b27cfc0c27d79c3738b748f951ab1a7a0	Grant 0556 the Department of Decentralization (neé Ethberlin)		https://gitcoin.co/grants/556/the-department-of-decentralization-nee-ethberlin		false	false	false	false	false	false
 90-Individuals:Twitter	0x823b589ded570ba4a5da10c050b8c7b906522419	Proud_Hape		banteg on twitter		false	false	false	false	false	false
 77-DaoTimelock	0x823bd2d0c21eabd72bbbdebe0c373bf3b0fc1e3e	Xypher Council Timelock		Tally-Claude		false	false	false	true	false	false
@@ -13818,7 +13818,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 31-Gitcoin:Grants	0x84242012ccf68382bd005587247e167ce1c96bfa	Grant 1098 Battle Racers		https://gitcoin.co/grants/1098/battle-racers		false	false	false	false	false	false
 50-Tokens:ERC20	0x8424c5ac326834b404742de0067bcb654e86be30	Sad Cat Token	SCAT	On chain	18	false	false	false	true	true	false
 90-Individuals:Twitter	0x84256d6a308bd6fba8c5ffea764528cb3f1d9b88	SnorlaxFanboy		banteg on twitter		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x8428ce12a1b6aaecfcf2ac5b22d21f3831949da3	Malicious 0x842		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x8428ce12a1b6aaecfcf2ac5b22d21f3831949da3	Shanghai Attack Contract 0x8428		TrueBlocks.io		false	false	false	true	false	false
 31-Gitcoin:Grants	0x842b87e0f5dd45ab5ff972b4d71f238ffad8ad3d	Grant 0368 Akasha Hub Barcelona		https://gitcoin.co/grants/368/akasha-hub-barcelona		false	false	false	false	false	false
 90-Individuals:Humanity DAO	0x842f373409191cff2988a6f19ab9f605308ee462	monkybrain_		https://www.humanitydao.org/humans		false	false	false	true	false	false
 90-Individuals:Kickback	0x843017826ab0e5531d055e812dffc11a32e2713b	kc1116		https://kickback.events/		false	false	false	false	false	false
@@ -14469,7 +14469,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 31-Giveth:Project	0x89fcb782963098c5e325a62d852e689c4326ea41	Wright-Way Rescue		Tokenomics		false	false	false	false	false	false
 50-Tokens:ERC20	0x8a001303158670e284950565164933372807cd48	WaifuAI	WFAI	Rotki	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x8a01de0f2396abf72b5851f43253aacaf13d77be	Kawaii Dumplings	DUMPLINGS	On chain	18	false	false	false	true	true	false
-80-Malicious:Shanghai:Contract	0x8a03b494b3fac3d63bf827bdf78437c35e48abac	Possibly Malicious 0x8a0		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x8a03b494b3fac3d63bf827bdf78437c35e48abac	Shanghai Oct 5 Contract 0x8a03		TrueBlocks.io		false	false	false	true	false	false
 90-Individuals:Twitter	0x8a0474f67788ab271ffbcdcc4e4d6862565d67ec	kamlesh		Twitter		false	false	false	false	false	false
 30-Contracts	0x8a09ffa4d4310c7f59dc538a1481d8ba2214cef0	Universal Vault v1	VAULT-v1	Etherscan 		false	false	false	true	false	true
 21-Twitter:Individuals	0x8a0a51188305f0ebb597af8d885f729937288ea0	luclalonde9 @luclalonde91		https://twitter.com/tryShowtime/status/1364806719830970368		false	false	false	false	false	false
@@ -14484,7 +14484,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 99-Individuals	0x8a23d366170be7c38b8ff48b60dc14de62f93648	Fake_Phishing188546		TrueBlocks.io		false	true	false	false	false	false
 90-Individuals:Twitter	0x8a29b872082691e317e6edbb95d9b093d837acac	0xBuddha		banteg on twitter		false	false	false	false	false	false
 90-Individuals:Twitter	0x8a2cdd7a1c92d3e0bcb3a3f368d84b4401e61ec5	WiseyKills		banteg on twitter		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x8a2e29e7d66569952ecffae4ba8acb49c1035b6f	Possibly Malicious 0x8a2		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x8a2e29e7d66569952ecffae4ba8acb49c1035b6f	Shanghai Attack Contract 0x8a2e		TrueBlocks.io		false	false	false	true	false	false
 31-Giveth:Project	0x8a308915f091a71106857ebe80d8dbee4e132cb0	Good Sports		Tokenomics		false	false	false	false	false	false
 30-Contracts	0x8a3d77e9d6968b780564936d15b09805827c21fa	UnirisToken	UCO	Etherscan 	18	false	false	false	true	true	false
 90-Individuals:Other	0x8a40bfaa73256b60764c1bf40675a99083efb075	Gavin Wood's Account		http://wanderer.github.io/ethereum/nodejs		false	false	false	false	false	false
@@ -15364,7 +15364,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 55-Defi	0x929b939f8524c3be977af57a4a0ad3fb1e374b50	Meta (L2)	MTA	https://docs.optimism.io/chain/tokenlist?utm_source=chatgpt.com		false	false	false	false	false	false
 90-Individuals:Twitter	0x92a0251df316f40f8d6a581d71ae2798292c8735	ReetikaTrades		banteg on twitter		false	false	false	false	false	false
 31-Giveth:Project	0x92a105e11857184d57ea65e1f81e350485e4563c	Williams Syndrome Association		Tokenomics		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x92a4406a0bcc70bb92b9c1f2d457dca08ae60627	Possibly Malicious 0x92a		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x92a4406a0bcc70bb92b9c1f2d457dca08ae60627	Shanghai Oct 4 Contract 0x92a4		TrueBlocks.io		false	false	false	true	false	false
 50-Tokens:ERC20	0x92a5b04d0ed5d94d7a193d1d334d3d16996f4e13	Eristica TOKEN	ERT	On chain	18	false	false	false	true	true	false
 30-Contracts	0x92ab1f32771e67172a00f1e1a78286355b0cdc80	Totle Bancor Wrapper		0xTracker		false	false	false	true	false	false
 30-Contracts	0x92aea89ab89b99dbc62e82f5cdee1ef07bdfedcd	Hashcards	HCT	Etherscan 		false	false	false	true	false	true
@@ -16060,7 +16060,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Twitter	0x991362a1fcdc54e0518dd01fdc31633ba791ee6d	hrzhzhtn		banteg on twitter		false	false	false	false	false	false
 31-Gitcoin:Grants	0x9917cb69e3d398143378dba10284be842cc0ee3c	Grant 3023 - Blockchain training in African languages		https://gitcoin.co/grants/3023/blockchain-training-in-african-languages		false	false	false	false	false	false
 30-Contracts	0x991a546a167ceb2a6a7c344c9d85269ac03035d9	Cyber Babies	CYBB	Etherscan 		false	false	false	true	false	true
-80-Malicious:Shanghai:Contract	0x991bdd03b0581cb0a2d46ffe0d21855ff83bdeef	Possibly Malicious 0x991		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x991bdd03b0581cb0a2d46ffe0d21855ff83bdeef	Shanghai Oct 4 Contract 0x991b		TrueBlocks.io		false	false	false	true	false	false
 90-Individuals:Twitter	0x991c3952b8e7c8a5329c8d8c4b2074f2c24c91d0	ergege626		banteg on twitter		false	false	false	false	false	false
 90-Individuals:Twitter	0x99208c00275e619a8d266e9efe5f7bbb2e9384b3	SophieRuby123		banteg on twitter		false	false	false	false	false	false
 90-Individuals:Twitter	0x99217c2779aeb8f51aedc35af6f0dd7cccba58be	davidkuck.eth		Twitter: unnamed thread (@)		false	false	false	false	false	false
@@ -16734,7 +16734,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 31-Giveth:Project	0x9f575c93ea104f43d8b01e43fa9d193e9e9836f9	Greater Vancouver Food Bank		Tokenomics		false	false	false	false	false	false
 30-Contracts	0x9f58636eb2fca756eb402b126c3e00c9cc7b17f4	Utopia Genesis Foundation	UOP	Etherscan 	18	false	false	false	true	true	false
 60-Rotki	0x9f589e3eabe42ebc94a44727b3f3531c0c877809	Tokocrypto Token	TKO	Rotki	18	false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0x9f58ef5d703973ba98dfa7a9bdecabecf13a0ec3	Possibly Malicious 0x9f5		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0x9f58ef5d703973ba98dfa7a9bdecabecf13a0ec3	Shanghai Oct 4 Contract 0x9f58		TrueBlocks.io		false	false	false	true	false	false
 31-Gitcoin:Grants	0x9f5921395b896d541b0691d0705c3a358bff682f	Grant 3615 - PoolGenie - Maximizing Liquidity Pool Yield		https://gitcoin.co/grants/3615/poolgenie-maximizing-liquidity-pool-yield		false	false	false	false	false	false
 90-Individuals:Twitter	0x9f59f7aba1d9491e001a6c59d24debcd52775a52	IssingCc		banteg on twitter		false	false	false	false	false	false
 55-Defi	0x9f5ca0012b9b72e8f3db57092a6f26bf4f13dc69	GBX		https://chartalist.org/eth/TaskTypePrediction.html		false	false	false	false	false	false
@@ -17232,7 +17232,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 30-Contract:Optimism Goerli	0xa4346c8c120ddce2c5447e68790625f10bb4d47a	Lib_AddressManager		Optimism Website		false	false	false	false	false	false
 50-Tokens:ERC20	0xa43afe317985726e4e194eb061af77fbcb43f944	Nouns DAO		https://publicnouns.wtf/noun/1	18	false	false	false	true	true	false
 90-Individuals:Kickback	0xa43ce8cc89eff3aa5593c742fc56a30ef2427cb0	alexey		https://kickback.events/		false	false	false	false	false	false
-80-Malicious:Shanghai:Cleanup	0xa43ebd8939d8328f5858119a3fb65f65c864c6dd	Shanghai Cleaner 0xa43		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Cleanup	0xa43ebd8939d8328f5858119a3fb65f65c864c6dd	Shanghai Cleaner 0xa43e		TrueBlocks.io		false	false	false	true	false	false
 90-Individuals:Twitter	0xa441f030e59aa143a84665d07d7f68248b972fdc	Halfmastodon		banteg on twitter		false	false	false	false	false	false
 50-Tokens:ERC20	0xa442beb83babc33d93c8bec471070ce59b88fb7d	WETH yVault	yvWETH	Rotki	18	false	false	false	true	true	false
 31-Gitcoin:Grants	0xa44ac6edcf0c258e2af9bccf867b86a7f808f5a6	Grant 1563 Locketh		https://gitcoin.co/grants/1563/locketh		false	false	false	false	false	false
@@ -17919,7 +17919,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0xaa79b0c8455ca04c3733de0ce412f4cab5d3ac0a	uDEFI (Private Sale Token)	uDEFI	On chain	18	false	false	false	true	true	false
 50-Tokens:ERC20	0xaa7a9ca87d3694b5755f213b5d04094b8d0f0a6f	Trace Token	TRAC	On chain	18	false	false	false	true	true	false
 31-Gitcoin:Grants	0xaa7a9d80971e58641442774c373c94aafee87d66	Grant 0811 Tokenbrice: Evangelizing DeFi in Fr & En		https://gitcoin.co/grants/811/tokenbrice-evangelizing-defi-in-fr-en		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0xaa7c4ca548ffc77a42b309aaaea40a1bd477ac70	Possibly Malicious 0xaa7		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0xaa7c4ca548ffc77a42b309aaaea40a1bd477ac70	Shanghai Oct 4 Contract 0xaa7c		TrueBlocks.io		false	false	false	true	false	false
 50-Tokens:ERC20	0xaa7fb1c8ce6f18d4fd4aabb61a2193d4d441c54f	ShitCoin	SHIT	On chain	6	false	false	false	true	true	false
 31-Gitcoin:Grants	0xaa8243c435556103511ed543845b19b00dfc673d	Grant 3335 - Ruby: Cryptographic Infrastructure for Data Monetization		https://gitcoin.co/grants/3335/ruby-cryptographic-infrastructure-for-data-moneti		false	false	false	false	false	false
 31-Giveth:Project	0xaa82c64b5799b4dfd7cc973adb9166a22882eaa1	Blockchain Event Library		Tokenomics		false	false	false	false	false	false
@@ -17943,7 +17943,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 60-SmolAssets	0xaaa6c1e32c55a7bfa8066a6fae9b42650f262418	Ramses	RAM	SmolAssets	18	false	false	false	false	false	false
 50-Tokens:ERC20	0xaaa760c2027817169d7c8db0dc61a2fb4c19ac23	RWA-002	RWA002	Rotki	18	false	false	false	true	true	false
 30-Contracts	0xaaa977c2898e23a5b175f516d2015c715853ec46	Utopia Genesis Foundation	UOP	Etherscan 	18	false	false	false	true	true	false
-80-Malicious:Shanghai:Contract	0xaaaa9c8834d448fe0e1f95b109ed8be1ef802936	Possibly Malicious 0xaaa		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0xaaaa9c8834d448fe0e1f95b109ed8be1ef802936	Shanghai Oct 5 Contract 0xaaaa		TrueBlocks.io		false	false	false	true	false	false
 30-Contracts	0xaaaaa798ebb90066788951e0fc03bc71e6bc2b51	AZ Airdrop	AZLPT	TrueBlocks.io		false	false	false	true	false	false
 50-Tokens:ERC20	0xaaaaaa20d9e0e2461697782ef11675f668207961	Aurora	AURORA	Rotki	18	false	false	false	true	true	false
 50-Tokens:ERC20	0xaaac4fa2c6116afb48ed9292865823e19ff1285d	Ethereum Soap	ETHSOAP 🧼	On chain	18	false	false	false	true	true	false
@@ -18065,7 +18065,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 60-Rotki	0xabc9547b534519ff73921b1fba6e672b5f58d083	Wootrade Network	WOO.e	Rotki	18	false	false	false	false	false	false
 90-Individuals:Gitcoin Grants	0xabca2289f0d03773e8b102248997e854aa36cd21	lostmind84		Gitcoin Website		false	false	false	false	false	false
 50-Tokens:ERC20	0xabd64d5ab5a4b129df4f6f37a8d461c2510b5503	Curve 3Crv Factory yVault	yvCurve-3Crv-f	SmolAssets	18	false	false	false	true	true	false
-80-Malicious:Shanghai:Contract	0xabd96a381d4216d80010c0db0704b2fc685fe0bc	Possibly Malicious 0xabd		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0xabd96a381d4216d80010c0db0704b2fc685fe0bc	Shanghai Oct 5 Contract 0xabd9		TrueBlocks.io		false	false	false	true	false	false
 31-Giveth:Project	0xabdb3f715198a4d7e6591b6ebbe8ccf235e5d752	Urara		Tokenomics		false	false	false	false	false	false
 50-Tokens:ERC20	0xabddafb225e10b90d798bb8a886238fb835e2053	Gelato Uniswap DAI/USDC LP	G-UNI	Rotki	18	false	false	false	true	true	false
 90-Individuals:Twitter	0xabde2efeb51adc1e9f6d6a3fcfdcecc9d52a0e41	0xSunnyt		banteg on twitter		false	false	false	false	false	false
@@ -18601,7 +18601,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Gitcoin Grants	0xb096215afe3d4c1dc594c793d6952f2225d3ae6c	sellja		Gitcoin Website		false	false	false	false	false	false
 30-Contracts:Pool Together	0xb09e09b309273b07516fe6ab3437dbb500fe2b12	Pool Together Internals 1		EtherScan.io		false	false	false	true	false	false
 50-Tokens:ERC20	0xb09f2a67a731466182518fae980feae96479d80b	KP3RETH-f yVault	yvKP3RETH-f	SmolAssets	18	false	false	false	true	true	false
-80-Malicious:Shanghai:Contract	0xb09f8a62c6681b0c739dfde7221bfe8f2da3f128	Possibly Malicious 0xb09		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0xb09f8a62c6681b0c739dfde7221bfe8f2da3f128	Shanghai Attack Contract 0xb09f		TrueBlocks.io		false	false	false	true	false	false
 50-Tokens:ERC20	0xb0a0a070640b450eb136dc377208469ee4f49fbc	FUTURE1COIN	F1C	On chain	18	false	false	false	true	true	false
 90-Individuals:Twitter	0xb0a0f685817d766801244db0166ca3056359ba1d	panicillmatic		banteg on twitter		false	false	false	false	false	false
 30-Contracts	0xb0a150b23354d90182d2024239d264f3be8b00b2	Keep3r	KPR	Etherscan 	18	false	false	false	true	true	false
@@ -18785,7 +18785,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 34-ENS	0xb22c1c159d12461ea124b0deb4b5b93020e6ad16	ENS: Old ETH Registrar Controller 2		EtherScan.io		false	false	false	true	false	false
 90-Individuals:Gitcoin Grants	0xb22f62bc7b7417c57d2b7d155f2a3d037c80f9f8	tshabs		Gitcoin Website		false	false	false	false	false	false
 50-Tokens:ERC20	0xb232227680a517469660012e0e9afebcf34160ae	Admirers	ADMI	On chain	18	false	false	false	true	true	false
-80-Malicious:Shanghai:Contract	0xb233cb2f0dce57a56bf732767f45ffc8650186c5	Possibly Malicious 0xb23		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0xb233cb2f0dce57a56bf732767f45ffc8650186c5	Shanghai Attack Contract (long-lived) 0xb233		TrueBlocks.io		false	false	false	true	false	false
 60-Rotki	0xb2343143f814639c9b1f42961c698247171df34a	CORE MultiChain Token	CMCX	Rotki	18	false	false	false	false	false	false
 30-Contracts	0xb23acc93bf213a4356e32ec2d39d5655a1d066dc	Ruler Protocol rToken	RC_bBADGER_4.5_alUSD_2021_7_31	Etherscan 	18	false	false	false	true	true	false
 50-Tokens:ERC20	0xb23d80f5fefcddaa212212f028021b41ded428cf	Prime	PRIME	Rotki	18	false	false	false	true	true	false
@@ -23778,7 +23778,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Twitter	0xe0013cf2ae306fb2431adac5256972e5b70d551c	simonhmorris.eth		Twitter: Sepolia ETH drop, Mar 2023 (@simonhmorris)		false	false	false	true	false	false
 90-Individuals:Humanity DAO	0xe0050b0870dcbfd288123bb8ca406ba94dd4d3d5	idlexir		https://www.humanitydao.org/humans		false	false	false	false	false	false
 31-Gitcoin:Core	0xe00abc6686ee8fa5c45161a5fa75fb99a1026b96	Gitcoin: Investor Lock - Governance Minter		Gitcoin.co		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0xe00c36815fec7ff523cc6442c54e1f9b21ebfc1f	Possibly Malicious 0xe00		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0xe00c36815fec7ff523cc6442c54e1f9b21ebfc1f	Shanghai Oct 5 Contract 0xe00c		TrueBlocks.io		false	false	false	true	false	false
 31-Giveth:Project	0xe00fbe3218e6f0afa71e4a90cb512a480e4f38e6	All Hands and Hearts through Happy Hearts Indonesia		Tokenomics		false	false	false	false	false	false
 30-Contracts	0xe011e6b1bb11f67b40e31e4a625794e50b3ef7c9	Mintables Store	Mint Baby	Etherscan 		false	false	false	true	false	true
 90-Individuals:Gitcoin Grants	0xe0144fa05a0d32b5b1de10ccee7211616b3e3ef0	wip-abramson		Gitcoin Website		false	false	false	false	false	false
@@ -23850,7 +23850,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0xe0c72452740414d861606a44ccd5ea7f96488278	EncryptoTel Token	ETT	On chain	8	false	false	false	true	true	false
 31-Gitcoin:Grants	0xe0c76dc4028c6b24d781ef0a298da47fbd355bb8	Grant 1618 Approve.sh - Smart Contracts Approvals Dashboard		https://gitcoin.co/grants/1618/approvesh-smart-contracts-approvals-dashboard		false	false	false	false	false	false
 50-Tokens:ERC20	0xe0c8087ce1a17bdd5d6c12eb52f8d7eff7791987	Linfinity	LFT	On chain	18	false	false	false	true	true	false
-80-Malicious:Shanghai:Contract	0xe0ca2ec1648f4fc94d5ecaad5caa9fa6799ebb28	Possibly Malicious 0xe0c		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0xe0ca2ec1648f4fc94d5ecaad5caa9fa6799ebb28	Shanghai Attack Contract 0xe0ca		TrueBlocks.io		false	false	false	true	false	false
 50-Tokens:ERC20	0xe0cca86b254005889ac3a81e737f56a14f4a38f5	Alta Finance	ALTA	Rotki	18	false	false	false	true	true	false
 91-Early:Addresses	0xe0cfa488bb6442d39a4abf844d5876f209f03871	dEthereumlotteryNet_id203_cnt5_3mo		EtherScan.io		false	false	false	true	false	false
 37-SelfDestructed	0xe0d25a9eaccc946a016cd046ec1e5cdf413aa110	ChievToken	CHIEV	On chain	18	false	false	false	true	true	true
@@ -23998,7 +23998,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0xe25b0bba01dc5630312b6a21927e578061a13f55	ShipChain SHIP	SHIP	On chain	18	false	false	false	true	true	false
 50-Tokens:ERC20	0xe25bcec5d3801ce3a794079bf94adf1b8ccd802d	MATRIX AI Network	MAN	On chain	18	false	false	false	true	true	false
 31-Gitcoin:Grants	0xe25d4ddf0bf2777269900115087597f28017c897	Grant 1676 Cryptocurrency Jobs		https://gitcoin.co/grants/1676/cryptocurrency-jobs		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0xe25e422e3f9e9374a3d8a75451c790d48fb33218	Possibly Malicious DDOS 0xe25		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0xe25e422e3f9e9374a3d8a75451c790d48fb33218	Shanghai Attack Contract 0xe25e		TrueBlocks.io		false	false	false	true	false	false
 50-Tokens:ERC20	0xe25fabf901be98099b0fd8c8b3827a4c69f909e4	0xe25fabf901be98099b0fd8c8b3827a4c69f909e4		TrueBlocks.io	18	false	false	false	true	false	false
 60-Rotki	0xe261d618a959afffd53168cd07d12e37b26761db	Dimo	DIMO	Rotki	18	false	false	false	false	false	false
 30-Contracts	0xe264d16bcba50925d0e1a90398596ec010306e14	Su Squares	SU	Etherscan 		false	false	false	true	false	true
@@ -24211,7 +24211,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Twitter	0xe487f2b2dae2219a53a85d090ee580cb822062b6	cheersoffearss		banteg on twitter		false	false	false	false	false	false
 30-Contracts	0xe4883bcb919386bb5f48ef59b7c31c1d93a51a57	SATOPAY YIELD	SPY	Etherscan 	18	false	false	false	true	true	false
 30-Contracts	0xe48972fcd82a274411c01834e2f031d4377fa2c0	TwoKeyEconomy	2KEY	Etherscan 	18	false	false	false	true	true	false
-80-Malicious:Shanghai:Cleanup	0xe489aa8c0f68d67a5e49f1887f2334c8265909cf	Shanghai Cleaner		TrueBlocks.io		false	false	false	false	false	false
+80-Malicious:Shanghai:Cleanup	0xe489aa8c0f68d67a5e49f1887f2334c8265909cf	Shanghai Cleaner 0xe489		TrueBlocks.io		false	false	false	false	false	false
 60-Rotki	0xe48a3d7d0bc88d552f730b62c006bc925eadb9ee	Frax Share	FXS	Rotki	18	false	false	false	false	false	false
 50-Tokens:ERC20	0xe48b0e43874b1486aa9fc05fcd840f5477b23373	Ethereum Peach	ETHP 🍑️	On chain	18	false	false	false	true	true	false
 90-Individuals:Twitter	0xe4901ee3be05b89b41bd1881fc8a26e51ff494d1	Kumo_senpai_		banteg on twitter		false	false	false	false	false	false
@@ -24380,7 +24380,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:DevCon2	0xe64465abe41b0adca9a70b1c2e381d121e8bfde3	Thomas Barker		DevCon2 Token Contract		false	false	false	false	false	false
 31-Gitcoin:Grants	0xe644be3a05ed983cc18f5c1769fc1a38917ed030	Grant 1204 - Feed Vitalik Transaction Visualizer		https://gitcoin.co/grants/1204/feed-vitalik-transaction-visualizer		false	false	false	false	false	false
 50-Tokens:ERC20	0xe64509f0bf07ce2d29a7ef19a8a9bc065477c1b4	PiplCoin	PIPL	On chain	8	false	false	false	true	true	false
-80-Malicious:Shanghai:Contract	0xe6481d9fc7f9dd2df6c3289ab66086723cc5c37b	Possibly Malicious 0xe64		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0xe6481d9fc7f9dd2df6c3289ab66086723cc5c37b	Shanghai Oct 5 Contract 0xe648		TrueBlocks.io		false	false	false	true	false	false
 31-Gitcoin:Grants	0xe64e9187d513b455732fd63fd1398ecd1925a03e	Grant 1325 Kolektivo: Regenerative Economy in Curaçao		https://gitcoin.co/grants/1325/kolektivo-regenerative-economy-in-curacao		false	false	false	true	false	false
 90-Individuals:dAppNode	0xe6522178471803723d077744022a0ef3171d5323	tbenr		dAppNode Sale		false	false	false	false	false	false
 50-Tokens:ERC20	0xe6570a24ce63dd588195b98aad9f91b121d5f3d7	Curve FXS-ETH Factory yVault	yvCurve-FXS-ETH-f	SmolAssets	18	false	false	false	true	true	false
@@ -24752,7 +24752,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Twitter	0xe9bd34bf7fa65988ceae405f239d01135c1f6b01	linlin818.eth		Twitter: Sepolia ETH drop, Mar 2023 (@smm088)		false	false	false	false	false	false
 60-Rotki	0xe9c803f48dffe50180bd5b01dc04da939e3445fc	Velas	VLX	Rotki	18	false	false	false	false	false	false
 50-Tokens:ERC20	0xe9c832552745a0c1e202d4097c628fc0a55f6a3b	Pepe Meme Token Elon Musk Rocket	PEPE	On chain	6	false	false	false	true	true	false
-80-Malicious:Shanghai:Cleanup	0xe9c9068240d8450da314f60804debfc194b72309	Shanghai Cleaner 0xe9c		TrueBlocks.io		false	false	false	false	false	false
+80-Malicious:Shanghai:Cleanup	0xe9c9068240d8450da314f60804debfc194b72309	Shanghai Cleaner 0xe9c9		TrueBlocks.io		false	false	false	false	false	false
 90-Individuals:Gitcoin Grants	0xe9ce62322540a62571f695a2214b7c6a7f11e17d	rachyandco		Gitcoin Website		false	false	false	true	false	false
 50-Tokens:ERC20	0xe9cf7887b93150d4f2da7dfc6d502b216438f244	0xe9cf7887b93150d4f2da7dfc6d502b216438f244		TrueBlocks.io	18	false	false	false	true	false	false
 90-Individuals:Humanity DAO	0xe9d8179134acd7611a9d9d1a371d56bf925e19c4	PolTorrent		https://www.humanitydao.org/humans		false	false	false	false	false	false
@@ -26649,7 +26649,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 30-Contracts	0xfb2e4c813451a441f26530642fc83bf14d3141cf	Totle Partner Registry		0xTracker		false	false	false	true	false	false
 31-Gitcoin:Grants	0xfb2f080bcfb10ed3117a3b23653bf23fc3caec71	Grant 0370 Ltokens: Solving the Paradox Between Staking & DeFi		https://gitcoin.co/grants/370/ltokens-solving-the-paradox-between-staking-defi		false	false	false	false	false	false
 50-Tokens:ERC20	0xfb2f26f266fb2805a387230f2aa0a331b4d96fba	DADI	DADI	On chain	18	false	false	false	true	true	false
-80-Malicious:Shanghai:Contract	0xfb34db0651ab62d73a237fcf1aa1057ceb1f6229	Possibly Malicious 0xfb3		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0xfb34db0651ab62d73a237fcf1aa1057ceb1f6229	Shanghai Oct 4 Contract 0xfb34		TrueBlocks.io		false	false	false	true	false	false
 90-Individuals:Twitter	0xfb36dd1c2997e1fecb922f81b7825ecd5fdd5ab7	77VickyS		banteg on twitter		false	false	false	false	false	false
 30-Contracts	0xfb3765e0e7ac73e736566af913fa58c3cfd686b7	Audioglyphs	AG	Etherscan 		false	false	false	true	false	true
 90-Individuals:Humanity DAO	0xfb38e6973c2d6b33ca0d8d2d10107fa13def920a	artiya4u		https://www.humanitydao.org/humans		false	false	false	false	false	false
@@ -27061,7 +27061,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0xfeb8b9496df7d8c9677dda076813dc6885fb0646	Tip	TIP	On chain	18	false	false	false	true	true	false
 50-Tokens:ERC20	0xfebb0bbf162e64fb9d0dfe186e517d84c395f016	Balancer Aave v3 Boosted StablePool	bb-a-USD	SmolAssets	18	false	false	false	true	true	false
 90-Individuals:Twitter	0xfebbb8f00edc95acf6aa55ef42d488f1748d970e	vatos.eth		https://twitter.com/madsmacartney/status/1472385545758072832		false	false	false	false	false	false
-80-Malicious:Shanghai:Contract	0xfebc9407031590bde22bca8a00736756f3a58007	Possibly Malicious 0xfeb		TrueBlocks.io		false	false	false	true	false	false
+80-Malicious:Shanghai:Contract	0xfebc9407031590bde22bca8a00736756f3a58007	Shanghai Oct 5 Contract 0xfebc		TrueBlocks.io		false	false	false	true	false	false
 30-Contracts	0xfebd6f15df3b73dc4307b1d7e65d46413e710c27	Maple Pool Token	MPL-LP	Etherscan 	18	false	false	false	true	true	false
 60-Rotki	0xfebe8c1ed424dbf688551d4e2267e7a53698f0aa	Vita Inu	VINU	Rotki	18	false	false	false	false	false	false
 90-Individuals:Twitter	0xfebed3ebef2c85ab1c6f8b239929ec8d9a5c2ca5	cryptohollic9		banteg on twitter		false	false	false	false	false	false

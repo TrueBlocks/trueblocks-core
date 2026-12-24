@@ -69,7 +69,7 @@ tags	address	name	symbol	decimals
 55-Defi	0x0068eb681ec52dbd9944517d785727310b494575	Tokocrypto		
 50-Tokens:ERC20	0x006bea43baa3f7a6f765f14f10a1a1b08334ef45	Stox	STX	18
 31-Giveth:Project	0x006cfc89e7f521ce3290b200df9530dce911b896	St. Ignatius Martyr Catholic Church		
-80-Malicious:Shanghai:Cleanup	0x006e61aa7e7ce25b8dad331d5181f2fbe5c23a54	Shanghai Cleaner Contract		
+80-Malicious:Shanghai:Cleanup	0x006e61aa7e7ce25b8dad331d5181f2fbe5c23a54	Shanghai Cleaner 0x006e		
 55-Defi	0x007174732705604bbbf77038332dc52fd5a5000c	BlockTrades Exchange		
 31-Giveth:Project	0x0072d5887bc9979168835d8ac37ca1c2f6a4dac9	Ultimate Unicorns		
 50-Tokens:ERC20	0x0077cd5eca22e86177cc465633227652ff02f32d	BrightID_Main_DAO	BMAIN	18
