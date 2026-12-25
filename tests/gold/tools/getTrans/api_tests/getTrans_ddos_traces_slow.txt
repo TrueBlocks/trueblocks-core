@@ -8,18 +8,12 @@ transactions?transactions=2283417.1&traces&fmt=json
       "ether": "0",
       "from": "0x0c35a2e957e8f88027bc7b2779b9f95f0848992d",
       "gas": 4500000,
-      "gasCost": 85874120000000000,
+      "gasCost": 0,
       "gasPrice": 20000000000,
-      "gasUsed": 4293706,
+      "gasUsed": 0,
       "hash": "0xa458af0330fd3312538b4ae4c5f05f7654dffd1bfd7881dd2567d78f69ff4db2",
       "nonce": 108,
-      "receipt": {
-        "contractAddress": "0x0",
-        "effectiveGasPrice": 20000000000,
-        "gasUsed": 4293706,
-        "logs": [],
-        "status": null
-      },
+      "receipt": {},
       "timestamp": 1474221945,
       "to": "0xd6a64d7e8c8a94fa5068ca33229d88436a743b14",
       "traces": [

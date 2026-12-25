@@ -14,19 +14,13 @@ Format:  json
       "ether": "0",
       "from": "0xf9110f7f0191317eb4bcd96e80d86946eb5426c5",
       "gas": 1450000,
-      "gasCost": 4668711978611928,
+      "gasCost": 0,
       "gasPrice": 59616814519,
-      "gasUsed": 78312,
+      "gasUsed": 0,
       "hash": "0xc7bf7d14f9c02e52bd65f5a247170aacebdfa8af896a20462dce6a19d436625b",
       "input": "0x61006061000f6000396100606000f3611400600080736fc89b75946d19a64fdd38cdc44506f6a2452e473c60005b80516c0100000000000000000000000090047366726f6d7368616e67686169776974686c6f766590186000808080809481f15060140180611400141561001e5750",
       "nonce": 194,
-      "receipt": {
-        "contractAddress": "0x70b5765327473a10d27a9734024841f0745fe5de",
-        "effectiveGasPrice": 59616814519,
-        "gasUsed": 78312,
-        "logs": [],
-        "status": null
-      },
+      "receipt": {},
       "timestamp": 1474854341,
       "to": "0x0",
       "traces": [
