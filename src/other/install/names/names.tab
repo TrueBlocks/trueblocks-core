@@ -1,14 +1,18 @@
 tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	isErc20	isErc721
 55-Defi	0x000000000000000000000000000000000000dead	ENS: Burn Address		EtherScan.io		false	false	false	false	false	false
+30-Contracts	0x00000000000000adc04c56bf30ac9d3c0aaf14dc	Seaport 1.5				false	false	false	true	false	false
+30-Contracts	0x00000000000001ad428e4906ae43d8f9852d0dd6	Seaport 1.4				false	false	false	true	false	false
 50-Tokens:ERC721	0x0000000000001b84b1cb32787b0d64758d019317	HomeWork 🏠🛠️	HWK	On chain	18	false	false	false	true	true	true
 50-Tokens:ERC20	0x0000000000004946c0e9f43f4dee607b0ef1fa1c	Chi Gastoken by 1inch	CHI	On chain	18	false	false	false	true	true	false
 55-Defi	0x000000000000541e251335090ac5b47176af4f7e	dex.blue		https://chartalist.org/eth/TaskTypePrediction.html		false	false	false	true	false	false
 55-Defi	0x0000000000007f150bd6f54c40a34d7c3d5e9f56	MEV Bot()		alphacore		false	false	false	true	false	false
+30-Contracts	0x000000000000ad05ccc4f10045630fb830b95127	Blur Exchange				false	false	false	true	false	false
 55-Defi	0x0000000000071821e8033345a7be174647be0706	Scry Protocol (L1)	SCRY	https://docs.optimism.io/chain/tokenlist?utm_source=chatgpt.com	18	false	false	false	true	true	false
 55-Defi	0x0000000000085d4780b73119b644ae5ecd22b376	TrueUSD (L1)	TUSD	https://docs.optimism.io/chain/tokenlist?utm_source=chatgpt.com	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x0000000000095413afc295d19edeb1ad7b71c952	Tokenlon	LON	Rotki	18	false	false	false	true	true	false
 34-ENS	0x00000000000c2e074ec69a0dfb2997ba6c7d2e1e	ENS: Registry with Fallback		EtherScan.io		false	false	false	true	false	false
 55-Defi	0x00000000003b3cc22af3ae1eac0440bcee416b40	MEV Bot()		alphacore		false	false	false	true	false	false
+30-Contracts	0x00000000006c3852cbef3e08e8df289169ede581	Seaport 1.1				false	false	false	true	false	false
 55-Defi	0x00000000008c4fb1c916e0c88fd4cc402d935e7d	MEV Bot()		alphacore		false	false	false	true	false	false
 50-Tokens:ERC20	0x00000000008fd4f395ec6f12920bae9cb6c722e4	Frax Ethereum	frxETH	Rotki	18	false	false	false	true	true	false
 30-Contracts	0x0000000000a84fe7f5d858c8a22121c975ff0b42	Poster				false	false	false	true	false	false
@@ -1734,6 +1738,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 31-Gitcoin:Grants	0x1127daf41ffaff2b876fa3fdc9187c364722eef4	Grant 3655 - Compute-to-SSI --- a use case by WorkPi		https://gitcoin.co/grants/3655/compute-to-ssi-a-use-case-by-workpi		false	false	false	false	false	false
 90-Individuals:Twitter	0x112d3654cbf4a8202eca92a8697217c1c114c4e1	greenwojaks		banteg on twitter		false	false	false	false	false	false
 50-Tokens:ERC20	0x1133b2e2f51beccf25b2f8d0ca48c1d93dd5ab12	OCEAN yVault	yvOCEAN	Rotki	18	false	false	false	true	true	false
+30-Contracts	0x1133ea7af70876e64665ecd07c0a0476d09465a1	Allo v2 (proxy)				false	false	false	true	false	false
 90-Individuals:dAppNode	0x113406a66a9c41b9899f9bf08c39931cd7437ac3	konggu12345		dAppNode Sale		false	false	false	false	false	false
 90-Individuals:Twitter	0x1135d11fa04038b7df7a59f3e1efd633c5171f50	melomiki77		banteg on twitter		false	false	false	false	false	false
 90-Individuals:DevCon2	0x11378851299a15a849ad0057a834c23ef1b3d381	tandava		DevCon2 Token Contract		false	false	false	false	false	false
@@ -1828,6 +1833,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0x1229e2a0711660be162521f5626c68e85ec99c7f	Bancor: Converter 103		EtherScan.io		false	false	false	true	false	false
 50-Tokens:ERC20	0x122a86b5dff2d085afb49600b4cd7375d0d94a5f	ITL (Italian Lira)	ITL	On chain	8	false	false	false	true	true	false
 31-Giveth:Project	0x122bcc526c7a9cd0ea0565e5f6122c4ff2e84fd2	Freedom Community Center		Tokenomics		false	false	false	false	false	false
+30-Contracts	0x12302fe9c02ff50939baaaaf415fc226c078613c	Gnosis Safe ProxyFactory 1.0.0				false	false	false	true	false	false
 50-Tokens:ERC20	0x1234567461d3f8db7496581774bd869c83d51c93	BitClave	CAT	On chain	18	false	false	false	true	true	false
 90-Individuals:Gitcoin Grants	0x1236203510b93409ae6a0f26d0f97798c9398e1b	anaandria		Gitcoin Website		false	false	false	false	false	false
 91-Early:Miners	0x123843545fb525c8e134c9a5f15ada6865cc3848	Miner_0033_208		OnChain		false	false	false	false	false	false
@@ -3559,6 +3565,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Twitter	0x234f4d43e79f618dd91e23310a1a8bdf3f0e46e7	alpharafs		banteg on twitter		false	false	false	false	false	false
 31-Giveth:Project	0x234f5244207714b1af350a033eb9b66fcd0bcb1e	Rhizome		Tokenomics		false	false	false	false	false	false
 90-Individuals:Twitter	0x23569779ac03e5b9d299ac0997cd70551e49ba5b	CryptoArise		banteg on twitter		false	false	false	false	false	false
+50-Tokens:ERC721	0x23581767a106ae21c074b2276d25e5c3e136a68b	Moonbirds			18	false	false	false	true	true	true
 31-Giveth:Project	0x2359c4cbb91faa8412e10b078d5eaa465347ce6e	Lifesaving Interventions Fund Australia (by The Life You Can Save)		Tokenomics		false	false	false	false	false	false
 50-Tokens:ERC20	0x235c9e24d3fb2fafd58a2e49d454fdcd2dbf7ff1	Badger Sett Uniswap V2	bUNI-V2	On chain	18	false	false	false	true	true	false
 90-Individuals:Twitter	0x235cda2abdbf19af97735391aa6d17039c5a57c2	livhitani999		banteg on twitter		false	false	false	false	false	false
@@ -5281,6 +5288,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 31-Giveth:Project	0x34c4b8d7b641ee3d442b6443777c0fc68962711f	Wild Sun Wildlife Rescue		Tokenomics		false	false	false	false	false	false
 90-Individuals:Gitcoin Grants	0x34cd8a21e92b0abd558ff02d6cc7a9e12daf0ff1	markhahnel		Gitcoin Website		false	false	false	false	false	false
 90-Individuals:Twitter	0x34ce0e73427192f76cc12ffc9a476f336aea00f3	in_blockchains		banteg on twitter		false	false	false	false	false	false
+30-Contracts	0x34cfac646f301356faa8b21e94227e3583fe3f5f	Gnosis Safe master copy 1.1.1				false	false	false	true	false	false
 90-Individuals:Twitter	0x34d02c44d6f80a5608f4cc692c26f8d8a622db49	TheShamdoo		banteg on twitter		false	false	false	false	false	false
 30-Contracts	0x34d25a4749867ef8b62a0cd1e2d7b4f7af167e01	SushiSwap LP Token	SLP	Etherscan 	18	false	false	false	true	true	false
 31-Gitcoin:Grants	0x34d3ffeb67e1ff8387cf6656242d2e7cda72dd95	Grant 0702 Fh for #digitalvscovid Donation Drive | Malaysian Need Your Help!		https://gitcoin.co/grants/702/fh-for-digitalvscovid-donation-drive-malaysian-ne		false	false	false	false	false	false
@@ -5506,6 +5514,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 31-Giveth:Project	0x373483a546e5212b0d009db1dbf0d14daff80f9a	Luminus Network for New Americans		Tokenomics		false	false	false	false	false	false
 30-Contracts	0x373acda15ce392362e4b46ed97a7feecd7ef9eb8	Squiggle DAO Token	SQUIG	Etherscan 	4	false	false	false	true	true	false
 90-Individuals:Twitter	0x373b940487c111335275f9a6c7abfd6191a1990b	Route2FI		banteg on twitter		false	false	false	false	false	false
+30-Contracts	0x373c55c277b866a69dc047cad488154ab9759466	EtherDelta (first)				false	false	false	true	false	false
 60-Rotki	0x373e768f79c820aa441540d254dca6d045c6d25b	DeRace Token	DERC	Rotki	18	false	false	false	false	false	false
 30-Contracts	0x374026a48d777cb0ffdccdb9a919c0aa7ce8a0fc	Genesis Protocol		EtherScan.io		false	false	false	true	false	false
 30-Contracts	0x3740fb63ab7a09891d7c0d4299442a551d06f5fd	Stablecoins.exchange cDAI/cUSDC	cDAIUSDC	Etherscan 	18	false	false	false	true	true	false
@@ -6926,6 +6935,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Twitter	0x4482484d3c537f9f18e38e01424ff268ec319340	TrofinAlexandr6		banteg on twitter		false	false	false	false	false	false
 50-Tokens:ERC20	0x4485561db76614ff727f8e0a3ea95690b8b16022	Invox Finance Token	INVOX	On chain	18	false	false	false	true	true	false
 80-Malicious:DaoDrain	0x4486a3d68fac6967006d7a517b889fd3f98c102b	DAO Drain 042		GethSource		false	false	false	true	false	false
+55-Defi	0x448a5065aebb8e423f0896e6c5d525c040f59af3	SAI Tub				false	false	false	true	false	false
 31-Giveth:Project	0x448b6bfcddfe2db4dbbc1c5f2c12aff8ffa7725c	Third Wave Volunteers		Tokenomics		false	false	false	false	false	false
 90-Individuals:Twitter	0x448ce71dfdeba48e583b7340bd342b4f6850393c	h		Twitter		false	false	false	false	false	false
 50-Tokens:ERC721	0x448f3219cf2a23b0527a7a0158e7264b87f635db	The Blitnauts	NAUT	On chain	18	false	false	false	true	true	true
@@ -7575,6 +7585,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 30-Contracts	0x4aa42145aa6ebf72e164c9bbc74fbd3788045016	POA Network: DAI-XDAI Bridge		EtherScan.io		false	false	false	true	false	false
 90-Individuals:Twitter	0x4aa8160bc254e4e595201c6c699dd4c46ba8105d	0xbrileigh		banteg on twitter		false	false	false	false	false	false
 50-Tokens:ERC20	0x4aac461c86abfa71e9d00d9a2cde8d74e4e1aeea	ZINC	ZINC	On chain	18	false	false	false	true	true	false
+30-Contracts	0x4aacca72145e1df2aec137e1f3c5e3d75db8b5f3	Allo v2 Registry (proxy)				false	false	false	true	false	false
 50-Tokens:ERC20	0x4aaf567d9e6704e9cfa77e9d9049809e7a55ba36	Metaverse	META	On chain	18	false	false	false	true	true	false
 90-Individuals:Twitter	0x4ab193da0b00fd74fb6f684f526c3f2dbcc2837c	Rekt_Tekashi		banteg on twitter		false	false	false	false	false	false
 91-Early:Addresses	0x4ab274fc3a81b300a0016b3805d9b94c81fa54d2	MeatConversionCalculator_id88_cnt10_5mo		Ether Camp		false	false	false	true	false	false
@@ -7921,6 +7932,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 31-Giveth:Project	0x4dab800919a6aa7d7a6431bf1e9d9a1de921fe15	YouSwap		Tokenomics		false	false	false	false	false	false
 50-Tokens:ERC20	0x4db26817c88a57d2ef84cfd90168f535ee83bda9	hiAZUKI	hiAZUKI	Rotki	18	false	false	false	true	true	false
 31-Gitcoin:Grants	0x4db3b43f77b49f14bb6aceab4b3182e42af02372	Grant 1883 Spamreports		https://gitcoin.co/grants/1883/spamreports		false	false	false	false	false	false
+30-Contracts	0x4dbd4fc535ac27206064b68ffcf827b0a60bab3f	Arbitrum One Delayed Inbox				false	false	false	true	false	false
 90-Individuals:Twitter	0x4dbf896126e1aeea41a80acdf323338fee7bf326	RubiksWeb3hub		banteg on twitter		false	false	false	false	false	false
 90-Individuals:Twitter	0x4dbfa174420a7220106d9a3d278d0717b610d0cc	crypticboy.eth		Twitter: Sepolia ETH drop, Mar 2023 (@Crypticboy8)		false	false	false	false	false	false
 50-Tokens:ERC20	0x4dc02e1bb2ec1ce4c50c351e6e06505e7b1dce8d	Uniswap V2	UNI-V2	On chain	18	false	false	false	true	true	false
@@ -8080,6 +8092,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0x4f22310c27ef39feaa4a756027896dc382f0b5e2	SPIN Protocol	SPIN	Rotki	18	false	false	false	true	true	false
 31-Gitcoin:Grants	0x4f2350bc303ca6f01e2777d8c674ac561fdad1de	Grant 0552 DeFi Pulse Registry		https://gitcoin.co/grants/552/defi-pulse-registry		false	false	false	false	false	false
 50-Tokens:ERC20	0x4f27053f32eda8af84956437bc00e5ffa7003287	ThriveToken	THRT	On chain	18	false	false	false	true	true	false
+30-Contracts	0x4f2875f631f4fc66b8e051defba0c9f9106d7d5a	Parity WalletLibrary (older, hacked July 2017)				false	false	false	true	false	false
 90-Individuals:Twitter	0x4f2a0b4e9d0a4965971993843ae173c8c091f213	majikoiz		banteg on twitter		false	false	false	false	false	false
 31-Gitcoin:Grants	0x4f2d1b87499ea88aeb0682154377badbdfda2df1	Grant 2015 - INFLOW		https://gitcoin.co/grants/2015/inflow		false	false	false	false	false	false
 90-Individuals:Twitter	0x4f2d501aeeb8199f0ad8a9d87e07303efb394abd	poolnoodle93		banteg on twitter		false	false	false	false	false	false
@@ -8118,6 +8131,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 30-Contracts	0x4f7c5bd3f7d62a9c984e265d73a86f5515f3e92b	The Burn Token	BURN	Etherscan 		false	false	false	true	true	false
 90-Individuals:Twitter	0x4f80d7957c3abc9118048150353c593bd247bef5	KainLansing		banteg on twitter		false	false	false	false	false	false
 50-Tokens:ERC20	0x4f8281d623f3e23ced3dd530bb5c36411c748158	Ethereum Elite	ELITE	On chain	18	false	false	false	true	true	false
+30-Contracts	0x4f833a24e1f95d70f028921e27040ca56e09ab0b	0x Exchange v2.0				false	false	false	true	false	false
 91-Early:Miners	0x4f85e43f44d2b0e6f57c9355806ce3e1b3f40ab8	Miner_0039_192		OnChain		false	false	false	false	false	false
 30-Contracts	0x4f8730e0b32b04beaa5757e5aea3aef970e5b613	Bloot	BLOOT	Etherscan 		false	false	false	true	false	true
 50-Tokens:ERC20	0x4f878c0852722b0976a955d68b376e4cd4ae99e5	WaykiCoin	WIC	On chain	8	false	false	false	true	true	false
@@ -8330,6 +8344,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0x515669d308f887fd83a471c7764f5d084886d34d	MUXE Token	MUXE	On chain	18	false	false	false	true	true	false
 91-Early:Addresses	0x5158cf97c3e001b402ccb0f9063736ee8d6dad5a	Ai		EtherScan.io		false	false	false	true	false	false
 90-Individuals:Twitter	0x51592129ebd17488bce9978b46f1b09b220df782	kadirzarexB		banteg on twitter		false	false	false	false	false	false
+30-Contracts	0x51598ae36102010feca5322098b22dd5b773428b	Bounties Network StandardBounties v2				false	false	false	true	false	false
 90-Individuals:Gitcoin Grants	0x5159f5b70cdf295fac4ee58cb9d06b8bff017b7f	cswenor		Gitcoin Website		false	false	false	false	false	false
 90-Individuals:Kickback	0x515c184c45e018f3342c28e87aa49ee10f1f3189	j0x0j		https://kickback.events/		false	false	false	false	false	false
 90-Individuals:Kickback	0x51632e28771faa63ad6a2a12945f0073b7a30837	spanktoshi		https://kickback.events/		false	false	false	false	false	false
@@ -13298,6 +13313,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 31-Gitcoin:Grants	0x7f1c9feb3a616cbda1ff474cfda802d8840df2af	Grant 0826 0x-chan: Design An Ethereum Crypto- Waifu		https://gitcoin.co/grants/826/0x-chan-design-an-ethereum-crypto-waifu		false	false	false	false	false	false
 30-Contracts	0x7f20f6e68bd14dbdb95244dbee6c316999a2d4c1	Foton USD	FUSD	Etherscan 	8	false	false	false	true	true	false
 90-Individuals:Twitter	0x7f24950f7bf487739ff10f9ff87c6530febb698b	Akuka		Twitter		false	false	false	false	false	false
+30-Contracts	0x7f268357a8c2552623316e2562d90e642bb538e5	OpenSea Wyvern Exchange v2				false	false	false	true	false	false
 90-Individuals:Gitcoin Grants	0x7f29129ee109a4dd8358eb723356520d4aae05d0	hysmagus		Gitcoin Website		false	false	false	false	false	false
 90-Individuals:Twitter	0x7f2b2af2e1e36c8da10e3a3e315541ae24a22ddf	borg_brain		banteg on twitter		false	false	false	false	false	false
 30-Contracts	0x7f2d9bfc18027502cf8150dbc96664b40ec5208d	Metaverse Club	MCLUB	Etherscan 		false	false	false	true	false	true
@@ -13678,6 +13694,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Humanity DAO	0x82e8955ad9f096be8b426dbd176f03e89b060d3f	jake13337		https://www.humanitydao.org/humans		false	false	false	false	false	false
 90-Individuals:Twitter	0x82e8d52b28e50422dbfce8e02ea2d8081b0a9be1	Howard_Trades		banteg on twitter		false	false	false	false	false	false
 50-Tokens:ERC20	0x82ebe2c1a4f235efdebabd534ca00cfef59cf22b	Curve.fi Factory Crypto Pool: ARTH	ARTH+USDC-f	Rotki	18	false	false	false	true	true	false
+55-Defi	0x82ecd135dce65fbc6dbdd0e4237e0af93ffd5038	DssProxyActions				false	false	false	true	false	false
 30-Contracts	0x82ef94294c95ad0930055f31e53a34509227c5f7	Crypto: Signature Controller		Github		false	false	false	true	false	false
 90-Individuals:Twitter	0x82ef99cc71bbc118cd4fab1ffa6505e3a754f58b	xulei940827		banteg on twitter		false	false	false	false	false	false
 91-Early:Miners	0x82effbaaaf28614e55b2ba440fb198e0e5789b0f	Miner_0090_57		OnChain		false	false	false	false	false	false
@@ -14035,6 +14052,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 30-Contracts	0x86389efb27908a8724444b17f5056767a9a15d1a	Take	TAKE	Etherscan 	18	false	false	false	true	true	false
 31-Gitcoin:Grants	0x8639d3feef6f7ca0d7e20c51aa377cc13c243b29	Grant 0808 Cobox Cooperative Cloud		https://gitcoin.co/grants/808/cobox-cooperative-cloud		false	false	false	false	false	false
 50-Tokens:ERC20	0x863c9fc8a644c01d6ce8ece5eb95d1bf224671ec	PayPal Token	PAYPAL	On chain	18	false	false	false	true	true	false
+30-Contracts	0x863df6bfa4469f3ead0be8f9f2aae51c91a907b4	Parity WalletLibrary (frozen November 2017)				false	false	false	true	false	false
 31-Gitcoin:Grants	0x863e5cd3f747bb3e0db223e50184965355a10682	Grant 4270 - Open Genes — Structured data on human genes associated with aging in one place and format		https://gitcoin.co/grants/4270/open-genes-structured-data-on-human-genes-associa		false	false	false	false	false	false
 50-Tokens:ERC20	0x8641b7c3d7ab87f58d720e6e7d4c1cb1d4b55820	Tellorpool Token - 2020-12-27	TPS-20201227	On chain	18	false	false	false	true	true	false
 90-Individuals:Twitter	0x86420e8ce90617d8ac281fa616f7e4ae31f7c942	crltnw		banteg on twitter		false	false	false	false	false	false
@@ -14224,6 +14242,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 30-Contracts	0x87d7b6cfaaec5988fb17abaee4c16c3a79ceceb0	Collab-19	C19	Etherscan 	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x87da823b6fc8eb8575a235a824690fda94674c88	Uniswap V2	UNI-V2	On chain	18	false	false	false	true	true	false
 90-Individuals:Twitter	0x87dac3852348e6f94b7dc0398baa1407f86c47f1	nostress_eth		banteg on twitter		false	false	false	false	false	false
+30-Contracts	0x87de995f6744b75bbe0255a973081142adb61f4d	Giveth TokenDistro (GIVstream)				false	false	false	true	false	false
 90-Individuals:Humanity DAO	0x87e1824cb075dffbd7b4df583b910a36a77069c1	davidburkfart		https://www.humanitydao.org/humans		false	false	false	false	false	false
 50-Tokens:ERC20	0x87e56ac7cf8690ff2048bff85b296843dc392911	Bentley Shiba Inu	BENTLEY	On chain	18	false	false	false	true	true	false
 90-Individuals:Twitter	0x87e592fe24e3951f86d9fe510d1fc00d99521ccc	ManikSi00608067		banteg on twitter		false	false	false	false	false	false
@@ -14906,6 +14925,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0x8e541bdf42e2d70ab196a205dabc3cdfdf345202	TsunamiToken	TSU	On chain	18	false	false	false	true	true	false
 30-Contracts	0x8e54ff42bfce5da59aba53b78dad3643bf4937ca	yearn CRV Vault	yCRV	Etherscan 	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x8e5610ab5e39d26828167640ea29823fe1dd5843	KanadeCoin	KNDC	On chain	8	false	false	false	true	true	false
+30-Contracts	0x8e5660b4ab70168b5a6feea0e0315cb49c8cd539	Decentraland Marketplace				false	false	false	true	false	false
 50-Tokens:ERC20	0x8e595470ed749b85c6f7669de83eae304c2ec68f	Iron Bank Dai Stablecoin	iDAI	On chain	8	false	false	false	true	true	false
 50-Tokens:ERC20	0x8e59c81c80090a47a71b2c1a96871f5f78d8103f	DalmatianToken	DALMA	On chain	9	false	false	false	true	true	false
 90-Individuals:Other	0x8e5bbbb09ed1ebde8674cda39a0c169401db4252	Wrapped BTC on Gnosis	WBTC	Giveth website	8	false	false	false	false	false	false
@@ -15865,6 +15885,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 31-Gitcoin:Grants	0x97557db165c299663ef134f18e1fb3f093a1f15e	Grant 1835 Rush Token Launch		https://gitcoin.co/grants/1835/rush-token-launch		false	false	false	false	false	false
 31-Gitcoin:Grants	0x9756c61c3287592f31229aad5cf07bce87d52e24	Grant 1709 Ethereum 2: Educational Grant		https://gitcoin.co/grants/1709/ethereum-2-educational-grant		false	false	false	false	false	false
 31-Gitcoin:Grants	0x9757e05dd084646f61de2014c2f01f172b2c0868	Grant 2303 - NEPRI FINANCE: a multi-purpose Open Finance and Decentralized Financial platform that makes DeFi services &		https://gitcoin.co/grants/2303/nepri-finance-a-multi-purpose-open-finance-and-de		false	false	false	false	false	false
+30-Contracts	0x9757f2d2b135150bbeb65308d4a91804107cd8d6	Rarible Exchange V2				false	false	false	true	false	false
 91-Early:Addresses	0x9758da9b4d001ed2d0df46d25069edf53750767a	Etheramid		EtherScan.io		false	false	false	true	false	false
 30-Contracts	0x9759a6ac90977b93b58547b4a71c78317f391a28	Maker: MCD Join DAI		EtherScan.io		false	false	false	true	false	false
 50-Tokens:ERC20	0x975e2b66ea101e1116b3dc95db2fc79b68a7f868	minions	MNI	On chain	18	false	false	false	true	true	false
@@ -16256,6 +16277,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 60-Rotki	0x9b08f10d8c250714f6485212300a7b72f973f1fd	ITAM Cube	ITAMCUBE	Rotki	18	false	false	false	false	false	false
 30-Contracts:dAppNode	0x9b0a3840dd25e9a9e42829f9c0cadd34bf983da0	dAddNode Package 014		TrueBlocks.io		false	false	false	true	false	false
 31-Giveth:Project	0x9b0c734714a45dbf3294627aa0cf417e0ac49f64	The Mandala School, Inc.		Tokenomics		false	false	false	false	false	false
+55-Defi	0x9b0ccf7c8994e19f39b2b4cf708e0a7df65fa8a3	SAI Top				false	false	false	true	false	false
 90-Individuals:Twitter	0x9b0cdf040a10f4852deb37c39f69d879ad63eee7	dayu1233		banteg on twitter		false	false	false	false	false	false
 90-Individuals:Gitcoin Grants	0x9b0e271348d98586e6c41e5bf3b950cd9809b9a4	gliinbox		Gitcoin Website		false	false	false	false	false	false
 31-Giveth:Project	0x9b0f0c7024a9138882ae50abade2d3b6ea738c24	Believers Stewardship Services, Inc		Tokenomics		false	false	false	false	false	false
@@ -17456,6 +17478,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0xa65405e0dd378c65308deae51da9e3bcebb81261	Cream Pool Token	CRPT	On chain	18	false	false	false	true	true	false
 31-Gitcoin:Grants	0xa655c36eba808148497aed8bacd1c8cf6c59335c	Grant 0772 Pixel		https://gitcoin.co/grants/772/pixel		false	false	false	false	false	false
 90-Individuals:Twitter	0xa6562a195447e9cd7372c943c859e02205eb0c12	louis81711241		banteg on twitter		false	false	false	false	false	false
+30-Contracts	0xa657491c1e7f16adb39b9b60e87bbb8d93988bc3	Parity WalletLibrary (hacked July 2017)				false	false	false	true	false	false
 90-Individuals:dAppNode	0xa65e62020c136952079c36f04c6f1cb3809e26e7	wangzheguilai88		dAppNode Sale		false	false	false	false	false	false
 50-Tokens:ERC20	0xa6610e7f8b6f373d8f022ea5384094158d75e73e	Shiba Bacon	INU 🥓	On chain	18	false	false	false	true	true	false
 50-Tokens:ERC20	0xa6610ed604047e7b76c1da288172d15bcda57596	SACKS	SACKS	On chain	18	false	false	false	true	true	false
@@ -17504,6 +17527,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 31-Giveth:Project	0xa6abcbfbfa59be7ae7ff0addd133ff43a2db980d	The KANPE Foundation Inc		Tokenomics		false	false	false	false	false	false
 60-Rotki	0xa6b37fc85d870711c56fbcb8afe2f8db049ae774	PILLAR (PoS)	PLR	Rotki	18	false	false	false	false	false	false
 90-Individuals:Twitter	0xa6b45927858d646f0a842d36d3bf52c968420e3e	0xAlex_Zhang		banteg on twitter		false	false	false	false	false	false
+30-Contracts	0xa6b71e26c5e0845f74c812102ca7114b6a896ab2	Gnosis Safe ProxyFactory 1.3.0				false	false	false	true	false	false
 90-Individuals:Twitter	0xa6bbecdfec5b90cfd8fe6ec3e0b93d148041f6dc	slander_eth		banteg on twitter		false	false	false	false	false	false
 30-Contracts	0xa6c040045d962e4b8efa00954c7d23ccd0a2b8ad	BitEth2575RebalancingSetToken	BTCETH2575	Etherscan 	18	false	false	false	true	true	false
 31-Giveth:Project	0xa6c043ea5e9b319e90b30fb547df24d1e588f361	Hands of Peace		Tokenomics		false	false	false	false	false	false
@@ -18764,6 +18788,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0xb2135ab9695a7678dd590b1a996cb0f37bcb0718	Signals Network Token	SGN	On chain	9	false	false	false	true	true	false
 31-Gitcoin:Stewards	0xb215cfebb90d91b1d2f499843800d3105b1366fc	Erick Pinos (forum:erickpinos)		https://gov.gitcoin.co/t/introducing-stewards-governance/41		false	false	false	false	false	false
 90-Individuals:Twitter	0xb21cc027f5bfb698b03ee9c9f2bbe2b8be981e39	ZiyouCui		banteg on twitter		false	false	false	false	false	false
+50-Tokens:ERC721	0xb21f8684f23dbb1008508b4de91a0aaedebdb7e4	Etheria v1.2			18	false	false	false	true	true	true
 90-Individuals:Twitter	0xb2251e22f122ba77dfb8b5a2349b9d15c927063b	TomyLBT		banteg on twitter		false	false	false	false	false	false
 50-Tokens:ERC20	0xb2279b6769cfba691416f00609b16244c0cf4b20	Waifu	WAIF	On chain	18	false	false	false	true	true	false
 30-Contracts	0xb228d7b6e099618ca71bd5522b3a8c3788a8f172	Poolsuite - Executive Member	POOLEXEC	Etherscan 		false	false	false	true	false	true
@@ -19190,6 +19215,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0xb5fccf4f6b11430ccf56ea9958e3fb49f3c48a3a	Athena Exchange	Athena	On chain	6	false	false	false	true	true	false
 50-Tokens:ERC20	0xb5fe099475d3030dde498c3bb6f3854f762a48ad	Finiko	FNK	Rotki	18	false	false	false	true	true	false
 90-Individuals:Twitter	0xb60175b5f7fcc92998854cfa645ab50a5acb51ba	emma78333		banteg on twitter		false	false	false	false	false	false
+30-Contracts	0xb6029ea3b2c51d09a50b53ca8012feeb05bda35a	Gnosis Safe master copy 1.0.0				false	false	false	true	false	false
 50-Tokens:ERC20	0xb60ae39769664fe60444d5e4513d42c30b6100b9	USDD Stablecoin Governance Token	USDK	On chain	6	false	false	false	true	true	false
 90-Individuals:Twitter	0xb60d20b38ed11dde8a78a41b2eca2412538aa598	kirsoppfor		banteg on twitter		false	false	false	false	false	false
 90-Individuals:Twitter	0xb6146efb9b3099b4b4dc79a4658f7360322165af	radiate8888		banteg on twitter		false	false	false	false	false	false
@@ -21741,6 +21767,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0xcda300292a1834cf1260eb709c655d546b8394d2	POOL Token	POOL	On chain	8	false	false	false	true	true	false
 30-Contracts	0xcda593bbbdff3b5930c53f43549726e8db9a4aa5	DAO Maker	DAO	Etherscan 	18	false	false	false	true	true	false
 30-Contracts	0xcda5cff3a9c1c331ff1a1df110f2c370d02433a2	Blocto Swap	BLs	Etherscan 	18	false	false	false	true	true	false
+30-Contracts	0xcda72070e455bb31c7690a170224ce43623d0b6f	Foundation Market				false	false	false	true	false	false
 31-Gitcoin:Grants	0xcda84cc75ec5c92a5dacabc13241256beceef964	Grant 0176 Twigwam Rethereum Mod General Intelligence Relay S		GitCoin Website		false	false	false	false	false	false
 31-Giveth:Project	0xcda8f3ccc484457468d67a6d75ba5505e6bce26d	Kevin Love Fund (KLF)		Tokenomics		false	false	false	false	false	false
 90-Individuals:Gitcoin Grants	0xcdae1bab521e6ad0756f41166e1ac68d4b5ba55a	ethken		Gitcoin Website		false	false	false	false	false	false
@@ -22519,6 +22546,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0xd4dbf96db2fdf8ed40296d8d104b371adf7dee12	Balancer Pool Token	BPT	On chain	18	false	false	false	true	true	false
 55-Defi	0xd4dcd2459bb78d7a645aa7e196857d421b10d93f	Peatio		https://chartalist.org/eth/TaskTypePrediction.html		false	false	false	false	false	false
 50-Tokens:ERC20	0xd4de05944572d142fbf70f3f010891a35ac15188	Bulleon Promo Token	BULLEON PROMO	On chain	18	false	false	false	true	true	false
+50-Tokens:ERC721	0xd4e4078ca3495de5b1d4db434bebc5a986197782	Autoglyphs			18	false	false	false	true	true	true
 90-Individuals:Twitter	0xd4e88ba858065a13b620c6b589e03bdddb79fa3f	w527469046		banteg on twitter		false	false	false	false	false	false
 77-DaoTimelock	0xd4ee8939a537d943a4e46e7ae04069c9451d724f	Euler Timelock		Tally-Claude		false	false	false	true	false	false
 90-Individuals:Twitter	0xd4f063e1436251227043bab071e429f30dbf41b3	JHighMechanic		banteg on twitter		false	false	false	false	false	false
@@ -23047,6 +23075,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 31-Gitcoin:Grants	0xd9d66f6eb790c82a1e98cda99c153983461a3725	Grant 1686 Matic Mitra [panvala League]		https://gitcoin.co/grants/1686/matic-mitra-panvala-league		false	false	false	false	false	false
 90-Individuals:Twitter	0xd9d87b79e10cf3014676b3634e0a0a3c242e243a	Damjanski		banteg on twitter		false	false	false	false	false	false
 90-Individuals:Twitter	0xd9d984177f5b984a7a8360ad15274c728e988e00	pangpanglor		banteg on twitter		false	false	false	false	false	false
+30-Contracts	0xd9db270c1b5e3bd161e8c8503c55ceabee709552	Gnosis Safe singleton 1.3.0				false	false	false	true	false	false
 50-Tokens:ERC20	0xd9db58c0cd8b93906ec87e353d6b1dbe19f3bfed	shuffle.monster token V2	SHUF	On chain	18	false	false	false	true	true	false
 60-Rotki	0xd9de2b1973e57dc9dba90c35d6cd940ae4a3cbe1	Milo Inu	MILO	Rotki	9	false	false	false	false	false	false
 90-Individuals:Humanity DAO	0xd9ded0500fbdbb7edfb69692b9316bc6f6d19ea5	dafingis		https://www.humanitydao.org/humans		false	false	false	false	false	false
@@ -24147,6 +24176,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0xe40c374d8805b1dd58cdceff998a2f6920cb52fd	Purpose	PRPS	Rotki	18	false	false	false	true	true	false
 90-Individuals:Twitter	0xe40e6d32caec049264bff6802fc844d3b616a389	andidedandan		banteg on twitter		false	false	false	false	false	false
 50-Tokens:ERC20	0xe4101d014443af2b7f6f9f603e904adc9faf0de5	CLR7	CLR7	On chain	18	false	false	false	true	true	false
+50-Tokens:ERC721	0xe414716f017b5c1457bf98e985bccb135dff81f2	Etheria v1.0			18	false	false	false	true	true	true
 90-Individuals:Kickback	0xe419053e4cbcddc6c17d5806d58907289e446bd5	Vitaliy_Gataulin		https://kickback.events/		false	false	false	false	false	false
 55-Defi	0xe41d2489571d322189246dafa5ebde1f4699f498	0x Protocol Token (L1)	ZRX	https://docs.optimism.io/chain/tokenlist?utm_source=chatgpt.com	18	false	false	false	true	true	false
 90-Individuals:Twitter	0xe41f35c7f72d0326fd5f28359814714053e1010e	LILBA_DEFI		banteg on twitter		false	false	false	false	false	false
