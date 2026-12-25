@@ -158,6 +158,7 @@ Notes:
   - The --traces option requires your RPC to provide trace data. See the README for more information.
   - The accounting options (--statements, --transfers, --assets) require one address and an archive node, and may be combined with --traces but not with each other.
   - The accounting options do not support --first_record or --reversed. On chains other than mainnet, spot prices are reported as 1.00.
+  - The --max_traces option is deprecated, there is no replacement.
   - The --relevant option is deprecated, there is no replacement.
   - The --flow option is deprecated, there is no replacement.
 ```
