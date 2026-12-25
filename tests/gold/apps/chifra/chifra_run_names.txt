@@ -122,7 +122,6 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC721	0x031920cc2d9f5c10b444fd44009cd64f829e7be2	CryptoZunks	ZUNK	On chain	18	false	false	false	true	true	true
 50-Tokens:ERC20	0x031b41e504677879370e9dbcf937283a8691fa7f	Fetch	FET	Rotki	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x0324dd195d0cd53f9f07bee6a48ee7a20bad738f	SPiCE VC Token	SPICE	Rotki	8	false	false	false	true	true	false
-50-Tokens:ERC20	0x0327112423f3a68efdf1fcf402f6c5cb9f7c33fd	PieDAO BTC++	BTC++	On chain	18	false	false	false	true	true	false
 50-Tokens:ERC721	0x032dd2a3c6d234aa9620d65eb618fcdc72be3dbb	HashDemons	HASHDEMONS	On chain	18	false	false	false	true	true	true
 50-Tokens:ERC20	0x033030feebd93e3178487c35a9c8ca80874353c9	BDT Token	BDT	On chain	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x03403154afc09ce8e44c3b185c82c6ad5f86b9ab	yearn Curve.fi aDAI/aUSDC/aUSDT	yva3CRV	SmolAssets	18	false	false	false	true	true	false
@@ -203,3 +202,4 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0x05c26a876ce988f0ca83f367d77d4d68e90805c6	CZ easy 100X	CZ100	On chain	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x05c7065d644096a4e4c3fe24af86e36de021074b	LendConnect Token	LCT	On chain	18	false	false	false	true	true	false
 50-Tokens:ERC20	0x05d412ce18f24040bb3fa45cf2c69e506586d8e8	MFTU	MFTU	On chain	18	false	false	false	true	true	false
+50-Tokens:ERC20	0x05dc4e6b631723d3e9eda8b543d20cfde1a6e790	Curve.fi Factory Crypto Pool: ELONX/ETH Pool	ELONX-f	Rotki	18	false	false	false	true	true	false
