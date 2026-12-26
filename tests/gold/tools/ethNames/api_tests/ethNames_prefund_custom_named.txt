@@ -95,7 +95,7 @@ names?prefund&custom&all
     {
       "address": "0x0000000000007f150bd6f54c40a34d7c3d5e9f56",
       "isContract": true,
-      "name": "MEV Bot()",
+      "name": "MEV Bot",
       "source": "alphacore",
       "tags": "55-Defi"
     },
@@ -153,7 +153,7 @@ names?prefund&custom&all
     {
       "address": "0x00000000003b3cc22af3ae1eac0440bcee416b40",
       "isContract": true,
-      "name": "MEV Bot()",
+      "name": "MEV Bot",
       "source": "alphacore",
       "tags": "55-Defi"
     },
@@ -167,7 +167,7 @@ names?prefund&custom&all
     {
       "address": "0x00000000008c4fb1c916e0c88fd4cc402d935e7d",
       "isContract": true,
-      "name": "MEV Bot()",
+      "name": "MEV Bot",
       "source": "alphacore",
       "tags": "55-Defi"
     },
@@ -225,7 +225,7 @@ names?prefund&custom&all
     {
       "address": "0x000000000dfde7deaf24138722987c9a6991e2d4",
       "isContract": true,
-      "name": "MEV Bot()",
+      "name": "MEV Bot",
       "source": "alphacore",
       "tags": "55-Defi"
     },
@@ -273,7 +273,7 @@ names?prefund&custom&all
     {
       "address": "0x0000000099cb7fc48a935bceb9f05bbae54e8987",
       "isContract": true,
-      "name": "MEV Bot()",
+      "name": "MEV Bot",
       "source": "alphacore",
       "tags": "55-Defi"
     },
@@ -294,7 +294,7 @@ names?prefund&custom&all
     {
       "address": "0x00000000c2cf7648c169b25ef1c217864bfa38cc",
       "isContract": true,
-      "name": "MEV Bot()",
+      "name": "MEV Bot",
       "source": "alphacore",
       "tags": "55-Defi"
     },
@@ -314,7 +314,7 @@ names?prefund&custom&all
     {
       "address": "0x0000006daea1723962647b7e189d311d757fb793",
       "isContract": true,
-      "name": "Wintermute 1()",
+      "name": "Wintermute 1",
       "source": "alphacore",
       "tags": "55-Defi"
     },
@@ -1404,7 +1404,8 @@ names?prefund&custom&all
     {
       "address": "0x0133aa47b6197d0ba090bf2cd96626eb71ffd13c",
       "isContract": true,
-      "name": "Chainlink BTC-ETH Aggregator (self-destructed)",
+      "name": "Chainlink BTC-ETH Aggregator",
+      "notes": "self-destructed",
       "source": "EtherScan.io",
       "tags": "30-Contracts"
     },

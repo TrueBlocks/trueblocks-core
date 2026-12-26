@@ -3394,6 +3394,10 @@ components:
           type: boolean
           format: boolean
           description: "`true` if the address is an ERC720, `false` otherwise"
+        notes:
+          type: string
+          format: string
+          description: "facts about the address, such as its history (for example self-destructed, 7702), separated by commas"
     bounds:
       description: "show first block and last block an address appears in along with timestamps and dates"
       type: object
