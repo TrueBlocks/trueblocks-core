@@ -28,8 +28,9 @@ const (
 	firstTries  = 1    // found only past the first contract tried (counted in the progress report)
 	askEvery    = time.Second
 	sourcifyURL = "https://sourcify.dev/server/v2/contract/1/"
-	historyDir  = "known-020" // one file per contract on the history list
-	freshDir    = "known-025" // the most-used signatures the rest of the set lacks
+	historyDir  = "known-020"       // one file per contract on the history list
+	namesFile   = "names/names.tsv" // contract names from the cached answers, for review (#4113)
+	freshDir    = "known-025"       // the most-used signatures the rest of the set lacks
 )
 
 // entry is one item of an ABI file, kept whole so names and outputs survive
@@ -40,9 +41,14 @@ func main() {
 		runGuesses(os.Args[2])
 		return
 	}
+	if len(os.Args) == 3 && os.Args[1] == "names" {
+		runNames(os.Args[2])
+		return
+	}
 	if len(os.Args) != 2 {
 		fmt.Println("usage: freshenKnown <sample-folder>")
 		fmt.Println("       freshenKnown guesses <sample-folder>")
+		fmt.Println("       freshenKnown names <sample-folder>")
 		os.Exit(1)
 	}
 	sampleDir := os.Args[1]
@@ -94,6 +100,7 @@ func main() {
 	writeAbi(filepath.Join(knownDir, freshDir, "freshened.json"), added)
 
 	fmt.Printf("\nWrote %s (%d contracts) and %s/freshened.json (%d entries)\n", historyDir, len(history)-len(missing), freshDir, len(added))
+	writeNames(root, cacheDir)
 	if len(missing) > 0 {
 		fmt.Println("History contracts with no verified ABI on Sourcify:")
 		for _, m := range missing {
@@ -489,7 +496,10 @@ func (s *sourcify) keyed(addr string) map[string]entry {
 }
 
 type sourcifyResponse struct {
-	Abi             []entry `json:"abi"`
+	Abi         []entry `json:"abi"`
+	Compilation struct {
+		Name string `json:"name"` // the contract's name in its source code; absent from answers cached before #4113
+	} `json:"compilation"`
 	ProxyResolution struct {
 		IsProxy         bool `json:"isProxy"`
 		Implementations []struct {
@@ -523,7 +533,7 @@ func (s *sourcify) get(addr string) sourcifyResponse {
 	for attempt := 0; attempt < 4; attempt++ {
 		time.Sleep(askEvery) // at most one request a second, to be gentle with Sourcify
 		s.requests++
-		req, _ := http.NewRequest("GET", sourcifyURL+addr+"?fields=abi,proxyResolution", nil)
+		req, _ := http.NewRequest("GET", sourcifyURL+addr+"?fields=abi,proxyResolution,compilation", nil)
 		req.Header.Set("User-Agent", "trueblocks-freshenKnown")
 		r, err := http.DefaultClient.Do(req)
 		if err != nil {
@@ -546,14 +556,32 @@ func (s *sourcify) get(addr string) sourcifyResponse {
 	return resp
 }
 
+// etherscanCached is what an Etherscan answer is cached as. Files cached before #4113 hold only
+// the ABI, as a bare array; readEtherscan reads both forms.
+type etherscanCached struct {
+	Abi  []entry `json:"abi"`
+	Name string  `json:"name"`
+}
+
+func readEtherscan(cacheFn string) (etherscanCached, bool) {
+	var cached etherscanCached
+	data, err := os.ReadFile(cacheFn)
+	if err != nil {
+		return cached, false
+	}
+	if json.Unmarshal(data, &cached) != nil {
+		_ = json.Unmarshal(data, &cached.Abi)
+	}
+	return cached, true
+}
+
 // etherscanAbi fetches a contract's ABI from Etherscan, for history contracts Sourcify lacks.
-// The API key is the one chifra is configured with. Answers are cached like Sourcify's.
+// getsourcecode returns the ABI and the contract's source-code name in one request. The API key
+// is the one chifra is configured with. Answers are cached like Sourcify's.
 func (s *sourcify) etherscanAbi(addr string) []entry {
 	cacheFn := filepath.Join(s.cacheDir, "etherscan-"+addr+".json")
-	if data, err := os.ReadFile(cacheFn); err == nil {
-		var entries []entry
-		_ = json.Unmarshal(data, &entries)
-		return entries
+	if cached, ok := readEtherscan(cacheFn); ok {
+		return cached.Abi
 	}
 
 	key := config.GetKey("etherscan").ApiKey
@@ -561,8 +589,8 @@ func (s *sourcify) etherscanAbi(addr string) []entry {
 		fmt.Println("    no Etherscan key in chifra's config; skipping", addr)
 		return nil
 	}
-	url := "https://api.etherscan.io/v2/api?chainid=1&module=contract&action=getabi&address=" + addr + "&apikey=" + key
-	abiText := "[]"
+	url := "https://api.etherscan.io/v2/api?chainid=1&module=contract&action=getsourcecode&address=" + addr + "&apikey=" + key
+	var cached etherscanCached
 	for attempt := 0; attempt < 3; attempt++ {
 		time.Sleep(300 * time.Millisecond)
 		r, err := http.Get(url)
@@ -570,28 +598,44 @@ func (s *sourcify) etherscanAbi(addr string) []entry {
 			time.Sleep(3 * time.Second)
 			continue
 		}
-		var resp struct {
-			Status string `json:"status"`
-			Result string `json:"result"`
-		}
-		err = json.NewDecoder(r.Body).Decode(&resp)
+		data, _ := io.ReadAll(r.Body)
 		r.Body.Close()
-		if err != nil || (resp.Status != "1" && strings.Contains(strings.ToLower(resp.Result), "rate limit")) {
+		var resp struct {
+			Status string          `json:"status"`
+			Result json.RawMessage `json:"result"`
+		}
+		if json.Unmarshal(data, &resp) != nil {
 			time.Sleep(3 * time.Second)
 			continue
 		}
-		if resp.Status == "1" {
-			abiText = resp.Result
+		if resp.Status != "1" {
+			// on failure the result is a message, such as a rate-limit notice
+			var msg string
+			_ = json.Unmarshal(resp.Result, &msg)
+			if strings.Contains(strings.ToLower(msg), "rate limit") {
+				time.Sleep(3 * time.Second)
+				continue
+			}
+			break
+		}
+		var results []struct {
+			Abi          string `json:"ABI"`
+			ContractName string `json:"ContractName"`
+		}
+		if json.Unmarshal(resp.Result, &results) == nil && len(results) > 0 {
+			// an unverified contract answers with the text "Contract source code not verified"
+			if json.Unmarshal([]byte(results[0].Abi), &cached.Abi) != nil {
+				cached.Abi = nil
+			}
+			if len(cached.Abi) > 0 {
+				cached.Name = results[0].ContractName
+			}
 		}
 		break
 	}
-	var entries []entry
-	if json.Unmarshal([]byte(abiText), &entries) != nil {
-		entries = nil
-	}
-	data, _ := json.Marshal(entries)
+	data, _ := json.Marshal(cached)
 	must(os.WriteFile(cacheFn, data, 0644))
-	return entries
+	return cached.Abi
 }
 
 // ---------------------------------------------------------------- writing

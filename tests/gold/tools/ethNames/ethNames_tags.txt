@@ -31,7 +31,6 @@ tags
 31-Giveth:Project
 31-PublicNouns:Core
 34-ENS
-37-SelfDestructed
 40-Exchanges
 50-Ethereum
 50-Tokens:ERC20

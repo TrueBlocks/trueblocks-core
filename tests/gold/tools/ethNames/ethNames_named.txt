@@ -136,7 +136,7 @@ tags	address	name	symbol	decimals
 30-Contracts	0x0122676358aee287246b2a84377c8ab664d013cb	dYdX 0x Wrapper		
 31-Giveth:Project	0x012546d756867d4a88cd3322bbb72d787e49ebf3	MetaGame		
 50-Tokens:ERC20	0x013062189dc3dcc99e9cee714c513033b8d99e3c	Bware	INFRA	18
-37-SelfDestructed	0x0133aa47b6197d0ba090bf2cd96626eb71ffd13c	Chainlink BTC-ETH Aggregator		
+30-Contracts	0x0133aa47b6197d0ba090bf2cd96626eb71ffd13c	Chainlink BTC-ETH Aggregator (self-destructed)		
 31-Giveth:Project	0x013e247651a601535eda98528b2961813406d96e	Free Arts NYC		
 60-Rotki	0x013f9c3fac3e2759d7e90aca4f9540f75194a0d7	Neutrino USD	USDN	18
 50-Tokens:ERC20	0x0142c3b2fc51819b5af5dfc4aa52df9722790851	Paycentos Token	PYN	18

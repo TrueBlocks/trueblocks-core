@@ -89,9 +89,6 @@ names?tags
       "tags": "34-ENS"
     },
     {
-      "tags": "37-SelfDestructed"
-    },
-    {
       "tags": "40-Exchanges"
     },
     {

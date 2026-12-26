@@ -182,7 +182,7 @@ tags	address	name	symbol	decimals
 80-Prefund	0x0126e12ebc17035f35c0e9d11dd148393c405d7a	Prefund_0039		
 80-Prefund	0x012f396a2b5eb83559bac515e5210df2c8c362ba	Prefund_0040		
 50-Tokens:ERC20	0x013062189dc3dcc99e9cee714c513033b8d99e3c	Bware	INFRA	18
-37-SelfDestructed	0x0133aa47b6197d0ba090bf2cd96626eb71ffd13c	Chainlink BTC-ETH Aggregator		
+30-Contracts	0x0133aa47b6197d0ba090bf2cd96626eb71ffd13c	Chainlink BTC-ETH Aggregator (self-destructed)		
 80-Prefund	0x0134ff38155fabae94fd35c4ffe1d79de7ef9c59	Prefund_0041		
 80-Prefund	0x0136a5af6c3299c6b5f005fdaddb148c070b299b	Prefund_0042		
 31-Giveth:Project	0x013e247651a601535eda98528b2961813406d96e	Free Arts NYC		

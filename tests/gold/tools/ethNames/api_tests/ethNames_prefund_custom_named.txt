@@ -1404,9 +1404,9 @@ names?prefund&custom&all
     {
       "address": "0x0133aa47b6197d0ba090bf2cd96626eb71ffd13c",
       "isContract": true,
-      "name": "Chainlink BTC-ETH Aggregator",
+      "name": "Chainlink BTC-ETH Aggregator (self-destructed)",
       "source": "EtherScan.io",
-      "tags": "37-SelfDestructed"
+      "tags": "30-Contracts"
     },
     {
       "address": "0x0134ff38155fabae94fd35c4ffe1d79de7ef9c59",

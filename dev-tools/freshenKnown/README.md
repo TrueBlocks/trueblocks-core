@@ -41,3 +41,16 @@ A guess is a bare signature (a name and input types, no parameter names) for a f
 - it fits the data seen for that code: a call's input (its most common length) or one of the shapes the sample saw for an event (indexed topics and data length).
 
 Each line is the kind, the code, the signature and how many times the sample saw the code. A code can have more than one line. chifra builds `guesses.bin` from it in the ABI cache and uses a guess only when nothing else decodes a record, and only when exactly one guess fits the record exactly. Such a record is marked `"source": "guess"`.
+
+## 4. Contract names
+
+```
+cd dev-tools/freshenKnown
+GOWORK=off go run . names <sample-folder>
+```
+
+Step 2 writes this file at its end too; the command rebuilds it alone. It reads only the cached answers and asks no service. It writes `names/names.tsv` and touches nothing else, the names database included (#4113).
+
+Sourcify (`fields=compilation`) and Etherscan (`getsourcecode`) return a verified contract's source-code name in the same answer as its ABI, so the names cost no extra requests. Answers cached before #4113 carry no name: only contracts fetched since then appear.
+
+Each line gives the address, the source-code name, where it came from, how many contracts in the file share that name, whether the contract is a proxy and, if so, its implementation's name, and the tags and name `names.tab` has today. A name shared by many contracts (`GnosisSafeProxy`, `TransparentUpgradeableProxy`) names the plumbing, not the contract. Review the file and add to `names.tab` by hand: never replace a name someone entered, and record the source (Sourcify or Etherscan).
