@@ -50,6 +50,27 @@ Format:  json
       "tags": "55-Defi"
     },
     {
+      "address": "0x0000000000000068f116a894984e2db1123eb395",
+      "isContract": true,
+      "name": "Seaport 1.6",
+      "source": "History list",
+      "tags": "30-Contracts"
+    },
+    {
+      "address": "0x00000000000000adc04c56bf30ac9d3c0aaf14dc",
+      "isContract": true,
+      "name": "Seaport 1.5",
+      "source": "History list",
+      "tags": "30-Contracts"
+    },
+    {
+      "address": "0x00000000000001ad428e4906ae43d8f9852d0dd6",
+      "isContract": true,
+      "name": "Seaport 1.4",
+      "source": "History list",
+      "tags": "30-Contracts"
+    },
+    {
       "address": "0x0000000000001b84b1cb32787b0d64758d019317",
       "decimals": 18,
       "isContract": true,
@@ -82,6 +103,20 @@ Format:  json
       "isContract": true,
       "name": "MEV Bot()",
       "source": "alphacore",
+      "tags": "55-Defi"
+    },
+    {
+      "address": "0x000000000000ad05ccc4f10045630fb830b95127",
+      "isContract": true,
+      "name": "Blur Exchange",
+      "source": "History list",
+      "tags": "30-Contracts"
+    },
+    {
+      "address": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "isContract": true,
+      "name": "Uniswap v4 PoolManager",
+      "source": "History list",
       "tags": "55-Defi"
     },
     {
@@ -127,6 +162,13 @@ Format:  json
       "name": "MEV Bot()",
       "source": "alphacore",
       "tags": "55-Defi"
+    },
+    {
+      "address": "0x00000000006c3852cbef3e08e8df289169ede581",
+      "isContract": true,
+      "name": "Seaport 1.1",
+      "source": "History list",
+      "tags": "30-Contracts"
     },
     {
       "address": "0x00000000008c4fb1c916e0c88fd4cc402d935e7d",
@@ -225,6 +267,13 @@ Format:  json
       "isContract": true,
       "name": "1inch Exchange",
       "source": "0xTracker",
+      "tags": "30-Contracts"
+    },
+    {
+      "address": "0x0000000071727de22e5e9d8baf0edac6f37da032",
+      "isContract": true,
+      "name": "ERC-4337 EntryPoint 0.7",
+      "source": "History list",
       "tags": "30-Contracts"
     },
     {
@@ -1509,66 +1558,6 @@ Format:  json
       "name": "Grant 0627 Veridex",
       "source": "https://gitcoin.co/grants/627/veridex",
       "tags": "31-Gitcoin:Grants"
-    },
-    {
-      "address": "0x015c7c7a7d65bbdb117c573007219107bd7486f9",
-      "isContract": true,
-      "name": "Infura Transactions Contract",
-      "source": "Infura.io",
-      "tags": "30-Contracts"
-    },
-    {
-      "address": "0x015d78c7ad1289f5aa1dec25bd6b67ba31fac1cf",
-      "decimals": 18,
-      "isContract": true,
-      "isErc20": true,
-      "name": "crvTETH yVault",
-      "source": "SmolAssets",
-      "symbol": "yvcrvTETH",
-      "tags": "50-Tokens:ERC20"
-    },
-    {
-      "address": "0x015f097d9acddcddafaf2a107eb93a40fc94b04c",
-      "isPrefund": true,
-      "name": "Prefund_0048",
-      "source": "Genesis",
-      "tags": "80-Prefund"
-    },
-    {
-      "address": "0x015f2ec49adc333cd4e0f348c39c506eb3b1837f",
-      "name": "NFT Artist Funding",
-      "source": "Tokenomics",
-      "tags": "31-Giveth:Project"
-    },
-    {
-      "address": "0x016396044709eb3edc69c44f4d5fa6996917e4e8",
-      "decimals": 18,
-      "isContract": true,
-      "isErc20": true,
-      "name": "KingXChain",
-      "source": "On chain",
-      "symbol": "KXC",
-      "tags": "50-Tokens:ERC20"
-    },
-    {
-      "address": "0x01676c571f57fcf4d99071e8e5451eece071c3e4",
-      "decimals": 18,
-      "isContract": true,
-      "isErc20": true,
-      "name": "Curve.fi Factory Crypto Pool: liq_CRV_MATIC",
-      "source": "Rotki",
-      "symbol": "CRV MATIC-f",
-      "tags": "50-Tokens:ERC20"
-    },
-    {
-      "address": "0x0168703872fa06741ecaa9dff7803168e83f7ae0",
-      "decimals": 8,
-      "isContract": true,
-      "isErc20": true,
-      "name": "MIRO Token",
-      "source": "On chain",
-      "symbol": "MIRO",
-      "tags": "50-Tokens:ERC20"
     }
   ],
   "meta": {

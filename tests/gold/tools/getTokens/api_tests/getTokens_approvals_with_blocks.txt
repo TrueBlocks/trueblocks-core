@@ -28,7 +28,7 @@ tokens?addrs=trueblocks.eth&approvals&blocks=12000000-13000000
       "lastAppTxID": 117,
       "owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "spender": "0xe592427a0aece92de3edee1f18e0157c05861564",
-      "spenderName": "Uniswap V3 Router()",
+      "spenderName": "Uniswap V3 Router",
       "timestamp": 1628632395,
       "token": "0x58b6a8a3302369daec383334672404ee733ab239",
       "tokenName": "Livepeer Token"
@@ -107,7 +107,7 @@ tokens?addrs=trueblocks.eth&approvals&blocks=12000000-13000000
       "lastAppTxID": 290,
       "owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "spender": "0xe592427a0aece92de3edee1f18e0157c05861564",
-      "spenderName": "Uniswap V3 Router()",
+      "spenderName": "Uniswap V3 Router",
       "timestamp": 1628632395,
       "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
       "tokenName": "USD Coin (L1)"
@@ -139,7 +139,7 @@ tokens?addrs=trueblocks.eth&approvals&blocks=12000000-13000000
       "lastAppTxID": 87,
       "owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "spender": "0xe592427a0aece92de3edee1f18e0157c05861564",
-      "spenderName": "Uniswap V3 Router()",
+      "spenderName": "Uniswap V3 Router",
       "timestamp": 1628632395,
       "token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
       "tokenName": "Tether USD (L1)"

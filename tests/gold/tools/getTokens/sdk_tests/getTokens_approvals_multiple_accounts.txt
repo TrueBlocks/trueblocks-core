@@ -67,7 +67,7 @@ Format:  json
       "lastAppTxID": 117,
       "owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "spender": "0xe592427a0aece92de3edee1f18e0157c05861564",
-      "spenderName": "Uniswap V3 Router()",
+      "spenderName": "Uniswap V3 Router",
       "timestamp": 1642114795,
       "token": "0x58b6a8a3302369daec383334672404ee733ab239",
       "tokenName": "Livepeer Token"
@@ -131,7 +131,7 @@ Format:  json
       "lastAppTxID": 138,
       "owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "spender": "0x7d655c57f71464b6f83811c55d84009cd9f5221c",
-      "spenderName": "GitCoin Grant 6,7,8",
+      "spenderName": "Gitcoin Grants BulkCheckout",
       "timestamp": 1642114795,
       "token": "0x6b175474e89094c44da98b954eedeac495271d0f",
       "tokenName": "Dai Stablecoin (L1)"
@@ -258,7 +258,7 @@ Format:  json
       "lastAppTxID": 195,
       "owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "spender": "0xe592427a0aece92de3edee1f18e0157c05861564",
-      "spenderName": "Uniswap V3 Router()",
+      "spenderName": "Uniswap V3 Router",
       "timestamp": 1642114795,
       "token": "0x7a58c0be72be218b41c608b7fe7c5bb630736c71",
       "tokenName": "ConstitutionDAO"
@@ -322,7 +322,7 @@ Format:  json
       "lastAppTxID": 290,
       "owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "spender": "0xe592427a0aece92de3edee1f18e0157c05861564",
-      "spenderName": "Uniswap V3 Router()",
+      "spenderName": "Uniswap V3 Router",
       "timestamp": 1642114795,
       "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
       "tokenName": "USD Coin (L1)"
@@ -370,7 +370,7 @@ Format:  json
       "lastAppTxID": 98,
       "owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "spender": "0x7d655c57f71464b6f83811c55d84009cd9f5221c",
-      "spenderName": "GitCoin Grant 6,7,8",
+      "spenderName": "Gitcoin Grants BulkCheckout",
       "timestamp": 1642114795,
       "token": "0xd56dac73a4d6766464b38ec6d91eb45ce7457c44",
       "tokenName": "Panvala pan"
@@ -418,7 +418,7 @@ Format:  json
       "lastAppTxID": 87,
       "owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "spender": "0xe592427a0aece92de3edee1f18e0157c05861564",
-      "spenderName": "Uniswap V3 Router()",
+      "spenderName": "Uniswap V3 Router",
       "timestamp": 1642114795,
       "token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
       "tokenName": "Tether USD (L1)"
@@ -466,7 +466,7 @@ Format:  json
       "lastAppTxID": 99,
       "owner": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
       "spender": "0xe592427a0aece92de3edee1f18e0157c05861564",
-      "spenderName": "Uniswap V3 Router()",
+      "spenderName": "Uniswap V3 Router",
       "timestamp": 1642114795,
       "token": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
       "tokenName": "Uniswap (L1)"
@@ -498,7 +498,7 @@ Format:  json
       "lastAppTxID": 117,
       "owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "spender": "0xe592427a0aece92de3edee1f18e0157c05861564",
-      "spenderName": "Uniswap V3 Router()",
+      "spenderName": "Uniswap V3 Router",
       "timestamp": 1642114795,
       "token": "0x58b6a8a3302369daec383334672404ee733ab239",
       "tokenName": "Livepeer Token"
@@ -562,7 +562,7 @@ Format:  json
       "lastAppTxID": 227,
       "owner": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
       "spender": "0x7d655c57f71464b6f83811c55d84009cd9f5221c",
-      "spenderName": "GitCoin Grant 6,7,8",
+      "spenderName": "Gitcoin Grants BulkCheckout",
       "timestamp": 1642114795,
       "token": "0x6b175474e89094c44da98b954eedeac495271d0f",
       "tokenName": "Dai Stablecoin (L1)"
@@ -578,7 +578,7 @@ Format:  json
       "lastAppTxID": 138,
       "owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "spender": "0x7d655c57f71464b6f83811c55d84009cd9f5221c",
-      "spenderName": "GitCoin Grant 6,7,8",
+      "spenderName": "Gitcoin Grants BulkCheckout",
       "timestamp": 1642114795,
       "token": "0x6b175474e89094c44da98b954eedeac495271d0f",
       "tokenName": "Dai Stablecoin (L1)"
@@ -737,7 +737,7 @@ Format:  json
       "lastAppTxID": 195,
       "owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "spender": "0xe592427a0aece92de3edee1f18e0157c05861564",
-      "spenderName": "Uniswap V3 Router()",
+      "spenderName": "Uniswap V3 Router",
       "timestamp": 1642114795,
       "token": "0x7a58c0be72be218b41c608b7fe7c5bb630736c71",
       "tokenName": "ConstitutionDAO"
@@ -801,7 +801,7 @@ Format:  json
       "lastAppTxID": 290,
       "owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "spender": "0xe592427a0aece92de3edee1f18e0157c05861564",
-      "spenderName": "Uniswap V3 Router()",
+      "spenderName": "Uniswap V3 Router",
       "timestamp": 1642114795,
       "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
       "tokenName": "USD Coin (L1)"
@@ -849,7 +849,7 @@ Format:  json
       "lastAppTxID": 98,
       "owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "spender": "0x7d655c57f71464b6f83811c55d84009cd9f5221c",
-      "spenderName": "GitCoin Grant 6,7,8",
+      "spenderName": "Gitcoin Grants BulkCheckout",
       "timestamp": 1642114795,
       "token": "0xd56dac73a4d6766464b38ec6d91eb45ce7457c44",
       "tokenName": "Panvala pan"
@@ -897,7 +897,7 @@ Format:  json
       "lastAppTxID": 87,
       "owner": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "spender": "0xe592427a0aece92de3edee1f18e0157c05861564",
-      "spenderName": "Uniswap V3 Router()",
+      "spenderName": "Uniswap V3 Router",
       "timestamp": 1642114795,
       "token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
       "tokenName": "Tether USD (L1)"

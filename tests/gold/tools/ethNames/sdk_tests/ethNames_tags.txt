@@ -6,15 +6,6 @@ Format:  json
 {
   "data": [
     {
-      "tags": "30-Contract:Optimism Goerli"
-    },
-    {
-      "tags": "30-Contract:Optimism Kovan"
-    },
-    {
-      "tags": "30-Contract:Optimism Mainnet"
-    },
-    {
       "tags": "30-Contracts"
     },
     {
@@ -40,6 +31,15 @@ Format:  json
     },
     {
       "tags": "30-Contracts:Moloch"
+    },
+    {
+      "tags": "30-Contracts:Optimism Goerli"
+    },
+    {
+      "tags": "30-Contracts:Optimism Kovan"
+    },
+    {
+      "tags": "30-Contracts:Optimism Mainnet"
     },
     {
       "tags": "30-Contracts:Pasta"

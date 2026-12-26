@@ -651,6 +651,14 @@ names?terms=etwork&verbose
       "tags": "60-Rotki"
     },
     {
+      "address": "0x51598ae36102010feca5322098b22dd5b773428b",
+      "isContract": true,
+      "name": "Bounties Network StandardBounties v2",
+      "parts": 2,
+      "source": "History list",
+      "tags": "30-Contracts"
+    },
+    {
       "address": "0x52166528fcc12681af996e409ee3a421a4e128a3",
       "isContract": true,
       "name": "Kyber Fee Burner",
@@ -1885,17 +1893,6 @@ names?terms=etwork&verbose
       "parts": 2,
       "source": "On chain",
       "symbol": "NARUTO",
-      "tags": "50-Tokens:ERC20"
-    },
-    {
-      "address": "0xcd62b1c403fa761baadfc74c525ce2b51780b184",
-      "decimals": 18,
-      "isContract": true,
-      "isErc20": true,
-      "name": "Aragon Network Juror",
-      "parts": 2,
-      "source": "On chain",
-      "symbol": "ANJ",
       "tags": "50-Tokens:ERC20"
     }
   ],

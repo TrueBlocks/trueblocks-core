@@ -8,6 +8,27 @@ names?
       "tags": "55-Defi"
     },
     {
+      "address": "0x0000000000000068f116a894984e2db1123eb395",
+      "isContract": true,
+      "name": "Seaport 1.6",
+      "source": "History list",
+      "tags": "30-Contracts"
+    },
+    {
+      "address": "0x00000000000000adc04c56bf30ac9d3c0aaf14dc",
+      "isContract": true,
+      "name": "Seaport 1.5",
+      "source": "History list",
+      "tags": "30-Contracts"
+    },
+    {
+      "address": "0x00000000000001ad428e4906ae43d8f9852d0dd6",
+      "isContract": true,
+      "name": "Seaport 1.4",
+      "source": "History list",
+      "tags": "30-Contracts"
+    },
+    {
       "address": "0x0000000000001b84b1cb32787b0d64758d019317",
       "decimals": 18,
       "isContract": true,
@@ -40,6 +61,20 @@ names?
       "isContract": true,
       "name": "MEV Bot()",
       "source": "alphacore",
+      "tags": "55-Defi"
+    },
+    {
+      "address": "0x000000000000ad05ccc4f10045630fb830b95127",
+      "isContract": true,
+      "name": "Blur Exchange",
+      "source": "History list",
+      "tags": "30-Contracts"
+    },
+    {
+      "address": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "isContract": true,
+      "name": "Uniswap v4 PoolManager",
+      "source": "History list",
       "tags": "55-Defi"
     },
     {
@@ -85,6 +120,13 @@ names?
       "name": "MEV Bot()",
       "source": "alphacore",
       "tags": "55-Defi"
+    },
+    {
+      "address": "0x00000000006c3852cbef3e08e8df289169ede581",
+      "isContract": true,
+      "name": "Seaport 1.1",
+      "source": "History list",
+      "tags": "30-Contracts"
     },
     {
       "address": "0x00000000008c4fb1c916e0c88fd4cc402d935e7d",
@@ -182,6 +224,13 @@ names?
       "isContract": true,
       "name": "1inch Exchange",
       "source": "0xTracker",
+      "tags": "30-Contracts"
+    },
+    {
+      "address": "0x0000000071727de22e5e9d8baf0edac6f37da032",
+      "isContract": true,
+      "name": "ERC-4337 EntryPoint 0.7",
+      "source": "History list",
       "tags": "30-Contracts"
     },
     {
@@ -1576,65 +1625,6 @@ names?
       "source": "Rotki",
       "symbol": "bwJUP",
       "tags": "60-Rotki"
-    },
-    {
-      "address": "0x02330084a717e4c4a0f08feb1e0bf1ed865b5940",
-      "decimals": 18,
-      "isContract": true,
-      "isErc20": true,
-      "name": "Kickback DeFi Meetup 1",
-      "source": "https://kickback.events/event/[{ADDRESS}]",
-      "tags": "50-Tokens:ERC20"
-    },
-    {
-      "address": "0x0240626490620f3b80bd7cfb1687309704fbbdd3",
-      "name": "LGBTQ Freedom Fund",
-      "source": "Tokenomics",
-      "tags": "31-Giveth:Project"
-    },
-    {
-      "address": "0x0240c334172b699ce5f019616431cedebac05c82",
-      "decimals": 18,
-      "name": "ChainlinkFlannelToilet1kEOY",
-      "source": "Rotki",
-      "symbol": "SERGEY",
-      "tags": "60-Rotki"
-    },
-    {
-      "address": "0x02438b7eb7e2ab61fb1a1ea0f6761f6dd5a7badf",
-      "decimals": 18,
-      "isContract": true,
-      "isErc20": true,
-      "name": "Curve.fi Factory Crypto Pool: RAI/LUSD-4",
-      "source": "Rotki",
-      "symbol": "RAILUSD-4-f",
-      "tags": "50-Tokens:ERC20"
-    },
-    {
-      "address": "0x0245918fa513e0641509bb519389a49258a2699f",
-      "decimals": 18,
-      "isContract": true,
-      "isErc20": true,
-      "name": "Curve.fi Factory USD Metapool: ZUSD",
-      "source": "Rotki",
-      "symbol": "ZUSD3CRV-f",
-      "tags": "50-Tokens:ERC20"
-    },
-    {
-      "address": "0x0246890c9278d0a786812dda4dd20361ed13cda0",
-      "decimals": 18,
-      "isContract": true,
-      "isErc20": true,
-      "name": "Nashu Inu",
-      "source": "On chain",
-      "symbol": "NASHU",
-      "tags": "50-Tokens:ERC20"
-    },
-    {
-      "address": "0x0249317d94b3b85ac198cfd1232c351c551a8d41",
-      "name": "Autism Alliance of Michigan (AAoM)",
-      "source": "Tokenomics",
-      "tags": "31-Giveth:Project"
     }
   ],
   "meta": {
