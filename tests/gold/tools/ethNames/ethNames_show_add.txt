@@ -1,11 +1,13 @@
-chifra names  0x0000000000000000000000000000000010101010 --fmt json
+chifra names  0x0000000000000000000000000000000010101010 --custom --fmt json
 TEST[DATE|TIME] Terms:  [0x0000000000000000000000000000000010101010]
+TEST[DATE|TIME] Custom:  true
 TEST[DATE|TIME] Format:  json
 {
   "data": [
     {
       "address": "0x0000000000000000000000000000000010101010",
       "decimals": 11,
+      "isCustom": true,
       "name": "NAME",
       "source": "SOURCE",
       "symbol": "SYMBOL",

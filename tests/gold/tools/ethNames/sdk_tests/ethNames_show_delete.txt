@@ -1,10 +1,16 @@
-names?terms=0x0000000000000000000000000000000010101010&fmt=json&expand
+names?terms=0x0000000000000000000000000000000010101010&custom
+Args: [terms=0x0000000000000000000000000000000010101010 custom]
+Opts: {"terms":["0x0000000000000000000000000000000010101010"],"custom":true,"autoname":"0x0"}
+Terms:  [0x0000000000000000000000000000000010101010]
+Custom:  true
+Format:  json
 {
   "data": [
     {
       "address": "0x0000000000000000000000000000000010101010",
       "decimals": 13,
       "deleted": true,
+      "isCustom": true,
       "name": "NAME_CHANGED",
       "source": "SOURCE_CHANGED",
       "symbol": "SYMBOL_CHANGED",

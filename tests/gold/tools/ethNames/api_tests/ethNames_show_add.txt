@@ -1,9 +1,10 @@
-names?terms=0x0000000000000000000000000000000010101010&fmt=json
+names?terms=0x0000000000000000000000000000000010101010&custom&fmt=json
 {
   "data": [
     {
       "address": "0x0000000000000000000000000000000010101010",
       "decimals": 11,
+      "isCustom": true,
       "name": "NAME",
       "source": "SOURCE",
       "symbol": "SYMBOL",
