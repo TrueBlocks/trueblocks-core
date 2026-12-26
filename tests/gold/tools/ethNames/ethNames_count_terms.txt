@@ -1,0 +1,6 @@
+chifra names  Tornado --count
+TEST[DATE|TIME] Terms:  [Tornado]
+TEST[DATE|TIME] Count:  true
+TEST[DATE|TIME] Format:  txt
+count
+43

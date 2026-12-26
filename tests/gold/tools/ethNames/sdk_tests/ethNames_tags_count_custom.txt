@@ -1,0 +1,29 @@
+names?tags&custom&count
+Args: [tags custom count]
+Opts: {"custom":true,"tags":true,"count":true,"autoname":"0x0"}
+Custom:  true
+Tags:  true
+Count:  true
+Format:  json
+{
+  "data": [
+    {
+      "count": 4,
+      "tags": "81-Custom"
+    },
+    {
+      "count": 3,
+      "tags": "91-Friends"
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

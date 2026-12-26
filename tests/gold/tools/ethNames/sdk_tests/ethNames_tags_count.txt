@@ -1,0 +1,232 @@
+names?tags&count
+Args: [tags count]
+Opts: {"tags":true,"count":true,"autoname":"0x0"}
+Tags:  true
+Count:  true
+Format:  json
+{
+  "data": [
+    {
+      "count": 2914,
+      "tags": "30-Contracts"
+    },
+    {
+      "count": 2,
+      "tags": "30-Contracts:Balancer"
+    },
+    {
+      "count": 8,
+      "tags": "30-Contracts:Compound"
+    },
+    {
+      "count": 4,
+      "tags": "30-Contracts:Consensys"
+    },
+    {
+      "count": 9,
+      "tags": "30-Contracts:DAO Related"
+    },
+    {
+      "count": 2,
+      "tags": "30-Contracts:Humanity DAO"
+    },
+    {
+      "count": 2,
+      "tags": "30-Contracts:Kickback"
+    },
+    {
+      "count": 9,
+      "tags": "30-Contracts:Kyber Network"
+    },
+    {
+      "count": 3,
+      "tags": "30-Contracts:Moloch"
+    },
+    {
+      "count": 16,
+      "tags": "30-Contracts:Optimism Goerli"
+    },
+    {
+      "count": 15,
+      "tags": "30-Contracts:Optimism Kovan"
+    },
+    {
+      "count": 15,
+      "tags": "30-Contracts:Optimism Mainnet"
+    },
+    {
+      "count": 8,
+      "tags": "30-Contracts:Pasta"
+    },
+    {
+      "count": 7,
+      "tags": "30-Contracts:Pool Together"
+    },
+    {
+      "count": 32,
+      "tags": "30-Contracts:Set Protocol"
+    },
+    {
+      "count": 11,
+      "tags": "30-Contracts:Uniswap"
+    },
+    {
+      "count": 25,
+      "tags": "30-Contracts:dAppNode"
+    },
+    {
+      "count": 9,
+      "tags": "30-Contracts:theGraph"
+    },
+    {
+      "count": 2,
+      "tags": "31-Gitcoin:Admin"
+    },
+    {
+      "count": 2,
+      "tags": "31-Gitcoin:Contracts"
+    },
+    {
+      "count": 64,
+      "tags": "31-Gitcoin:Core"
+    },
+    {
+      "count": 1853,
+      "tags": "31-Gitcoin:Grants"
+    },
+    {
+      "count": 90,
+      "tags": "31-Gitcoin:Stewards"
+    },
+    {
+      "count": 6,
+      "tags": "31-Gitcoin:Team"
+    },
+    {
+      "count": 15,
+      "tags": "31-Gitcoin:Workstreams"
+    },
+    {
+      "count": 22,
+      "tags": "31-Giveth:Core"
+    },
+    {
+      "count": 1743,
+      "tags": "31-Giveth:Project"
+    },
+    {
+      "count": 8,
+      "tags": "31-PublicNouns:Core"
+    },
+    {
+      "count": 24,
+      "tags": "34-ENS"
+    },
+    {
+      "count": 17,
+      "tags": "40-Exchanges"
+    },
+    {
+      "count": 1,
+      "tags": "50-Ethereum"
+    },
+    {
+      "count": 7074,
+      "tags": "50-Tokens:ERC20"
+    },
+    {
+      "count": 398,
+      "tags": "50-Tokens:ERC721"
+    },
+    {
+      "count": 824,
+      "tags": "55-Defi"
+    },
+    {
+      "count": 809,
+      "tags": "60-Rotki"
+    },
+    {
+      "count": 432,
+      "tags": "60-SmolAssets"
+    },
+    {
+      "count": 90,
+      "tags": "60-Whales"
+    },
+    {
+      "count": 38,
+      "tags": "66-Ofac:Sanctioned"
+    },
+    {
+      "count": 2,
+      "tags": "70-Vendors"
+    },
+    {
+      "count": 148,
+      "tags": "75-DaoGovernor"
+    },
+    {
+      "count": 133,
+      "tags": "76-DaoToken"
+    },
+    {
+      "count": 109,
+      "tags": "77-DaoTimelock"
+    },
+    {
+      "count": 1,
+      "tags": "78-DaoOther"
+    },
+    {
+      "count": 32,
+      "tags": "80-Malicious"
+    },
+    {
+      "count": 58,
+      "tags": "80-Malicious:DaoDrain"
+    },
+    {
+      "count": 5,
+      "tags": "80-Malicious:Shanghai:Cleanup"
+    },
+    {
+      "count": 47,
+      "tags": "80-Malicious:Shanghai:Contract"
+    },
+    {
+      "count": 2,
+      "tags": "80-Malicious:Shanghai:Creator"
+    },
+    {
+      "count": 3,
+      "tags": "80-Malicious:Shanghai:Funder"
+    },
+    {
+      "count": 27,
+      "tags": "80-Malicious:Shanghai:Sender"
+    },
+    {
+      "count": 671,
+      "tags": "91-Early:Addresses"
+    },
+    {
+      "count": 100,
+      "tags": "91-Early:Miners"
+    },
+    {
+      "count": 7,
+      "tags": "95-EF"
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

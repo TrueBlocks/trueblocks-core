@@ -1,0 +1,25 @@
+names?terms=Exchanges&tags&count
+Args: [terms=Exchanges tags count]
+Opts: {"terms":["Exchanges"],"tags":true,"count":true,"autoname":"0x0"}
+Terms:  [Exchanges]
+Tags:  true
+Count:  true
+Format:  json
+{
+  "data": [
+    {
+      "count": 17,
+      "tags": "40-Exchanges"
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

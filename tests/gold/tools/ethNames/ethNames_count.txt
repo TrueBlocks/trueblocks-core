@@ -1,0 +1,5 @@
+chifra names  --count
+TEST[DATE|TIME] Count:  true
+TEST[DATE|TIME] Format:  txt
+count
+199
