@@ -7,7 +7,7 @@ info:
   license:
     name: GPL 3.0
     url: http://www.gnu.org/licenses/
-  version: 6.9.2
+  version: 6.9.3
   description: >
     A REST layer over the TrueBlocks chifra command line. With `chifra daemon`, you can
     run this on your own machine, and make calls to `localhost`.
@@ -644,7 +644,6 @@ paths:
                       "maxFeePerGas": 0,
                       "maxPriorityFeePerGas": 0,
                       "isError": 0,
-                      "hasToken": 0,
                       "receipt": {
                         "contractAddress": "0x0",
                         "gasUsed": 21000,
@@ -3261,7 +3260,6 @@ paths:
                       "maxPriorityFeePerGas": "0",
                       "input": "0x",
                       "isError": "0",
-                      "hasToken": "0",
                       "gasUsed": "21000",
                       "date": "2015-08-07 03:50:51 UTC",
                       "ether": "0.000000000000000000"
@@ -3963,10 +3961,6 @@ components:
           type: object
           items:
             $ref: "#/components/schemas/receipt"
-        hasToken:
-          type: boolean
-          format: boolean
-          description: "`true` if the transaction is token related, `false` otherwise"
         isError:
           type: boolean
           format: boolean
@@ -5314,10 +5308,6 @@ components:
           type: string
           format: bytes
           description: "byte data either containing a message or funcational data for a smart contracts. See the --articulate"
-        hasToken:
-          type: boolean
-          format: boolean
-          description: "`true` if the transaction is token related, `false` otherwise"
         articulatedTx:
           type: object
           items:

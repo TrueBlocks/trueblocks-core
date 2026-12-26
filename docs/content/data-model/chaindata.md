@@ -78,7 +78,6 @@ Transactions consist of the following fields:
 | receipt          |                                                                                                       | [Receipt](/data-model/chaindata/#receipt)      |
 | statements       | array of reconciliation statements (calculated)                                                       | [Statement[]](/data-model/accounts/#statement) |
 | articulatedTx    |                                                                                                       | [Function](/data-model/other/#function)        |
-| hasToken         | `true` if the transaction is token related, `false` otherwise                                         | bool                                           |
 | isError          | `true` if the transaction ended in error, `false` otherwise                                           | bool                                           |
 | compressedTx     | truncated, more readable version of the articulation (calculated)                                     | string                                         |
 

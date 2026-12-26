@@ -69,7 +69,6 @@ TEST[DATE|TIME] Format:  json
       "gasCost": 34017000000000,
       "gasPrice": 1000000000,
       "gasUsed": 34017,
-      "hasToken": true,
       "hash": "0xd5a49ef68f77357a5202ca09499b343b27cd02c1172c4ace3050a494dc218d8a",
       "timestamp": 1572720150,
       "to": "0x30f938fed5de6e06a9a7cd2ac3517131c317b1e7",

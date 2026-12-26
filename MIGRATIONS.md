@@ -4,6 +4,18 @@ There was a near complete re-write of the entire repo between version 5.9.3 and 
 
 **Don't want to migrate?** See [Not Migrating](#not-migrating) for how to stay on the older versions.
 
+## How to migrate to v6.9.3
+
+Nothing must be done to your data: transactions and slurp records cached by v6.9.2 or earlier are still read correctly.
+
+The `hasToken` field is gone from transactions and from `chifra slurp` records (#4098). It looked only at the top-level call, so it missed most token activity, and nothing in TrueBlocks used it. If a script reads it:
+
+- **JSON**: the `hasToken` key no longer appears.
+- **Text and csv**: the `hasToken` column is gone from `chifra slurp` output, so the columns after it move one place left. Read columns by header name.
+- **Go SDK**: `Transaction.HasToken` and `Slurp.HasToken` are removed, as is `types.IsTokenFunction`, and `hasToken` is no longer a sort field for transactions.
+
+If you need the field, stay on v6.9.2 (see [Not Migrating](#not-migrating)).
+
 ## How to migrate to v6.9.0
 
 Nothing must be done to your data: the cache is brought up to date on its own (see the v6.9.0 section of CHANGES.md). Only scripts and programs that use chifra may need changes.
