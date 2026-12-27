@@ -11,7 +11,7 @@ Format:  json
 {
   "data": [
     {
-      "msg": "Monitor for 0x04fe1f0c597fbc65700f4fba6f87501edc20e665 was permanently removed.                              "
+      "msg": "Cache items for 0x04fe1f0c597fbc65700f4fba6f87501edc20e665 in blocks 10277780 to 10278000 were removed."
     }
   ],
   "meta": {
