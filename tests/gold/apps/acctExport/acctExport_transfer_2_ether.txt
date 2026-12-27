@@ -21,6 +21,7 @@ Results in ./transfer_2_ether_out.file
       "holderName": "Prefund_0270",
       "logIndex": 0,
       "recipientName": "Prefund_0270",
+      "senderName": "PrefundSender",
       "transactionIndex": 270
     },
     {

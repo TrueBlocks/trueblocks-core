@@ -109,6 +109,7 @@ TEST[DATE|TIME]
       "selfDestructIn": "0",
       "selfDestructOut": "0",
       "sender": "0x0000000000000000000000000000004d696e6572",
+      "senderName": "BlockRewardSender",
       "spotPrice": "1815.422538",
       "symbol": "WEI",
       "timestamp": 1684625771,

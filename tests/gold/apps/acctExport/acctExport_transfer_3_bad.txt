@@ -19,6 +19,7 @@ Results in ./transfer_3_bad_out.file
       "holderName": "Prefund_0270",
       "logIndex": 0,
       "recipientName": "Prefund_0270",
+      "senderName": "PrefundSender",
       "transactionIndex": 270
     },
     {

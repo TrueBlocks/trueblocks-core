@@ -15,6 +15,7 @@ Format:  json
       "blockNumber": 1,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "BlockRewardSender",
       "transactionIndex": 99999
     },
     {
@@ -24,6 +25,7 @@ Format:  json
       "blockNumber": 5,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "BlockRewardSender",
       "transactionIndex": 99999
     },
     {
@@ -33,6 +35,7 @@ Format:  json
       "blockNumber": 56,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -42,6 +45,7 @@ Format:  json
       "blockNumber": 235,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "BlockRewardSender",
       "transactionIndex": 99999
     },
     {
@@ -51,6 +55,7 @@ Format:  json
       "blockNumber": 247,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -60,6 +65,7 @@ Format:  json
       "blockNumber": 348,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "BlockRewardSender",
       "transactionIndex": 99999
     },
     {
@@ -69,6 +75,7 @@ Format:  json
       "blockNumber": 500,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -78,6 +85,7 @@ Format:  json
       "blockNumber": 563,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -87,6 +95,7 @@ Format:  json
       "blockNumber": 987,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -96,6 +105,7 @@ Format:  json
       "blockNumber": 1450,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "BlockRewardSender",
       "transactionIndex": 99999
     },
     {
@@ -105,6 +115,7 @@ Format:  json
       "blockNumber": 1580,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -114,6 +125,7 @@ Format:  json
       "blockNumber": 1586,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -123,6 +135,7 @@ Format:  json
       "blockNumber": 1861,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "BlockRewardSender",
       "transactionIndex": 99999
     },
     {
@@ -132,6 +145,7 @@ Format:  json
       "blockNumber": 1912,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -141,6 +155,7 @@ Format:  json
       "blockNumber": 2057,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "BlockRewardSender",
       "transactionIndex": 99999
     }
   ],

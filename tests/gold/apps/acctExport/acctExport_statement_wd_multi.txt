@@ -109,6 +109,7 @@ TEST[DATE|TIME]
       "selfDestructIn": "0",
       "selfDestructOut": "0",
       "sender": "0x000000000000000000005769746864726177616c",
+      "senderName": "WithdrawalSender",
       "spotPrice": "2103.54321",
       "symbol": "WEI",
       "timestamp": 1681573487,

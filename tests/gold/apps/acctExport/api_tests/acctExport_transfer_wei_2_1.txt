@@ -8,6 +8,7 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&transfers&fmt=json&maxRe
       "blockNumber": 1,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "BlockRewardSender",
       "transactionIndex": 99999
     },
     {
@@ -17,6 +18,7 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&transfers&fmt=json&maxRe
       "blockNumber": 5,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "BlockRewardSender",
       "transactionIndex": 99999
     },
     {
@@ -26,6 +28,7 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&transfers&fmt=json&maxRe
       "blockNumber": 56,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -35,6 +38,7 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&transfers&fmt=json&maxRe
       "blockNumber": 235,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "BlockRewardSender",
       "transactionIndex": 99999
     },
     {
@@ -44,6 +48,7 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&transfers&fmt=json&maxRe
       "blockNumber": 247,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -53,6 +58,7 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&transfers&fmt=json&maxRe
       "blockNumber": 348,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "BlockRewardSender",
       "transactionIndex": 99999
     },
     {
@@ -62,6 +68,7 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&transfers&fmt=json&maxRe
       "blockNumber": 500,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -71,6 +78,7 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&transfers&fmt=json&maxRe
       "blockNumber": 563,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -80,6 +88,7 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&transfers&fmt=json&maxRe
       "blockNumber": 987,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -89,6 +98,7 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&transfers&fmt=json&maxRe
       "blockNumber": 1450,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "BlockRewardSender",
       "transactionIndex": 99999
     },
     {
@@ -98,6 +108,7 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&transfers&fmt=json&maxRe
       "blockNumber": 1580,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -107,6 +118,7 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&transfers&fmt=json&maxRe
       "blockNumber": 1586,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -116,6 +128,7 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&transfers&fmt=json&maxRe
       "blockNumber": 1861,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "BlockRewardSender",
       "transactionIndex": 99999
     },
     {
@@ -125,6 +138,7 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&transfers&fmt=json&maxRe
       "blockNumber": 1912,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "UncleRewardSender",
       "transactionIndex": 99998
     },
     {
@@ -134,6 +148,7 @@ export?addrs=0x05a56e2d52c817161883f50c441c3228cfe54d9f&transfers&fmt=json&maxRe
       "blockNumber": 2057,
       "holder": "0x05a56e2d52c817161883f50c441c3228cfe54d9f",
       "logIndex": 0,
+      "senderName": "BlockRewardSender",
       "transactionIndex": 99999
     }
   ],

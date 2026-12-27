@@ -193,6 +193,7 @@ Results in ./statement_2_out.file
       "selfDestructIn": "0",
       "selfDestructOut": "0",
       "sender": "0x0000000000000000000000000050726566756e64",
+      "senderName": "PrefundSender",
       "spotPrice": "0",
       "symbol": "WEI",
       "timestamp": 1438269975,

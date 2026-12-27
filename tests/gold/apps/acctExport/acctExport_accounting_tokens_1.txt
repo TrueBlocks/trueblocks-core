@@ -220,6 +220,7 @@ Results in ./accounting_tokens_1_out.file
       "selfDestructOut": "0",
       "selfDestructOutEth": "0",
       "sender": "0x0000000000000000000000000050726566756e64",
+      "senderName": "PrefundSender",
       "spotPrice": "0",
       "symbol": "ETH",
       "timestamp": 1438269975,
