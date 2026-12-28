@@ -14,7 +14,6 @@ export?addrs=trueblocks.eth&accounting&statements&firstBlock=8876230&lastBlock=9
       "endBal": "22500000000000000000000",
       "endBalCalc": "22500000000000000000000",
       "logIndex": 169,
-      "prevBal": "0",
       "priceSource": "token-not-priced-pre-uni",
       "recipient": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "reconciled": true,

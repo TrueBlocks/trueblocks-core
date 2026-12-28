@@ -465,7 +465,6 @@ Results in ./statement_failed_2572_1_out.file
       "endBal": "2017044745122853478376",
       "endBalCalc": "2017044745122853478376",
       "logIndex": 1774,
-      "prevBal": "2017044745122853478376",
       "priceSource": "not-priced",
       "recipient": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
       "reconciled": true,

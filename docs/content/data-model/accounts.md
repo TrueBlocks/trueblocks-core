@@ -212,9 +212,9 @@ Statements consist of the following fields:
 | selfDestructOut     | the value of the self-destructed value out if the accountedFor address was self-destructed                                            | int256    |
 | gasOut              | if the transaction's original sender is the accountedFor address, the amount of gas expended                                          | int256    |
 | blobGasOut          | if the transaction's original sender is the accountedFor address, the amount spent on blob gas (post Dencun)                          | int256    |
-| prevBal             | the account balance for the given asset for the previous reconciliation                                                               | int256    |
+| prevBal             | the account balance for the given asset for the previous reconciliation (calculated)                                                  | int256    |
 | begBalDiff          | difference between expected beginning balance and balance at last reconciliation, if non-zero, the reconciliation failed (calculated) | int256    |
-| endBalDiff          | endBal - endBalCalc, if non-zero, the reconciliation failed (calculated)                                                              | int256    |
+| endBalDiff          | endBalCalc - endBal, if non-zero, the reconciliation failed (calculated)                                                              | int256    |
 | endBalCalc          | begBal + amountNet (calculated)                                                                                                       | int256    |
 | correctingReasons   | for unreconciled transfers, the reasons for the correcting entries, if any                                                            | string    |
 

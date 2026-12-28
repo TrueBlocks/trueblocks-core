@@ -138,7 +138,6 @@ No log transfers to process
       "gasOut": "638736000000000",
       "internalIn": "887250000000000000",
       "logIndex": 0,
-      "prevBal": "248278526548502881",
       "priceSource": "uniswap",
       "recipient": "0xf3e2084213a3e852bda758d0b26504cfefe2c8b2",
       "reconciled": true,

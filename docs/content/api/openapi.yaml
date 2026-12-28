@@ -7,7 +7,7 @@ info:
   license:
     name: GPL 3.0
     url: http://www.gnu.org/licenses/
-  version: 6.9.3
+  version: 6.9.4
   description: >
     A REST layer over the TrueBlocks chifra command line. With `chifra daemon`, you can
     run this on your own machine, and make calls to `localhost`.
@@ -3597,7 +3597,7 @@ components:
         prevBal:
           type: string
           format: int256
-          description: "the account balance for the given asset for the previous reconciliation"
+          description: "the account balance for the given asset for the previous reconciliation (calculated)"
         begBalDiff:
           type: string
           format: int256
@@ -3605,7 +3605,7 @@ components:
         endBalDiff:
           type: string
           format: int256
-          description: "endBal - endBalCalc, if non-zero, the reconciliation failed (calculated)"
+          description: "endBalCalc - endBal, if non-zero, the reconciliation failed (calculated)"
         endBalCalc:
           type: string
           format: int256

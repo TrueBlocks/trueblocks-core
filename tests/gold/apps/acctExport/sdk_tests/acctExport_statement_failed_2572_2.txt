@@ -91,7 +91,6 @@ Log statement is material - appending. reconciled: true
       "decimals": 18,
       "endBal": "0",
       "logIndex": 195,
-      "prevBal": "14922878205530494041",
       "priceSource": "not-priced",
       "recipient": "0x0",
       "reconciled": true,

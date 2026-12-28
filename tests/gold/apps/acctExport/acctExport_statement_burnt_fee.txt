@@ -84,7 +84,6 @@ TEST[DATE|TIME]
       "endBalCalc": "7851444803365054661",
       "logIndex": 0,
       "minerTxFeeIn": "19123504406978716",
-      "prevBal": "7832321298958075945",
       "priceSource": "uniswap",
       "recipient": "0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63",
       "reconciled": true,

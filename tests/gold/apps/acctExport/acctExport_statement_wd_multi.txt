@@ -83,7 +83,6 @@ TEST[DATE|TIME]
       "endBal": "27652692742655717295",
       "endBalCalc": "27652692742655717295",
       "logIndex": 0,
-      "prevBal": "5141283557655717295",
       "priceSource": "uniswap",
       "recipient": "0x6193f68d97921f4765d72a3e6964fc990c59e0e5",
       "reconciled": true,
