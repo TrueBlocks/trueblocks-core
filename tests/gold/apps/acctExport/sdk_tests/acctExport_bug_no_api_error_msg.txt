@@ -10,7 +10,7 @@ Format:  json
 {
   "data": [
     {
-      "msg": "Monitor for 0xf503017d7baf7fbc0fff7492b751025c6a78179b was permanently removed.                              "
+      "msg": "Cache items for 0xf503017d7baf7fbc0fff7492b751025c6a78179b in blocks 10277780 to 10278000 were removed."
     }
   ],
   "meta": {
