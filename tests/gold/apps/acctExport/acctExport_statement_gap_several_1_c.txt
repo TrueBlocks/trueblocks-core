@@ -1,0 +1,77 @@
+chifra export  theguru.eth --statements --first_block 12812312 --last_block 12816561 --fmt json --cache
+TEST[DATE|TIME] Addrs:  [0x000001f568875f378bf6d170b790967fe429c81a]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] FirstBlock:  12812312
+TEST[DATE|TIME] LastBlock:  12816561
+TEST[DATE|TIME] Cache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+TEST[DATE|TIME] 0: 12812312 50
+TEST[DATE|TIME] 1: 12814950 172
+TEST[DATE|TIME] 2: 12814950 199
+TEST[DATE|TIME] 3: 12814950 208
+TEST[DATE|TIME] 4: 12816561 154
+TEST[DATE|TIME] Found 1 statements in cache for 0x885f8b5d4f973c0ec7beccfd6508dc756f8eebbb83cfe11d91950179fc7f8850
+TEST[DATE|TIME] Found 0 statements in cache for 0x315721c99e4040169ac3a722d6e8a3e12dce23a9337e3c6d8b14f0aefd94678b
+TEST[DATE|TIME] Found 0 statements in cache for 0x06ec8eac1bb76c9beb73958aaa5cd3a4e1a3c411f8cd155b0524925398c7cf1e
+TEST[DATE|TIME] Found 0 statements in cache for 0x47f934ad6b3aa04ccbce030028df60cfbd599da75c1461aa1d753a377d5d12b0
+TEST[DATE|TIME] Found 1 statements in cache for 0x9ff7420be31db0e2c449561eaee8ed61b2f1bfb563f11216e0f20cbb42e4a3d0
+TEST[DATE|TIME] Discrepancy detected for 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee at block 12816561 running: 30947188406105671 chain: 60197188406105671
+{
+  "data": [
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "-2528668400000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "33475856806105671",
+      "blockNumber": 12812312,
+      "date": "2021-07-12 11:56:10 UTC",
+      "decimals": 18,
+      "endBal": "30947188406105671",
+      "endBalCalc": "30947188406105671",
+      "gasOut": "2528668400000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0xb9ab19454ccb145f9643214616c5571b8a4ef4f2",
+      "recipientName": "Boring Bananas Co.",
+      "reconciled": true,
+      "sender": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "spotPrice": "2105.56874",
+      "symbol": "WEI",
+      "timestamp": 1626090970,
+      "totalIn": "0",
+      "totalOut": "2528668400000000",
+      "transactionHash": "0x885f8b5d4f973c0ec7beccfd6508dc756f8eebbb83cfe11d91950179fc7f8850",
+      "transactionIndex": 50
+    },
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "26666622000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "30947188406105671",
+      "blockNumber": 12816561,
+      "correctBegBalIn": "29250000000000000",
+      "correctingReasons": "begBalIn",
+      "date": "2021-07-13 04:01:35 UTC",
+      "decimals": 18,
+      "endBal": "57613810406105671",
+      "endBalCalc": "57613810406105671",
+      "gasOut": "2583378000000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x31385d3520bced94f77aae104b406994d8f2168c",
+      "recipientName": "BASTARD GAN PUNKS V2",
+      "reconciled": true,
+      "sender": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "spotPrice": "2029.081977",
+      "symbol": "WEI",
+      "timestamp": 1626148895,
+      "totalIn": "29250000000000000",
+      "totalOut": "2583378000000000",
+      "transactionHash": "0x9ff7420be31db0e2c449561eaee8ed61b2f1bfb563f11216e0f20cbb42e4a3d0",
+      "transactionIndex": 154
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+chifra export  theguru.eth --statements --first_block 12193773 --last_block 12194311 --decache
+TEST[DATE|TIME] Addrs:  [0x000001f568875f378bf6d170b790967fe429c81a]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] FirstBlock:  12193773
+TEST[DATE|TIME] LastBlock:  12194311
+TEST[DATE|TIME] Decache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+Cache items for 0x000001f568875f378bf6d170b790967fe429c81a in blocks 12193773 to 12194311 were removed.

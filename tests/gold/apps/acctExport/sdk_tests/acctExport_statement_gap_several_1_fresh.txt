@@ -1,0 +1,218 @@
+export?addrs=theguru.eth&statements&firstBlock=12812312&lastBlock=12816561&cache
+Args: [addrs=theguru.eth statements firstBlock=12812312 lastBlock=12816561 cache]
+Opts: {"addrs":["theguru.eth"],"statements":true,"firstBlock":12812312,"lastBlock":12816561,"cache":true}
+Addrs:  [0x000001f568875f378bf6d170b790967fe429c81a]
+Statements:  true
+FirstBlock:  12812312
+LastBlock:  12816561
+Cache:  true
+Caps:  cache,decache,ether
+Format:  json
+0: 12812312 50
+1: 12814950 172
+2: 12814950 199
+3: 12814950 208
+4: 12816561 154
+
+------------------------------------
+~~~ Entering: 12812312.50 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 12812312.50 ~~~
+
+~~~ Settling block 12812312: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12812312 statements: 1 claimed: -2528668400000000 real: -2528668400000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12812312
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              3.604102099e+25
+float1:              1.711700041e+22
+float2:              1
+bigPrice:            2105.56874
+price:               2105.56874
+source:              uniswap
+===================================================
+Previous:               12812311 0 ( true )
+Current:                12812312 50 ( true )
+Next:                   12814950 172 ( true )
+accountedFor:           0x000001f568875f378bf6d170b790967fe429c81a
+sender:                 0x000001f568875f378bf6d170b790967fe429c81a  ==>  0xb9ab19454ccb145f9643214616c5571b8a4ef4f2
+asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+hash:                   0x885f8b5d4f973c0ec7beccfd6508dc756f8eebbb83cfe11d91950179fc7f8850
+timestamp:              1626090970
+blockNumber:            12812312.50.0
+priceSource:            2105.56874 (uniswap)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0.033475856806105671
+   begBal:              0.033475856806105671 (0)
+   totalIn:             0
+   totalOut:            0.0025286684
+   amountNet:           -0.0025286684
+                       ======================= 
+   endBal:              0.030947188406105671 (0)
+   endBalCalc:          0.030947188406105671
+--------------------------------------------------- 
+   gasOut:              0.0025286684
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+
+------------------------------------
+~~~ Entering: 12814950.172 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 12814950.172 ~~~
+
+------------------------------------
+~~~ Entering: 12814950.199 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 12814950.199 ~~~
+
+------------------------------------
+~~~ Entering: 12814950.208 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 12814950.208 ~~~
+
+~~~ Settling block 12814950: 0 statements in 3 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 12816561.154 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 12816561.154 ~~~
+
+~~~ Settling block 12816561: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12816561 statements: 1 claimed: -2583378000000000 real: -2583378000000000
+Discrepancy detected for 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee at block 12816561 running: 30947188406105671 chain: 60197188406105671
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12816561
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              3.535664244e+25
+float1:              1.742494529e+22
+float2:              1
+bigPrice:            2029.081977
+price:               2029.081977
+source:              uniswap
+===================================================
+Previous:               12814950 208 ( true )
+Current:                12816561 154 ( true )
+Next:                   12816562 0 ( true )
+accountedFor:           0x000001f568875f378bf6d170b790967fe429c81a
+sender:                 0x000001f568875f378bf6d170b790967fe429c81a  ==>  0x31385d3520bced94f77aae104b406994d8f2168c
+asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+hash:                   0x9ff7420be31db0e2c449561eaee8ed61b2f1bfb563f11216e0f20cbb42e4a3d0
+timestamp:              1626148895
+blockNumber:            12816561.154.0
+priceSource:            2029.081977 (uniswap)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0.030947188406105671
+   begBal:              0.030947188406105671 (0)
+   totalIn:             0.02925
+   totalOut:            0.002583378
+   amountNet:           0.026666622
+                       ======================= 
+   endBal:              0.057613810406105671 (0)
+   endBalCalc:          0.057613810406105671
+--------------------------------------------------- 
+   correctBegBalIn:     0.02925
+   gasOut:              0.002583378
+   correctingReasons:   begBalIn
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+{
+  "data": [
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "-2528668400000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "33475856806105671",
+      "blockNumber": 12812312,
+      "date": "2021-07-12 11:56:10 UTC",
+      "decimals": 18,
+      "endBal": "30947188406105671",
+      "endBalCalc": "30947188406105671",
+      "gasOut": "2528668400000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0xb9ab19454ccb145f9643214616c5571b8a4ef4f2",
+      "recipientName": "Boring Bananas Co.",
+      "reconciled": true,
+      "sender": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "spotPrice": "2105.56874",
+      "symbol": "WEI",
+      "timestamp": 1626090970,
+      "totalIn": "0",
+      "totalOut": "2528668400000000",
+      "transactionHash": "0x885f8b5d4f973c0ec7beccfd6508dc756f8eebbb83cfe11d91950179fc7f8850",
+      "transactionIndex": 50
+    },
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "26666622000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "30947188406105671",
+      "blockNumber": 12816561,
+      "correctBegBalIn": "29250000000000000",
+      "correctingReasons": "begBalIn",
+      "date": "2021-07-13 04:01:35 UTC",
+      "decimals": 18,
+      "endBal": "57613810406105671",
+      "endBalCalc": "57613810406105671",
+      "gasOut": "2583378000000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x31385d3520bced94f77aae104b406994d8f2168c",
+      "recipientName": "BASTARD GAN PUNKS V2",
+      "reconciled": true,
+      "sender": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "spotPrice": "2029.081977",
+      "symbol": "WEI",
+      "timestamp": 1626148895,
+      "totalIn": "29250000000000000",
+      "totalOut": "2583378000000000",
+      "transactionHash": "0x9ff7420be31db0e2c449561eaee8ed61b2f1bfb563f11216e0f20cbb42e4a3d0",
+      "transactionIndex": 154
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}
