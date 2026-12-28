@@ -1,0 +1,8 @@
+chifra export  trueblocks.eth --statements --first_block 0 --last_block 9193814 --decache
+TEST[DATE|TIME] Addrs:  [0xf503017d7baf7fbc0fff7492b751025c6a78179b]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] LastBlock:  9193814
+TEST[DATE|TIME] Decache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+Cache items for 0xf503017d7baf7fbc0fff7492b751025c6a78179b in blocks 0 to 9193814 were removed.

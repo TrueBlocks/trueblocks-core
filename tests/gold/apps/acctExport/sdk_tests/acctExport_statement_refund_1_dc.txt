@@ -1,0 +1,27 @@
+export?addrs=theguru.eth&statements&firstBlock=4628221&lastBlock=4628222&decache
+Args: [addrs=theguru.eth statements firstBlock=4628221 lastBlock=4628222 decache]
+Opts: {"addrs":["theguru.eth"],"statements":true,"firstBlock":4628221,"lastBlock":4628222,"decache":true}
+Addrs:  [0x000001f568875f378bf6d170b790967fe429c81a]
+Statements:  true
+FirstBlock:  4628221
+LastBlock:  4628222
+Decache:  true
+Caps:  cache,decache,ether
+Format:  json
+{
+  "data": [
+    {
+      "msg": "Cache items for 0x000001f568875f378bf6d170b790967fe429c81a in blocks 4628221 to 4628222 were removed."
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

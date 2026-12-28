@@ -1,0 +1,281 @@
+chifra export  theguru.eth --statements --first_block 4628221 --last_block 4628222 --fmt json --cache
+TEST[DATE|TIME] Addrs:  [0x000001f568875f378bf6d170b790967fe429c81a]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] FirstBlock:  4628221
+TEST[DATE|TIME] LastBlock:  4628222
+TEST[DATE|TIME] Cache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+TEST[DATE|TIME] 0: 4628221 91
+TEST[DATE|TIME] 1: 4628221 92
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 4628221.91 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 2 unreconciled transfers
+TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] Holding token statement for asset: 0x96e2ffddd5aab73def197df5fdc4653a72976837
+TEST[DATE|TIME] ~~~ Leaving: 4628221.91 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 4628221.92 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 2 unreconciled transfers
+TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] Holding token statement for asset: 0x96e2ffddd5aab73def197df5fdc4653a72976837
+TEST[DATE|TIME] ~~~ Leaving: 4628221.92 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 4628221: 4 statements in 2 transactions ~~~
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 4628221 statements: 2 claimed: -20000009130200000000 real: -9130200000000
+TEST[DATE|TIME] Rebuilt ETH statement from traces at 4628221 . 91
+TEST[DATE|TIME] Rebuilt ETH statement from traces at 4628221 . 92
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 4628221 claimed after traces: -9130200000000
+TEST[DATE|TIME] Group: 0x96e2ffddd5aab73def197df5fdc4653a72976837 block: 4628221 statements: 2 claimed: 24000000000000000000000 real: 24000000000000000000000
+TEST[DATE|TIME] Block 4628221 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] blockNumber:         4628221
+TEST[DATE|TIME] source1 (uni/mkr):   0x729d19f657bd0614b4985cf1d82531c67569197b
+TEST[DATE|TIME] str0 (call):         peek()
+TEST[DATE|TIME] str1 (call/data):    0x00000000000000000000000000000000000000000000001965d1e60060c5c000
+TEST[DATE|TIME] int0:                46850550000000000000000000
+TEST[DATE|TIME] int1:                46850550
+TEST[DATE|TIME] bigPrice:            468.5055
+TEST[DATE|TIME] price:               468.5055
+TEST[DATE|TIME] source:              maker
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               4628220 0 ( true )
+TEST[DATE|TIME] Current:                4628221 91 ( true )
+TEST[DATE|TIME] Next:                   4628221 92 ( false )
+TEST[DATE|TIME] accountedFor:           0x000001f568875f378bf6d170b790967fe429c81a
+TEST[DATE|TIME] sender:                 0x96e2ffddd5aab73def197df5fdc4653a72976837  ==>  0x000001f568875f378bf6d170b790967fe429c81a
+TEST[DATE|TIME] asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+TEST[DATE|TIME] hash:                   0xb4fa5220ecc3705c8c1e7df71f5a645f0db6ea12e3c2456bfd46e99cd093edee
+TEST[DATE|TIME] timestamp:              1511737003
+TEST[DATE|TIME] blockNumber:            4628221.91.0
+TEST[DATE|TIME] priceSource:            468.5055 (maker)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             28.554915887601029924
+TEST[DATE|TIME]    begBal:              28.554915887601029924 (0)
+TEST[DATE|TIME]    totalIn:             10
+TEST[DATE|TIME]    totalOut:            10.0000045651
+TEST[DATE|TIME]    amountNet:           -0.0000045651
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              28.554911322501029924 (0)
+TEST[DATE|TIME]    endBalCalc:          28.554911322501029924
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    internalIn:          10
+TEST[DATE|TIME]    amountOut:           10
+TEST[DATE|TIME]    gasOut:              0.0000045651
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] Block 4628221 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               4628220 0 ( true )
+TEST[DATE|TIME] Current:                4628221 91 ( true )
+TEST[DATE|TIME] Next:                   4628221 92 ( false )
+TEST[DATE|TIME] accountedFor:           0x000001f568875f378bf6d170b790967fe429c81a
+TEST[DATE|TIME] sender:                 0x0  ==>  0x000001f568875f378bf6d170b790967fe429c81a
+TEST[DATE|TIME] asset:                  0x96e2ffddd5aab73def197df5fdc4653a72976837 (LEIA) decimals: 18
+TEST[DATE|TIME] hash:                   0xb4fa5220ecc3705c8c1e7df71f5a645f0db6ea12e3c2456bfd46e99cd093edee
+TEST[DATE|TIME] timestamp:              1511737003
+TEST[DATE|TIME] blockNumber:            4628221.91.60
+TEST[DATE|TIME] priceSource:            0 (token-not-priced-pre-uni)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             24000
+TEST[DATE|TIME]    begBal:              24000 (0)
+TEST[DATE|TIME]    totalIn:             12000
+TEST[DATE|TIME]    totalOut:            0
+TEST[DATE|TIME]    amountNet:           12000
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              36000 (0)
+TEST[DATE|TIME]    endBalCalc:          36000
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    amountIn:            12000
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] Block 4628221 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] blockNumber:         4628221
+TEST[DATE|TIME] source1 (uni/mkr):   0x729d19f657bd0614b4985cf1d82531c67569197b
+TEST[DATE|TIME] str0 (call):         peek()
+TEST[DATE|TIME] str1 (call/data):    0x00000000000000000000000000000000000000000000001965d1e60060c5c000
+TEST[DATE|TIME] int0:                46850550000000000000000000
+TEST[DATE|TIME] int1:                46850550
+TEST[DATE|TIME] bigPrice:            468.5055
+TEST[DATE|TIME] price:               468.5055
+TEST[DATE|TIME] source:              maker
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               4628221 91 ( false )
+TEST[DATE|TIME] Current:                4628221 92 ( true )
+TEST[DATE|TIME] Next:                   4628222 0 ( true )
+TEST[DATE|TIME] accountedFor:           0x000001f568875f378bf6d170b790967fe429c81a
+TEST[DATE|TIME] sender:                 0x96e2ffddd5aab73def197df5fdc4653a72976837  ==>  0x000001f568875f378bf6d170b790967fe429c81a
+TEST[DATE|TIME] asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+TEST[DATE|TIME] hash:                   0x9e474d0576b1bd06645682c1705cc32e15f0763ee16d2d246a0f8c927723b726
+TEST[DATE|TIME] timestamp:              1511737003
+TEST[DATE|TIME] blockNumber:            4628221.92.0
+TEST[DATE|TIME] priceSource:            468.5055 (maker)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             28.554911322501029924
+TEST[DATE|TIME]    begBal:              28.554911322501029924 (0)
+TEST[DATE|TIME]    totalIn:             10
+TEST[DATE|TIME]    totalOut:            10.0000045651
+TEST[DATE|TIME]    amountNet:           -0.0000045651
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              28.554906757401029924 (0)
+TEST[DATE|TIME]    endBalCalc:          28.554906757401029924
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    internalIn:          10
+TEST[DATE|TIME]    amountOut:           10
+TEST[DATE|TIME]    gasOut:              0.0000045651
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] Block 4628221 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               4628221 91 ( false )
+TEST[DATE|TIME] Current:                4628221 92 ( true )
+TEST[DATE|TIME] Next:                   4628222 0 ( true )
+TEST[DATE|TIME] accountedFor:           0x000001f568875f378bf6d170b790967fe429c81a
+TEST[DATE|TIME] sender:                 0x0  ==>  0x000001f568875f378bf6d170b790967fe429c81a
+TEST[DATE|TIME] asset:                  0x96e2ffddd5aab73def197df5fdc4653a72976837 (LEIA) decimals: 18
+TEST[DATE|TIME] hash:                   0x9e474d0576b1bd06645682c1705cc32e15f0763ee16d2d246a0f8c927723b726
+TEST[DATE|TIME] timestamp:              1511737003
+TEST[DATE|TIME] blockNumber:            4628221.92.61
+TEST[DATE|TIME] priceSource:            0 (token-not-priced-pre-uni)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             36000
+TEST[DATE|TIME]    begBal:              36000 (0)
+TEST[DATE|TIME]    totalIn:             12000
+TEST[DATE|TIME]    totalOut:            0
+TEST[DATE|TIME]    amountNet:           12000
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              48000 (0)
+TEST[DATE|TIME]    endBalCalc:          48000
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    amountIn:            12000
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] ------------------------------------ 4 statements generated.
+TEST[DATE|TIME] 
+{
+  "data": [
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "-4565100000000",
+      "amountOut": "10000000000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "28554915887601029924",
+      "blockNumber": 4628221,
+      "date": "2017-11-26 22:56:43 UTC",
+      "decimals": 18,
+      "endBal": "28554911322501029924",
+      "endBalCalc": "28554911322501029924",
+      "gasOut": "4565100000000",
+      "internalIn": "10000000000000000000",
+      "logIndex": 0,
+      "priceSource": "maker",
+      "recipient": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "reconciled": true,
+      "sender": "0x96e2ffddd5aab73def197df5fdc4653a72976837",
+      "senderName": "Save Princess Leia Peach Rainbow Vomit Cat ICO Token",
+      "spotPrice": "468.5055",
+      "symbol": "WEI",
+      "timestamp": 1511737003,
+      "totalIn": "10000000000000000000",
+      "totalOut": "10000004565100000000",
+      "transactionHash": "0xb4fa5220ecc3705c8c1e7df71f5a645f0db6ea12e3c2456bfd46e99cd093edee",
+      "transactionIndex": 91
+    },
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountIn": "12000000000000000000000",
+      "amountNet": "12000000000000000000000",
+      "asset": "0x96e2ffddd5aab73def197df5fdc4653a72976837",
+      "assetName": "Save Princess Leia Peach Rainbow Vomit Cat ICO Token",
+      "begBal": "24000000000000000000000",
+      "blockNumber": 4628221,
+      "date": "2017-11-26 22:56:43 UTC",
+      "decimals": 18,
+      "endBal": "36000000000000000000000",
+      "endBalCalc": "36000000000000000000000",
+      "logIndex": 60,
+      "priceSource": "token-not-priced-pre-uni",
+      "recipient": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "reconciled": true,
+      "sender": "0x0",
+      "spotPrice": "0",
+      "symbol": "LEIA",
+      "timestamp": 1511737003,
+      "totalIn": "12000000000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0xb4fa5220ecc3705c8c1e7df71f5a645f0db6ea12e3c2456bfd46e99cd093edee",
+      "transactionIndex": 91
+    },
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "-4565100000000",
+      "amountOut": "10000000000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "28554911322501029924",
+      "blockNumber": 4628221,
+      "date": "2017-11-26 22:56:43 UTC",
+      "decimals": 18,
+      "endBal": "28554906757401029924",
+      "endBalCalc": "28554906757401029924",
+      "gasOut": "4565100000000",
+      "internalIn": "10000000000000000000",
+      "logIndex": 0,
+      "priceSource": "maker",
+      "recipient": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "reconciled": true,
+      "sender": "0x96e2ffddd5aab73def197df5fdc4653a72976837",
+      "senderName": "Save Princess Leia Peach Rainbow Vomit Cat ICO Token",
+      "spotPrice": "468.5055",
+      "symbol": "WEI",
+      "timestamp": 1511737003,
+      "totalIn": "10000000000000000000",
+      "totalOut": "10000004565100000000",
+      "transactionHash": "0x9e474d0576b1bd06645682c1705cc32e15f0763ee16d2d246a0f8c927723b726",
+      "transactionIndex": 92
+    },
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountIn": "12000000000000000000000",
+      "amountNet": "12000000000000000000000",
+      "asset": "0x96e2ffddd5aab73def197df5fdc4653a72976837",
+      "assetName": "Save Princess Leia Peach Rainbow Vomit Cat ICO Token",
+      "begBal": "36000000000000000000000",
+      "blockNumber": 4628221,
+      "date": "2017-11-26 22:56:43 UTC",
+      "decimals": 18,
+      "endBal": "48000000000000000000000",
+      "endBalCalc": "48000000000000000000000",
+      "logIndex": 61,
+      "priceSource": "token-not-priced-pre-uni",
+      "recipient": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "reconciled": true,
+      "sender": "0x0",
+      "spotPrice": "0",
+      "symbol": "LEIA",
+      "timestamp": 1511737003,
+      "totalIn": "12000000000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x9e474d0576b1bd06645682c1705cc32e15f0763ee16d2d246a0f8c927723b726",
+      "transactionIndex": 92
+    }
+  ]
+}
