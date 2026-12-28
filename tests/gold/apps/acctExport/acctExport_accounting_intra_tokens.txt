@@ -32,15 +32,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 13960847.66 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing ETH transfer
-TEST[DATE|TIME] Converted ETH transfer to statement
-TEST[DATE|TIME] Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x6aed588ca2052ccfc907db8c24df4b7b95a29a5e
-TEST[DATE|TIME] XXX =============[ top-level ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 13960847 Tx: 66 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] ~~~ Leaving: 13960847.66 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 13960847: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 13960847 statements: 1 claimed: 371714047500000000000 real: 371714047500000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -84,9 +80,6 @@ TEST[DATE|TIME]    amountIn:            371.7140475
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Top-level statement is material and reconciled - appending
-TEST[DATE|TIME] No log transfers to process
-TEST[DATE|TIME] ~~~ Leaving: 13960847.66 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -94,16 +87,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14218245.11 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14218245 Tx: 11 Asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
+TEST[DATE|TIME] ~~~ Leaving: 14218245.11 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14218245: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14218245 statements: 1 claimed: 420000000000000000 real: 420000000000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -164,8 +152,6 @@ TEST[DATE|TIME]    amountIn:            0.42
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 14218245.11 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -173,15 +159,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14231553.18 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing ETH transfer
-TEST[DATE|TIME] Converted ETH transfer to statement
-TEST[DATE|TIME] Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x6aed588ca2052ccfc907db8c24df4b7b95a29a5e
-TEST[DATE|TIME] XXX =============[ top-level ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14231553 Tx: 18 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] ~~~ Leaving: 14231553.18 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14231553: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14231553 statements: 1 claimed: -1003516294286512000 real: -1003516294286512000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -226,9 +208,6 @@ TEST[DATE|TIME]    gasOut:              0.003516294286512
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Top-level statement is material and reconciled - appending
-TEST[DATE|TIME] No log transfers to process
-TEST[DATE|TIME] ~~~ Leaving: 14231553.18 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -236,15 +215,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14258674.130 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing ETH transfer
-TEST[DATE|TIME] Converted ETH transfer to statement
-TEST[DATE|TIME] Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x6aed588ca2052ccfc907db8c24df4b7b95a29a5e
-TEST[DATE|TIME] XXX =============[ top-level ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14258674 Tx: 130 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] ~~~ Leaving: 14258674.130 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14258674: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14258674 statements: 1 claimed: -5002773671443592000 real: -5002773671443592000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -289,9 +264,6 @@ TEST[DATE|TIME]    gasOut:              0.002773671443592
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Top-level statement is material and reconciled - appending
-TEST[DATE|TIME] No log transfers to process
-TEST[DATE|TIME] ~~~ Leaving: 14258674.130 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -299,15 +271,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14271011.355 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing ETH transfer
-TEST[DATE|TIME] Converted ETH transfer to statement
-TEST[DATE|TIME] Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x6aed588ca2052ccfc907db8c24df4b7b95a29a5e
-TEST[DATE|TIME] XXX =============[ top-level ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14271011 Tx: 355 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] ~~~ Leaving: 14271011.355 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14271011: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14271011 statements: 1 claimed: -7406440745734600 real: -7406440745734600
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -352,9 +320,6 @@ TEST[DATE|TIME]    gasOut:              0.0024064407457346
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Top-level statement is material and reconciled - appending
-TEST[DATE|TIME] No log transfers to process
-TEST[DATE|TIME] ~~~ Leaving: 14271011.355 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -362,15 +327,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14271262.30 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing ETH transfer
-TEST[DATE|TIME] Converted ETH transfer to statement
-TEST[DATE|TIME] Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x6aed588ca2052ccfc907db8c24df4b7b95a29a5e
-TEST[DATE|TIME] XXX =============[ top-level ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14271262 Tx: 30 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] ~~~ Leaving: 14271262.30 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14271262: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14271262 statements: 1 claimed: -355001884144472443245 real: -355001884144472443245
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -415,9 +376,6 @@ TEST[DATE|TIME]    gasOut:              0.001884144472443245
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Top-level statement is material and reconciled - appending
-TEST[DATE|TIME] No log transfers to process
-TEST[DATE|TIME] ~~~ Leaving: 14271262.30 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -425,16 +383,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14271515.128 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14271515 Tx: 128 Asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
+TEST[DATE|TIME] ~~~ Leaving: 14271515.128 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14271515: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14271515 statements: 1 claimed: 1366030000000000 real: 1366030000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -495,8 +448,6 @@ TEST[DATE|TIME]    amountIn:            0.00136603
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 14271515.128 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -504,16 +455,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14276993.249 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14276993 Tx: 249 Asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
+TEST[DATE|TIME] ~~~ Leaving: 14276993.249 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14276993: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14276993 statements: 1 claimed: 72525650000000000 real: 72525650000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -574,8 +520,6 @@ TEST[DATE|TIME]    amountIn:            0.07252565
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 14276993.249 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -583,16 +527,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14296398.98 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14296398 Tx: 98 Asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
+TEST[DATE|TIME] ~~~ Leaving: 14296398.98 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14296398: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14296398 statements: 1 claimed: 159681970000000000 real: 159681970000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -653,8 +592,6 @@ TEST[DATE|TIME]    amountIn:            0.15968197
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 14296398.98 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -662,16 +599,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14304199.69 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14304199 Tx: 69 Asset: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b
+TEST[DATE|TIME] ~~~ Leaving: 14304199.69 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14304199: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b block: 14304199 statements: 1 claimed: 71560937101954 real: 71560937101954
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -732,8 +664,6 @@ TEST[DATE|TIME]    amountIn:            0.000071560937101954
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 14304199.69 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -741,16 +671,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14304289.8 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14304289 Tx: 8 Asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
+TEST[DATE|TIME] ~~~ Leaving: 14304289.8 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14304289: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14304289 statements: 1 claimed: 607582400000000000 real: 607582400000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -811,8 +736,6 @@ TEST[DATE|TIME]    amountIn:            0.6075824
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 14304289.8 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -820,16 +743,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14310071.69 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14310071 Tx: 69 Asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
+TEST[DATE|TIME] ~~~ Leaving: 14310071.69 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14310071: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14310071 statements: 1 claimed: 159377450000000000 real: 159377450000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -890,8 +808,6 @@ TEST[DATE|TIME]    amountIn:            0.15937745
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 14310071.69 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -899,16 +815,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14310827.166 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14310827 Tx: 166 Asset: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b
+TEST[DATE|TIME] ~~~ Leaving: 14310827.166 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14310827: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b block: 14310827 statements: 1 claimed: 12331841038995 real: 12331841038995
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -969,8 +880,6 @@ TEST[DATE|TIME]    amountIn:            0.000012331841038995
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 14310827.166 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -978,16 +887,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14316149.98 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14316149 Tx: 98 Asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
+TEST[DATE|TIME] ~~~ Leaving: 14316149.98 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14316149: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14316149 statements: 1 claimed: 73922340000000000 real: 73922340000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -1048,8 +952,6 @@ TEST[DATE|TIME]    amountIn:            0.07392234
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 14316149.98 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -1057,16 +959,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14316157.253 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14316157 Tx: 253 Asset: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b
+TEST[DATE|TIME] ~~~ Leaving: 14316157.253 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14316157: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b block: 14316157 statements: 1 claimed: 4864922872613 real: 4864922872613
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -1127,8 +1024,6 @@ TEST[DATE|TIME]    amountIn:            0.000004864922872613
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 14316157.253 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -1136,16 +1031,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14322020.266 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14322020 Tx: 266 Asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
+TEST[DATE|TIME] ~~~ Leaving: 14322020.266 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14322020: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14322020 statements: 1 claimed: 181860850000000000 real: 181860850000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -1206,8 +1096,6 @@ TEST[DATE|TIME]    amountIn:            0.18186085
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 14322020.266 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -1215,16 +1103,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14322028.199 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14322028 Tx: 199 Asset: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b
+TEST[DATE|TIME] ~~~ Leaving: 14322028.199 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14322028: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b block: 14322028 statements: 1 claimed: 6701343553053 real: 6701343553053
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -1285,8 +1168,6 @@ TEST[DATE|TIME]    amountIn:            0.000006701343553053
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 14322028.199 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -1294,16 +1175,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14323108.93 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14323108 Tx: 93 Asset: 0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce
+TEST[DATE|TIME] ~~~ Leaving: 14323108.93 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14323108: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce block: 14323108 statements: 1 claimed: 5379613000000000000000000000 real: 5379613000000000000000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -1364,8 +1240,6 @@ TEST[DATE|TIME]    amountIn:            5379613000
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 14323108.93 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -1373,16 +1247,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14341057.158 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14341057 Tx: 158 Asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e
+TEST[DATE|TIME] ~~~ Leaving: 14341057.158 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14341057: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14341057 statements: 1 claimed: 441026650000000000 real: 441026650000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -1443,8 +1312,6 @@ TEST[DATE|TIME]    amountIn:            0.44102665
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 14341057.158 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -1452,16 +1319,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 14341533.111 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 14341533 Tx: 111 Asset: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b
+TEST[DATE|TIME] ~~~ Leaving: 14341533.111 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 14341533: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b block: 14341533 statements: 1 claimed: 24372280012899 real: 24372280012899
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -1522,8 +1384,6 @@ TEST[DATE|TIME]    amountIn:            0.000024372280012899
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 14341533.111 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 ----

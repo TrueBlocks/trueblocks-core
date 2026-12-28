@@ -13,15 +13,13 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 10277780.88 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 2 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing ETH transfer
-TEST[DATE|TIME] Converted ETH transfer to statement
-TEST[DATE|TIME] Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x04fe1f0c597fbc65700f4fba6f87501edc20e665
-TEST[DATE|TIME] XXX =============[ top-level ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 10277780 Tx: 88 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] Holding token statement for asset: 0xdac17f958d2ee523a2206206994597c13d831ec7
+TEST[DATE|TIME] ~~~ Leaving: 10277780.88 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 10277780: 2 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 10277780 statements: 1 claimed: -1048360000000000 real: -1048360000000000
+TEST[DATE|TIME] Group: 0xdac17f958d2ee523a2206206994597c13d831ec7 block: 10277780 statements: 1 claimed: -381000000 real: -381000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -65,16 +63,6 @@ TEST[DATE|TIME]    gasOut:              0.00104836
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Top-level statement is material and reconciled - appending
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0xdac17f958d2ee523a2206206994597c13d831ec7
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 10277780 Tx: 88 Asset: 0xdac17f958d2ee523a2206206994597c13d831ec7
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xdac17f958d2ee523a2206206994597c13d831ec7 (USDT) 
 TEST[DATE|TIME] =========================================================
@@ -105,8 +93,6 @@ TEST[DATE|TIME]    amountOut:           0.000000000381
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 10277780.88 ~~~
 TEST[DATE|TIME] ------------------------------------ 2 statements generated.
 TEST[DATE|TIME] 
 blockNumber	transactionIndex	logIndex	transactionHash	timestamp	date	asset	assetName	symbol	decimals	spotPrice	priceSource	accountedFor	accountedForName	sender	senderName	recipient	recipientName	begBal	amountNet	endBal	reconciled	totalIn	amountIn	internalIn	correctBegBalIn	correctAmountIn	correctEndBalIn	selfDestructIn	minerBaseRewardIn	minerNephewRewardIn	minerTxFeeIn	minerUncleRewardIn	prefundIn	withdrawalIn	totalOut	amountOut	internalOut	correctBegBalOut	correctAmountOut	correctEndBalOut	selfDestructOut	gasOut	blobGasOut	begBalDiff	endBalDiff	endBalCalc	correctingReasons

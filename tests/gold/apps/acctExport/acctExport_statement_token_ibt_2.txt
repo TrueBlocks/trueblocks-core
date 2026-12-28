@@ -18,15 +18,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 12704456.92 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing ETH transfer
-TEST[DATE|TIME] Converted ETH transfer to statement
-TEST[DATE|TIME] Using trace-based ETH transfer
-TEST[DATE|TIME] XXX =============[ traces ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 12704456 Tx: 92 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding ETH statement from traces
+TEST[DATE|TIME] ~~~ Leaving: 12704456.92 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 12704456: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12704456 statements: 1 claimed: 9500000000000000 real: 9500000000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -70,9 +66,6 @@ TEST[DATE|TIME]    internalIn:          0.0095
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Trace-based statement is material - appending. reconciled: true
-TEST[DATE|TIME] No log transfers to process
-TEST[DATE|TIME] ~~~ Leaving: 12704456.92 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -80,16 +73,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 12704710.143 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 12704710 Tx: 143 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] ~~~ Leaving: 12704710.143 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 12704710: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12704710 statements: 1 claimed: 4750000000000000000 real: 4750000000000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -120,8 +108,6 @@ TEST[DATE|TIME]    amountIn:            4.75
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 12704710.143 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -129,16 +115,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 12704812.11 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 12704812 Tx: 11 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] ~~~ Leaving: 12704812.11 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 12704812: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12704812 statements: 1 claimed: 5000000000000000000 real: 5000000000000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -169,8 +150,6 @@ TEST[DATE|TIME]    amountIn:            5
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 12704812.11 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -178,16 +157,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 12705275.212 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 12705275 Tx: 212 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] ~~~ Leaving: 12705275.212 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 12705275: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12705275 statements: 1 claimed: 3800000000000000000 real: 3800000000000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -218,8 +192,6 @@ TEST[DATE|TIME]    amountIn:            3.8
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 12705275.212 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -227,15 +199,56 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 12705892.117 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 45 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing ETH transfer
-TEST[DATE|TIME] Converted ETH transfer to statement
-TEST[DATE|TIME] Using trace-based ETH transfer
-TEST[DATE|TIME] XXX =============[ traces ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding ETH statement from traces
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] ~~~ Leaving: 12705892.117 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 12705892: 45 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12705892 statements: 1 claimed: -11780085000000000 real: -11780085000000000
+TEST[DATE|TIME] Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12705892 statements: 44 claimed: -88000000000000000000 real: -88000000000000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -279,15 +292,6 @@ TEST[DATE|TIME]    gasOut:              0.011780085
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Trace-based statement is material - appending. reconciled: true
-TEST[DATE|TIME] Processing 44 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 3: First statement in block with more
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -318,13 +322,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -355,13 +352,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -392,13 +382,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -429,13 +412,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -466,13 +442,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -503,13 +472,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -540,13 +502,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -577,13 +532,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -614,13 +562,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -651,13 +592,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -688,13 +622,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -725,13 +652,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -762,13 +682,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -799,13 +712,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -836,13 +742,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -873,13 +772,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -910,13 +802,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -947,13 +832,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -984,13 +862,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1021,13 +892,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1058,13 +922,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1095,13 +952,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1132,13 +982,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1169,13 +1012,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1206,13 +1042,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1243,13 +1072,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1280,13 +1102,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1317,13 +1132,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1354,13 +1162,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1391,13 +1192,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1428,13 +1222,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1465,13 +1252,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1502,13 +1282,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1539,13 +1312,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1576,13 +1342,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1613,13 +1372,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1650,13 +1402,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1687,13 +1432,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1724,13 +1462,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1761,13 +1492,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1798,13 +1522,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1835,13 +1552,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 2: Middle statement in block
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1872,14 +1582,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 4: Last statement in block with prior
-TEST[DATE|TIME] XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================
@@ -1910,8 +1612,6 @@ TEST[DATE|TIME]    amountOut:           2
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 12705892.117 ~~~
 TEST[DATE|TIME] ------------------------------------ 45 statements generated.
 TEST[DATE|TIME] 
 ----

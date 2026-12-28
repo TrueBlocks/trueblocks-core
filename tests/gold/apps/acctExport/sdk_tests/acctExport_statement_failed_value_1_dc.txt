@@ -1,0 +1,27 @@
+export?addrs=trueblocks.eth&statements&firstBlock=12504638&lastBlock=12504639&decache
+Args: [addrs=trueblocks.eth statements firstBlock=12504638 lastBlock=12504639 decache]
+Opts: {"addrs":["trueblocks.eth"],"statements":true,"firstBlock":12504638,"lastBlock":12504639,"decache":true}
+Addrs:  [0xf503017d7baf7fbc0fff7492b751025c6a78179b]
+Statements:  true
+FirstBlock:  12504638
+LastBlock:  12504639
+Decache:  true
+Caps:  cache,decache,ether
+Format:  json
+{
+  "data": [
+    {
+      "msg": "Cache items for 0xf503017d7baf7fbc0fff7492b751025c6a78179b in blocks 12504638 to 12504639 were removed."
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

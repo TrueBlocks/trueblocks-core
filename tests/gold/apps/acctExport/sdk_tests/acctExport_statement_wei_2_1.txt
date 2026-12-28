@@ -31,15 +31,11 @@ Format:  json
 ~~~ Entering: 1.99999 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 1 Tx: 99999 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 1.99999 ~~~
+
+~~~ Settling block 1: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 1 statements: 1 claimed: 5000000000000000000 real: 5000000000000000000
 Block 1 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               0 0 ( true )
@@ -67,9 +63,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 1.99999 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -77,15 +70,11 @@ No log transfers to process
 ~~~ Entering: 5.99999 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 5 Tx: 99999 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 5.99999 ~~~
+
+~~~ Settling block 5: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 5 statements: 1 claimed: 5000000000000000000 real: 5000000000000000000
 Block 5 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               1 99999 ( true )
@@ -113,9 +102,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 5.99999 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -123,15 +109,11 @@ No log transfers to process
 ~~~ Entering: 56.99998 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 56 Tx: 99998 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 56.99998 ~~~
+
+~~~ Settling block 56: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 56 statements: 1 claimed: 3750000000000000000 real: 3750000000000000000
 Block 56 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               5 99999 ( true )
@@ -159,9 +141,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 56.99998 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -169,15 +148,11 @@ No log transfers to process
 ~~~ Entering: 235.99999 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 235 Tx: 99999 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 235.99999 ~~~
+
+~~~ Settling block 235: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 235 statements: 1 claimed: 5000000000000000000 real: 5000000000000000000
 Block 235 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               56 99998 ( true )
@@ -205,9 +180,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 235.99999 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -215,15 +187,11 @@ No log transfers to process
 ~~~ Entering: 247.99998 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 247 Tx: 99998 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 247.99998 ~~~
+
+~~~ Settling block 247: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 247 statements: 1 claimed: 3125000000000000000 real: 3125000000000000000
 Block 247 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               235 99999 ( true )
@@ -251,9 +219,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 247.99998 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -261,15 +226,11 @@ No log transfers to process
 ~~~ Entering: 348.99999 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 348 Tx: 99999 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 348.99999 ~~~
+
+~~~ Settling block 348: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 348 statements: 1 claimed: 5000000000000000000 real: 5000000000000000000
 Block 348 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               247 99998 ( true )
@@ -297,9 +258,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 348.99999 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -307,15 +265,11 @@ No log transfers to process
 ~~~ Entering: 500.99998 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 500 Tx: 99998 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 500.99998 ~~~
+
+~~~ Settling block 500: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 500 statements: 1 claimed: 3750000000000000000 real: 3750000000000000000
 Block 500 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               348 99999 ( true )
@@ -343,9 +297,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 500.99998 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -353,15 +304,11 @@ No log transfers to process
 ~~~ Entering: 563.99998 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 563 Tx: 99998 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 563.99998 ~~~
+
+~~~ Settling block 563: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 563 statements: 1 claimed: 3750000000000000000 real: 3750000000000000000
 Block 563 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               500 99998 ( true )
@@ -389,9 +336,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 563.99998 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -399,15 +343,11 @@ No log transfers to process
 ~~~ Entering: 987.99998 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 987 Tx: 99998 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 987.99998 ~~~
+
+~~~ Settling block 987: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 987 statements: 1 claimed: 2500000000000000000 real: 2500000000000000000
 Block 987 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               563 99998 ( true )
@@ -435,9 +375,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 987.99998 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -445,15 +382,11 @@ No log transfers to process
 ~~~ Entering: 1450.99999 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 1450 Tx: 99999 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 1450.99999 ~~~
+
+~~~ Settling block 1450: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 1450 statements: 1 claimed: 5156250000000000000 real: 5156250000000000000
 Block 1450 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               987 99998 ( true )
@@ -482,9 +415,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 1450.99999 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -492,15 +422,11 @@ No log transfers to process
 ~~~ Entering: 1580.99998 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 1580 Tx: 99998 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 1580.99998 ~~~
+
+~~~ Settling block 1580: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 1580 statements: 1 claimed: 3750000000000000000 real: 3750000000000000000
 Block 1580 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               1450 99999 ( true )
@@ -528,9 +454,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 1580.99998 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -538,15 +461,11 @@ No log transfers to process
 ~~~ Entering: 1586.99998 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 1586 Tx: 99998 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 1586.99998 ~~~
+
+~~~ Settling block 1586: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 1586 statements: 1 claimed: 3750000000000000000 real: 3750000000000000000
 Block 1586 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               1580 99998 ( true )
@@ -574,9 +493,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 1586.99998 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -584,15 +500,11 @@ No log transfers to process
 ~~~ Entering: 1861.99999 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 1861 Tx: 99999 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 1861.99999 ~~~
+
+~~~ Settling block 1861: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 1861 statements: 1 claimed: 5000000000000000000 real: 5000000000000000000
 Block 1861 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               1586 99998 ( true )
@@ -620,9 +532,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 1861.99999 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -630,15 +539,11 @@ No log transfers to process
 ~~~ Entering: 1912.99998 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 1912 Tx: 99998 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 1912.99998 ~~~
+
+~~~ Settling block 1912: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 1912 statements: 1 claimed: 3750000000000000000 real: 3750000000000000000
 Block 1912 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               1861 99999 ( true )
@@ -666,9 +571,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 1912.99998 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -676,15 +578,11 @@ No log transfers to process
 ~~~ Entering: 2057.99999 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 2057 Tx: 99999 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 2057.99999 ~~~
+
+~~~ Settling block 2057: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 2057 statements: 1 claimed: 5000000000000000000 real: 5000000000000000000
 Block 2057 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               1912 99998 ( true )
@@ -712,9 +610,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 2057.99999 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -722,15 +617,11 @@ No log transfers to process
 ~~~ Entering: 2256.99999 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 2256 Tx: 99999 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 2256.99999 ~~~
+
+~~~ Settling block 2256: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 2256 statements: 1 claimed: 5000000000000000000 real: 5000000000000000000
 Block 2256 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               2057 99999 ( true )
@@ -758,9 +649,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 2256.99999 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -768,15 +656,11 @@ No log transfers to process
 ~~~ Entering: 2392.99999 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 2392 Tx: 99999 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 2392.99999 ~~~
+
+~~~ Settling block 2392: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 2392 statements: 1 claimed: 5156250000000000000 real: 5156250000000000000
 Block 2392 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               2256 99999 ( true )
@@ -805,9 +689,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 2392.99999 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -815,15 +696,11 @@ No log transfers to process
 ~~~ Entering: 2516.99998 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 2516 Tx: 99998 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 2516.99998 ~~~
+
+~~~ Settling block 2516: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 2516 statements: 1 claimed: 3750000000000000000 real: 3750000000000000000
 Block 2516 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               2392 99999 ( true )
@@ -851,9 +728,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 2516.99998 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -861,15 +735,11 @@ No log transfers to process
 ~~~ Entering: 3962.99998 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 3962 Tx: 99998 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 3962.99998 ~~~
+
+~~~ Settling block 3962: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 3962 statements: 1 claimed: 3750000000000000000 real: 3750000000000000000
 Block 3962 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               2516 99998 ( true )
@@ -897,9 +767,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 3962.99998 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -907,15 +774,11 @@ No log transfers to process
 ~~~ Entering: 4256.99998 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x05a56e2d52c817161883f50c441c3228cfe54d9f
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 4256 Tx: 99998 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 4256.99998 ~~~
+
+~~~ Settling block 4256: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 4256 statements: 1 claimed: 3750000000000000000 real: 3750000000000000000
 Block 4256 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               3962 99998 ( true )
@@ -943,9 +806,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 4256.99998 ~~~
 ------------------------------------ 1 statements generated.
 
 {

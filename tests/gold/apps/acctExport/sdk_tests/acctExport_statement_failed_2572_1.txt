@@ -33,9 +33,9 @@ Format:  json
 ~~~ Entering: 10277683.200 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 10277683.200 ~~~
+
+~~~ Settling block 10277683: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -43,9 +43,9 @@ No log transfers to process
 ~~~ Entering: 10277711.64 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 10277711.64 ~~~
+
+~~~ Settling block 10277711: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -53,9 +53,9 @@ No log transfers to process
 ~~~ Entering: 10277776.94 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 10277776.94 ~~~
+
+~~~ Settling block 10277776: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -63,9 +63,9 @@ No log transfers to process
 ~~~ Entering: 10277780.102 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 10277780.102 ~~~
+
+~~~ Settling block 10277780: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -73,9 +73,9 @@ No log transfers to process
 ~~~ Entering: 10367593.194 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 10367593.194 ~~~
+
+~~~ Settling block 10367593: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -83,9 +83,9 @@ No log transfers to process
 ~~~ Entering: 10367608.23 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 10367608.23 ~~~
+
+~~~ Settling block 10367608: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -93,9 +93,9 @@ No log transfers to process
 ~~~ Entering: 10958509.72 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 10958509.72 ~~~
+
+~~~ Settling block 10958509: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -103,9 +103,9 @@ No log transfers to process
 ~~~ Entering: 10958518.77 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 10958518.77 ~~~
+
+~~~ Settling block 10958518: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -113,9 +113,9 @@ No log transfers to process
 ~~~ Entering: 10972535.102 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 10972535.102 ~~~
+
+~~~ Settling block 10972535: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -123,9 +123,9 @@ No log transfers to process
 ~~~ Entering: 10972735.84 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 10972735.84 ~~~
+
+~~~ Settling block 10972735: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -133,9 +133,9 @@ No log transfers to process
 ~~~ Entering: 11472274.222 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 11472274.222 ~~~
+
+~~~ Settling block 11472274: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -143,9 +143,9 @@ No log transfers to process
 ~~~ Entering: 11947926.77 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 11947926.77 ~~~
+
+~~~ Settling block 11947926: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -153,9 +153,9 @@ No log transfers to process
 ~~~ Entering: 12110203.88 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 12110203.88 ~~~
+
+~~~ Settling block 12110203: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -163,9 +163,9 @@ No log transfers to process
 ~~~ Entering: 12517694.73 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 12517694.73 ~~~
+
+~~~ Settling block 12517694: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -173,9 +173,9 @@ No log transfers to process
 ~~~ Entering: 12655959.195 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 12655959.195 ~~~
+
+~~~ Settling block 12655959: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -183,9 +183,9 @@ No log transfers to process
 ~~~ Entering: 12697277.188 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 12697277.188 ~~~
+
+~~~ Settling block 12697277: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -193,9 +193,9 @@ No log transfers to process
 ~~~ Entering: 12697303.99 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 12697303.99 ~~~
+
+~~~ Settling block 12697303: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -203,9 +203,9 @@ No log transfers to process
 ~~~ Entering: 12697322.281 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 12697322.281 ~~~
+
+~~~ Settling block 12697322: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -213,9 +213,9 @@ No log transfers to process
 ~~~ Entering: 12697324.88 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 12697324.88 ~~~
+
+~~~ Settling block 12697324: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -223,9 +223,9 @@ No log transfers to process
 ~~~ Entering: 13193257.227 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 13193257.227 ~~~
+
+~~~ Settling block 13193257: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 0: 13269886 45
@@ -247,9 +247,9 @@ No log transfers to process
 ~~~ Entering: 13269886.45 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 13269886.45 ~~~
+
+~~~ Settling block 13269886: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -257,9 +257,9 @@ No log transfers to process
 ~~~ Entering: 13269900.177 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 13269900.177 ~~~
+
+~~~ Settling block 13269900: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -267,9 +267,9 @@ No log transfers to process
 ~~~ Entering: 13269973.178 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 13269973.178 ~~~
+
+~~~ Settling block 13269973: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -277,9 +277,9 @@ No log transfers to process
 ~~~ Entering: 13772984.129 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 13772984.129 ~~~
+
+~~~ Settling block 13772984: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -287,9 +287,9 @@ No log transfers to process
 ~~~ Entering: 14359849.140 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 14359849.140 ~~~
+
+~~~ Settling block 14359849: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -297,9 +297,9 @@ No log transfers to process
 ~~~ Entering: 14359857.202 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 14359857.202 ~~~
+
+~~~ Settling block 14359857: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -307,9 +307,9 @@ No log transfers to process
 ~~~ Entering: 14359877.153 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 14359877.153 ~~~
+
+~~~ Settling block 14359877: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -317,9 +317,9 @@ No log transfers to process
 ~~~ Entering: 14360325.141 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 14360325.141 ~~~
+
+~~~ Settling block 14360325: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -327,9 +327,9 @@ No log transfers to process
 ~~~ Entering: 14360361.80 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 14360361.80 ~~~
+
+~~~ Settling block 14360361: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -337,9 +337,9 @@ No log transfers to process
 ~~~ Entering: 14366254.17 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 14366254.17 ~~~
+
+~~~ Settling block 14366254: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -347,19 +347,15 @@ No log transfers to process
 ~~~ Entering: 14436713.58 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 14436713.58 ~~~
------------------------------------- 0 statements generated.
-
 
 ------------------------------------
 ~~~ Entering: 14436713.59 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 14436713.59 ~~~
+
+~~~ Settling block 14436713: 0 statements in 2 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -367,9 +363,9 @@ No log transfers to process
 ~~~ Entering: 14469880.33 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 14469880.33 ~~~
+
+~~~ Settling block 14469880: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -377,16 +373,11 @@ No log transfers to process
 ~~~ Entering: 15549162.83 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0xf5b2c59f6db42ffcdfc1625999c81fdf17953384
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 15549162 Tx: 83 Asset: 0xf5b2c59f6db42ffcdfc1625999c81fdf17953384
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0xf5b2c59f6db42ffcdfc1625999c81fdf17953384
+~~~ Leaving: 15549162.83 ~~~
+
+~~~ Settling block 15549162: 1 statements in 1 transactions ~~~
+Group: 0xf5b2c59f6db42ffcdfc1625999c81fdf17953384 block: 15549162 statements: 1 claimed: 2017000000000000000000 real: 0
 A possible nullTransfer
   nLogs:             1000
     lotsOfLogs:      --> true
@@ -442,8 +433,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 15549162.83 ~~~
 ------------------------------------ 1 statements generated.
 
 {

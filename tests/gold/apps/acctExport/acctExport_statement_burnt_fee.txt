@@ -12,15 +12,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 17303931.99999 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing ETH transfer
-TEST[DATE|TIME] Converted ETH transfer to statement
-TEST[DATE|TIME] Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63
-TEST[DATE|TIME] XXX =============[ top-level ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 17303931 Tx: 99999 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] ~~~ Leaving: 17303931.99999 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 17303931: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 17303931 statements: 1 claimed: 19123504406978716 real: 19123504406978716
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -64,9 +60,6 @@ TEST[DATE|TIME]    minerTxFeeIn:        0.019123504406978716
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Top-level statement is material and reconciled - appending
-TEST[DATE|TIME] No log transfers to process
-TEST[DATE|TIME] ~~~ Leaving: 17303931.99999 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 {

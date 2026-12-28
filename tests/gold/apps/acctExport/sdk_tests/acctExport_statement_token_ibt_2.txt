@@ -18,15 +18,11 @@ Format:  json
 ~~~ Entering: 12704456.92 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Using trace-based ETH transfer
-XXX =============[ traces ]======================
-XXX Case 1: Only statement in block
-XXX Block: 12704456 Tx: 92 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from traces
+~~~ Leaving: 12704456.92 ~~~
+
+~~~ Settling block 12704456: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12704456 statements: 1 claimed: 9500000000000000 real: 9500000000000000
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 =========================================================
@@ -70,9 +66,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Trace-based statement is material - appending. reconciled: true
-No log transfers to process
-~~~ Leaving: 12704456.92 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -80,16 +73,11 @@ No log transfers to process
 ~~~ Entering: 12704710.143 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 12704710 Tx: 143 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 12704710.143 ~~~
+
+~~~ Settling block 12704710: 1 statements in 1 transactions ~~~
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12704710 statements: 1 claimed: 4750000000000000000 real: 4750000000000000000
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -120,8 +108,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 12704710.143 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -129,16 +115,11 @@ Log statement is material - appending. reconciled: true
 ~~~ Entering: 12704812.11 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 12704812 Tx: 11 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 12704812.11 ~~~
+
+~~~ Settling block 12704812: 1 statements in 1 transactions ~~~
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12704812 statements: 1 claimed: 5000000000000000000 real: 5000000000000000000
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -169,8 +150,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 12704812.11 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -178,16 +157,11 @@ Log statement is material - appending. reconciled: true
 ~~~ Entering: 12705275.212 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 12705275 Tx: 212 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 12705275.212 ~~~
+
+~~~ Settling block 12705275: 1 statements in 1 transactions ~~~
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12705275 statements: 1 claimed: 3800000000000000000 real: 3800000000000000000
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -218,8 +192,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 12705275.212 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -227,15 +199,56 @@ Log statement is material - appending. reconciled: true
 ~~~ Entering: 12705892.117 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 45 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Using trace-based ETH transfer
-XXX =============[ traces ]======================
-XXX Case 1: Only statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from traces
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 12705892.117 ~~~
+
+~~~ Settling block 12705892: 45 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12705892 statements: 1 claimed: -11780085000000000 real: -11780085000000000
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12705892 statements: 44 claimed: -88000000000000000000 real: -88000000000000000000
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 =========================================================
@@ -279,15 +292,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Trace-based statement is material - appending. reconciled: true
-Processing 44 log transfers
-Set BegSentinel for first log transfer
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 3: First statement in block with more
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: true, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -318,13 +322,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -355,13 +352,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -392,13 +382,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -429,13 +412,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -466,13 +442,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -503,13 +472,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -540,13 +502,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -577,13 +532,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -614,13 +562,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -651,13 +592,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -688,13 +622,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -725,13 +652,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -762,13 +682,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -799,13 +712,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -836,13 +742,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -873,13 +772,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -910,13 +802,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -947,13 +832,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -984,13 +862,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1021,13 +892,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1058,13 +922,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1095,13 +952,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1132,13 +982,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1169,13 +1012,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1206,13 +1042,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1243,13 +1072,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1280,13 +1102,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1317,13 +1132,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1354,13 +1162,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1391,13 +1192,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1428,13 +1222,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1465,13 +1252,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1502,13 +1282,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1539,13 +1312,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1576,13 +1342,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1613,13 +1372,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1650,13 +1402,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1687,13 +1432,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1724,13 +1462,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1761,13 +1492,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1798,13 +1522,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1835,13 +1552,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 2: Middle statement in block
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: false
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1872,14 +1582,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 4: Last statement in block with prior
-XXX Block: 12705892 Tx: 117 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: true
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -1910,8 +1612,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 12705892.117 ~~~
 ------------------------------------ 45 statements generated.
 
 {

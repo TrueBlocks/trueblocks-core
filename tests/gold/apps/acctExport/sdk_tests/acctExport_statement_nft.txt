@@ -17,16 +17,11 @@ The --accounting option is deprecated. Please use --statements instead.
 ~~~ Entering: 8876232.84 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0xd53b50a6213ee7ff2fcc41a7cf69d22ded0a43b3
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8876232 Tx: 84 Asset: 0xd53b50a6213ee7ff2fcc41a7cf69d22ded0a43b3
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0xd53b50a6213ee7ff2fcc41a7cf69d22ded0a43b3
+~~~ Leaving: 8876232.84 ~~~
+
+~~~ Settling block 8876232: 1 statements in 1 transactions ~~~
+Group: 0xd53b50a6213ee7ff2fcc41a7cf69d22ded0a43b3 block: 8876232 statements: 1 claimed: 22500000000000000000000 real: 22500000000000000000000
 Block 8876232 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 ===================================================
 Previous:               8876231 0 ( true )
@@ -54,8 +49,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 8876232.84 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -63,9 +56,9 @@ Log statement is material - appending. reconciled: true
 ~~~ Entering: 9000998.70 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 9000998.70 ~~~
+
+~~~ Settling block 9000998: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -73,9 +66,9 @@ No log transfers to process
 ~~~ Entering: 9024185.29 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 9024185.29 ~~~
+
+~~~ Settling block 9024185: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 {

@@ -33,16 +33,11 @@ Format:  json
 ~~~ Entering: 8856476.55 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8856476 Tx: 55 Asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+~~~ Leaving: 8856476.55 ~~~
+
+~~~ Settling block 8856476: 1 statements in 1 transactions ~~~
+Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 8856476 statements: 1 claimed: 1000000000000000000 real: 1000000000000000000
 =========================================================
 ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
 =========================================================
@@ -73,8 +68,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 8856476.55 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -82,16 +75,11 @@ Log statement is material - appending. reconciled: true
 ~~~ Entering: 8856511.161 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8856511 Tx: 161 Asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+~~~ Leaving: 8856511.161 ~~~
+
+~~~ Settling block 8856511: 1 statements in 1 transactions ~~~
+Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 8856511 statements: 1 claimed: 4999000000000000000000 real: 4999000000000000000000
 =========================================================
 ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
 =========================================================
@@ -122,8 +110,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 8856511.161 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -131,16 +117,11 @@ Log statement is material - appending. reconciled: true
 ~~~ Entering: 8860434.21 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8860434 Tx: 21 Asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+~~~ Leaving: 8860434.21 ~~~
+
+~~~ Settling block 8860434: 1 statements in 1 transactions ~~~
+Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 8860434 statements: 1 claimed: 2500000000000000000000 real: 2500000000000000000000
 =========================================================
 ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
 =========================================================
@@ -171,8 +152,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 8860434.21 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -180,15 +159,11 @@ Log statement is material - appending. reconciled: true
 ~~~ Entering: 8860511.47 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0xf503017d7baf7fbc0fff7492b751025c6a78179b
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8860511 Tx: 47 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 8860511.47 ~~~
+
+~~~ Settling block 8860511: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 8860511 statements: 1 claimed: -45985000000000 real: -45985000000000
 Block 8860511 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -228,9 +203,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 8860511.47 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -238,15 +210,13 @@ No log transfers to process
 ~~~ Entering: 8860513.85 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 2 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0xf503017d7baf7fbc0fff7492b751025c6a78179b
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8860513 Tx: 85 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+~~~ Leaving: 8860513.85 ~~~
+
+~~~ Settling block 8860513: 2 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 8860513 statements: 1 claimed: -34017000000000 real: -34017000000000
+Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 8860513 statements: 1 claimed: -500000000000000000000 real: -500000000000000000000
 Block 8860513 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -286,16 +256,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8860513 Tx: 85 Asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
 =========================================================
@@ -326,8 +286,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 8860513.85 ~~~
 ------------------------------------ 2 statements generated.
 
 
@@ -335,15 +293,11 @@ Log statement is material - appending. reconciled: true
 ~~~ Entering: 8860529.145 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0xf503017d7baf7fbc0fff7492b751025c6a78179b
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8860529 Tx: 145 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 8860529.145 ~~~
+
+~~~ Settling block 8860529: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 8860529 statements: 1 claimed: -46049000000000 real: -46049000000000
 Block 8860529 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -383,9 +337,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 8860529.145 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -393,15 +344,13 @@ No log transfers to process
 ~~~ Entering: 8860531.152 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 2 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0xf503017d7baf7fbc0fff7492b751025c6a78179b
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8860531 Tx: 152 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+~~~ Leaving: 8860531.152 ~~~
+
+~~~ Settling block 8860531: 2 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 8860531 statements: 1 claimed: -24541000000000 real: -24541000000000
+Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 8860531 statements: 1 claimed: -7000000000000000000000 real: -7000000000000000000000
 Block 8860531 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -441,16 +390,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8860531 Tx: 152 Asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
 =========================================================
@@ -481,8 +420,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 8860531.152 ~~~
 ------------------------------------ 2 statements generated.
 
 
@@ -490,15 +427,11 @@ Log statement is material - appending. reconciled: true
 ~~~ Entering: 8867898.28 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0xf503017d7baf7fbc0fff7492b751025c6a78179b
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8867898 Tx: 28 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 8867898.28 ~~~
+
+~~~ Settling block 8867898: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 8867898 statements: 1 claimed: -105208000000000 real: -105208000000000
 Block 8867898 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -538,9 +471,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 8867898.28 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -548,9 +478,9 @@ No log transfers to process
 ~~~ Entering: 8875684.148 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 8875684.148 ~~~
+
+~~~ Settling block 8875684: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -558,9 +488,9 @@ No log transfers to process
 ~~~ Entering: 8876232.84 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 8876232.84 ~~~
+
+~~~ Settling block 8876232: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -568,9 +498,9 @@ No log transfers to process
 ~~~ Entering: 9000998.70 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 9000998.70 ~~~
+
+~~~ Settling block 9000998: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -578,9 +508,9 @@ No log transfers to process
 ~~~ Entering: 9024185.29 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 9024185.29 ~~~
+
+~~~ Settling block 9024185: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -588,9 +518,9 @@ No log transfers to process
 ~~~ Entering: 9024196.41 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 9024196.41 ~~~
+
+~~~ Settling block 9024196: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -598,15 +528,11 @@ No log transfers to process
 ~~~ Entering: 9024350.73 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0xf503017d7baf7fbc0fff7492b751025c6a78179b
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 9024350 Tx: 73 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 9024350.73 ~~~
+
+~~~ Settling block 9024350: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 9024350 statements: 1 claimed: 15000000000000000 real: 15000000000000000
 Block 9024350 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -646,9 +572,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 9024350.73 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -656,15 +579,11 @@ No log transfers to process
 ~~~ Entering: 9046970.71 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0xf503017d7baf7fbc0fff7492b751025c6a78179b
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 9046970 Tx: 71 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 9046970.71 ~~~
+
+~~~ Settling block 9046970: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 9046970 statements: 1 claimed: -25799130000000000 real: -25799130000000000
 Block 9046970 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -704,9 +623,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 9046970.71 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -714,9 +630,9 @@ No log transfers to process
 ~~~ Entering: 9061086.159 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 9061086.159 ~~~
+
+~~~ Settling block 9061086: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -724,9 +640,9 @@ No log transfers to process
 ~~~ Entering: 9066048.62 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 9066048.62 ~~~
+
+~~~ Settling block 9066048: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -734,9 +650,9 @@ No log transfers to process
 ~~~ Entering: 9136971.32 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 9136971.32 ~~~
+
+~~~ Settling block 9136971: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -744,9 +660,9 @@ No log transfers to process
 ~~~ Entering: 9193234.2 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 9193234.2 ~~~
+
+~~~ Settling block 9193234: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -754,15 +670,11 @@ No log transfers to process
 ~~~ Entering: 9193753.147 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0xf503017d7baf7fbc0fff7492b751025c6a78179b
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 9193753 Tx: 147 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 9193753.147 ~~~
+
+~~~ Settling block 9193753: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 9193753 statements: 1 claimed: -467946000000000 real: -467946000000000
 Block 9193753 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -802,9 +714,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 9193753.147 ~~~
 ------------------------------------ 1 statements generated.
 
 0: 9193777 226
@@ -815,15 +724,11 @@ No log transfers to process
 ~~~ Entering: 9193777.226 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0xf503017d7baf7fbc0fff7492b751025c6a78179b
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 9193777 Tx: 226 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 9193777.226 ~~~
+
+~~~ Settling block 9193777: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 9193777 statements: 1 claimed: -416144000000000 real: -416144000000000
 Block 9193777 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -863,9 +768,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 9193777.226 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -873,15 +775,11 @@ No log transfers to process
 ~~~ Entering: 9193806.80 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0xf503017d7baf7fbc0fff7492b751025c6a78179b
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 9193806 Tx: 80 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 9193806.80 ~~~
+
+~~~ Settling block 9193806: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 9193806 statements: 1 claimed: -385209000000000 real: -385209000000000
 Block 9193806 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -921,9 +819,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 9193806.80 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -931,15 +826,11 @@ No log transfers to process
 ~~~ Entering: 9193814.38 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0xf503017d7baf7fbc0fff7492b751025c6a78179b
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 9193814 Tx: 38 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 9193814.38 ~~~
+
+~~~ Settling block 9193814: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 9193814 statements: 1 claimed: -416240000000000 real: -416240000000000
 Block 9193814 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -979,9 +870,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 9193814.38 ~~~
 ------------------------------------ 1 statements generated.
 
 {

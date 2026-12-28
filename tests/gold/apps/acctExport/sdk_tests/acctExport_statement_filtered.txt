@@ -16,16 +16,11 @@ Format:  json
 ~~~ Entering: 8860513.85 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8860513 Tx: 85 Asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+~~~ Leaving: 8860513.85 ~~~
+
+~~~ Settling block 8860513: 1 statements in 1 transactions ~~~
+Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 8860513 statements: 1 claimed: -500000000000000000000 real: -500000000000000000000
 =========================================================
 ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
 =========================================================
@@ -56,8 +51,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 8860513.85 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -65,9 +58,9 @@ Log statement is material - appending. reconciled: true
 ~~~ Entering: 8860529.145 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 8860529.145 ~~~
+
+~~~ Settling block 8860529: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -75,16 +68,11 @@ No log transfers to process
 ~~~ Entering: 8860531.152 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8860531 Tx: 152 Asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+~~~ Leaving: 8860531.152 ~~~
+
+~~~ Settling block 8860531: 1 statements in 1 transactions ~~~
+Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 8860531 statements: 1 claimed: -7000000000000000000000 real: -7000000000000000000000
 =========================================================
 ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
 =========================================================
@@ -115,8 +103,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 8860531.152 ~~~
 ------------------------------------ 1 statements generated.
 
 {

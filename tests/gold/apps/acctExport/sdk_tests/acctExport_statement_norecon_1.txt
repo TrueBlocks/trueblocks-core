@@ -16,16 +16,11 @@ Format:  json
 ~~~ Entering: 9278039.26 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 9278039 Tx: 26 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 9278039.26 ~~~
+
+~~~ Settling block 9278039: 1 statements in 1 transactions ~~~
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 9278039 statements: 1 claimed: 1000000000000000000 real: 1000000000000000000
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -56,8 +51,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 9278039.26 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -65,9 +58,9 @@ Log statement is material - appending. reconciled: true
 ~~~ Entering: 9279447.73 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 9279447.73 ~~~
+
+~~~ Settling block 9279447: 0 statements in 1 transactions ~~~
 ------------------------------------ 0 statements generated.
 
 
@@ -75,15 +68,12 @@ No log transfers to process
 ~~~ Entering: 9279453.208 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 2 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 2 log transfers
-Set BegSentinel for first log transfer
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 3: First statement in block with more
-XXX Block: 9279453 Tx: 208 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: true, LastInBlock: false
-XXX ================================================
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 9279453.208 ~~~
+
+~~~ Settling block 9279453: 2 statements in 1 transactions ~~~
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 9279453 statements: 2 claimed: -1000000000000000000 real: -1000000000000000000
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -114,14 +104,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX =============[ token ]======================
-XXX Case 4: Last statement in block with prior
-XXX Block: 9279453 Tx: 208 Asset: 0x6b175474e89094c44da98b954eedeac495271d0f
-XXX FirstInBlock: false, LastInBlock: true
-XXX ================================================
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 =========================================================
@@ -152,8 +134,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 9279453.208 ~~~
 ------------------------------------ 2 statements generated.
 
 {

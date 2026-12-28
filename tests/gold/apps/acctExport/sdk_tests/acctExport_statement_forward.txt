@@ -20,15 +20,11 @@ Format:  json
 ~~~ Entering: 8769019.124 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Using trace-based ETH transfer
-XXX =============[ traces ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8769019 Tx: 124 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from traces
+~~~ Leaving: 8769019.124 ~~~
+
+~~~ Settling block 8769019: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 8769019 statements: 1 claimed: 25000000000000000 real: 25000000000000000
 Block 8769019 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -68,9 +64,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Trace-based statement is material - appending. reconciled: true
-No log transfers to process
-~~~ Leaving: 8769019.124 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -78,16 +71,11 @@ No log transfers to process
 ~~~ Entering: 8769029.80 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x0ba45a8b5d5575935b8158a88c631e9f9c95a2e5
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8769029 Tx: 80 Asset: 0x0ba45a8b5d5575935b8158a88c631e9f9c95a2e5
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0x0ba45a8b5d5575935b8158a88c631e9f9c95a2e5
+~~~ Leaving: 8769029.80 ~~~
+
+~~~ Settling block 8769029: 1 statements in 1 transactions ~~~
+Group: 0x0ba45a8b5d5575935b8158a88c631e9f9c95a2e5 block: 8769029 statements: 1 claimed: 85000000000000000000 real: 85000000000000000000
 Block 8769029 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 ===================================================
 Previous:               8769019 124 ( true )
@@ -115,8 +103,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 8769029.80 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -124,15 +110,20 @@ Log statement is material - appending. reconciled: true
 ~~~ Entering: 8769052.73 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Using trace-based ETH transfer
-XXX =============[ traces ]======================
-XXX Case 3: First statement in block with more
-XXX Block: 8769052 Tx: 73 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: false
-XXX ================================================
+Holding ETH statement from traces
+~~~ Leaving: 8769052.73 ~~~
+
+------------------------------------
+~~~ Entering: 8769052.74 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 2 unreconciled transfers
+Holding ETH statement from traces
+Holding token statement for asset: 0x0ba45a8b5d5575935b8158a88c631e9f9c95a2e5
+~~~ Leaving: 8769052.74 ~~~
+
+~~~ Settling block 8769052: 3 statements in 2 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 8769052 statements: 2 claimed: -949410000000000 real: -949410000000000
+Group: 0x0ba45a8b5d5575935b8158a88c631e9f9c95a2e5 block: 8769052 statements: 1 claimed: -85000000000000000000 real: -85000000000000000000
 Block 8769052 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -172,25 +163,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Trace-based statement is material - appending. reconciled: true
-No log transfers to process
-~~~ Leaving: 8769052.73 ~~~
------------------------------------- 1 statements generated.
-
-
-------------------------------------
-~~~ Entering: 8769052.74 ~~~
-First pass: Fetching unreconciled transfers
-Fetched 2 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Using trace-based ETH transfer
-XXX =============[ traces ]======================
-XXX Case 4: Last statement in block with prior
-XXX Block: 8769052 Tx: 74 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: false, LastInBlock: true
-XXX ================================================
 Block 8769052 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -230,16 +202,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Trace-based statement is material - appending. reconciled: true
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x0ba45a8b5d5575935b8158a88c631e9f9c95a2e5
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8769052 Tx: 74 Asset: 0x0ba45a8b5d5575935b8158a88c631e9f9c95a2e5
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
 Block 8769052 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 ===================================================
 Previous:               8769052 73 ( false )
@@ -267,34 +229,24 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 8769052.74 ~~~
------------------------------------- 2 statements generated.
+------------------------------------ 3 statements generated.
 
 
 ------------------------------------
 ~~~ Entering: 8769064.130 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
-Second pass: Reconciling transfers
-No log transfers to process
 ~~~ Leaving: 8769064.130 ~~~
------------------------------------- 0 statements generated.
-
 
 ------------------------------------
 ~~~ Entering: 8769064.131 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Using trace-based ETH transfer
-XXX =============[ traces ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8769064 Tx: 131 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from traces
+~~~ Leaving: 8769064.131 ~~~
+
+~~~ Settling block 8769064: 1 statements in 2 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 8769064 statements: 1 claimed: 450562200000000000 real: 450562200000000000
 Block 8769064 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -334,9 +286,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Trace-based statement is material - appending. reconciled: true
-No log transfers to process
-~~~ Leaving: 8769064.131 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -344,15 +293,11 @@ No log transfers to process
 ~~~ Entering: 8769130.51 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Using trace-based ETH transfer
-XXX =============[ traces ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8769130 Tx: 51 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from traces
+~~~ Leaving: 8769130.51 ~~~
+
+~~~ Settling block 8769130: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 8769130 statements: 1 claimed: -100021000000000000 real: -100021000000000000
 Block 8769130 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -393,9 +338,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Trace-based statement is material - appending. reconciled: true
-No log transfers to process
-~~~ Leaving: 8769130.51 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -403,15 +345,11 @@ No log transfers to process
 ~~~ Entering: 8769141.27 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Using trace-based ETH transfer
-XXX =============[ traces ]======================
-XXX Case 1: Only statement in block
-XXX Block: 8769141 Tx: 27 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from traces
+~~~ Leaving: 8769141.27 ~~~
+
+~~~ Settling block 8769141: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 8769141 statements: 1 claimed: -374591790000000000 real: -374591790000000000
 Block 8769141 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
@@ -452,9 +390,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Trace-based statement is material - appending. reconciled: true
-No log transfers to process
-~~~ Leaving: 8769141.27 ~~~
 ------------------------------------ 1 statements generated.
 
 {

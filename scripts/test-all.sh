@@ -18,6 +18,35 @@ if [[ ! -d "${DEST_FOLDER}" ]]; then
 fi
 
 #------------------------------------------------
+# The tests need the repo's names_custom.tab, not the user's own. Set the
+# user's file aside, put the test file in place, and put the user's file
+# back on any exit (success, failure, Control+C, kill). If the backup is
+# already there, an earlier run never restored it: the backup is the user's
+# file, so it is never overwritten.
+CUSTOM_NAMES="${DEST_FOLDER}/names_custom.tab"
+CUSTOM_BACKUP="${DEST_FOLDER}/names_custom.tab.test-all-backup"
+
+restore_custom_names() {
+    if [[ -f "${CUSTOM_BACKUP}" ]]; then
+        mv -f "${CUSTOM_BACKUP}" "${CUSTOM_NAMES}"
+        echo "Restored your names_custom.tab."
+    fi
+}
+
+mkdir -p "${DEST_FOLDER}"
+if [[ -f "${CUSTOM_BACKUP}" ]]; then
+    echo "Found ${CUSTOM_BACKUP} from an earlier run that did not finish."
+    echo "Keeping it as your names_custom.tab; it will be restored at the end."
+elif [[ -f "${CUSTOM_NAMES}" ]]; then
+    mv "${CUSTOM_NAMES}" "${CUSTOM_BACKUP}"
+fi
+trap restore_custom_names EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+trap 'exit 129' HUP
+cp -f "${REPO_ROOT}/src/other/install/names/names_custom.tab" "${CUSTOM_NAMES}"
+
+#------------------------------------------------
 echo "Installing config files..."
 INSTALL="${REPO_ROOT}/build/other/install"
 make -C "${INSTALL}"

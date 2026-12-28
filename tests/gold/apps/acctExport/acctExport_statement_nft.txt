@@ -15,16 +15,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 8876232.84 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0xd53b50a6213ee7ff2fcc41a7cf69d22ded0a43b3
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 8876232 Tx: 84 Asset: 0xd53b50a6213ee7ff2fcc41a7cf69d22ded0a43b3
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0xd53b50a6213ee7ff2fcc41a7cf69d22ded0a43b3
+TEST[DATE|TIME] ~~~ Leaving: 8876232.84 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 8876232: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xd53b50a6213ee7ff2fcc41a7cf69d22ded0a43b3 block: 8876232 statements: 1 claimed: 22500000000000000000000 real: 22500000000000000000000
 TEST[DATE|TIME] Block 8876232 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 TEST[DATE|TIME] ===================================================
 TEST[DATE|TIME] Previous:               8876231 0 ( true )
@@ -52,8 +47,6 @@ TEST[DATE|TIME]    amountIn:            22500
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 8876232.84 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -61,9 +54,9 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 9000998.70 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 0 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] No log transfers to process
 TEST[DATE|TIME] ~~~ Leaving: 9000998.70 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 9000998: 0 statements in 1 transactions ~~~
 TEST[DATE|TIME] ------------------------------------ 0 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -71,9 +64,9 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 9024185.29 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 0 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] No log transfers to process
 TEST[DATE|TIME] ~~~ Leaving: 9024185.29 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 9024185: 0 statements in 1 transactions ~~~
 TEST[DATE|TIME] ------------------------------------ 0 statements generated.
 TEST[DATE|TIME] 
 {

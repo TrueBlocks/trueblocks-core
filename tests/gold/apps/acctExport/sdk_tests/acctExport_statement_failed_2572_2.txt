@@ -14,16 +14,11 @@ Format:  json
 ~~~ Entering: 11670419.91 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0xc713e5e149d5d0715dcd1c156a020976e7e56b88
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 11670419 Tx: 91 Asset: 0xc713e5e149d5d0715dcd1c156a020976e7e56b88
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0xc713e5e149d5d0715dcd1c156a020976e7e56b88
+~~~ Leaving: 11670419.91 ~~~
+
+~~~ Settling block 11670419: 1 statements in 1 transactions ~~~
+Group: 0xc713e5e149d5d0715dcd1c156a020976e7e56b88 block: 11670419 statements: 1 claimed: -14922878243871414864 real: -14922878205530494041
 Correcting ending balance diff: -38340920823 absDiff: 38340920823
 correctEndBalIn: 38340920823
 =========================================================
@@ -71,8 +66,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 11670419.91 ~~~
 ------------------------------------ 1 statements generated.
 
 {

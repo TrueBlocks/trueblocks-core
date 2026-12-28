@@ -17,16 +17,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 7005646.182 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 7005646 Tx: 182 Asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
+TEST[DATE|TIME] ~~~ Leaving: 7005646.182 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 7005646: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x5c2c629feefcc07b338e97e39c73d2db33a85548 block: 7005646 statements: 1 claimed: 3016109787000000000000 real: 3016109787000000000000
 TEST[DATE|TIME] Block 7005646 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 TEST[DATE|TIME] ===================================================
 TEST[DATE|TIME] Previous:               7005645 0 ( true )
@@ -54,8 +49,6 @@ TEST[DATE|TIME]    amountIn:            3016.109787
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 7005646.182 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -63,16 +56,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 7005654.54 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 7005654 Tx: 54 Asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
+TEST[DATE|TIME] ~~~ Leaving: 7005654.54 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 7005654: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x5c2c629feefcc07b338e97e39c73d2db33a85548 block: 7005654 statements: 1 claimed: 1982984682000000000000 real: 1982984682000000000000
 TEST[DATE|TIME] Block 7005654 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 TEST[DATE|TIME] ===================================================
 TEST[DATE|TIME] Previous:               7005646 182 ( true )
@@ -100,8 +88,6 @@ TEST[DATE|TIME]    amountIn:            1982.984682
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 7005654.54 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -109,16 +95,11 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 7005662.5 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 1: Only statement in block
-TEST[DATE|TIME] XXX Block: 7005662 Tx: 5 Asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
+TEST[DATE|TIME] ~~~ Leaving: 7005662.5 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 7005662: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x5c2c629feefcc07b338e97e39c73d2db33a85548 block: 7005662 statements: 1 claimed: 1377663523000000000000 real: 1377663523000000000000
 TEST[DATE|TIME] Block 7005662 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 TEST[DATE|TIME] ===================================================
 TEST[DATE|TIME] Previous:               7005654 54 ( true )
@@ -146,8 +127,6 @@ TEST[DATE|TIME]    amountIn:            1377.663523
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 7005662.5 ~~~
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -155,16 +134,18 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 7005737.27 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 3: First statement in block with more
-TEST[DATE|TIME] XXX Block: 7005737 Tx: 27 Asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-TEST[DATE|TIME] XXX FirstInBlock: true, LastInBlock: false
-TEST[DATE|TIME] XXX ================================================
+TEST[DATE|TIME] Holding token statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
+TEST[DATE|TIME] ~~~ Leaving: 7005737.27 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 7005737.30 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 1 unreconciled transfers
+TEST[DATE|TIME] Holding token statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
+TEST[DATE|TIME] ~~~ Leaving: 7005737.30 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 7005737: 2 statements in 2 transactions ~~~
+TEST[DATE|TIME] Group: 0x5c2c629feefcc07b338e97e39c73d2db33a85548 block: 7005737 statements: 2 claimed: 4803505768000000000000 real: 4803505768000000000000
 TEST[DATE|TIME] Block 7005737 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 TEST[DATE|TIME] ===================================================
 TEST[DATE|TIME] Previous:               7005662 5 ( true )
@@ -192,25 +173,6 @@ TEST[DATE|TIME]    amountIn:            1787.395981
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 7005737.27 ~~~
-TEST[DATE|TIME] ------------------------------------ 1 statements generated.
-TEST[DATE|TIME] 
-TEST[DATE|TIME] 
-TEST[DATE|TIME] ------------------------------------
-TEST[DATE|TIME] ~~~ Entering: 7005737.30 ~~~
-TEST[DATE|TIME] First pass: Fetching unreconciled transfers
-TEST[DATE|TIME] Fetched 1 unreconciled transfers
-TEST[DATE|TIME] Second pass: Reconciling transfers
-TEST[DATE|TIME] Processing 1 log transfers
-TEST[DATE|TIME] Set BegSentinel for first log transfer
-TEST[DATE|TIME] Set EndSentinel for last log transfer
-TEST[DATE|TIME] Converted log transfer to statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-TEST[DATE|TIME] XXX =============[ token ]======================
-TEST[DATE|TIME] XXX Case 4: Last statement in block with prior
-TEST[DATE|TIME] XXX Block: 7005737 Tx: 30 Asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-TEST[DATE|TIME] XXX FirstInBlock: false, LastInBlock: true
-TEST[DATE|TIME] XXX ================================================
 TEST[DATE|TIME] Block 7005737 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 TEST[DATE|TIME] ===================================================
 TEST[DATE|TIME] Previous:               7005737 27 ( false )
@@ -238,9 +200,7 @@ TEST[DATE|TIME]    amountIn:            3016.109787
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Log statement is material - appending. reconciled: true
-TEST[DATE|TIME] ~~~ Leaving: 7005737.30 ~~~
-TEST[DATE|TIME] ------------------------------------ 1 statements generated.
+TEST[DATE|TIME] ------------------------------------ 2 statements generated.
 TEST[DATE|TIME] 
 ----
 Results in ./statement_token_ibt_out.file

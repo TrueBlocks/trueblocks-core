@@ -15,15 +15,11 @@ Format:  json
 ~~~ Entering: 0.270 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x08166f02313feae18bb044e7877c808b55b5bf58
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 0 Tx: 270 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 0.270 ~~~
+
+~~~ Settling block 0: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 0 statements: 1 claimed: 1970000000000000000000 real: 1970000000000000000000
 Block 0 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               0 0 ( false )
@@ -51,9 +47,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 0.270 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -61,15 +54,11 @@ No log transfers to process
 ~~~ Entering: 46685.0 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x08166f02313feae18bb044e7877c808b55b5bf58
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 46685 Tx: 0 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 46685.0 ~~~
+
+~~~ Settling block 46685: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 46685 statements: 1 claimed: -5010500000000000000 real: -5010500000000000000
 Block 46685 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               0 270 ( true )
@@ -98,9 +87,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 46685.0 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -108,15 +94,11 @@ No log transfers to process
 ~~~ Entering: 46709.0 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing ETH transfer
-Converted ETH transfer to statement
-Attempting to reconcile top-level ETH transfer: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-0x08166f02313feae18bb044e7877c808b55b5bf58
-XXX =============[ top-level ]======================
-XXX Case 1: Only statement in block
-XXX Block: 46709 Tx: 0 Asset: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding ETH statement from the top level
+~~~ Leaving: 46709.0 ~~~
+
+~~~ Settling block 46709: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 46709 statements: 1 claimed: -1964900000000000000000 real: -1964900000000000000000
 Block 46709 is prior to deployment (3684349) of Maker. No fallback pricing method
 ===================================================
 Previous:               46685 0 ( true )
@@ -145,9 +127,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Top-level statement is material and reconciled - appending
-No log transfers to process
-~~~ Leaving: 46709.0 ~~~
 ------------------------------------ 1 statements generated.
 
 {

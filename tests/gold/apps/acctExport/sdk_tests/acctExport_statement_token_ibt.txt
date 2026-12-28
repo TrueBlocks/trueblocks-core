@@ -17,16 +17,11 @@ Format:  json
 ~~~ Entering: 7005646.182 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 7005646 Tx: 182 Asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
+~~~ Leaving: 7005646.182 ~~~
+
+~~~ Settling block 7005646: 1 statements in 1 transactions ~~~
+Group: 0x5c2c629feefcc07b338e97e39c73d2db33a85548 block: 7005646 statements: 1 claimed: 3016109787000000000000 real: 3016109787000000000000
 Block 7005646 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 ===================================================
 Previous:               7005645 0 ( true )
@@ -54,8 +49,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 7005646.182 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -63,16 +56,11 @@ Log statement is material - appending. reconciled: true
 ~~~ Entering: 7005654.54 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 7005654 Tx: 54 Asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
+~~~ Leaving: 7005654.54 ~~~
+
+~~~ Settling block 7005654: 1 statements in 1 transactions ~~~
+Group: 0x5c2c629feefcc07b338e97e39c73d2db33a85548 block: 7005654 statements: 1 claimed: 1982984682000000000000 real: 1982984682000000000000
 Block 7005654 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 ===================================================
 Previous:               7005646 182 ( true )
@@ -100,8 +88,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 7005654.54 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -109,16 +95,11 @@ Log statement is material - appending. reconciled: true
 ~~~ Entering: 7005662.5 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-XXX =============[ token ]======================
-XXX Case 1: Only statement in block
-XXX Block: 7005662 Tx: 5 Asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-XXX FirstInBlock: true, LastInBlock: true
-XXX ================================================
+Holding token statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
+~~~ Leaving: 7005662.5 ~~~
+
+~~~ Settling block 7005662: 1 statements in 1 transactions ~~~
+Group: 0x5c2c629feefcc07b338e97e39c73d2db33a85548 block: 7005662 statements: 1 claimed: 1377663523000000000000 real: 1377663523000000000000
 Block 7005662 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 ===================================================
 Previous:               7005654 54 ( true )
@@ -146,8 +127,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 7005662.5 ~~~
 ------------------------------------ 1 statements generated.
 
 
@@ -155,16 +134,18 @@ Log statement is material - appending. reconciled: true
 ~~~ Entering: 7005737.27 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-XXX =============[ token ]======================
-XXX Case 3: First statement in block with more
-XXX Block: 7005737 Tx: 27 Asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-XXX FirstInBlock: true, LastInBlock: false
-XXX ================================================
+Holding token statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
+~~~ Leaving: 7005737.27 ~~~
+
+------------------------------------
+~~~ Entering: 7005737.30 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding token statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
+~~~ Leaving: 7005737.30 ~~~
+
+~~~ Settling block 7005737: 2 statements in 2 transactions ~~~
+Group: 0x5c2c629feefcc07b338e97e39c73d2db33a85548 block: 7005737 statements: 2 claimed: 4803505768000000000000 real: 4803505768000000000000
 Block 7005737 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 ===================================================
 Previous:               7005662 5 ( true )
@@ -192,25 +173,6 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 7005737.27 ~~~
------------------------------------- 1 statements generated.
-
-
-------------------------------------
-~~~ Entering: 7005737.30 ~~~
-First pass: Fetching unreconciled transfers
-Fetched 1 unreconciled transfers
-Second pass: Reconciling transfers
-Processing 1 log transfers
-Set BegSentinel for first log transfer
-Set EndSentinel for last log transfer
-Converted log transfer to statement for asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-XXX =============[ token ]======================
-XXX Case 4: Last statement in block with prior
-XXX Block: 7005737 Tx: 30 Asset: 0x5c2c629feefcc07b338e97e39c73d2db33a85548
-XXX FirstInBlock: false, LastInBlock: true
-XXX ================================================
 Block 7005737 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 ===================================================
 Previous:               7005737 27 ( false )
@@ -238,9 +200,7 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
-Log statement is material - appending. reconciled: true
-~~~ Leaving: 7005737.30 ~~~
------------------------------------- 1 statements generated.
+------------------------------------ 2 statements generated.
 
 {
   "data": [

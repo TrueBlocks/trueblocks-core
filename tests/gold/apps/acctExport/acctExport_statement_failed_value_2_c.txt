@@ -1,0 +1,43 @@
+chifra export  trueblocks.eth --statements --first_block 13050875 --last_block 13050876 --fmt json --cache
+TEST[DATE|TIME] Addrs:  [0xf503017d7baf7fbc0fff7492b751025c6a78179b]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] FirstBlock:  13050875
+TEST[DATE|TIME] LastBlock:  13050876
+TEST[DATE|TIME] Cache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+TEST[DATE|TIME] 0: 13050875 274
+TEST[DATE|TIME] Found 1 statements in cache for 0xdc9f97fd6e77763eb884dc0c9e9653b1aa63fb72a8ca4fcca3b982e5e8b2c3bf
+{
+  "data": [
+    {
+      "accountedFor": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+      "amountNet": "-819590781127680",
+      "amountOut": "876753026538544",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "38224394855879943719",
+      "blockNumber": 13050875,
+      "correctEndBalIn": "876753026538544",
+      "correctingReasons": "endBalIn",
+      "date": "2021-08-18 18:37:42 UTC",
+      "decimals": 18,
+      "endBal": "38223575265098816039",
+      "endBalCalc": "38223575265098816039",
+      "gasOut": "819590781127680",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x6a580bc4bf1a8fba8ddf82396c2f67881f84ebee",
+      "recipientName": "ButterflyClaims",
+      "reconciled": true,
+      "sender": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+      "spotPrice": "3077.2675",
+      "symbol": "WEI",
+      "timestamp": 1629311862,
+      "totalIn": "876753026538544",
+      "totalOut": "1696343807666224",
+      "transactionHash": "0xdc9f97fd6e77763eb884dc0c9e9653b1aa63fb72a8ca4fcca3b982e5e8b2c3bf",
+      "transactionIndex": 274
+    }
+  ]
+}
