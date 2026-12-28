@@ -12,11 +12,10 @@ TEST[DATE|TIME] 2: 12814950 199
 TEST[DATE|TIME] 3: 12814950 208
 TEST[DATE|TIME] 4: 12816561 154
 TEST[DATE|TIME] Found 1 statements in cache for 0x885f8b5d4f973c0ec7beccfd6508dc756f8eebbb83cfe11d91950179fc7f8850
-TEST[DATE|TIME] Found 0 statements in cache for 0x315721c99e4040169ac3a722d6e8a3e12dce23a9337e3c6d8b14f0aefd94678b
-TEST[DATE|TIME] Found 0 statements in cache for 0x06ec8eac1bb76c9beb73958aaa5cd3a4e1a3c411f8cd155b0524925398c7cf1e
-TEST[DATE|TIME] Found 0 statements in cache for 0x47f934ad6b3aa04ccbce030028df60cfbd599da75c1461aa1d753a377d5d12b0
+TEST[DATE|TIME] Found 1 statements in cache for 0x315721c99e4040169ac3a722d6e8a3e12dce23a9337e3c6d8b14f0aefd94678b
+TEST[DATE|TIME] Found 1 statements in cache for 0x06ec8eac1bb76c9beb73958aaa5cd3a4e1a3c411f8cd155b0524925398c7cf1e
+TEST[DATE|TIME] Found 1 statements in cache for 0x47f934ad6b3aa04ccbce030028df60cfbd599da75c1461aa1d753a377d5d12b0
 TEST[DATE|TIME] Found 1 statements in cache for 0x9ff7420be31db0e2c449561eaee8ed61b2f1bfb563f11216e0f20cbb42e4a3d0
-TEST[DATE|TIME] Discrepancy detected for 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee at block 12816561 running: 30947188406105671 chain: 60197188406105671
 {
   "data": [
     {
@@ -47,13 +46,89 @@ TEST[DATE|TIME] Discrepancy detected for 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
     },
     {
       "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
-      "amountNet": "26666622000000000",
+      "amountNet": "9750000000000000",
       "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "assetName": "ETH",
       "begBal": "30947188406105671",
+      "blockNumber": 12814950,
+      "date": "2021-07-12 21:43:41 UTC",
+      "decimals": 18,
+      "endBal": "40697188406105671",
+      "endBalCalc": "40697188406105671",
+      "internalIn": "9750000000000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "reconciled": true,
+      "sender": "0x7be8076f4ea4a4ad08075c2508e481d6c946d12b",
+      "senderName": "Project Wyvern Exchange",
+      "spotPrice": "2029.460232",
+      "symbol": "WEI",
+      "timestamp": 1626126221,
+      "totalIn": "9750000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x315721c99e4040169ac3a722d6e8a3e12dce23a9337e3c6d8b14f0aefd94678b",
+      "transactionIndex": 172
+    },
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "9750000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "40697188406105671",
+      "blockNumber": 12814950,
+      "date": "2021-07-12 21:43:41 UTC",
+      "decimals": 18,
+      "endBal": "50447188406105671",
+      "endBalCalc": "50447188406105671",
+      "internalIn": "9750000000000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "reconciled": true,
+      "sender": "0x7be8076f4ea4a4ad08075c2508e481d6c946d12b",
+      "senderName": "Project Wyvern Exchange",
+      "spotPrice": "2029.460232",
+      "symbol": "WEI",
+      "timestamp": 1626126221,
+      "totalIn": "9750000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x06ec8eac1bb76c9beb73958aaa5cd3a4e1a3c411f8cd155b0524925398c7cf1e",
+      "transactionIndex": 199
+    },
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "9750000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "50447188406105671",
+      "blockNumber": 12814950,
+      "date": "2021-07-12 21:43:41 UTC",
+      "decimals": 18,
+      "endBal": "60197188406105671",
+      "endBalCalc": "60197188406105671",
+      "internalIn": "9750000000000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "reconciled": true,
+      "sender": "0x7be8076f4ea4a4ad08075c2508e481d6c946d12b",
+      "senderName": "Project Wyvern Exchange",
+      "spotPrice": "2029.460232",
+      "symbol": "WEI",
+      "timestamp": 1626126221,
+      "totalIn": "9750000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x47f934ad6b3aa04ccbce030028df60cfbd599da75c1461aa1d753a377d5d12b0",
+      "transactionIndex": 208
+    },
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "-2583378000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "60197188406105671",
       "blockNumber": 12816561,
-      "correctBegBalIn": "29250000000000000",
-      "correctingReasons": "begBalIn",
       "date": "2021-07-13 04:01:35 UTC",
       "decimals": 18,
       "endBal": "57613810406105671",
@@ -68,7 +143,7 @@ TEST[DATE|TIME] Discrepancy detected for 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
       "spotPrice": "2029.081977",
       "symbol": "WEI",
       "timestamp": 1626148895,
-      "totalIn": "29250000000000000",
+      "totalIn": "0",
       "totalOut": "2583378000000000",
       "transactionHash": "0x9ff7420be31db0e2c449561eaee8ed61b2f1bfb563f11216e0f20cbb42e4a3d0",
       "transactionIndex": 154

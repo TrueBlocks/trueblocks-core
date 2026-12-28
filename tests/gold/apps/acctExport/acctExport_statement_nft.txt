@@ -19,6 +19,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0xd53b50a6213ee7ff2fcc41a7cf6
 TEST[DATE|TIME] ~~~ Leaving: 8876232.84 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 8876232: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 8876232 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0xd53b50a6213ee7ff2fcc41a7cf69d22ded0a43b3 block: 8876232 statements: 1 claimed: 22500000000000000000000 real: 22500000000000000000000
 TEST[DATE|TIME] Block 8876232 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 TEST[DATE|TIME] ===================================================
@@ -57,6 +58,7 @@ TEST[DATE|TIME] Fetched 0 unreconciled transfers
 TEST[DATE|TIME] ~~~ Leaving: 9000998.70 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 9000998: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 9000998 : no ETH statement, balance unchanged
 TEST[DATE|TIME] ------------------------------------ 0 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -67,6 +69,7 @@ TEST[DATE|TIME] Fetched 0 unreconciled transfers
 TEST[DATE|TIME] ~~~ Leaving: 9024185.29 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 9024185: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 9024185 : no ETH statement, balance unchanged
 TEST[DATE|TIME] ------------------------------------ 0 statements generated.
 TEST[DATE|TIME] 
 {

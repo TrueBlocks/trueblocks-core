@@ -18,9 +18,10 @@ Holding ETH statement from the top level
 ~~~ Leaving: 13050875.274 ~~~
 
 ~~~ Settling block 13050875: 1 statements in 1 transactions ~~~
-Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 13050875 statements: 1 claimed: -1696343807666224 real: -819590781127680
+ETH check, block 13050875 : claimed -1696343807666224 real -819590781127680 ; tracing one transaction at a time
 Rebuilt ETH statement from traces at 13050875 . 274
-Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 13050875 claimed after traces: -1696343807666224
+ETH check, block 13050875 : still off by 876753026538544 after tracing every transaction
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 13050875 statements: 1 claimed: -1696343807666224 real: -819590781127680
 Correcting ending balance diff: -876753026538544 absDiff: 876753026538544
 correctEndBalIn: 876753026538544
 =========================================================

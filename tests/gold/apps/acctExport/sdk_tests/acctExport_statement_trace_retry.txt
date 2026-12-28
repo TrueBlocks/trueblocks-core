@@ -17,9 +17,10 @@ Holding ETH statement from the top level
 ~~~ Leaving: 15000000.64 ~~~
 
 ~~~ Settling block 15000000: 1 statements in 1 transactions ~~~
-Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 15000000 statements: 1 claimed: -638736000000000 real: 886611264000000000
+ETH check, block 15000000 : claimed -638736000000000 real 886611264000000000 ; tracing one transaction at a time
 Rebuilt ETH statement from traces at 15000000 . 64
-Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 15000000 claimed after traces: 886611264000000000
+ETH check, block 15000000 : adds up after tracing transaction 64
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 15000000 statements: 1 claimed: 886611264000000000 real: 886611264000000000
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 =========================================================

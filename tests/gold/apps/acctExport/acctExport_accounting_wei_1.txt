@@ -137,6 +137,7 @@ TEST[DATE|TIME] Fetched 0 unreconciled transfers
 TEST[DATE|TIME] ~~~ Leaving: 15507094.88 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 15507094: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 15507094 : no ETH statement, balance unchanged
 TEST[DATE|TIME] ------------------------------------ 0 statements generated.
 TEST[DATE|TIME] 
 ----

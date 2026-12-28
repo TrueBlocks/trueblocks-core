@@ -15,9 +15,10 @@ TEST[DATE|TIME] Holding ETH statement from the top level
 TEST[DATE|TIME] ~~~ Leaving: 15000000.64 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 15000000: 1 statements in 1 transactions ~~~
-TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 15000000 statements: 1 claimed: -638736000000000 real: 886611264000000000
+TEST[DATE|TIME] ETH check, block 15000000 : claimed -638736000000000 real 886611264000000000 ; tracing one transaction at a time
 TEST[DATE|TIME] Rebuilt ETH statement from traces at 15000000 . 64
-TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 15000000 claimed after traces: 886611264000000000
+TEST[DATE|TIME] ETH check, block 15000000 : adds up after tracing transaction 64
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 15000000 statements: 1 claimed: 886611264000000000 real: 886611264000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================

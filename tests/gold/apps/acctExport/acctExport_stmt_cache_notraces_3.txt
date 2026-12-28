@@ -11,13 +11,39 @@ TEST[DATE|TIME] 1: 12704710 143
 TEST[DATE|TIME] 2: 12704812 11
 TEST[DATE|TIME] 3: 12705275 212
 TEST[DATE|TIME] 4: 12705892 117
-TEST[DATE|TIME] Found 0 statements in cache for 0xc4d90e497f91f7feb1f9d1019bee148d3b00b7c900c9ba657cacdb156b67d781
+TEST[DATE|TIME] Found 1 statements in cache for 0xc4d90e497f91f7feb1f9d1019bee148d3b00b7c900c9ba657cacdb156b67d781
 TEST[DATE|TIME] Found 1 statements in cache for 0x148110db3854cd9337ec466e7019635166315218a5632282b6e01f3d48c79184
 TEST[DATE|TIME] Found 1 statements in cache for 0x5bb75cb2516942158d3b0ad5eed1c08acf5c463cac46534a29487875d7ed1b72
 TEST[DATE|TIME] Found 1 statements in cache for 0x297d5bb4b26f26752523aa46ea7902faaedef3bc97a1ec53f37b24d6ee88cff4
 TEST[DATE|TIME] Found 45 statements in cache for 0xc44f178622833c7e4bfb02e49203e4c7b4d4d4b10f436eb9a18a868029375d73
 {
   "data": [
+    {
+      "accountedFor": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+      "amountNet": "9500000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "36711034261192445316",
+      "blockNumber": 12704456,
+      "date": "2021-06-25 17:07:54 UTC",
+      "decimals": 18,
+      "endBal": "36720534261192445316",
+      "endBalCalc": "36720534261192445316",
+      "internalIn": "9500000000000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+      "reconciled": true,
+      "sender": "0x7d655c57f71464b6f83811c55d84009cd9f5221c",
+      "senderName": "Gitcoin Grants BulkCheckout",
+      "spotPrice": "1824.556427",
+      "symbol": "WEI",
+      "timestamp": 1624640874,
+      "totalIn": "9500000000000000",
+      "totalOut": "0",
+      "transactionHash": "0xc4d90e497f91f7feb1f9d1019bee148d3b00b7c900c9ba657cacdb156b67d781",
+      "transactionIndex": 92
+    },
     {
       "accountedFor": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "amountIn": "4750000000000000000",

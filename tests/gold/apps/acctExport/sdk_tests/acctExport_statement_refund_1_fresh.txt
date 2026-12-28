@@ -28,10 +28,11 @@ Holding token statement for asset: 0x96e2ffddd5aab73def197df5fdc4653a72976837
 ~~~ Leaving: 4628221.92 ~~~
 
 ~~~ Settling block 4628221: 4 statements in 2 transactions ~~~
-Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 4628221 statements: 2 claimed: -20000009130200000000 real: -9130200000000
+ETH check, block 4628221 : claimed -20000009130200000000 real -9130200000000 ; tracing one transaction at a time
 Rebuilt ETH statement from traces at 4628221 . 91
 Rebuilt ETH statement from traces at 4628221 . 92
-Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 4628221 claimed after traces: -9130200000000
+ETH check, block 4628221 : adds up after tracing transaction 92
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 4628221 statements: 2 claimed: -9130200000000 real: -9130200000000
 Group: 0x96e2ffddd5aab73def197df5fdc4653a72976837 block: 4628221 statements: 2 claimed: 24000000000000000000000 real: 24000000000000000000000
 Block 4628221 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
 =========================================================

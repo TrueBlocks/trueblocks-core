@@ -21,6 +21,7 @@ Holding token statement for asset: 0xd53b50a6213ee7ff2fcc41a7cf69d22ded0a43b3
 ~~~ Leaving: 8876232.84 ~~~
 
 ~~~ Settling block 8876232: 1 statements in 1 transactions ~~~
+ETH check, block 8876232 : no ETH statement, balance unchanged
 Group: 0xd53b50a6213ee7ff2fcc41a7cf69d22ded0a43b3 block: 8876232 statements: 1 claimed: 22500000000000000000000 real: 22500000000000000000000
 Block 8876232 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 ===================================================
@@ -59,6 +60,7 @@ Fetched 0 unreconciled transfers
 ~~~ Leaving: 9000998.70 ~~~
 
 ~~~ Settling block 9000998: 0 statements in 1 transactions ~~~
+ETH check, block 9000998 : no ETH statement, balance unchanged
 ------------------------------------ 0 statements generated.
 
 
@@ -69,6 +71,7 @@ Fetched 0 unreconciled transfers
 ~~~ Leaving: 9024185.29 ~~~
 
 ~~~ Settling block 9024185: 0 statements in 1 transactions ~~~
+ETH check, block 9024185 : no ETH statement, balance unchanged
 ------------------------------------ 0 statements generated.
 
 {

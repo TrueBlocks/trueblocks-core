@@ -16,9 +16,8 @@ TEST[DATE|TIME] Found 1 statements in cache for 0xf7725dc4c1bbdea81b9eddad45d516
 TEST[DATE|TIME] Found 1 statements in cache for 0xb5b4a2bb03568c2880ef6bcd4447784aec4d31b55edd6ca8658714b5fd2f2b95
 TEST[DATE|TIME] Found 1 statements in cache for 0xe6ae9e1fd8730f82751f7de535d1dcb95a4a685e3c283c879782291f4f92b0af
 TEST[DATE|TIME] Found 1 statements in cache for 0xc02d8a6615acef57eef974bd5430bc53106ed8f36a90de28e65dd64d3ac22a52
-TEST[DATE|TIME] Found 0 statements in cache for 0xb2de695caba702dd24b6176c62db2dfee0ea9ee57382fc1cbbcc3be28cf04625
+TEST[DATE|TIME] Found 1 statements in cache for 0xb2de695caba702dd24b6176c62db2dfee0ea9ee57382fc1cbbcc3be28cf04625
 TEST[DATE|TIME] Found 1 statements in cache for 0xdde16fa417ff239c2ee68b152b54ce8e91bdbe62e7b4064145b47b8145ddad39
-TEST[DATE|TIME] Discrepancy detected for 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee at block 14204857 running: 22264711529339730 chain: 86089711529339730
 {
   "data": [
     {
@@ -135,13 +134,37 @@ TEST[DATE|TIME] Discrepancy detected for 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
     },
     {
       "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
-      "amountNet": "61681316706230203",
+      "amountNet": "63825000000000000",
       "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "assetName": "ETH",
       "begBal": "22264711529339730",
+      "blockNumber": 14204822,
+      "date": "2022-02-14 14:29:56 UTC",
+      "decimals": 18,
+      "endBal": "86089711529339730",
+      "endBalCalc": "86089711529339730",
+      "internalIn": "63825000000000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "reconciled": true,
+      "sender": "0x7be8076f4ea4a4ad08075c2508e481d6c946d12b",
+      "senderName": "Project Wyvern Exchange",
+      "spotPrice": "2951.292304",
+      "symbol": "WEI",
+      "timestamp": 1644848996,
+      "totalIn": "63825000000000000",
+      "totalOut": "0",
+      "transactionHash": "0xb2de695caba702dd24b6176c62db2dfee0ea9ee57382fc1cbbcc3be28cf04625",
+      "transactionIndex": 72
+    },
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "-2143683293769797",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "86089711529339730",
       "blockNumber": 14204857,
-      "correctBegBalIn": "63825000000000000",
-      "correctingReasons": "begBalIn",
       "date": "2022-02-14 14:36:28 UTC",
       "decimals": 18,
       "endBal": "83946028235569933",
@@ -156,7 +179,7 @@ TEST[DATE|TIME] Discrepancy detected for 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
       "spotPrice": "2951.484954",
       "symbol": "WEI",
       "timestamp": 1644849388,
-      "totalIn": "63825000000000000",
+      "totalIn": "0",
       "totalOut": "2143683293769797",
       "transactionHash": "0xdde16fa417ff239c2ee68b152b54ce8e91bdbe62e7b4064145b47b8145ddad39",
       "transactionIndex": 230

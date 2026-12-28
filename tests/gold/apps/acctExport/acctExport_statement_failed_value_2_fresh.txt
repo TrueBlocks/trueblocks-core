@@ -16,9 +16,10 @@ TEST[DATE|TIME] Holding ETH statement from the top level
 TEST[DATE|TIME] ~~~ Leaving: 13050875.274 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 13050875: 1 statements in 1 transactions ~~~
-TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 13050875 statements: 1 claimed: -1696343807666224 real: -819590781127680
+TEST[DATE|TIME] ETH check, block 13050875 : claimed -1696343807666224 real -819590781127680 ; tracing one transaction at a time
 TEST[DATE|TIME] Rebuilt ETH statement from traces at 13050875 . 274
-TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 13050875 claimed after traces: -1696343807666224
+TEST[DATE|TIME] ETH check, block 13050875 : still off by 876753026538544 after tracing every transaction
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 13050875 statements: 1 claimed: -1696343807666224 real: -819590781127680
 TEST[DATE|TIME] Correcting ending balance diff: -876753026538544 absDiff: 876753026538544
 TEST[DATE|TIME] correctEndBalIn: 876753026538544
 TEST[DATE|TIME] =========================================================

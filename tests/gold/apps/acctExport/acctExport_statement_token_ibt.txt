@@ -21,6 +21,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0x5c2c629feefcc07b338e97e39c7
 TEST[DATE|TIME] ~~~ Leaving: 7005646.182 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 7005646: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 7005646 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x5c2c629feefcc07b338e97e39c73d2db33a85548 block: 7005646 statements: 1 claimed: 3016109787000000000000 real: 3016109787000000000000
 TEST[DATE|TIME] Block 7005646 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 TEST[DATE|TIME] ===================================================
@@ -60,6 +61,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0x5c2c629feefcc07b338e97e39c7
 TEST[DATE|TIME] ~~~ Leaving: 7005654.54 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 7005654: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 7005654 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x5c2c629feefcc07b338e97e39c73d2db33a85548 block: 7005654 statements: 1 claimed: 1982984682000000000000 real: 1982984682000000000000
 TEST[DATE|TIME] Block 7005654 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 TEST[DATE|TIME] ===================================================
@@ -99,6 +101,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0x5c2c629feefcc07b338e97e39c7
 TEST[DATE|TIME] ~~~ Leaving: 7005662.5 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 7005662: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 7005662 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x5c2c629feefcc07b338e97e39c73d2db33a85548 block: 7005662 statements: 1 claimed: 1377663523000000000000 real: 1377663523000000000000
 TEST[DATE|TIME] Block 7005662 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 TEST[DATE|TIME] ===================================================
@@ -145,6 +148,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0x5c2c629feefcc07b338e97e39c7
 TEST[DATE|TIME] ~~~ Leaving: 7005737.30 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 7005737: 2 statements in 2 transactions ~~~
+TEST[DATE|TIME] ETH check, block 7005737 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x5c2c629feefcc07b338e97e39c73d2db33a85548 block: 7005737 statements: 2 claimed: 4803505768000000000000 real: 4803505768000000000000
 TEST[DATE|TIME] Block 7005737 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
 TEST[DATE|TIME] ===================================================

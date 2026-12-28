@@ -17,9 +17,10 @@ TEST[DATE|TIME] Holding ETH statement from the top level
 TEST[DATE|TIME] ~~~ Leaving: 12504638.142 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 12504638: 1 statements in 1 transactions ~~~
-TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12504638 statements: 1 claimed: -2344588764138427414 real: -1387144042465522
+TEST[DATE|TIME] ETH check, block 12504638 : claimed -2344588764138427414 real -1387144042465522 ; tracing one transaction at a time
 TEST[DATE|TIME] Rebuilt ETH statement from traces at 12504638 . 142
-TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12504638 claimed after traces: -2344588764138427414
+TEST[DATE|TIME] ETH check, block 12504638 : still off by 2343201620095961892 after tracing every transaction
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12504638 statements: 1 claimed: -2344588764138427414 real: -1387144042465522
 TEST[DATE|TIME] Correcting ending balance diff: -2343201620095961892 absDiff: 2343201620095961892
 TEST[DATE|TIME] correctEndBalIn: 2343201620095961892
 TEST[DATE|TIME] =========================================================
@@ -78,6 +79,7 @@ TEST[DATE|TIME] Fetched 0 unreconciled transfers
 TEST[DATE|TIME] ~~~ Leaving: 12504639.205 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 12504639: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 12504639 : no ETH statement, balance unchanged
 TEST[DATE|TIME] ------------------------------------ 0 statements generated.
 TEST[DATE|TIME] 
 {

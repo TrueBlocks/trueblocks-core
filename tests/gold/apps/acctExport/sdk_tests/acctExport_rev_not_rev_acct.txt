@@ -72,6 +72,7 @@ Fetched 0 unreconciled transfers
 ~~~ Leaving: 8855603.121 ~~~
 
 ~~~ Settling block 8855603: 0 statements in 1 transactions ~~~
+ETH check, block 8855603 : no ETH statement, balance unchanged
 ------------------------------------ 0 statements generated.
 
 
@@ -186,6 +187,7 @@ Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
 ~~~ Leaving: 8856476.55 ~~~
 
 ~~~ Settling block 8856476: 1 statements in 1 transactions ~~~
+ETH check, block 8856476 : no ETH statement, balance unchanged
 Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 8856476 statements: 1 claimed: 1000000000000000000 real: 1000000000000000000
 =========================================================
 ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
@@ -228,6 +230,7 @@ Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
 ~~~ Leaving: 8856511.161 ~~~
 
 ~~~ Settling block 8856511: 1 statements in 1 transactions ~~~
+ETH check, block 8856511 : no ETH statement, balance unchanged
 Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 8856511 statements: 1 claimed: 4999000000000000000000 real: 4999000000000000000000
 =========================================================
 ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 

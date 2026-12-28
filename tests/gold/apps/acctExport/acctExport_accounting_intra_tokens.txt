@@ -91,6 +91,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6
 TEST[DATE|TIME] ~~~ Leaving: 14218245.11 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 14218245: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 14218245 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14218245 statements: 1 claimed: 420000000000000000 real: 420000000000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
@@ -387,6 +388,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6
 TEST[DATE|TIME] ~~~ Leaving: 14271515.128 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 14271515: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 14271515 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14271515 statements: 1 claimed: 1366030000000000 real: 1366030000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
@@ -459,6 +461,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6
 TEST[DATE|TIME] ~~~ Leaving: 14276993.249 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 14276993: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 14276993 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14276993 statements: 1 claimed: 72525650000000000 real: 72525650000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
@@ -531,6 +534,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6
 TEST[DATE|TIME] ~~~ Leaving: 14296398.98 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 14296398: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 14296398 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14296398 statements: 1 claimed: 159681970000000000 real: 159681970000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
@@ -603,6 +607,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0xa0b73e1ff0b80914ab6fe0444e6
 TEST[DATE|TIME] ~~~ Leaving: 14304199.69 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 14304199: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 14304199 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b block: 14304199 statements: 1 claimed: 71560937101954 real: 71560937101954
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
@@ -675,6 +680,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6
 TEST[DATE|TIME] ~~~ Leaving: 14304289.8 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 14304289: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 14304289 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14304289 statements: 1 claimed: 607582400000000000 real: 607582400000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
@@ -747,6 +753,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6
 TEST[DATE|TIME] ~~~ Leaving: 14310071.69 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 14310071: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 14310071 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14310071 statements: 1 claimed: 159377450000000000 real: 159377450000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
@@ -819,6 +826,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0xa0b73e1ff0b80914ab6fe0444e6
 TEST[DATE|TIME] ~~~ Leaving: 14310827.166 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 14310827: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 14310827 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b block: 14310827 statements: 1 claimed: 12331841038995 real: 12331841038995
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
@@ -891,6 +899,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6
 TEST[DATE|TIME] ~~~ Leaving: 14316149.98 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 14316149: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 14316149 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14316149 statements: 1 claimed: 73922340000000000 real: 73922340000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
@@ -963,6 +972,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0xa0b73e1ff0b80914ab6fe0444e6
 TEST[DATE|TIME] ~~~ Leaving: 14316157.253 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 14316157: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 14316157 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b block: 14316157 statements: 1 claimed: 4864922872613 real: 4864922872613
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
@@ -1035,6 +1045,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6
 TEST[DATE|TIME] ~~~ Leaving: 14322020.266 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 14322020: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 14322020 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14322020 statements: 1 claimed: 181860850000000000 real: 181860850000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
@@ -1107,6 +1118,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0xa0b73e1ff0b80914ab6fe0444e6
 TEST[DATE|TIME] ~~~ Leaving: 14322028.199 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 14322028: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 14322028 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b block: 14322028 statements: 1 claimed: 6701343553053 real: 6701343553053
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
@@ -1179,6 +1191,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0x95ad61b0a150d79219dcf64e1e6
 TEST[DATE|TIME] ~~~ Leaving: 14323108.93 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 14323108: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 14323108 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce block: 14323108 statements: 1 claimed: 5379613000000000000000000000 real: 5379613000000000000000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
@@ -1251,6 +1264,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0x0bc529c00c6401aef6d220be8c6
 TEST[DATE|TIME] ~~~ Leaving: 14341057.158 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 14341057: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 14341057 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e block: 14341057 statements: 1 claimed: 441026650000000000 real: 441026650000000000
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
@@ -1323,6 +1337,7 @@ TEST[DATE|TIME] Holding token statement for asset: 0xa0b73e1ff0b80914ab6fe0444e6
 TEST[DATE|TIME] ~~~ Leaving: 14341533.111 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 14341533: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 14341533 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b block: 14341533 statements: 1 claimed: 24372280012899 real: 24372280012899
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap

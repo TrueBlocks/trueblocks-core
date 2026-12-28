@@ -37,6 +37,7 @@ Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
 ~~~ Leaving: 8856476.55 ~~~
 
 ~~~ Settling block 8856476: 1 statements in 1 transactions ~~~
+ETH check, block 8856476 : no ETH statement, balance unchanged
 Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 8856476 statements: 1 claimed: 1000000000000000000 real: 1000000000000000000
 =========================================================
 ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
@@ -79,6 +80,7 @@ Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
 ~~~ Leaving: 8856511.161 ~~~
 
 ~~~ Settling block 8856511: 1 statements in 1 transactions ~~~
+ETH check, block 8856511 : no ETH statement, balance unchanged
 Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 8856511 statements: 1 claimed: 4999000000000000000000 real: 4999000000000000000000
 =========================================================
 ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
@@ -121,6 +123,7 @@ Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
 ~~~ Leaving: 8860434.21 ~~~
 
 ~~~ Settling block 8860434: 1 statements in 1 transactions ~~~
+ETH check, block 8860434 : no ETH statement, balance unchanged
 Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 8860434 statements: 1 claimed: 2500000000000000000000 real: 2500000000000000000000
 =========================================================
 ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
@@ -481,6 +484,7 @@ Fetched 0 unreconciled transfers
 ~~~ Leaving: 8875684.148 ~~~
 
 ~~~ Settling block 8875684: 0 statements in 1 transactions ~~~
+ETH check, block 8875684 : no ETH statement, balance unchanged
 ------------------------------------ 0 statements generated.
 
 
@@ -491,6 +495,7 @@ Fetched 0 unreconciled transfers
 ~~~ Leaving: 8876232.84 ~~~
 
 ~~~ Settling block 8876232: 0 statements in 1 transactions ~~~
+ETH check, block 8876232 : no ETH statement, balance unchanged
 ------------------------------------ 0 statements generated.
 
 
@@ -501,6 +506,7 @@ Fetched 0 unreconciled transfers
 ~~~ Leaving: 9000998.70 ~~~
 
 ~~~ Settling block 9000998: 0 statements in 1 transactions ~~~
+ETH check, block 9000998 : no ETH statement, balance unchanged
 ------------------------------------ 0 statements generated.
 
 
@@ -511,6 +517,7 @@ Fetched 0 unreconciled transfers
 ~~~ Leaving: 9024185.29 ~~~
 
 ~~~ Settling block 9024185: 0 statements in 1 transactions ~~~
+ETH check, block 9024185 : no ETH statement, balance unchanged
 ------------------------------------ 0 statements generated.
 
 
@@ -521,6 +528,7 @@ Fetched 0 unreconciled transfers
 ~~~ Leaving: 9024196.41 ~~~
 
 ~~~ Settling block 9024196: 0 statements in 1 transactions ~~~
+ETH check, block 9024196 : no ETH statement, balance unchanged
 ------------------------------------ 0 statements generated.
 
 
@@ -633,6 +641,7 @@ Fetched 0 unreconciled transfers
 ~~~ Leaving: 9061086.159 ~~~
 
 ~~~ Settling block 9061086: 0 statements in 1 transactions ~~~
+ETH check, block 9061086 : no ETH statement, balance unchanged
 ------------------------------------ 0 statements generated.
 
 
@@ -643,6 +652,7 @@ Fetched 0 unreconciled transfers
 ~~~ Leaving: 9066048.62 ~~~
 
 ~~~ Settling block 9066048: 0 statements in 1 transactions ~~~
+ETH check, block 9066048 : no ETH statement, balance unchanged
 ------------------------------------ 0 statements generated.
 
 
@@ -653,6 +663,7 @@ Fetched 0 unreconciled transfers
 ~~~ Leaving: 9136971.32 ~~~
 
 ~~~ Settling block 9136971: 0 statements in 1 transactions ~~~
+ETH check, block 9136971 : no ETH statement, balance unchanged
 ------------------------------------ 0 statements generated.
 
 
@@ -663,6 +674,7 @@ Fetched 0 unreconciled transfers
 ~~~ Leaving: 9193234.2 ~~~
 
 ~~~ Settling block 9193234: 0 statements in 1 transactions ~~~
+ETH check, block 9193234 : no ETH statement, balance unchanged
 ------------------------------------ 0 statements generated.
 
 

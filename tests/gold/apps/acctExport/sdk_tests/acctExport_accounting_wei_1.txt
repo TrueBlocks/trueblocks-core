@@ -137,6 +137,7 @@ Fetched 0 unreconciled transfers
 ~~~ Leaving: 15507094.88 ~~~
 
 ~~~ Settling block 15507094: 0 statements in 1 transactions ~~~
+ETH check, block 15507094 : no ETH statement, balance unchanged
 ------------------------------------ 0 statements generated.
 
 {

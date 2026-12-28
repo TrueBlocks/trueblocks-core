@@ -26,10 +26,11 @@ Holding ETH statement from the top level
 ~~~ Leaving: 12778196.121 ~~~
 
 ~~~ Settling block 12778196: 2 statements in 2 transactions ~~~
-Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12778196 statements: 2 claimed: -163863743720463058 real: -162635124952489948
+ETH check, block 12778196 : claimed -163863743720463058 real -162635124952489948 ; tracing one transaction at a time
 Rebuilt ETH statement from traces at 12778196 . 120
 Rebuilt ETH statement from traces at 12778196 . 121
-Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12778196 claimed after traces: -162635124952489948
+ETH check, block 12778196 : adds up after tracing transaction 121
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12778196 statements: 2 claimed: -162635124952489948 real: -162635124952489948
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 =========================================================

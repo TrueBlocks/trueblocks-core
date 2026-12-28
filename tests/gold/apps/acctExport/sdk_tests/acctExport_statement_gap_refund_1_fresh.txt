@@ -44,12 +44,13 @@ Holding ETH statement from the top level
 ~~~ Leaving: 14204774.255 ~~~
 
 ~~~ Settling block 14204774: 4 statements in 4 transactions ~~~
-Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14204774 statements: 4 claimed: -111213492854206356 real: -104058752871109112
+ETH check, block 14204774 : claimed -111213492854206356 real -104058752871109112 ; tracing one transaction at a time
 Rebuilt ETH statement from traces at 14204774 . 252
 Rebuilt ETH statement from traces at 14204774 . 253
 Rebuilt ETH statement from traces at 14204774 . 254
 Rebuilt ETH statement from traces at 14204774 . 255
-Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14204774 claimed after traces: -104058752871109112
+ETH check, block 14204774 : adds up after tracing transaction 255
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14204774 statements: 4 claimed: -104058752871109112 real: -104058752871109112
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 =========================================================
@@ -240,7 +241,54 @@ Fetched 0 unreconciled transfers
 ~~~ Leaving: 14204822.72 ~~~
 
 ~~~ Settling block 14204822: 0 statements in 1 transactions ~~~
------------------------------------- 0 statements generated.
+ETH check, block 14204822 : claimed 0 real 63825000000000000 ; tracing one transaction at a time
+Made ETH statement from traces at 14204822 . 72
+ETH check, block 14204822 : adds up after tracing transaction 72
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14204822 statements: 1 claimed: 63825000000000000 real: 63825000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         14204822
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              1.529667884e+25
+float1:              5.183044328e+21
+float2:              1
+bigPrice:            2951.292304
+price:               2951.292304
+source:              uniswap
+===================================================
+Previous:               14204774 255 ( true )
+Current:                14204822 72 ( true )
+Next:                   14204857 230 ( true )
+accountedFor:           0x000001f568875f378bf6d170b790967fe429c81a
+sender:                 0x7be8076f4ea4a4ad08075c2508e481d6c946d12b  ==>  0x000001f568875f378bf6d170b790967fe429c81a
+asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+hash:                   0xb2de695caba702dd24b6176c62db2dfee0ea9ee57382fc1cbbcc3be28cf04625
+timestamp:              1644848996
+blockNumber:            14204822.72.0
+priceSource:            2951.292304 (uniswap)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0.02226471152933973
+   begBal:              0.02226471152933973 (0)
+   totalIn:             0.063825
+   totalOut:            0
+   amountNet:           0.063825
+                       ======================= 
+   endBal:              0.08608971152933973 (0)
+   endBalCalc:          0.08608971152933973
+--------------------------------------------------- 
+   internalIn:          0.063825
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
 
 
 ------------------------------------
@@ -252,7 +300,6 @@ Holding ETH statement from the top level
 
 ~~~ Settling block 14204857: 1 statements in 1 transactions ~~~
 Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14204857 statements: 1 claimed: -2143683293769797 real: -2143683293769797
-Discrepancy detected for 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee at block 14204857 running: 22264711529339730 chain: 86089711529339730
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 =========================================================
@@ -283,18 +330,16 @@ blockNumber:            14204857.230.0
 priceSource:            2951.484954 (uniswap)
 --------------------------------------------------- 
 Trial balance:
-   prevBal:             0.02226471152933973
-   begBal:              0.02226471152933973 (0)
-   totalIn:             0.063825
+   prevBal:             0.08608971152933973
+   begBal:              0.08608971152933973 (0)
+   totalIn:             0
    totalOut:            0.002143683293769797
-   amountNet:           0.061681316706230203
+   amountNet:           -0.002143683293769797
                        ======================= 
    endBal:              0.083946028235569933 (0)
    endBalCalc:          0.083946028235569933
 --------------------------------------------------- 
-   correctBegBalIn:     0.063825
    gasOut:              0.002143683293769797
-   correctingReasons:   begBalIn
    material:            true
    reconciled:          true
 ---------------------------------------------------
@@ -416,13 +461,37 @@ Trial balance:
     },
     {
       "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
-      "amountNet": "61681316706230203",
+      "amountNet": "63825000000000000",
       "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "assetName": "ETH",
       "begBal": "22264711529339730",
+      "blockNumber": 14204822,
+      "date": "2022-02-14 14:29:56 UTC",
+      "decimals": 18,
+      "endBal": "86089711529339730",
+      "endBalCalc": "86089711529339730",
+      "internalIn": "63825000000000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "reconciled": true,
+      "sender": "0x7be8076f4ea4a4ad08075c2508e481d6c946d12b",
+      "senderName": "Project Wyvern Exchange",
+      "spotPrice": "2951.292304",
+      "symbol": "WEI",
+      "timestamp": 1644848996,
+      "totalIn": "63825000000000000",
+      "totalOut": "0",
+      "transactionHash": "0xb2de695caba702dd24b6176c62db2dfee0ea9ee57382fc1cbbcc3be28cf04625",
+      "transactionIndex": 72
+    },
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "-2143683293769797",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "86089711529339730",
       "blockNumber": 14204857,
-      "correctBegBalIn": "63825000000000000",
-      "correctingReasons": "begBalIn",
       "date": "2022-02-14 14:36:28 UTC",
       "decimals": 18,
       "endBal": "83946028235569933",
@@ -437,7 +506,7 @@ Trial balance:
       "spotPrice": "2951.484954",
       "symbol": "WEI",
       "timestamp": 1644849388,
-      "totalIn": "63825000000000000",
+      "totalIn": "0",
       "totalOut": "2143683293769797",
       "transactionHash": "0xdde16fa417ff239c2ee68b152b54ce8e91bdbe62e7b4064145b47b8145ddad39",
       "transactionIndex": 230

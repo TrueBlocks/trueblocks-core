@@ -24,10 +24,11 @@ TEST[DATE|TIME] Holding ETH statement from the top level
 TEST[DATE|TIME] ~~~ Leaving: 12778196.121 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 12778196: 2 statements in 2 transactions ~~~
-TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12778196 statements: 2 claimed: -163863743720463058 real: -162635124952489948
+TEST[DATE|TIME] ETH check, block 12778196 : claimed -163863743720463058 real -162635124952489948 ; tracing one transaction at a time
 TEST[DATE|TIME] Rebuilt ETH statement from traces at 12778196 . 120
 TEST[DATE|TIME] Rebuilt ETH statement from traces at 12778196 . 121
-TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12778196 claimed after traces: -162635124952489948
+TEST[DATE|TIME] ETH check, block 12778196 : adds up after tracing transaction 121
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12778196 statements: 2 claimed: -162635124952489948 real: -162635124952489948
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================

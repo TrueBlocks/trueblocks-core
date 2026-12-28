@@ -144,11 +144,58 @@ Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
 ~~~ Leaving: 12758675.105 ~~~
 
 ~~~ Settling block 12758675: 5 statements in 1 transactions ~~~
+ETH check, block 12758675 : claimed 0 real 1309929433400000000 ; tracing one transaction at a time
+Made ETH statement from traces at 12758675 . 105
+ETH check, block 12758675 : adds up after tracing transaction 105
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12758675 statements: 1 claimed: 1309929433400000000 real: 1309929433400000000
 Group: 0xdac17f958d2ee523a2206206994597c13d831ec7 block: 12758675 statements: 1 claimed: 306277600 real: 306277600
 Group: 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48 block: 12758675 statements: 1 claimed: 264536295 real: 264536295
 Group: 0x0000000000085d4780b73119b644ae5ecd22b376 block: 12758675 statements: 1 claimed: 11180000000000000000 real: 11180000000000000000
 Group: 0xd56dac73a4d6766464b38ec6d91eb45ce7457c44 block: 12758675 statements: 1 claimed: 2016550000000000000000 real: 2016550000000000000000
 Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12758675 statements: 1 claimed: 3452655960000000000000 real: 3452655960000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12758675
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              3.992248923e+25
+float1:              1.808178119e+22
+float2:              1
+bigPrice:            2207.884766
+price:               2207.884766
+source:              uniswap
+===================================================
+Previous:               12757257 70 ( true )
+Current:                12758675 105 ( true )
+Next:                   12760281 216 ( true )
+accountedFor:           0xf503017d7baf7fbc0fff7492b751025c6a78179b
+sender:                 0xabea9132b05a70803a4e85094fd0e1800777fbef  ==>  0xf503017d7baf7fbc0fff7492b751025c6a78179b
+asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+hash:                   0x80ab47c2a01cf114cc2aa23dd906bce3ffb790e7afb530f6d49d0ccafd40b0d7
+timestamp:              1625369291
+blockNumber:            12758675.105.0
+priceSource:            2207.884766 (uniswap)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             36.982951690692445316
+   begBal:              36.982951690692445316 (0)
+   totalIn:             1.3099294334
+   totalOut:            0
+   amountNet:           1.3099294334
+                       ======================= 
+   endBal:              38.292881124092445316 (0)
+   endBalCalc:          38.292881124092445316
+--------------------------------------------------- 
+   internalIn:          1.3099294334
+   material:            true
+   reconciled:          true
+---------------------------------------------------
 =========================================================
 ===> PRICING FOR 0xdac17f958d2ee523a2206206994597c13d831ec7 (USDT) 
 =========================================================
@@ -359,7 +406,7 @@ Trial balance:
    material:            true
    reconciled:          true
 ---------------------------------------------------
------------------------------------- 5 statements generated.
+------------------------------------ 6 statements generated.
 
 
 ------------------------------------
@@ -370,6 +417,7 @@ Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
 ~~~ Leaving: 12760281.216 ~~~
 
 ~~~ Settling block 12760281: 1 statements in 1 transactions ~~~
+ETH check, block 12760281 : no ETH statement, balance unchanged
 Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12760281 statements: 1 claimed: 950000000000000000 real: 950000000000000000
 =========================================================
 ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
@@ -413,7 +461,6 @@ Holding ETH statement from the top level
 
 ~~~ Settling block 12760514: 1 statements in 1 transactions ~~~
 Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12760514 statements: 1 claimed: -398830000000000 real: -398830000000000
-Discrepancy detected for 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee at block 12760514 running: 36982951690692445316 chain: 38292881124092445316
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 =========================================================
@@ -444,18 +491,16 @@ blockNumber:            12760514.113.0
 priceSource:            2317.733056 (uniswap)
 --------------------------------------------------- 
 Trial balance:
-   prevBal:             36.982951690692445316
-   begBal:              36.982951690692445316 (0)
-   totalIn:             1.3099294334
+   prevBal:             38.292881124092445316
+   begBal:              38.292881124092445316 (0)
+   totalIn:             0
    totalOut:            0.00039883
-   amountNet:           1.3095306034
+   amountNet:           -0.00039883
                        ======================= 
    endBal:              38.292482294092445316 (0)
    endBalCalc:          38.292482294092445316
 --------------------------------------------------- 
-   correctBegBalIn:     1.3099294334
    gasOut:              0.00039883
-   correctingReasons:   begBalIn
    material:            true
    reconciled:          true
 ---------------------------------------------------
@@ -539,6 +584,32 @@ Trial balance:
       "totalOut": "0",
       "transactionHash": "0x867d7c37eff2a9f91d9f5c2869c9f2243b4759802f4ec375dd54d2b374b25f30",
       "transactionIndex": 70
+    },
+    {
+      "accountedFor": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+      "amountNet": "1309929433400000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "36982951690692445316",
+      "blockNumber": 12758675,
+      "date": "2021-07-04 03:28:11 UTC",
+      "decimals": 18,
+      "endBal": "38292881124092445316",
+      "endBalCalc": "38292881124092445316",
+      "internalIn": "1309929433400000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+      "reconciled": true,
+      "sender": "0xabea9132b05a70803a4e85094fd0e1800777fbef",
+      "senderName": "zkSync",
+      "spotPrice": "2207.884766",
+      "symbol": "WEI",
+      "timestamp": 1625369291,
+      "totalIn": "1309929433400000000",
+      "totalOut": "0",
+      "transactionHash": "0x80ab47c2a01cf114cc2aa23dd906bce3ffb790e7afb530f6d49d0ccafd40b0d7",
+      "transactionIndex": 105
     },
     {
       "accountedFor": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
@@ -697,13 +768,11 @@ Trial balance:
     },
     {
       "accountedFor": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
-      "amountNet": "1309530603400000000",
+      "amountNet": "-398830000000000",
       "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "assetName": "ETH",
-      "begBal": "36982951690692445316",
+      "begBal": "38292881124092445316",
       "blockNumber": 12760514,
-      "correctBegBalIn": "1309929433400000000",
-      "correctingReasons": "begBalIn",
       "date": "2021-07-04 10:27:30 UTC",
       "decimals": 18,
       "endBal": "38292482294092445316",
@@ -718,7 +787,7 @@ Trial balance:
       "spotPrice": "2317.733056",
       "symbol": "WEI",
       "timestamp": 1625394450,
-      "totalIn": "1309929433400000000",
+      "totalIn": "0",
       "totalOut": "398830000000000",
       "transactionHash": "0x9941d4eb26cd35aca4b87ba7352ec02e4bce59b3d748d5ad671ac196a50d2883",
       "transactionIndex": 113
