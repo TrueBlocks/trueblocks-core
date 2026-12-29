@@ -107,17 +107,35 @@ See the entire list of chifra commands with `chifra --help`.
 
 Depending on your setup, you may get the following error message when you run some `chifra` commands:
 
-```[shell]
-  Warning: A request to your Ethereum node (http://localhost:8545)
-  resulted in the following error [Could not connect to server].
-  Specify a valid rpcProvider by editing $rootPath/trueblocks.toml.
+```shell
+Warning: A request to your Ethereum node (http://localhost:8545)
+resulted in the following error [Could not connect to server].
+Specify a valid rpcProvider by editing $rootPath/trueblocks.toml.
 ```
 
-Edit the file as instructed. You may find helpful [answers on our FAQ](https://trueblocks.io/blog/faq/).
+If you are not running a local node, configure a valid `rpcProvider` for the chain you want to query in your `trueBlocks.toml` configuration file.
 
-See [our blog](https://trueblocks.io/blog/) for a lot of useful articles on getting started and using TrueBlocks.
+You can find RPC provider options in [Chain.Love](https://chain.love/).
 
-If you continue to have trouble, join our [discord discussion](https://discord.gg/kAFcZH2x7K)
+After configuring your provider, check the connection and its capabilities:
+
+```shell
+chifra status --diagnose
+```
+
+The diagnostic output reports the configured RPC provider, network ID, chain ID, and whether the connected node responds successfully to TrueBlocks archive-state and tracing checks.
+
+Before building the Unchained Index from scratch, verify that your provider passes TrueBlocks' archive-state and tracing checks. The scraper requires an RPC endpoint with both archive and tracing capabilities. These diagnostic checks are useful indicators, but they do not guarantee that every historical request required for indexing will succeed.
+
+You can also independently check the endpoint chain identity using the Ethereum JSON-RPC `eth_chainId` method. For Ethereum mainnet, the expected chain ID is `0x1`. However, checking the chain ID alone does not establish whether the provider supports historical state access or tracing.
+
+If either diagnostic check fails, investigate the provider response and configuration. You may need to use another RPC endpoint.
+
+See [our FAQ](https://trueblocks.io/blog/faq/) for additional answers.
+
+See [our blog](https://trueblocks.io/blog/) for useful articles on getting started and using TrueBlocks.
+
+If you continue to have trouble, join our [Discord discussion](https://discord.gg/kAFcZH2x7K).
 
 ## The unchained index
 
