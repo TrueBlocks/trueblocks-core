@@ -64,6 +64,7 @@ Notes:
   - The --withdrawals option is only available on certain chains. It is ignored otherwise.
   - The --traces option requires your RPC to provide trace data. See the README for more information.
   - The accounting options (--statements, --transfers, --assets) require one address and an archive node, and may be combined with --traces but not with each other.
+  - With --statements, --traces traces every transaction instead of only those whose balances don't add up, and may find ETH the normal export can't (amounts that cancel exactly). Its statements are cached like any others: clear the range with --decache before using --traces, or you may see statements an earlier export cached. Once cached, they are the statements later exports report.
   - The accounting options do not support --first_record or --reversed. On chains other than mainnet, spot prices are reported as 1.00.
   - The --max_traces option is deprecated, there is no replacement.
   - The --relevant option is deprecated, there is no replacement.
