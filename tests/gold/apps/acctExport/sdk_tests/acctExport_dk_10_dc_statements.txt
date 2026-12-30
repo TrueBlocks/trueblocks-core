@@ -1,0 +1,27 @@
+export?addrs=meriam.eth&statements&firstBlock=12697277&lastBlock=12697324&decache
+Args: [addrs=meriam.eth statements firstBlock=12697277 lastBlock=12697324 decache]
+Opts: {"addrs":["meriam.eth"],"statements":true,"firstBlock":12697277,"lastBlock":12697324,"decache":true}
+Addrs:  [0x054993ab0f2b1acc0fdc65405ee203b4271bebe6]
+Statements:  true
+FirstBlock:  12697277
+LastBlock:  12697324
+Decache:  true
+Caps:  cache,decache,ether
+Format:  json
+{
+  "data": [
+    {
+      "msg": "Removed from the cache for 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6 in blocks 12697277 to 12697324: 4 statements."
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

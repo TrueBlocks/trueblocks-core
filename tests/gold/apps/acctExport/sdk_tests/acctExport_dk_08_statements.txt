@@ -1,0 +1,641 @@
+export?addrs=meriam.eth&statements&firstBlock=12697277&lastBlock=12697324&cache
+Args: [addrs=meriam.eth statements firstBlock=12697277 lastBlock=12697324 cache]
+Opts: {"addrs":["meriam.eth"],"statements":true,"firstBlock":12697277,"lastBlock":12697324,"cache":true}
+Addrs:  [0x054993ab0f2b1acc0fdc65405ee203b4271bebe6]
+Statements:  true
+FirstBlock:  12697277
+LastBlock:  12697324
+Cache:  true
+Caps:  cache,decache,ether
+Format:  json
+0: 12697277 188
+1: 12697303 99
+2: 12697322 281
+3: 12697324 88
+
+------------------------------------
+~~~ Entering: 12697277.188 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 2 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984
+~~~ Leaving: 12697277.188 ~~~
+
+~~~ Settling block 12697277: 2 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12697277 statements: 1 claimed: -1582719000000000 real: -1582719000000000
+Group: 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984 block: 12697277 statements: 1 claimed: 400000000000000000000 real: 400000000000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12697277
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.108825764e+25
+float1:              2.091975102e+22
+float2:              1
+bigPrice:            1964.089228
+price:               1964.089228
+source:              uniswap
+===================================================
+Previous:               12697276 0 ( true )
+Current:                12697277 188 ( true )
+Next:                   12697303 99 ( true )
+accountedFor:           0x054993ab0f2b1acc0fdc65405ee203b4271bebe6
+sender:                 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6  ==>  0x090d4613473dee047c3f2706764f49e0821d256e
+asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+hash:                   0xf27d1dc3d6c09bfe949585cf7e79d92672c2eabec80168037cdcf89f677a412b
+timestamp:              1624543739
+blockNumber:            12697277.188.0
+priceSource:            1964.089228 (uniswap)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             4.987577825960452374
+   begBal:              4.987577825960452374 (0)
+   totalIn:             0
+   totalOut:            0.001582719
+   amountNet:           -0.001582719
+                       ======================= 
+   endBal:              4.985995106960452374 (0)
+   endBalCalc:          4.985995106960452374
+--------------------------------------------------- 
+   gasOut:              0.001582719
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12697277
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.108825764e+25
+float1:              2.091975102e+22
+float2:              1
+bigPrice:            1964.089228
+price:               1964.089228
+source:              uniswap
+=========================================================
+===> PRICING FOR 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984 (UNI) using Uniswap
+=========================================================
+blockNumber:         12697277
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x1f9840a85d5af5bf1d1762f925bdaddc4201f984, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xd3d2e2692501a5c9ca623199d38826e513033a17
+str1 (call/data):    getReserves()
+first:               0x1f9840a85d5af5bf1d1762f925bdaddc4201f984
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            true
+float0:              2.301197465e+24
+float1:              2.038830108e+22
+float2:              1964.089228
+bigPrice:            112.8685248
+price:               221683.8537
+source:              uniswap
+===================================================
+Previous:               12697276 0 ( true )
+Current:                12697277 188 ( true )
+Next:                   12697303 99 ( true )
+accountedFor:           0x054993ab0f2b1acc0fdc65405ee203b4271bebe6
+sender:                 0x090d4613473dee047c3f2706764f49e0821d256e  ==>  0x054993ab0f2b1acc0fdc65405ee203b4271bebe6
+asset:                  0x1f9840a85d5af5bf1d1762f925bdaddc4201f984 (UNI) decimals: 18
+hash:                   0xf27d1dc3d6c09bfe949585cf7e79d92672c2eabec80168037cdcf89f677a412b
+timestamp:              1624543739
+blockNumber:            12697277.188.256
+priceSource:            221683.8537 (uniswap)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0
+   begBal:              0 (0)
+   totalIn:             400
+   totalOut:            0
+   amountNet:           400
+                       ======================= 
+   endBal:              400 (0)
+   endBalCalc:          400
+--------------------------------------------------- 
+   amountIn:            400
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 2 statements generated.
+
+
+------------------------------------
+~~~ Entering: 12697303.99 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 3 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984
+~~~ Leaving: 12697303.99 ~~~
+
+~~~ Settling block 12697303: 3 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12697303 statements: 1 claimed: -2855616000000000 real: -2855616000000000
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12697303 statements: 1 claimed: 250000000000000000000 real: 250000000000000000000
+Group: 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984 block: 12697303 statements: 1 claimed: -14335008704090055595 real: -14335008704090055595
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12697303
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.106775303e+25
+float1:              2.093022742e+22
+float2:              1
+bigPrice:            1962.12646
+price:               1962.12646
+source:              uniswap
+===================================================
+Previous:               12697277 188 ( true )
+Current:                12697303 99 ( true )
+Next:                   12697322 281 ( true )
+accountedFor:           0x054993ab0f2b1acc0fdc65405ee203b4271bebe6
+sender:                 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6  ==>  0xe592427a0aece92de3edee1f18e0157c05861564
+asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+hash:                   0x8699f14af8aca02073f3008099526a6e77f724bee280e5e3c2fa64b589be9a63
+timestamp:              1624544065
+blockNumber:            12697303.99.0
+priceSource:            1962.12646 (uniswap)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             4.985995106960452374
+   begBal:              4.985995106960452374 (0)
+   totalIn:             0
+   totalOut:            0.002855616
+   amountNet:           -0.002855616
+                       ======================= 
+   endBal:              4.983139490960452374 (0)
+   endBalCalc:          4.983139490960452374
+--------------------------------------------------- 
+   gasOut:              0.002855616
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+=========================================================
+===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
+=========================================================
+stable-coin
+===================================================
+Previous:               12697277 188 ( true )
+Current:                12697303 99 ( true )
+Next:                   12697322 281 ( true )
+accountedFor:           0x054993ab0f2b1acc0fdc65405ee203b4271bebe6
+sender:                 0x7cf70ed6213f08b70316bd80f7c2dddc94e41ac5  ==>  0x054993ab0f2b1acc0fdc65405ee203b4271bebe6
+asset:                  0x6b175474e89094c44da98b954eedeac495271d0f (DAI) decimals: 18
+hash:                   0x8699f14af8aca02073f3008099526a6e77f724bee280e5e3c2fa64b589be9a63
+timestamp:              1624544065
+blockNumber:            12697303.99.278
+priceSource:            1 (stable-coin)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0.384962093571123198
+   begBal:              0.384962093571123198 (0)
+   totalIn:             250
+   totalOut:            0
+   amountNet:           250
+                       ======================= 
+   endBal:              250.384962093571123198 (0)
+   endBalCalc:          250.384962093571123198
+--------------------------------------------------- 
+   amountIn:            250
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12697303
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.106775303e+25
+float1:              2.093022742e+22
+float2:              1
+bigPrice:            1962.12646
+price:               1962.12646
+source:              uniswap
+=========================================================
+===> PRICING FOR 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984 (UNI) using Uniswap
+=========================================================
+blockNumber:         12697303
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x1f9840a85d5af5bf1d1762f925bdaddc4201f984, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xd3d2e2692501a5c9ca623199d38826e513033a17
+str1 (call/data):    getReserves()
+first:               0x1f9840a85d5af5bf1d1762f925bdaddc4201f984
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            true
+float0:              2.301197465e+24
+float1:              2.038830108e+22
+float2:              1962.12646
+bigPrice:            112.8685248
+price:               221462.3189
+source:              uniswap
+===================================================
+Previous:               12697277 188 ( true )
+Current:                12697303 99 ( true )
+Next:                   12697322 281 ( true )
+accountedFor:           0x054993ab0f2b1acc0fdc65405ee203b4271bebe6
+sender:                 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6  ==>  0x7cf70ed6213f08b70316bd80f7c2dddc94e41ac5
+asset:                  0x1f9840a85d5af5bf1d1762f925bdaddc4201f984 (UNI) decimals: 18
+hash:                   0x8699f14af8aca02073f3008099526a6e77f724bee280e5e3c2fa64b589be9a63
+timestamp:              1624544065
+blockNumber:            12697303.99.280
+priceSource:            221462.3189 (uniswap)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             400
+   begBal:              400 (0)
+   totalIn:             0
+   totalOut:            14.335008704090055595
+   amountNet:           -14.335008704090055595
+                       ======================= 
+   endBal:              385.664991295909944405 (0)
+   endBalCalc:          385.664991295909944405
+--------------------------------------------------- 
+   amountOut:           14.335008704090055595
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 3 statements generated.
+
+
+------------------------------------
+~~~ Entering: 12697322.281 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 12697322.281 ~~~
+
+~~~ Settling block 12697322: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12697322 statements: 1 claimed: -511209600000000 real: -511209600000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12697322
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.106747868e+25
+float1:              2.093036812e+22
+float2:              1
+bigPrice:            1962.100162
+price:               1962.100162
+source:              uniswap
+===================================================
+Previous:               12697303 99 ( true )
+Current:                12697322 281 ( true )
+Next:                   12697324 88 ( true )
+accountedFor:           0x054993ab0f2b1acc0fdc65405ee203b4271bebe6
+sender:                 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6  ==>  0x6b175474e89094c44da98b954eedeac495271d0f
+asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+hash:                   0x8aafe919bbb808c5aa25c74d37008f9e15f48c8d6a2ef17a264591e2df2bff8a
+timestamp:              1624544420
+blockNumber:            12697322.281.0
+priceSource:            1962.100162 (uniswap)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             4.983139490960452374
+   begBal:              4.983139490960452374 (0)
+   totalIn:             0
+   totalOut:            0.0005112096
+   amountNet:           -0.0005112096
+                       ======================= 
+   endBal:              4.982628281360452374 (0)
+   endBalCalc:          4.982628281360452374
+--------------------------------------------------- 
+   gasOut:              0.0005112096
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+
+------------------------------------
+~~~ Entering: 12697324.88 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 2 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 12697324.88 ~~~
+
+~~~ Settling block 12697324: 2 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12697324 statements: 1 claimed: -953937600000000 real: -953937600000000
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12697324 statements: 1 claimed: -20000000000000000000 real: -20000000000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12697324
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.107242898e+25
+float1:              2.09278535e+22
+float2:              1
+bigPrice:            1962.572463
+price:               1962.572463
+source:              uniswap
+===================================================
+Previous:               12697322 281 ( true )
+Current:                12697324 88 ( true )
+Next:                   12697325 0 ( true )
+accountedFor:           0x054993ab0f2b1acc0fdc65405ee203b4271bebe6
+sender:                 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6  ==>  0x7d655c57f71464b6f83811c55d84009cd9f5221c
+asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+hash:                   0xe85e99989aa700153b17f66300c23b8639a17ae1fb8ae11c7e129062ea8764f7
+timestamp:              1624544437
+blockNumber:            12697324.88.0
+priceSource:            1962.572463 (uniswap)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             4.982628281360452374
+   begBal:              4.982628281360452374 (0)
+   totalIn:             0
+   totalOut:            0.0009539376
+   amountNet:           -0.0009539376
+                       ======================= 
+   endBal:              4.981674343760452374 (0)
+   endBalCalc:          4.981674343760452374
+--------------------------------------------------- 
+   gasOut:              0.0009539376
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+=========================================================
+===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
+=========================================================
+stable-coin
+===================================================
+Previous:               12697322 281 ( true )
+Current:                12697324 88 ( true )
+Next:                   12697325 0 ( true )
+accountedFor:           0x054993ab0f2b1acc0fdc65405ee203b4271bebe6
+sender:                 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6  ==>  0xf503017d7baf7fbc0fff7492b751025c6a78179b
+asset:                  0x6b175474e89094c44da98b954eedeac495271d0f (DAI) decimals: 18
+hash:                   0xe85e99989aa700153b17f66300c23b8639a17ae1fb8ae11c7e129062ea8764f7
+timestamp:              1624544437
+blockNumber:            12697324.88.100
+priceSource:            1 (stable-coin)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             250.384962093571123198
+   begBal:              250.384962093571123198 (0)
+   totalIn:             0
+   totalOut:            20
+   amountNet:           -20
+                       ======================= 
+   endBal:              230.384962093571123198 (0)
+   endBalCalc:          230.384962093571123198
+--------------------------------------------------- 
+   amountOut:           20
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 2 statements generated.
+
+{
+  "data": [
+    {
+      "accountedFor": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "amountNet": "-1582719000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "4987577825960452374",
+      "blockNumber": 12697277,
+      "date": "2021-06-24 14:08:59 UTC",
+      "decimals": 18,
+      "endBal": "4985995106960452374",
+      "endBalCalc": "4985995106960452374",
+      "gasOut": "1582719000000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x090d4613473dee047c3f2706764f49e0821d256e",
+      "recipientName": "Uniswap: Token Distributor",
+      "reconciled": true,
+      "sender": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "spotPrice": "1964.089228",
+      "symbol": "WEI",
+      "timestamp": 1624543739,
+      "totalIn": "0",
+      "totalOut": "1582719000000000",
+      "transactionHash": "0xf27d1dc3d6c09bfe949585cf7e79d92672c2eabec80168037cdcf89f677a412b",
+      "transactionIndex": 188
+    },
+    {
+      "accountedFor": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "amountIn": "400000000000000000000",
+      "amountNet": "400000000000000000000",
+      "asset": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+      "assetName": "Uniswap (L1)",
+      "begBal": "0",
+      "blockNumber": 12697277,
+      "date": "2021-06-24 14:08:59 UTC",
+      "decimals": 18,
+      "endBal": "400000000000000000000",
+      "endBalCalc": "400000000000000000000",
+      "logIndex": 256,
+      "priceSource": "uniswap",
+      "recipient": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "reconciled": true,
+      "sender": "0x090d4613473dee047c3f2706764f49e0821d256e",
+      "senderName": "Uniswap: Token Distributor",
+      "spotPrice": "221683.8537",
+      "symbol": "UNI",
+      "timestamp": 1624543739,
+      "totalIn": "400000000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0xf27d1dc3d6c09bfe949585cf7e79d92672c2eabec80168037cdcf89f677a412b",
+      "transactionIndex": 188
+    },
+    {
+      "accountedFor": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "amountNet": "-2855616000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "4985995106960452374",
+      "blockNumber": 12697303,
+      "date": "2021-06-24 14:14:25 UTC",
+      "decimals": 18,
+      "endBal": "4983139490960452374",
+      "endBalCalc": "4983139490960452374",
+      "gasOut": "2855616000000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0xe592427a0aece92de3edee1f18e0157c05861564",
+      "recipientName": "Uniswap V3 Router",
+      "reconciled": true,
+      "sender": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "spotPrice": "1962.12646",
+      "symbol": "WEI",
+      "timestamp": 1624544065,
+      "totalIn": "0",
+      "totalOut": "2855616000000000",
+      "transactionHash": "0x8699f14af8aca02073f3008099526a6e77f724bee280e5e3c2fa64b589be9a63",
+      "transactionIndex": 99
+    },
+    {
+      "accountedFor": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "amountIn": "250000000000000000000",
+      "amountNet": "250000000000000000000",
+      "asset": "0x6b175474e89094c44da98b954eedeac495271d0f",
+      "assetName": "Dai Stablecoin (L1)",
+      "begBal": "384962093571123198",
+      "blockNumber": 12697303,
+      "date": "2021-06-24 14:14:25 UTC",
+      "decimals": 18,
+      "endBal": "250384962093571123198",
+      "endBalCalc": "250384962093571123198",
+      "logIndex": 278,
+      "priceSource": "stable-coin",
+      "recipient": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "reconciled": true,
+      "sender": "0x7cf70ed6213f08b70316bd80f7c2dddc94e41ac5",
+      "spotPrice": "1",
+      "symbol": "DAI",
+      "timestamp": 1624544065,
+      "totalIn": "250000000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x8699f14af8aca02073f3008099526a6e77f724bee280e5e3c2fa64b589be9a63",
+      "transactionIndex": 99
+    },
+    {
+      "accountedFor": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "amountNet": "-14335008704090055595",
+      "amountOut": "14335008704090055595",
+      "asset": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+      "assetName": "Uniswap (L1)",
+      "begBal": "400000000000000000000",
+      "blockNumber": 12697303,
+      "date": "2021-06-24 14:14:25 UTC",
+      "decimals": 18,
+      "endBal": "385664991295909944405",
+      "endBalCalc": "385664991295909944405",
+      "logIndex": 280,
+      "priceSource": "uniswap",
+      "recipient": "0x7cf70ed6213f08b70316bd80f7c2dddc94e41ac5",
+      "reconciled": true,
+      "sender": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "spotPrice": "221462.3189",
+      "symbol": "UNI",
+      "timestamp": 1624544065,
+      "totalIn": "0",
+      "totalOut": "14335008704090055595",
+      "transactionHash": "0x8699f14af8aca02073f3008099526a6e77f724bee280e5e3c2fa64b589be9a63",
+      "transactionIndex": 99
+    },
+    {
+      "accountedFor": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "amountNet": "-511209600000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "4983139490960452374",
+      "blockNumber": 12697322,
+      "date": "2021-06-24 14:20:20 UTC",
+      "decimals": 18,
+      "endBal": "4982628281360452374",
+      "endBalCalc": "4982628281360452374",
+      "gasOut": "511209600000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x6b175474e89094c44da98b954eedeac495271d0f",
+      "recipientName": "Dai Stablecoin (L1)",
+      "reconciled": true,
+      "sender": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "spotPrice": "1962.100162",
+      "symbol": "WEI",
+      "timestamp": 1624544420,
+      "totalIn": "0",
+      "totalOut": "511209600000000",
+      "transactionHash": "0x8aafe919bbb808c5aa25c74d37008f9e15f48c8d6a2ef17a264591e2df2bff8a",
+      "transactionIndex": 281
+    },
+    {
+      "accountedFor": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "amountNet": "-953937600000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "4982628281360452374",
+      "blockNumber": 12697324,
+      "date": "2021-06-24 14:20:37 UTC",
+      "decimals": 18,
+      "endBal": "4981674343760452374",
+      "endBalCalc": "4981674343760452374",
+      "gasOut": "953937600000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x7d655c57f71464b6f83811c55d84009cd9f5221c",
+      "recipientName": "Gitcoin Grants BulkCheckout",
+      "reconciled": true,
+      "sender": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "spotPrice": "1962.572463",
+      "symbol": "WEI",
+      "timestamp": 1624544437,
+      "totalIn": "0",
+      "totalOut": "953937600000000",
+      "transactionHash": "0xe85e99989aa700153b17f66300c23b8639a17ae1fb8ae11c7e129062ea8764f7",
+      "transactionIndex": 88
+    },
+    {
+      "accountedFor": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "amountNet": "-20000000000000000000",
+      "amountOut": "20000000000000000000",
+      "asset": "0x6b175474e89094c44da98b954eedeac495271d0f",
+      "assetName": "Dai Stablecoin (L1)",
+      "begBal": "250384962093571123198",
+      "blockNumber": 12697324,
+      "date": "2021-06-24 14:20:37 UTC",
+      "decimals": 18,
+      "endBal": "230384962093571123198",
+      "endBalCalc": "230384962093571123198",
+      "logIndex": 100,
+      "priceSource": "stable-coin",
+      "recipient": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+      "reconciled": true,
+      "sender": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "spotPrice": "1",
+      "symbol": "DAI",
+      "timestamp": 1624544437,
+      "totalIn": "0",
+      "totalOut": "20000000000000000000",
+      "transactionHash": "0xe85e99989aa700153b17f66300c23b8639a17ae1fb8ae11c7e129062ea8764f7",
+      "transactionIndex": 88
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

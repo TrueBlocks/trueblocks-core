@@ -2,7 +2,7 @@ export?addrs=meriam.eth&decache
 {
   "data": [
     {
-      "msg": "Monitor for 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6 was permanently removed.                              "
+      "msg": "Removed from the cache for 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6: 24 transactions. Monitor for 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6 was permanently removed.                              "
     }
   ],
   "meta": {

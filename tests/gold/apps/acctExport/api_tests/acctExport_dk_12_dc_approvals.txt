@@ -1,0 +1,18 @@
+export?addrs=meriam.eth&approvals&firstBlock=12697277&lastBlock=12697324&decache
+{
+  "data": [
+    {
+      "msg": "Nothing in the cache to remove for 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6 in blocks 12697277 to 12697324."
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

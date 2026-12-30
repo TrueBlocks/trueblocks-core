@@ -1,0 +1,8 @@
+chifra export  0xf3e2084213a3e852bda758d0b26504cfefe2c8b2 --first_block 15000000 --last_block 15000001 --decache
+TEST[DATE|TIME] Addrs:  [0xf3e2084213a3e852bda758d0b26504cfefe2c8b2]
+TEST[DATE|TIME] FirstBlock:  15000000
+TEST[DATE|TIME] LastBlock:  15000001
+TEST[DATE|TIME] Decache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+Nothing in the cache to remove for 0xf3e2084213a3e852bda758d0b26504cfefe2c8b2 in blocks 15000000 to 15000001.

@@ -1,0 +1,24 @@
+export?addrs=chasewright.eth&decache
+Args: [addrs=chasewright.eth decache]
+Opts: {"addrs":["chasewright.eth"],"decache":true}
+Addrs:  [0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63]
+Decache:  true
+Caps:  cache,decache,ether
+Format:  json
+{
+  "data": [
+    {
+      "msg": "Monitor for 0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63 was permanently removed.                              "
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

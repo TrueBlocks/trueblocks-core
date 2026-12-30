@@ -1,0 +1,6 @@
+chifra export  0x6aED588ca2052CCFC907Db8c24dF4B7B95A29A5E --decache
+TEST[DATE|TIME] Addrs:  [0x6aed588ca2052ccfc907db8c24df4b7b95a29a5e]
+TEST[DATE|TIME] Decache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+Monitor for 0x6aed588ca2052ccfc907db8c24df4b7b95a29a5e was permanently removed.                              

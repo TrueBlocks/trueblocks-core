@@ -1,0 +1,12 @@
+Env: TB_MAX_TESTING_BLOCK=20000000
+chifra export  chasewright.eth --withdrawals --first_block 17048548 --last_block 17052654 --cache
+TEST[DATE|TIME] Addrs:  [0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63]
+TEST[DATE|TIME] Withdrawals:  true
+TEST[DATE|TIME] FirstBlock:  17048548
+TEST[DATE|TIME] LastBlock:  17052654
+TEST[DATE|TIME] Cache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+blockNumber	index	validatorIndex	address	timestamp	date	amount
+17048548	218753	499026	0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63	1681514063	2023-04-14 23:14:23 UTC	270500931
+17052654	284457	28	0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63	1681564679	2023-04-15 13:17:59 UTC	4534747664

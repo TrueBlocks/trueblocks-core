@@ -1,0 +1,6 @@
+export?addrs=meriam.eth&appearances&firstBlock=12697277&lastBlock=12697324&decache
+{
+  "errors": [
+    "The appearances are the monitor. Use --decache with no data option to remove it."
+  ]
+}

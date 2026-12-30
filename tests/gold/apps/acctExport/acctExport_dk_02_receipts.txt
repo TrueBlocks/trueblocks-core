@@ -1,0 +1,13 @@
+chifra export  meriam.eth --receipts --first_block 12697277 --last_block 12697324 --cache
+TEST[DATE|TIME] Addrs:  [0x054993ab0f2b1acc0fdc65405ee203b4271bebe6]
+TEST[DATE|TIME] Receipts:  true
+TEST[DATE|TIME] FirstBlock:  12697277
+TEST[DATE|TIME] LastBlock:  12697324
+TEST[DATE|TIME] Cache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+blockNumber	transactionIndex	transactionHash	status	gasUsed	blobGasUsed	blobGasPrice	logsCnt	isError
+12697277	188	0xf27d1dc3d6c09bfe949585cf7e79d92672c2eabec80168037cdcf89f677a412b	1	83301	0	0	2	false
+12697303	99	0x8699f14af8aca02073f3008099526a6e77f724bee280e5e3c2fa64b589be9a63	1	178476	0	0	5	false
+12697322	281	0x8aafe919bbb808c5aa25c74d37008f9e15f48c8d6a2ef17a264591e2df2bff8a	1	29046	0	0	1	false
+12697324	88	0xe85e99989aa700153b17f66300c23b8639a17ae1fb8ae11c7e129062ea8764f7	1	54201	0	0	2	false

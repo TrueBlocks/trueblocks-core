@@ -1,0 +1,60 @@
+export?addrs=meriam.eth&balances&firstBlock=12697277&lastBlock=12697324&cache
+Args: [addrs=meriam.eth balances firstBlock=12697277 lastBlock=12697324 cache]
+Opts: {"addrs":["meriam.eth"],"balances":true,"firstBlock":12697277,"lastBlock":12697324,"cache":true}
+Addrs:  [0x054993ab0f2b1acc0fdc65405ee203b4271bebe6]
+Balances:  true
+FirstBlock:  12697277
+LastBlock:  12697324
+Cache:  true
+Caps:  cache,decache,ether
+Format:  json
+{
+  "data": [
+    {
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "balance": "4985995106960452374",
+      "balanceDec": "4.985995106960452374",
+      "blockNumber": 12697277,
+      "date": "2021-06-24 14:08:59 UTC",
+      "diff": "-0.001582719",
+      "holder": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6"
+    },
+    {
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "balance": "4983139490960452374",
+      "balanceDec": "4.983139490960452374",
+      "blockNumber": 12697303,
+      "date": "2021-06-24 14:14:25 UTC",
+      "diff": "-0.002855616",
+      "holder": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6"
+    },
+    {
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "balance": "4982628281360452374",
+      "balanceDec": "4.982628281360452374",
+      "blockNumber": 12697322,
+      "date": "2021-06-24 14:20:20 UTC",
+      "diff": "-0.0005112096",
+      "holder": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6"
+    },
+    {
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "balance": "4981674343760452374",
+      "balanceDec": "4.981674343760452374",
+      "blockNumber": 12697324,
+      "date": "2021-06-24 14:20:37 UTC",
+      "diff": "-0.0009539376",
+      "holder": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6"
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

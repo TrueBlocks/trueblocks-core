@@ -1,0 +1,13 @@
+chifra export  meriam.eth --balances --first_block 12697277 --last_block 12697324 --cache
+TEST[DATE|TIME] Addrs:  [0x054993ab0f2b1acc0fdc65405ee203b4271bebe6]
+TEST[DATE|TIME] Balances:  true
+TEST[DATE|TIME] FirstBlock:  12697277
+TEST[DATE|TIME] LastBlock:  12697324
+TEST[DATE|TIME] Cache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+blockNumber	date	address	holder	balance	diff	balanceDec
+12697277	2021-06-24 14:08:59 UTC	0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee	0x054993ab0f2b1acc0fdc65405ee203b4271bebe6	4985995106960452374	-0.001582719	4.985995106960452374
+12697303	2021-06-24 14:14:25 UTC	0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee	0x054993ab0f2b1acc0fdc65405ee203b4271bebe6	4983139490960452374	-0.002855616	4.983139490960452374
+12697322	2021-06-24 14:20:20 UTC	0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee	0x054993ab0f2b1acc0fdc65405ee203b4271bebe6	4982628281360452374	-0.0005112096	4.982628281360452374
+12697324	2021-06-24 14:20:37 UTC	0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee	0x054993ab0f2b1acc0fdc65405ee203b4271bebe6	4981674343760452374	-0.0009539376	4.981674343760452374

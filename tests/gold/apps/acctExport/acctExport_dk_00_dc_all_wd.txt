@@ -1,0 +1,6 @@
+chifra export  chasewright.eth --decache
+TEST[DATE|TIME] Addrs:  [0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63]
+TEST[DATE|TIME] Decache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+Monitor for 0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63 was permanently removed.                              
