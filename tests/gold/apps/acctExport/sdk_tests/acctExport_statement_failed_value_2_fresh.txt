@@ -18,12 +18,7 @@ Holding ETH statement from the top level
 ~~~ Leaving: 13050875.274 ~~~
 
 ~~~ Settling block 13050875: 1 statements in 1 transactions ~~~
-ETH check, block 13050875 : claimed -1696343807666224 real -819590781127680 ; tracing one transaction at a time
-Rebuilt ETH statement from traces at 13050875 . 274
-ETH check, block 13050875 : still off by 876753026538544 after tracing every transaction
-Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 13050875 statements: 1 claimed: -1696343807666224 real: -819590781127680
-Correcting ending balance diff: -876753026538544 absDiff: 876753026538544
-correctEndBalIn: 876753026538544
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 13050875 statements: 1 claimed: -819590781127680 real: -819590781127680
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 =========================================================
@@ -56,17 +51,14 @@ priceSource:            3077.2675 (uniswap)
 Trial balance:
    prevBal:             38.224394855879943719
    begBal:              38.224394855879943719 (0)
-   totalIn:             0.000876753026538544
-   totalOut:            0.001696343807666224
+   totalIn:             0
+   totalOut:            0.00081959078112768
    amountNet:           -0.00081959078112768
                        ======================= 
    endBal:              38.223575265098816039 (0)
    endBalCalc:          38.223575265098816039
 --------------------------------------------------- 
-   correctEndBalIn:     0.000876753026538544
-   amountOut:           0.000876753026538544
    gasOut:              0.00081959078112768
-   correctingReasons:   endBalIn
    material:            true
    reconciled:          true
 ---------------------------------------------------
@@ -77,13 +69,10 @@ Trial balance:
     {
       "accountedFor": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "amountNet": "-819590781127680",
-      "amountOut": "876753026538544",
       "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "assetName": "ETH",
       "begBal": "38224394855879943719",
       "blockNumber": 13050875,
-      "correctEndBalIn": "876753026538544",
-      "correctingReasons": "endBalIn",
       "date": "2021-08-18 18:37:42 UTC",
       "decimals": 18,
       "endBal": "38223575265098816039",
@@ -98,8 +87,8 @@ Trial balance:
       "spotPrice": "3077.2675",
       "symbol": "WEI",
       "timestamp": 1629311862,
-      "totalIn": "876753026538544",
-      "totalOut": "1696343807666224",
+      "totalIn": "0",
+      "totalOut": "819590781127680",
       "transactionHash": "0xdc9f97fd6e77763eb884dc0c9e9653b1aa63fb72a8ca4fcca3b982e5e8b2c3bf",
       "transactionIndex": 274
     }

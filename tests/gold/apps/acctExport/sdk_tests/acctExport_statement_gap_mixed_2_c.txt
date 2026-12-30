@@ -239,13 +239,10 @@ Found 1 statements in cache for 0x6fd6338739e509d79d7d0521b67dcf445c10a0637892a1
     {
       "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
       "amountNet": "-5559518098918741",
-      "amountOut": "500000000000000000",
       "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "assetName": "ETH",
       "begBal": "2896712745722240620",
       "blockNumber": 12203868,
-      "correctEndBalIn": "500000000000000000",
-      "correctingReasons": "endBalIn",
       "date": "2021-04-09 05:51:22 UTC",
       "decimals": 18,
       "endBal": "2891153227623321879",
@@ -260,8 +257,8 @@ Found 1 statements in cache for 0x6fd6338739e509d79d7d0521b67dcf445c10a0637892a1
       "spotPrice": "2077.642876",
       "symbol": "WEI",
       "timestamp": 1617947482,
-      "totalIn": "500000000000000000",
-      "totalOut": "505559518098918741",
+      "totalIn": "0",
+      "totalOut": "5559518098918741",
       "transactionHash": "0x6fd6338739e509d79d7d0521b67dcf445c10a0637892a1d7537ca725127ce5cf",
       "transactionIndex": 176
     }

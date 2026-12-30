@@ -15,13 +15,10 @@ TEST[DATE|TIME] Found 0 statements in cache for 0x436468bfca18b6c3fe4dbc1324de30
     {
       "accountedFor": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "amountNet": "-1387144042465522",
-      "amountOut": "2343201620095961892",
       "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "assetName": "ETH",
       "begBal": "31288014465241694261",
       "blockNumber": 12504638,
-      "correctEndBalIn": "2343201620095961892",
-      "correctingReasons": "endBalIn",
       "date": "2021-05-25 16:38:16 UTC",
       "decimals": 18,
       "endBal": "31286627321199228739",
@@ -36,8 +33,8 @@ TEST[DATE|TIME] Found 0 statements in cache for 0x436468bfca18b6c3fe4dbc1324de30
       "spotPrice": "2565.816971",
       "symbol": "WEI",
       "timestamp": 1621960696,
-      "totalIn": "2343201620095961892",
-      "totalOut": "2344588764138427414",
+      "totalIn": "0",
+      "totalOut": "1387144042465522",
       "transactionHash": "0x951ca29981c375282583676b4475864da7e3338bed6b9f9bfeccfe936ffe40c3",
       "transactionIndex": 142
     }

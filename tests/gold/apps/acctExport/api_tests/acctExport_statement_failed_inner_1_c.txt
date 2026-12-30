@@ -1,0 +1,42 @@
+export?addrs=0x5de92686587b10cd47e03b71f2e2350606fcaf14&statements&firstBlock=962064&lastBlock=962065&fmt=json&cache
+{
+  "data": [
+    {
+      "accountedFor": "0x5de92686587b10cd47e03b71f2e2350606fcaf14",
+      "amountNet": "-2061750000000000",
+      "amountOut": "6000000000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "404581350606998103944",
+      "blockNumber": 962064,
+      "date": "2016-02-06 10:58:27 UTC",
+      "decimals": 18,
+      "endBal": "404579288856998103944",
+      "endBalCalc": "404579288856998103944",
+      "gasOut": "2061750000000000",
+      "internalIn": "6000000000000000000",
+      "logIndex": 0,
+      "priceSource": "eth-not-priced-pre-maker",
+      "recipient": "0x5de92686587b10cd47e03b71f2e2350606fcaf14",
+      "reconciled": true,
+      "sender": "0xfccec767ddfa9fb3d8620b9d6866842bccbd8cb1",
+      "spotPrice": "0",
+      "symbol": "WEI",
+      "timestamp": 1454756307,
+      "totalIn": "6000000000000000000",
+      "totalOut": "6002061750000000000",
+      "transactionHash": "0xa221bd8c485b99803366e5c1882b79bfbd1580eee30214c4f1beb8e46aa98518",
+      "transactionIndex": 0
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}
