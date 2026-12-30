@@ -1,0 +1,10 @@
+Env: TB_MAX_TESTING_BLOCK=26000000
+chifra export  0xde492a1d0c0213500ef4710730ec6f45936414a0 --statements --first_block 25809991 --last_block 25809992 --decache
+TEST[DATE|TIME] Addrs:  [0xde492a1d0c0213500ef4710730ec6f45936414a0]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] FirstBlock:  25809991
+TEST[DATE|TIME] LastBlock:  25809992
+TEST[DATE|TIME] Decache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+Removed from the cache for 0xde492a1d0c0213500ef4710730ec6f45936414a0 in blocks 25809991 to 25809992: 1 statement file.

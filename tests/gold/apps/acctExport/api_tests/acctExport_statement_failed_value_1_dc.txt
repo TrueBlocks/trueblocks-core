@@ -2,7 +2,7 @@ export?addrs=trueblocks.eth&statements&firstBlock=12504638&lastBlock=12504639&de
 {
   "data": [
     {
-      "msg": "Removed from the cache for 0xf503017d7baf7fbc0fff7492b751025c6a78179b in blocks 12504638 to 12504639: 2 statement files."
+      "msg": "Nothing in the cache to remove for 0xf503017d7baf7fbc0fff7492b751025c6a78179b in blocks 12504638 to 12504639."
     }
   ],
   "meta": {
