@@ -1,14 +1,13 @@
 export?addrs=trueblocks.eth&accounting&statements&firstBlock=8876230&lastBlock=9024186
 Args: [addrs=trueblocks.eth accounting statements firstBlock=8876230 lastBlock=9024186]
 Opts: {"addrs":["trueblocks.eth"],"statements":true,"firstBlock":8876230,"lastBlock":9024186,"accounting":true}
+The --accounting option is deprecated, use --statements instead.
 Addrs:  [0xf503017d7baf7fbc0fff7492b751025c6a78179b]
 Statements:  true
 FirstBlock:  8876230
 LastBlock:  9024186
-Accounting:  true
 Caps:  cache,decache,ether
 Format:  json
-The --accounting option is deprecated. Please use --statements instead.
 0: 8876232 84
 1: 9000998 70
 2: 9024185 29

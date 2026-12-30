@@ -6,4 +6,4 @@ TEST[DATE|TIME] LastBlock:  12816561
 TEST[DATE|TIME] Decache:  true
 TEST[DATE|TIME] Caps:  cache,decache,ether
 TEST[DATE|TIME] Format:  txt
-Cache items for 0x000001f568875f378bf6d170b790967fe429c81a in blocks 12812312 to 12816561 were removed.
+Removed from the cache for 0x000001f568875f378bf6d170b790967fe429c81a in blocks 12812312 to 12816561: 5 statements.

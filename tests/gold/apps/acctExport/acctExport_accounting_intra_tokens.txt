@@ -1,11 +1,11 @@
 chifra export  0x6aED588ca2052CCFC907Db8c24dF4B7B95A29A5E --max_records 3 --accounting --fmt json --output accounting_intra_tokens_out.file
+WARN[DATE|TIME] The --accounting option is deprecated, use --statements instead.
 TEST[DATE|TIME] Addrs:  [0x6aed588ca2052ccfc907db8c24df4b7b95a29a5e]
+TEST[DATE|TIME] Statements:  true
 TEST[DATE|TIME] MaxRecords:  3
-TEST[DATE|TIME] Accounting:  true
 TEST[DATE|TIME] OutputFn:  accounting_intra_tokens_out.file
 TEST[DATE|TIME] Caps:  cache,decache,ether
 TEST[DATE|TIME] Format:  json
-WARN[DATE|TIME] The --accounting option is deprecated. Please use --statements instead.
 INFO[DATE|TIME] { "outputFilename": "--output_filename--" }
 TEST[DATE|TIME] 0: 13960847 66
 TEST[DATE|TIME] 1: 14218245 11

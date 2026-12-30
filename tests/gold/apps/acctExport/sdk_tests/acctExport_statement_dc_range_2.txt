@@ -11,7 +11,7 @@ Format:  json
 {
   "data": [
     {
-      "msg": "Cache items for 0xf503017d7baf7fbc0fff7492b751025c6a78179b in blocks 9278039 to 9279454 were removed."
+      "msg": "Nothing in the cache to remove for 0xf503017d7baf7fbc0fff7492b751025c6a78179b in blocks 9278039 to 9279454."
     }
   ],
   "meta": {

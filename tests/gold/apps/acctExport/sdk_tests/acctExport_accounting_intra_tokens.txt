@@ -1,12 +1,12 @@
 export?addrs=0x6aED588ca2052CCFC907Db8c24dF4B7B95A29A5E&maxRecords=3&accounting
 Args: [addrs=0x6aED588ca2052CCFC907Db8c24dF4B7B95A29A5E maxRecords=3 accounting]
 Opts: {"addrs":["0x6aED588ca2052CCFC907Db8c24dF4B7B95A29A5E"],"maxRecords":3,"accounting":true}
+The --accounting option is deprecated, use --statements instead.
 Addrs:  [0x6aed588ca2052ccfc907db8c24df4b7b95a29a5e]
+Statements:  true
 MaxRecords:  3
-Accounting:  true
 Caps:  cache,decache,ether
 Format:  json
-The --accounting option is deprecated. Please use --statements instead.
 0: 13960847 66
 1: 14218245 11
 2: 14231553 18

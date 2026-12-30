@@ -2,7 +2,7 @@ blocks?blocks=1152642&decache
 {
   "data": [
     {
-      "msg": "4 items totaling 1614 bytes were removed from the blocks cache."
+      "msg": "6 items totaling 2384 bytes were removed from the blocks cache."
     }
   ],
   "meta": {
