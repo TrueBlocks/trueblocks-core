@@ -1,0 +1,72 @@
+chifra export  0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c --statements --first_block 2294 --last_block 2295 --fmt json --cache
+TEST[DATE|TIME] Addrs:  [0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] FirstBlock:  2294
+TEST[DATE|TIME] LastBlock:  2295
+TEST[DATE|TIME] Cache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+TEST[DATE|TIME] 0: 2294 99998
+TEST[DATE|TIME] 1: 2294 99999
+TEST[DATE|TIME] Found 1 statements in cache for 0x0000000000000000000000000000000000000000000000000000000000000000
+TEST[DATE|TIME] Found 1 statements in cache for 0x0000000000000000000000000000000000000000000000000000000000000000
+{
+  "data": [
+    {
+      "accountedFor": "0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c",
+      "accountedForName": "Miner_0010_505",
+      "amountIn": "3750000000000000000",
+      "amountNet": "3750000000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "504531250000000000000",
+      "blockNumber": 2294,
+      "date": "2015-07-30 16:58:00 UTC",
+      "decimals": 18,
+      "endBal": "508281250000000000000",
+      "endBalCalc": "508281250000000000000",
+      "logIndex": 0,
+      "priceSource": "eth-not-priced-pre-maker",
+      "recipient": "0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c",
+      "recipientName": "Miner_0010_505",
+      "reconciled": true,
+      "sender": "0x000000000000000000000000000000556e636c65",
+      "senderName": "UncleRewardSender",
+      "spotPrice": "0",
+      "symbol": "WEI",
+      "timestamp": 1438275480,
+      "totalIn": "3750000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "transactionIndex": 99998
+    },
+    {
+      "accountedFor": "0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c",
+      "accountedForName": "Miner_0010_505",
+      "amountIn": "5156250000000000000",
+      "amountNet": "5156250000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "508281250000000000000",
+      "blockNumber": 2294,
+      "date": "2015-07-30 16:58:00 UTC",
+      "decimals": 18,
+      "endBal": "513437500000000000000",
+      "endBalCalc": "513437500000000000000",
+      "logIndex": 0,
+      "priceSource": "eth-not-priced-pre-maker",
+      "recipient": "0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c",
+      "recipientName": "Miner_0010_505",
+      "reconciled": true,
+      "sender": "0x0000000000000000000000000000004d696e6572",
+      "senderName": "BlockRewardSender",
+      "spotPrice": "0",
+      "symbol": "WEI",
+      "timestamp": 1438275480,
+      "totalIn": "5156250000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "transactionIndex": 99999
+    }
+  ]
+}

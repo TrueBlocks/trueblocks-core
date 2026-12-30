@@ -1,0 +1,23 @@
+Env: TB_MAX_TESTING_BLOCK=20000000
+chifra export  0x6193f68d97921f4765d72a3e6964fc990c59e0e5 --withdrawals --ether --first_block 17034871 --last_block 17034872 --fmt json
+TEST[DATE|TIME] Addrs:  [0x6193f68d97921f4765d72a3e6964fc990c59e0e5]
+TEST[DATE|TIME] Withdrawals:  true
+TEST[DATE|TIME] FirstBlock:  17034871
+TEST[DATE|TIME] LastBlock:  17034872
+TEST[DATE|TIME] Ether:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+{
+  "data": [
+    {
+      "address": "0x6193f68d97921f4765d72a3e6964fc990c59e0e5",
+      "amount": "4451500756",
+      "blockNumber": 17034871,
+      "date": "2023-04-12 22:28:23 UTC",
+      "ether": "0.000000004451500756",
+      "index": 0,
+      "timestamp": 1681338503,
+      "validatorIndex": 24862
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+export?addrs=0x7d88fa5854968cdfed7b45ae75a9a63819c7dbe3&statements&firstBlock=27364&lastBlock=27365&fmt=json&cache
+{
+  "data": [
+    {
+      "accountedFor": "0x7d88fa5854968cdfed7b45ae75a9a63819c7dbe3",
+      "amountNet": "3750000000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "48906250000000000000",
+      "blockNumber": 27364,
+      "date": "2015-08-03 13:29:02 UTC",
+      "decimals": 18,
+      "endBal": "52656250000000000000",
+      "endBalCalc": "52656250000000000000",
+      "logIndex": 0,
+      "minerUncleRewardIn": "3750000000000000000",
+      "priceSource": "eth-not-priced-pre-maker",
+      "recipient": "0x7d88fa5854968cdfed7b45ae75a9a63819c7dbe3",
+      "reconciled": true,
+      "sender": "0x000000000000000000000000000000556e636c65",
+      "senderName": "UncleRewardSender",
+      "spotPrice": "0",
+      "symbol": "WEI",
+      "timestamp": 1438608542,
+      "totalIn": "3750000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "transactionIndex": 99998
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

@@ -1,0 +1,42 @@
+chifra export  0x2a65aca4d5fc5b5c859090a6c34d164135398226 --statements --first_block 1002650 --last_block 1002651 --fmt json --cache
+TEST[DATE|TIME] Addrs:  [0x2a65aca4d5fc5b5c859090a6c34d164135398226]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] FirstBlock:  1002650
+TEST[DATE|TIME] LastBlock:  1002651
+TEST[DATE|TIME] Cache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+TEST[DATE|TIME] 0: 1002650 99998
+TEST[DATE|TIME] Found 1 statements in cache for 0x0000000000000000000000000000000000000000000000000000000000000000
+{
+  "data": [
+    {
+      "accountedFor": "0x2a65aca4d5fc5b5c859090a6c34d164135398226",
+      "accountedForName": "DwarfPool1",
+      "amountIn": "1250000000000000000",
+      "amountNet": "1250000000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "2851146620939206641400",
+      "blockNumber": 1002650,
+      "date": "2016-02-14 11:59:33 UTC",
+      "decimals": 18,
+      "endBal": "2852396620939206641400",
+      "endBalCalc": "2852396620939206641400",
+      "logIndex": 0,
+      "priceSource": "eth-not-priced-pre-maker",
+      "recipient": "0x2a65aca4d5fc5b5c859090a6c34d164135398226",
+      "recipientName": "DwarfPool1",
+      "reconciled": true,
+      "sender": "0x000000000000000000000000000000556e636c65",
+      "senderName": "UncleRewardSender",
+      "spotPrice": "0",
+      "symbol": "WEI",
+      "timestamp": 1455451173,
+      "totalIn": "1250000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "transactionIndex": 99998
+    }
+  ]
+}

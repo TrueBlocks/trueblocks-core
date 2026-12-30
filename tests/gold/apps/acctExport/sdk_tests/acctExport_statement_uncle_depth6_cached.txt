@@ -1,0 +1,92 @@
+export?addrs=0x2a65aca4d5fc5b5c859090a6c34d164135398226&statements&firstBlock=1002650&lastBlock=1002651&cache
+Args: [addrs=0x2a65aca4d5fc5b5c859090a6c34d164135398226 statements firstBlock=1002650 lastBlock=1002651 cache]
+Opts: {"addrs":["0x2a65aca4d5fc5b5c859090a6c34d164135398226"],"statements":true,"firstBlock":1002650,"lastBlock":1002651,"cache":true}
+Addrs:  [0x2a65aca4d5fc5b5c859090a6c34d164135398226]
+Statements:  true
+FirstBlock:  1002650
+LastBlock:  1002651
+Cache:  true
+Caps:  cache,decache,ether
+Format:  json
+0: 1002650 99998
+
+------------------------------------
+~~~ Entering: 1002650.99998 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 1002650.99998 ~~~
+
+~~~ Settling block 1002650: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 1002650 statements: 1 claimed: 1250000000000000000 real: 1250000000000000000
+Block 1002650 is prior to deployment (3684349) of Maker. No fallback pricing method
+===================================================
+Previous:               1002649 0 ( true )
+Current:                1002650 99998 ( true )
+Next:                   1002651 0 ( true )
+accountedFor:           0x2a65aca4d5fc5b5c859090a6c34d164135398226
+sender:                 0x000000000000000000000000000000556e636c65  ==>  0x2a65aca4d5fc5b5c859090a6c34d164135398226
+asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+hash:                   0x0000000000000000000000000000000000000000000000000000000000000000
+timestamp:              1455451173
+blockNumber:            1002650.99998.0
+priceSource:            0 (eth-not-priced-pre-maker)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             2851.1466209392066414
+   begBal:              2851.1466209392066414 (0)
+   totalIn:             1.25
+   totalOut:            0
+   amountNet:           1.25
+                       ======================= 
+   endBal:              2852.3966209392066414 (0)
+   endBalCalc:          2852.3966209392066414
+--------------------------------------------------- 
+   amountIn:            1.25
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+{
+  "data": [
+    {
+      "accountedFor": "0x2a65aca4d5fc5b5c859090a6c34d164135398226",
+      "accountedForName": "DwarfPool1",
+      "amountIn": "1250000000000000000",
+      "amountNet": "1250000000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "2851146620939206641400",
+      "blockNumber": 1002650,
+      "date": "2016-02-14 11:59:33 UTC",
+      "decimals": 18,
+      "endBal": "2852396620939206641400",
+      "endBalCalc": "2852396620939206641400",
+      "logIndex": 0,
+      "priceSource": "eth-not-priced-pre-maker",
+      "recipient": "0x2a65aca4d5fc5b5c859090a6c34d164135398226",
+      "recipientName": "DwarfPool1",
+      "reconciled": true,
+      "sender": "0x000000000000000000000000000000556e636c65",
+      "senderName": "UncleRewardSender",
+      "spotPrice": "0",
+      "symbol": "WEI",
+      "timestamp": 1455451173,
+      "totalIn": "1250000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "transactionIndex": 99998
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

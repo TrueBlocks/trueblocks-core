@@ -1,0 +1,25 @@
+chifra export  0xb33f31253e53f81e6bf5b6b57cbf00a42537427c --statements --first_block 27364 --last_block 27365 --fmt json --cache
+TEST[DATE|TIME] Addrs:  [0xb33f31253e53f81e6bf5b6b57cbf00a42537427c]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] FirstBlock:  27364
+TEST[DATE|TIME] LastBlock:  27365
+TEST[DATE|TIME] Cache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+TEST[DATE|TIME] 0: 27364 99998
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 27364.99998 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 27364.99998 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 27364: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 27364 : claimed 0 real 3125000000000000000 ; tracing one transaction at a time
+TEST[DATE|TIME] Traced 27364 . 99998 : no ETH moved for the account
+TEST[DATE|TIME] ETH check, block 27364 : still off by 3125000000000000000 after tracing every transaction
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+{
+  "data": []
+}
