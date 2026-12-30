@@ -153,15 +153,16 @@ Notes:
   - The --first_record and --max_record options are zero-based (as are the block options).
   - The _block and _record filters are ignored when used with the --count option.
   - If the --reversed option is present, the appearance list is reversed prior to all processing (including filtering).
-  - The --decache option will remove all cache items (blocks, transactions, traces, etc.) for the given address(es). With --first_block or --last_block, only items in that range are removed and the monitor is kept.
+  - The --decache option will remove all cache items (transactions, traces, statements, etc.) for the given address(es). With a data option (--statements, --traces, --withdrawals, --approvals, --balances) only that kind is removed and the monitor is kept. With --first_block or --last_block, only items in that range are removed and the monitor is kept.
   - The --withdrawals option is only available on certain chains. It is ignored otherwise.
   - The --traces option requires your RPC to provide trace data. See the README for more information.
   - The accounting options (--statements, --transfers, --assets) require one address and an archive node, and may be combined with --traces but not with each other.
-  - With --statements, --traces traces every transaction instead of only those whose balances don't add up, and may find ETH the normal export can't (amounts that cancel exactly). Its statements are cached like any others: clear the range with --decache before using --traces, or you may see statements an earlier export cached. Once cached, they are the statements later exports report.
+  - With --statements, --traces traces every transaction instead of only those whose balances don't add up, and may find ETH the normal export can't (amounts that cancel exactly). Its statements are cached like any others: clear the range with --statements --decache before using --traces, or you may see statements an earlier export cached. Once cached, they are the statements later exports report.
   - The accounting options do not support --first_record or --reversed. On chains other than mainnet, spot prices are reported as 1.00.
   - The --max_traces option is deprecated, there is no replacement.
   - The --relevant option is deprecated, there is no replacement.
   - The --flow option is deprecated, there is no replacement.
+  - The --accounting option is deprecated, use --statements instead.
 ```
 
 Data models produced by this tool:
