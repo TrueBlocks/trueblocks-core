@@ -1,5 +1,4 @@
-chifra export  chasewright.eth --accounting --statements --withdrawals --first_block 17048500 --last_block 18409900 --fmt json
-WARN[DATE|TIME] The --accounting option is deprecated, use --statements instead.
+chifra export  chasewright.eth --statements --withdrawals --first_block 17048500 --last_block 18409900 --fmt json
 TEST[DATE|TIME] Addrs:  [0x0e39e47eebd12cc4d08b214a0037c63c78f1fc63]
 TEST[DATE|TIME] Statements:  true
 TEST[DATE|TIME] Withdrawals:  true

@@ -11,7 +11,7 @@ Format:  json
 {
   "data": [
     {
-      "msg": "Removed from the cache for 0x000001f568875f378bf6d170b790967fe429c81a in blocks 3984508 to 4019836: 5 statements."
+      "msg": "Removed from the cache for 0x000001f568875f378bf6d170b790967fe429c81a in blocks 3984508 to 4019836: 5 statement files."
     }
   ],
   "meta": {

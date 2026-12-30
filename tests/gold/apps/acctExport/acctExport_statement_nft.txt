@@ -1,5 +1,4 @@
-chifra export  trueblocks.eth --accounting --statements --first_block 8876230 --last_block 9024186 --fmt json
-WARN[DATE|TIME] The --accounting option is deprecated, use --statements instead.
+chifra export  trueblocks.eth --statements --first_block 8876230 --last_block 9024186 --fmt json
 TEST[DATE|TIME] Addrs:  [0xf503017d7baf7fbc0fff7492b751025c6a78179b]
 TEST[DATE|TIME] Statements:  true
 TEST[DATE|TIME] FirstBlock:  8876230

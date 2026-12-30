@@ -6,4 +6,4 @@ TEST[DATE|TIME] LastBlock:  12697324
 TEST[DATE|TIME] Decache:  true
 TEST[DATE|TIME] Caps:  cache,decache,ether
 TEST[DATE|TIME] Format:  txt
-Removed from the cache for 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6 in blocks 12697277 to 12697324: 4 statements.
+Removed from the cache for 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6 in blocks 12697277 to 12697324: 4 statement files.

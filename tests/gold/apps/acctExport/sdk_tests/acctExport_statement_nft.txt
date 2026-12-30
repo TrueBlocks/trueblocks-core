@@ -1,7 +1,6 @@
-export?addrs=trueblocks.eth&accounting&statements&firstBlock=8876230&lastBlock=9024186
-Args: [addrs=trueblocks.eth accounting statements firstBlock=8876230 lastBlock=9024186]
-Opts: {"addrs":["trueblocks.eth"],"statements":true,"firstBlock":8876230,"lastBlock":9024186,"accounting":true}
-The --accounting option is deprecated, use --statements instead.
+export?addrs=trueblocks.eth&statements&firstBlock=8876230&lastBlock=9024186
+Args: [addrs=trueblocks.eth statements firstBlock=8876230 lastBlock=9024186]
+Opts: {"addrs":["trueblocks.eth"],"statements":true,"firstBlock":8876230,"lastBlock":9024186}
 Addrs:  [0xf503017d7baf7fbc0fff7492b751025c6a78179b]
 Statements:  true
 FirstBlock:  8876230

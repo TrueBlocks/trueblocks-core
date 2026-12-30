@@ -8,7 +8,7 @@ Format:  json
 {
   "data": [
     {
-      "msg": "Removed from the cache for 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6: 1 transactions. Monitor for 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6 was permanently removed.                              "
+      "msg": "Monitor for 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6 was permanently removed.                              "
     }
   ],
   "meta": {

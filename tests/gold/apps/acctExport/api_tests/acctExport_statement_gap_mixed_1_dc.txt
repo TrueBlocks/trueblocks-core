@@ -2,7 +2,7 @@ export?addrs=theguru.eth&statements&firstBlock=12193773&lastBlock=12194311&decac
 {
   "data": [
     {
-      "msg": "Removed from the cache for 0x000001f568875f378bf6d170b790967fe429c81a in blocks 12193773 to 12194311: 5 statements."
+      "msg": "Removed from the cache for 0x000001f568875f378bf6d170b790967fe429c81a in blocks 12193773 to 12194311: 5 statement files."
     }
   ],
   "meta": {
