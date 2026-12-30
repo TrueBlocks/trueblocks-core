@@ -42,6 +42,7 @@ Blocks consist of the following fields:
 | excessBlobGas | the running excess of blob gas above the target, which sets the blob gas price (post Dencun) | gas                                                 |
 | uncles        | a possibly empty array of uncle hashes                                                       | hash[]                                              |
 | withdrawals   | a possibly empty array of withdrawals (post Shanghai)                                        | [Withdrawal[]](/data-model/chaindata/#withdrawal)   |
+| rewards       | the rewards paid in this block (kept in the cache; not shown)                                | [RewardItem[]](/data-model/chaindata/#rewarditem)   |
 
 ## Transaction
 
@@ -95,7 +96,7 @@ Withdrawals consist of the following fields:
 | Field          | Description                                                                                                          | Type      |
 | -------------- | -------------------------------------------------------------------------------------------------------------------- | --------- |
 | address        | the recipient for the withdrawn ether                                                                                | address   |
-| amount         | a nonzero amount of ether given in gwei (1e9 wei)                                                                    | wei       |
+| amount         | a nonzero amount of ether, stored in wei and shown in gwei (1e9 wei)                                                 | wei       |
 | ether          | if --ether is specified, the amount in ether (calculated)                                                            | ether     |
 | blockNumber    | the number of this block                                                                                             | blknum    |
 | index          | a monotonically increasing zero-based index that increments by 1 per withdrawal to uniquely identify each withdrawal | value     |
@@ -390,6 +391,27 @@ LightBlocks consist of the following fields:
 | excessBlobGas | the running excess of blob gas above the target, which sets the blob gas price (post Dencun) | gas                                               |
 | uncles        | a possibly empty array of uncle hashes                                                       | hash[]                                            |
 | withdrawals   | a possibly empty array of withdrawals (post Shanghai)                                        | [Withdrawal[]](/data-model/chaindata/#withdrawal) |
+| rewards       | the rewards paid in this block (kept in the cache; not shown)                                | [RewardItem[]](/data-model/chaindata/#rewarditem) |
+
+## RewardItem
+
+A `reward item` is one payment made by a block: the miner's base reward, its nephew reward for
+including uncles, its fee (the tips paid by the block's transactions), or one uncle's reward.
+TrueBlocks works these out once per block and keeps them in the cached [block](#block), so that
+statements for miners and uncle miners can be built without asking the node again. Reward items
+are not shown in the output of `chifra blocks`.
+
+The following commands produce and manage RewardItems:
+
+- [chifra blocks](/chifra/chaindata/#chifra-blocks)
+
+RewardItems consist of the following fields:
+
+| Field   | Description                                                                    | Type    |
+| ------- | ------------------------------------------------------------------------------ | ------- |
+| address | the address paid                                                               | address |
+| kind    | what the payment is for: 0 base reward, 1 nephew reward, 2 fee, 3 uncle reward | uint64  |
+| amount  | the amount paid in wei                                                         | wei     |
 
 ## Base types
 

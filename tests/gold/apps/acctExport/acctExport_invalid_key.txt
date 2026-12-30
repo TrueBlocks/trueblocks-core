@@ -59,7 +59,7 @@ Notes:
   - The --first_record and --max_record options are zero-based (as are the block options).
   - The _block and _record filters are ignored when used with the --count option.
   - If the --reversed option is present, the appearance list is reversed prior to all processing (including filtering).
-  - The --decache option will remove all cache items (transactions, traces, statements, etc.) for the given address(es). With a data option (--statements, --traces, --withdrawals, --approvals, --balances) only that kind is removed and the monitor is kept. With --first_block or --last_block, only items in that range are removed and the monitor is kept.
+  - The --decache option will remove all cache items (transactions, traces, statements, etc.) for the given address(es). With a data option (--statements, --traces, --approvals, --balances) only that kind is removed and the monitor is kept. With --first_block or --last_block, only items in that range are removed and the monitor is kept.
   - The --withdrawals option is only available on certain chains. It is ignored otherwise.
   - The --traces option requires your RPC to provide trace data. See the README for more information.
   - The accounting options (--statements, --transfers, --assets) require one address and an archive node, and may be combined with --traces but not with each other.

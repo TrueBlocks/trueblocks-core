@@ -85,6 +85,7 @@ Data models produced by this tool:
 - [lightblock](/data-model/chaindata/#lightblock)
 - [log](/data-model/chaindata/#log)
 - [message](/data-model/other/#message)
+- [rewarditem](/data-model/chaindata/#rewarditem)
 - [trace](/data-model/chaindata/#trace)
 - [traceaction](/data-model/chaindata/#traceaction)
 - [traceresult](/data-model/chaindata/#traceresult)

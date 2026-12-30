@@ -7,7 +7,7 @@ info:
   license:
     name: GPL 3.0
     url: http://www.gnu.org/licenses/
-  version: 6.9.4
+  version: 6.9.5
   description: >
     A REST layer over the TrueBlocks chifra command line. With `chifra daemon`, you can
     run this on your own machine, and make calls to `localhost`.
@@ -1418,7 +1418,7 @@ paths:
               schema:
                 properties:
                   data:
-                    description: Produces <a href="/data-model/accounts/#appearance">Appearance</a>, <a href="/data-model/chaindata/#block">Block</a>, <a href="/data-model/chaindata/#blockcount">BlockCount</a>, <a href="/data-model/chaindata/#lightblock">LightBlock</a>, <a href="/data-model/chaindata/#log">Log</a>, <a href="/data-model/other/#message">Message</a>, <a href="/data-model/chaindata/#trace">Trace</a>, <a href="/data-model/chaindata/#traceaction">TraceAction</a>, <a href="/data-model/chaindata/#traceresult">TraceResult</a> or <a href="/data-model/chaindata/#withdrawal">Withdrawal</a> data. Corresponds to the <a href="/chifra/chaindata/#chifra-blocks">chifra blocks</a> command line.
+                    description: Produces <a href="/data-model/accounts/#appearance">Appearance</a>, <a href="/data-model/chaindata/#block">Block</a>, <a href="/data-model/chaindata/#blockcount">BlockCount</a>, <a href="/data-model/chaindata/#lightblock">LightBlock</a>, <a href="/data-model/chaindata/#log">Log</a>, <a href="/data-model/other/#message">Message</a>, <a href="/data-model/chaindata/#rewarditem">RewardItem</a>, <a href="/data-model/chaindata/#trace">Trace</a>, <a href="/data-model/chaindata/#traceaction">TraceAction</a>, <a href="/data-model/chaindata/#traceresult">TraceResult</a> or <a href="/data-model/chaindata/#withdrawal">Withdrawal</a> data. Corresponds to the <a href="/chifra/chaindata/#chifra-blocks">chifra blocks</a> command line.
                     type: array
                     items:
                       oneOf:
@@ -1428,6 +1428,7 @@ paths:
                         - $ref: "#/components/schemas/lightBlock"
                         - $ref: "#/components/schemas/log"
                         - $ref: "#/components/schemas/message"
+                        - $ref: "#/components/schemas/rewardItem"
                         - $ref: "#/components/schemas/trace"
                         - $ref: "#/components/schemas/traceAction"
                         - $ref: "#/components/schemas/traceResult"
@@ -3897,6 +3898,11 @@ components:
           items:
             $ref: "#/components/schemas/withdrawal"
           description: "a possibly empty array of withdrawals (post Shanghai)"
+        rewards:
+          type: array
+          items:
+            $ref: "#/components/schemas/rewardItem"
+          description: "the rewards paid in this block (kept in the cache; not shown)"
     transaction:
       description: "transaction data as returned from the RPC (with slight enhancements)"
       type: object
@@ -3989,7 +3995,7 @@ components:
         amount:
           type: string
           format: wei
-          description: "a nonzero amount of ether given in gwei (1e9 wei)"
+          description: "a nonzero amount of ether, stored in wei and shown in gwei (1e9 wei)"
         ether:
           type: string
           format: ether
@@ -4451,6 +4457,27 @@ components:
           items:
             $ref: "#/components/schemas/withdrawal"
           description: "a possibly empty array of withdrawals (post Shanghai)"
+        rewards:
+          type: array
+          items:
+            $ref: "#/components/schemas/rewardItem"
+          description: "the rewards paid in this block (kept in the cache; not shown)"
+    rewardItem:
+      description: "one reward paid in a block (base, nephew, fee or uncle), kept in the cached block"
+      type: object
+      properties:
+        address:
+          type: string
+          format: address
+          description: "the address paid"
+        kind:
+          type: number
+          format: uint64
+          description: "what the payment is for: 0 base reward, 1 nephew reward, 2 fee, 3 uncle reward"
+        amount:
+          type: string
+          format: wei
+          description: "the amount paid in wei"
     state:
       description: "the state of an Ethereum account (EOA or smart contract) on-chain"
       type: object

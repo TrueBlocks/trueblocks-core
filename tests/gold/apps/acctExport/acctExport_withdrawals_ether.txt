@@ -14,7 +14,7 @@ TEST[DATE|TIME] Format:  json
       "amount": "4451500756",
       "blockNumber": 17034871,
       "date": "2023-04-12 22:28:23 UTC",
-      "ether": "0.000000004451500756",
+      "ether": "4.451500756",
       "index": 0,
       "timestamp": 1681338503,
       "validatorIndex": 24862

@@ -6,7 +6,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "2987710035",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.000000002987710035",
+      "ether": "2.987710035",
       "index": 381,
       "timestamp": 1681338923,
       "validatorIndex": 154822
@@ -16,7 +16,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "2965405365",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.000000002965405365",
+      "ether": "2.965405365",
       "index": 382,
       "timestamp": 1681338923,
       "validatorIndex": 154823
@@ -26,7 +26,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "3224254308",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.000000003224254308",
+      "ether": "3.224254308",
       "index": 383,
       "timestamp": 1681338923,
       "validatorIndex": 154824
@@ -36,7 +36,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "2953814424",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.000000002953814424",
+      "ether": "2.953814424",
       "index": 384,
       "timestamp": 1681338923,
       "validatorIndex": 154825
@@ -46,7 +46,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "3027411575",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.000000003027411575",
+      "ether": "3.027411575",
       "index": 385,
       "timestamp": 1681338923,
       "validatorIndex": 154826
@@ -56,7 +56,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "3065299595",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.000000003065299595",
+      "ether": "3.065299595",
       "index": 386,
       "timestamp": 1681338923,
       "validatorIndex": 154828
@@ -66,7 +66,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "2845146208",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.000000002845146208",
+      "ether": "2.845146208",
       "index": 387,
       "timestamp": 1681338923,
       "validatorIndex": 154829
@@ -76,7 +76,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "3235932088",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.000000003235932088",
+      "ether": "3.235932088",
       "index": 388,
       "timestamp": 1681338923,
       "validatorIndex": 154830
@@ -86,7 +86,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "2859948434",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.000000002859948434",
+      "ether": "2.859948434",
       "index": 389,
       "timestamp": 1681338923,
       "validatorIndex": 154831
@@ -96,7 +96,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "3197283747",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.000000003197283747",
+      "ether": "3.197283747",
       "index": 390,
       "timestamp": 1681338923,
       "validatorIndex": 154832
@@ -106,7 +106,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "3324633860",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.00000000332463386",
+      "ether": "3.32463386",
       "index": 391,
       "timestamp": 1681338923,
       "validatorIndex": 154833
@@ -116,7 +116,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "3212502754",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.000000003212502754",
+      "ether": "3.212502754",
       "index": 392,
       "timestamp": 1681338923,
       "validatorIndex": 154834
@@ -126,7 +126,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "2937213919",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.000000002937213919",
+      "ether": "2.937213919",
       "index": 393,
       "timestamp": 1681338923,
       "validatorIndex": 154835
@@ -136,7 +136,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "2921762898",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.000000002921762898",
+      "ether": "2.921762898",
       "index": 394,
       "timestamp": 1681338923,
       "validatorIndex": 154836
@@ -146,7 +146,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "2989307388",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.000000002989307388",
+      "ether": "2.989307388",
       "index": 395,
       "timestamp": 1681338923,
       "validatorIndex": 154837
@@ -156,7 +156,7 @@ blocks?blocks=17034900&hashes&withdrawals&ether
       "amount": "2787427253",
       "blockNumber": 17034900,
       "date": "2023-04-12 22:35:23 UTC",
-      "ether": "0.000000002787427253",
+      "ether": "2.787427253",
       "index": 396,
       "timestamp": 1681338923,
       "validatorIndex": 154838
