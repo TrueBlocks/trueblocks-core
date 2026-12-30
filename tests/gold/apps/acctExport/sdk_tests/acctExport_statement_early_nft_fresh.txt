@@ -1,0 +1,160 @@
+export?addrs=0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91&statements&firstBlock=9821394&lastBlock=9821395&cache
+Args: [addrs=0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91 statements firstBlock=9821394 lastBlock=9821395 cache]
+Opts: {"addrs":["0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91"],"statements":true,"firstBlock":9821394,"lastBlock":9821395,"cache":true}
+Addrs:  [0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91]
+Statements:  true
+FirstBlock:  9821394
+LastBlock:  9821395
+Cache:  true
+Caps:  cache,decache,ether
+Format:  json
+0: 9821394 131
+
+------------------------------------
+~~~ Entering: 9821394.131 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 2 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x09fe5f0236f0ea5d930197dce254d77b04128075
+~~~ Leaving: 9821394.131 ~~~
+
+~~~ Settling block 9821394: 2 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 9821394 statements: 1 claimed: -2101479000000000 real: -2101479000000000
+Group: 0x09fe5f0236f0ea5d930197dce254d77b04128075 block: 9821394 statements: 1 claimed: 10000000000000000000 real: 10000000000000000000
+Block 9821394 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
+=========================================================
+blockNumber:         9821394
+source1 (uni/mkr):   0x729d19f657bd0614b4985cf1d82531c67569197b
+str0 (call):         peek()
+str1 (call/data):    0x000000000000000000000000000000000000000000000008ea45872e18dd8000
+int0:                16445500000000000000000000
+int1:                16445500
+bigPrice:            164.455
+price:               164.455
+source:              maker
+===================================================
+Previous:               9821393 0 ( true )
+Current:                9821394 131 ( true )
+Next:                   9821395 0 ( true )
+accountedFor:           0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91
+sender:                 0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91  ==>  0x09fe5f0236f0ea5d930197dce254d77b04128075
+asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+hash:                   0x066f59ec583ecb1afd3f8f82e26a8c86d57fdea5655a5cbbb33e1fa3845dd440
+timestamp:              1586215010
+blockNumber:            9821394.131.0
+priceSource:            164.455 (maker)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0.030060181134467596
+   begBal:              0.030060181134467596 (0)
+   totalIn:             0
+   totalOut:            0.002101479
+   amountNet:           -0.002101479
+                       ======================= 
+   endBal:              0.027958702134467596 (0)
+   endBalCalc:          0.027958702134467596
+--------------------------------------------------- 
+   gasOut:              0.002101479
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+Block 9821394 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
+===================================================
+Previous:               9821393 0 ( true )
+Current:                9821394 131 ( true )
+Next:                   9821395 0 ( true )
+accountedFor:           0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91
+sender:                 0x0  ==>  0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91
+asset:                  0x09fe5f0236f0ea5d930197dce254d77b04128075 (WCK) decimals: 18
+hash:                   0x066f59ec583ecb1afd3f8f82e26a8c86d57fdea5655a5cbbb33e1fa3845dd440
+timestamp:              1586215010
+blockNumber:            9821394.131.159
+priceSource:            0 (token-not-priced-pre-uni)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0
+   begBal:              0 (0)
+   totalIn:             10
+   totalOut:            0
+   amountNet:           10
+                       ======================= 
+   endBal:              10 (0)
+   endBalCalc:          10
+--------------------------------------------------- 
+   amountIn:            10
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 2 statements generated.
+
+{
+  "data": [
+    {
+      "accountedFor": "0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91",
+      "accountedForName": "Grant 0455 Floflis Os",
+      "amountNet": "-2101479000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "30060181134467596",
+      "blockNumber": 9821394,
+      "date": "2020-04-06 23:16:50 UTC",
+      "decimals": 18,
+      "endBal": "27958702134467596",
+      "endBalCalc": "27958702134467596",
+      "gasOut": "2101479000000000",
+      "logIndex": 0,
+      "priceSource": "maker",
+      "recipient": "0x09fe5f0236f0ea5d930197dce254d77b04128075",
+      "recipientName": "Wrapped CryptoKitties",
+      "reconciled": true,
+      "sender": "0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91",
+      "senderName": "Grant 0455 Floflis Os",
+      "spotPrice": "164.455",
+      "symbol": "WEI",
+      "timestamp": 1586215010,
+      "totalIn": "0",
+      "totalOut": "2101479000000000",
+      "transactionHash": "0x066f59ec583ecb1afd3f8f82e26a8c86d57fdea5655a5cbbb33e1fa3845dd440",
+      "transactionIndex": 131
+    },
+    {
+      "accountedFor": "0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91",
+      "accountedForName": "Grant 0455 Floflis Os",
+      "amountIn": "10000000000000000000",
+      "amountNet": "10000000000000000000",
+      "asset": "0x09fe5f0236f0ea5d930197dce254d77b04128075",
+      "assetName": "Wrapped CryptoKitties",
+      "begBal": "0",
+      "blockNumber": 9821394,
+      "date": "2020-04-06 23:16:50 UTC",
+      "decimals": 18,
+      "endBal": "10000000000000000000",
+      "endBalCalc": "10000000000000000000",
+      "logIndex": 159,
+      "priceSource": "token-not-priced-pre-uni",
+      "recipient": "0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91",
+      "recipientName": "Grant 0455 Floflis Os",
+      "reconciled": true,
+      "sender": "0x0",
+      "spotPrice": "0",
+      "symbol": "WCK",
+      "timestamp": 1586215010,
+      "totalIn": "10000000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x066f59ec583ecb1afd3f8f82e26a8c86d57fdea5655a5cbbb33e1fa3845dd440",
+      "transactionIndex": 131
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

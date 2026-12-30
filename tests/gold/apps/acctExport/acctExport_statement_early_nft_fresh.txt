@@ -1,0 +1,148 @@
+chifra export  0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91 --statements --first_block 9821394 --last_block 9821395 --fmt json --cache
+TEST[DATE|TIME] Addrs:  [0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] FirstBlock:  9821394
+TEST[DATE|TIME] LastBlock:  9821395
+TEST[DATE|TIME] Cache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+TEST[DATE|TIME] 0: 9821394 131
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 9821394.131 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 2 unreconciled transfers
+TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] Holding token statement for asset: 0x09fe5f0236f0ea5d930197dce254d77b04128075
+TEST[DATE|TIME] ~~~ Leaving: 9821394.131 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 9821394: 2 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 9821394 statements: 1 claimed: -2101479000000000 real: -2101479000000000
+TEST[DATE|TIME] Group: 0x09fe5f0236f0ea5d930197dce254d77b04128075 block: 9821394 statements: 1 claimed: 10000000000000000000 real: 10000000000000000000
+TEST[DATE|TIME] Block 9821394 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] blockNumber:         9821394
+TEST[DATE|TIME] source1 (uni/mkr):   0x729d19f657bd0614b4985cf1d82531c67569197b
+TEST[DATE|TIME] str0 (call):         peek()
+TEST[DATE|TIME] str1 (call/data):    0x000000000000000000000000000000000000000000000008ea45872e18dd8000
+TEST[DATE|TIME] int0:                16445500000000000000000000
+TEST[DATE|TIME] int1:                16445500
+TEST[DATE|TIME] bigPrice:            164.455
+TEST[DATE|TIME] price:               164.455
+TEST[DATE|TIME] source:              maker
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               9821393 0 ( true )
+TEST[DATE|TIME] Current:                9821394 131 ( true )
+TEST[DATE|TIME] Next:                   9821395 0 ( true )
+TEST[DATE|TIME] accountedFor:           0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91
+TEST[DATE|TIME] sender:                 0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91  ==>  0x09fe5f0236f0ea5d930197dce254d77b04128075
+TEST[DATE|TIME] asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+TEST[DATE|TIME] hash:                   0x066f59ec583ecb1afd3f8f82e26a8c86d57fdea5655a5cbbb33e1fa3845dd440
+TEST[DATE|TIME] timestamp:              1586215010
+TEST[DATE|TIME] blockNumber:            9821394.131.0
+TEST[DATE|TIME] priceSource:            164.455 (maker)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             0.030060181134467596
+TEST[DATE|TIME]    begBal:              0.030060181134467596 (0)
+TEST[DATE|TIME]    totalIn:             0
+TEST[DATE|TIME]    totalOut:            0.002101479
+TEST[DATE|TIME]    amountNet:           -0.002101479
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              0.027958702134467596 (0)
+TEST[DATE|TIME]    endBalCalc:          0.027958702134467596
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    gasOut:              0.002101479
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] Block 9821394 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               9821393 0 ( true )
+TEST[DATE|TIME] Current:                9821394 131 ( true )
+TEST[DATE|TIME] Next:                   9821395 0 ( true )
+TEST[DATE|TIME] accountedFor:           0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91
+TEST[DATE|TIME] sender:                 0x0  ==>  0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91
+TEST[DATE|TIME] asset:                  0x09fe5f0236f0ea5d930197dce254d77b04128075 (WCK) decimals: 18
+TEST[DATE|TIME] hash:                   0x066f59ec583ecb1afd3f8f82e26a8c86d57fdea5655a5cbbb33e1fa3845dd440
+TEST[DATE|TIME] timestamp:              1586215010
+TEST[DATE|TIME] blockNumber:            9821394.131.159
+TEST[DATE|TIME] priceSource:            0 (token-not-priced-pre-uni)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             0
+TEST[DATE|TIME]    begBal:              0 (0)
+TEST[DATE|TIME]    totalIn:             10
+TEST[DATE|TIME]    totalOut:            0
+TEST[DATE|TIME]    amountNet:           10
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              10 (0)
+TEST[DATE|TIME]    endBalCalc:          10
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    amountIn:            10
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] ------------------------------------ 2 statements generated.
+TEST[DATE|TIME] 
+{
+  "data": [
+    {
+      "accountedFor": "0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91",
+      "accountedForName": "Grant 0455 Floflis Os",
+      "amountNet": "-2101479000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "30060181134467596",
+      "blockNumber": 9821394,
+      "date": "2020-04-06 23:16:50 UTC",
+      "decimals": 18,
+      "endBal": "27958702134467596",
+      "endBalCalc": "27958702134467596",
+      "gasOut": "2101479000000000",
+      "logIndex": 0,
+      "priceSource": "maker",
+      "recipient": "0x09fe5f0236f0ea5d930197dce254d77b04128075",
+      "recipientName": "Wrapped CryptoKitties",
+      "reconciled": true,
+      "sender": "0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91",
+      "senderName": "Grant 0455 Floflis Os",
+      "spotPrice": "164.455",
+      "symbol": "WEI",
+      "timestamp": 1586215010,
+      "totalIn": "0",
+      "totalOut": "2101479000000000",
+      "transactionHash": "0x066f59ec583ecb1afd3f8f82e26a8c86d57fdea5655a5cbbb33e1fa3845dd440",
+      "transactionIndex": 131
+    },
+    {
+      "accountedFor": "0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91",
+      "accountedForName": "Grant 0455 Floflis Os",
+      "amountIn": "10000000000000000000",
+      "amountNet": "10000000000000000000",
+      "asset": "0x09fe5f0236f0ea5d930197dce254d77b04128075",
+      "assetName": "Wrapped CryptoKitties",
+      "begBal": "0",
+      "blockNumber": 9821394,
+      "date": "2020-04-06 23:16:50 UTC",
+      "decimals": 18,
+      "endBal": "10000000000000000000",
+      "endBalCalc": "10000000000000000000",
+      "logIndex": 159,
+      "priceSource": "token-not-priced-pre-uni",
+      "recipient": "0xddfc2e10702d8a781727a34d83b3bb3ca94a3e91",
+      "recipientName": "Grant 0455 Floflis Os",
+      "reconciled": true,
+      "sender": "0x0",
+      "spotPrice": "0",
+      "symbol": "WCK",
+      "timestamp": 1586215010,
+      "totalIn": "10000000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x066f59ec583ecb1afd3f8f82e26a8c86d57fdea5655a5cbbb33e1fa3845dd440",
+      "transactionIndex": 131
+    }
+  ]
+}

@@ -1,9 +1,0 @@
-chifra export  0x5de92686587b10cd47e03b71f2e2350606fcaf14 --statements --first_block 962064 --last_block 962065 --decache
-TEST[DATE|TIME] Addrs:  [0x5de92686587b10cd47e03b71f2e2350606fcaf14]
-TEST[DATE|TIME] Statements:  true
-TEST[DATE|TIME] FirstBlock:  962064
-TEST[DATE|TIME] LastBlock:  962065
-TEST[DATE|TIME] Decache:  true
-TEST[DATE|TIME] Caps:  cache,decache,ether
-TEST[DATE|TIME] Format:  txt
-Removed from the cache for 0x5de92686587b10cd47e03b71f2e2350606fcaf14 in blocks 962064 to 962065: 1 statement file.

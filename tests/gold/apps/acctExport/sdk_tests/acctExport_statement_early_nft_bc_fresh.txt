@@ -1,0 +1,105 @@
+export?addrs=0x523b5b2cc58a818667c22c862930b141f85d49dd&statements&firstBlock=5536889&lastBlock=5536890&cache
+Args: [addrs=0x523b5b2cc58a818667c22c862930b141f85d49dd statements firstBlock=5536889 lastBlock=5536890 cache]
+Opts: {"addrs":["0x523b5b2cc58a818667c22c862930b141f85d49dd"],"statements":true,"firstBlock":5536889,"lastBlock":5536890,"cache":true}
+Addrs:  [0x523b5b2cc58a818667c22c862930b141f85d49dd]
+Statements:  true
+FirstBlock:  5536889
+LastBlock:  5536890
+Cache:  true
+Caps:  cache,decache,ether
+Format:  json
+0: 5536889 72
+
+------------------------------------
+~~~ Entering: 5536889.72 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 5536889.72 ~~~
+
+~~~ Settling block 5536889: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 5536889 statements: 1 claimed: -156788019632373120 real: -156788019632373120
+Block 5536889 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
+=========================================================
+blockNumber:         5536889
+source1 (uni/mkr):   0x729d19f657bd0614b4985cf1d82531c67569197b
+str0 (call):         peek()
+str1 (call/data):    0x000000000000000000000000000000000000000000000023e47bba0b3a220000
+int0:                66210000000000000000000000
+int1:                66210000
+bigPrice:            662.1
+price:               662.1
+source:              maker
+===================================================
+Previous:               5536888 0 ( true )
+Current:                5536889 72 ( true )
+Next:                   5536890 0 ( true )
+accountedFor:           0x523b5b2cc58a818667c22c862930b141f85d49dd
+sender:                 0x523b5b2cc58a818667c22c862930b141f85d49dd  ==>  0x55e851ecb4a8ee090f7b097ba1804db94d90175e
+asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+hash:                   0x54746e2722c690d2606096b53d910e9a0773c33e1b56481a2f1946f21088f93a
+timestamp:              1525163981
+blockNumber:            5536889.72.0
+priceSource:            662.1 (maker)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0.41349874
+   begBal:              0.41349874 (0)
+   totalIn:             0
+   totalOut:            0.15678801963237312
+   amountNet:           -0.15678801963237312
+                       ======================= 
+   endBal:              0.25671072036762688 (0)
+   endBalCalc:          0.25671072036762688
+--------------------------------------------------- 
+   amountOut:           0.15665089163237312
+   gasOut:              0.000137128
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+{
+  "data": [
+    {
+      "accountedFor": "0x523b5b2cc58a818667c22c862930b141f85d49dd",
+      "accountedForName": "Grant 1528 Niftyeggs",
+      "amountNet": "-156788019632373120",
+      "amountOut": "156650891632373120",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "413498740000000000",
+      "blockNumber": 5536889,
+      "date": "2018-05-01 08:39:41 UTC",
+      "decimals": 18,
+      "endBal": "256710720367626880",
+      "endBalCalc": "256710720367626880",
+      "gasOut": "137128000000000",
+      "logIndex": 0,
+      "priceSource": "maker",
+      "recipient": "0x55e851ecb4a8ee090f7b097ba1804db94d90175e",
+      "reconciled": true,
+      "sender": "0x523b5b2cc58a818667c22c862930b141f85d49dd",
+      "senderName": "Grant 1528 Niftyeggs",
+      "spotPrice": "662.1",
+      "symbol": "WEI",
+      "timestamp": 1525163981,
+      "totalIn": "0",
+      "totalOut": "156788019632373120",
+      "transactionHash": "0x54746e2722c690d2606096b53d910e9a0773c33e1b56481a2f1946f21088f93a",
+      "transactionIndex": 72
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

@@ -1,0 +1,93 @@
+chifra export  0x523b5b2cc58a818667c22c862930b141f85d49dd --statements --first_block 5536889 --last_block 5536890 --fmt json --cache
+TEST[DATE|TIME] Addrs:  [0x523b5b2cc58a818667c22c862930b141f85d49dd]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] FirstBlock:  5536889
+TEST[DATE|TIME] LastBlock:  5536890
+TEST[DATE|TIME] Cache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+TEST[DATE|TIME] 0: 5536889 72
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5536889.72 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 1 unreconciled transfers
+TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] ~~~ Leaving: 5536889.72 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5536889: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 5536889 statements: 1 claimed: -156788019632373120 real: -156788019632373120
+TEST[DATE|TIME] Block 5536889 is prior to deployment (10000835) of Uniswap V2. Falling back to Maker (0x729d19f657bd0614b4985cf1d82531c67569197b)
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Maker
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] blockNumber:         5536889
+TEST[DATE|TIME] source1 (uni/mkr):   0x729d19f657bd0614b4985cf1d82531c67569197b
+TEST[DATE|TIME] str0 (call):         peek()
+TEST[DATE|TIME] str1 (call/data):    0x000000000000000000000000000000000000000000000023e47bba0b3a220000
+TEST[DATE|TIME] int0:                66210000000000000000000000
+TEST[DATE|TIME] int1:                66210000
+TEST[DATE|TIME] bigPrice:            662.1
+TEST[DATE|TIME] price:               662.1
+TEST[DATE|TIME] source:              maker
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               5536888 0 ( true )
+TEST[DATE|TIME] Current:                5536889 72 ( true )
+TEST[DATE|TIME] Next:                   5536890 0 ( true )
+TEST[DATE|TIME] accountedFor:           0x523b5b2cc58a818667c22c862930b141f85d49dd
+TEST[DATE|TIME] sender:                 0x523b5b2cc58a818667c22c862930b141f85d49dd  ==>  0x55e851ecb4a8ee090f7b097ba1804db94d90175e
+TEST[DATE|TIME] asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+TEST[DATE|TIME] hash:                   0x54746e2722c690d2606096b53d910e9a0773c33e1b56481a2f1946f21088f93a
+TEST[DATE|TIME] timestamp:              1525163981
+TEST[DATE|TIME] blockNumber:            5536889.72.0
+TEST[DATE|TIME] priceSource:            662.1 (maker)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             0.41349874
+TEST[DATE|TIME]    begBal:              0.41349874 (0)
+TEST[DATE|TIME]    totalIn:             0
+TEST[DATE|TIME]    totalOut:            0.15678801963237312
+TEST[DATE|TIME]    amountNet:           -0.15678801963237312
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              0.25671072036762688 (0)
+TEST[DATE|TIME]    endBalCalc:          0.25671072036762688
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    amountOut:           0.15665089163237312
+TEST[DATE|TIME]    gasOut:              0.000137128
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] ------------------------------------ 1 statements generated.
+TEST[DATE|TIME] 
+{
+  "data": [
+    {
+      "accountedFor": "0x523b5b2cc58a818667c22c862930b141f85d49dd",
+      "accountedForName": "Grant 1528 Niftyeggs",
+      "amountNet": "-156788019632373120",
+      "amountOut": "156650891632373120",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "413498740000000000",
+      "blockNumber": 5536889,
+      "date": "2018-05-01 08:39:41 UTC",
+      "decimals": 18,
+      "endBal": "256710720367626880",
+      "endBalCalc": "256710720367626880",
+      "gasOut": "137128000000000",
+      "logIndex": 0,
+      "priceSource": "maker",
+      "recipient": "0x55e851ecb4a8ee090f7b097ba1804db94d90175e",
+      "reconciled": true,
+      "sender": "0x523b5b2cc58a818667c22c862930b141f85d49dd",
+      "senderName": "Grant 1528 Niftyeggs",
+      "spotPrice": "662.1",
+      "symbol": "WEI",
+      "timestamp": 1525163981,
+      "totalIn": "0",
+      "totalOut": "156788019632373120",
+      "transactionHash": "0x54746e2722c690d2606096b53d910e9a0773c33e1b56481a2f1946f21088f93a",
+      "transactionIndex": 72
+    }
+  ]
+}

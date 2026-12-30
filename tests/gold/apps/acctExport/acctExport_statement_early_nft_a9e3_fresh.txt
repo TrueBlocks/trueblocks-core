@@ -1,0 +1,23 @@
+chifra export  0x523b5b2cc58a818667c22c862930b141f85d49dd --statements --first_block 5579174 --last_block 5579175 --fmt json --cache
+TEST[DATE|TIME] Addrs:  [0x523b5b2cc58a818667c22c862930b141f85d49dd]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] FirstBlock:  5579174
+TEST[DATE|TIME] LastBlock:  5579175
+TEST[DATE|TIME] Cache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+TEST[DATE|TIME] 0: 5579174 40
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5579174.40 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5579174.40 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5579174: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ETH check, block 5579174 : no ETH statement, balance unchanged
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+{
+  "data": []
+}

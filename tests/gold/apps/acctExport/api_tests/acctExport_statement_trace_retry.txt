@@ -27,6 +27,31 @@ export?addrs=0xf3e2084213a3e852bda758d0b26504cfefe2c8b2&statements&firstBlock=15
       "totalOut": "638736000000000",
       "transactionHash": "0xf31aa7fe074d574dbd041b72298ce7644e3b933d9fc12175c2472a932207204f",
       "transactionIndex": 64
+    },
+    {
+      "accountedFor": "0xf3e2084213a3e852bda758d0b26504cfefe2c8b2",
+      "amountNet": "-887250000000000000",
+      "amountOut": "887250000000000000",
+      "asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "assetName": "Wrapped Ether (L1)",
+      "begBal": "887250000000000000",
+      "blockNumber": 15000000,
+      "date": "2022-06-21 02:28:20 UTC",
+      "decimals": 18,
+      "endBal": "0",
+      "logIndex": 106,
+      "priceSource": "not-priced",
+      "recipient": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "recipientName": "Wrapped Ether (L1)",
+      "reconciled": true,
+      "sender": "0xf3e2084213a3e852bda758d0b26504cfefe2c8b2",
+      "spotPrice": "0",
+      "symbol": "WETH",
+      "timestamp": 1655778500,
+      "totalIn": "0",
+      "totalOut": "887250000000000000",
+      "transactionHash": "0xf31aa7fe074d574dbd041b72298ce7644e3b933d9fc12175c2472a932207204f",
+      "transactionIndex": 64
     }
   ],
   "meta": {

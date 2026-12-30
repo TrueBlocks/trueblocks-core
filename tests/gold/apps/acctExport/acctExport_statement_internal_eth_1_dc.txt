@@ -1,9 +1,0 @@
-chifra export  trueblocks.eth --statements --first_block 12757257 --last_block 12760514 --decache
-TEST[DATE|TIME] Addrs:  [0xf503017d7baf7fbc0fff7492b751025c6a78179b]
-TEST[DATE|TIME] Statements:  true
-TEST[DATE|TIME] FirstBlock:  12757257
-TEST[DATE|TIME] LastBlock:  12760514
-TEST[DATE|TIME] Decache:  true
-TEST[DATE|TIME] Caps:  cache,decache,ether
-TEST[DATE|TIME] Format:  txt
-Removed from the cache for 0xf503017d7baf7fbc0fff7492b751025c6a78179b in blocks 12757257 to 12760514: 4 statement files.
