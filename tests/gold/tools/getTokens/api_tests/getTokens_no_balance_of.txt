@@ -1,0 +1,14 @@
+tokens?addrs=0x00000000000C2E074eC69A0dFb2997BA6C7d2e1e%20trueblocks.eth&blocks=18000000&fmt=json
+{
+  "data": [],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

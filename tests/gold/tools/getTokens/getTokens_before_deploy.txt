@@ -1,0 +1,20 @@
+chifra tokens  0x6b175474e89094c44da98b954eedeac495271d0f trueblocks.eth 8000000 --fmt json
+TEST[DATE|TIME] Addrs:  [0x6b175474e89094c44da98b954eedeac495271d0f 0xf503017d7baf7fbc0fff7492b751025c6a78179b]
+TEST[DATE|TIME] Blocks:  [8000000]
+TEST[DATE|TIME] Caps:  cache,decache
+TEST[DATE|TIME] Format:  json
+{
+  "data": [
+    {
+      "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
+      "addressName": "Dai Stablecoin (L1)",
+      "balance": "0",
+      "balanceDec": "0",
+      "blockNumber": 8000000,
+      "decimals": 18,
+      "holder": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+      "name": "Dai Stablecoin (L1)",
+      "symbol": "DAI"
+    }
+  ]
+}

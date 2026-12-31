@@ -194,6 +194,8 @@ TEST[DATE|TIME]
 TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 24249528.197 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+WARN[DATE|TIME] Token 0x5973fe752b88c37140b685a7ae33fa22f42465ae gives no balance for 0x9531c059098e3d194ff87febb587ab07b30b1306 at block 24249528 (balanceOf failed or answered no number)
+WARN[DATE|TIME] Token 0x5973fe752b88c37140b685a7ae33fa22f42465ae gives no balance for 0x9531c059098e3d194ff87febb587ab07b30b1306 at block 24249527 (balanceOf failed or answered no number)
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
 TEST[DATE|TIME] Holding token statement for asset: 0x5973fe752b88c37140b685a7ae33fa22f42465ae
 TEST[DATE|TIME] ~~~ Leaving: 24249528.197 ~~~
@@ -206,62 +208,8 @@ TEST[DATE|TIME] Holding ETH statement from the top level
 TEST[DATE|TIME] ~~~ Leaving: 24249528.256 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 24249528: 2 statements in 2 transactions ~~~
-TEST[DATE|TIME] Group: 0x5973fe752b88c37140b685a7ae33fa22f42465ae block: 24249528 statements: 1 claimed: -1255000000000000000 real: 0
-TEST[DATE|TIME] A possible nullTransfer
-TEST[DATE|TIME]   nLogs:             25
-TEST[DATE|TIME]     lotsOfLogs:      --> true
-TEST[DATE|TIME]   Sender.IsZero:     0x9531c059098e3d194ff87febb587ab07b30b1306 false
-TEST[DATE|TIME]   or Sender == To:   false
-TEST[DATE|TIME]     mayBeAirdrop:    --> false
-TEST[DATE|TIME]   EndBal-BegBal:     0
-TEST[DATE|TIME]   Material:          true
-TEST[DATE|TIME]     hasBalanceChange: --> false
-TEST[DATE|TIME] Correcting token transfer for a null transfer
+TEST[DATE|TIME] Group: 0x5973fe752b88c37140b685a7ae33fa22f42465ae block: 24249528 statements: 1 skipped: the token gives no balance
 TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 24249528 statements: 1 claimed: 1255000000000 real: 1255000000000
-TEST[DATE|TIME] =========================================================
-TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
-TEST[DATE|TIME] =========================================================
-TEST[DATE|TIME] blockNumber:         24249528
-TEST[DATE|TIME] source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
-TEST[DATE|TIME] str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
-TEST[DATE|TIME] source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
-TEST[DATE|TIME] str1 (call/data):    getReserves()
-TEST[DATE|TIME] first:               0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
-TEST[DATE|TIME] reversed:            false
-TEST[DATE|TIME] float0:              6.500456396e+24
-TEST[DATE|TIME] float1:              1.987729029e+21
-TEST[DATE|TIME] float2:              1
-TEST[DATE|TIME] bigPrice:            3270.293034
-TEST[DATE|TIME] price:               3270.293034
-TEST[DATE|TIME] source:              uniswap
-TEST[DATE|TIME] ===================================================
-TEST[DATE|TIME] Previous:               24249526 370 ( true )
-TEST[DATE|TIME] Current:                24249528 197 ( true )
-TEST[DATE|TIME] Next:                   24249528 256 ( false )
-TEST[DATE|TIME] accountedFor:           0x9531c059098e3d194ff87febb587ab07b30b1306
-TEST[DATE|TIME] sender:                 0x9531c059098e3d194ff87febb587ab07b30b1306  ==>  0x0bebb37ef80cab9614e6dbc7d53cdd0656395189
-TEST[DATE|TIME] asset:                  0x5973fe752b88c37140b685a7ae33fa22f42465ae (0x5973) decimals: 18
-TEST[DATE|TIME] hash:                   0x4d0f9be74eb3dd4d21a71b82015ade1a7e240ef3d3e8c707f54d27523f501ceb
-TEST[DATE|TIME] timestamp:              1768593443
-TEST[DATE|TIME] blockNumber:            24249528.197.415
-TEST[DATE|TIME] priceSource:            0 (not-priced)
-TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME] Trial balance:
-TEST[DATE|TIME]    prevBal:             0
-TEST[DATE|TIME]    begBal:              0 (0)
-TEST[DATE|TIME]    totalIn:             0
-TEST[DATE|TIME]    totalOut:            0
-TEST[DATE|TIME]    amountNet:           0
-TEST[DATE|TIME]                        ======================= 
-TEST[DATE|TIME]    endBal:              0 (0)
-TEST[DATE|TIME]    endBalCalc:          0
-TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME]    correctingReasons:   nullTransfer
-TEST[DATE|TIME]    material:            false
-TEST[DATE|TIME]    reconciled:          true
-TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Statement was not material: 0x5973fe752b88c37140b685a7ae33fa22f42465ae 24249528.197
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -659,67 +607,15 @@ TEST[DATE|TIME]
 TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 24278996.106 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+WARN[DATE|TIME] Token 0x5bc0ceee0880c20a95101f6b0c8cea6261398c5e gives no balance for 0x9531c059098e3d194ff87febb587ab07b30b1306 at block 24278996 (balanceOf failed or answered no number)
+WARN[DATE|TIME] Token 0x5bc0ceee0880c20a95101f6b0c8cea6261398c5e gives no balance for 0x9531c059098e3d194ff87febb587ab07b30b1306 at block 24278995 (balanceOf failed or answered no number)
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
 TEST[DATE|TIME] Holding token statement for asset: 0x5bc0ceee0880c20a95101f6b0c8cea6261398c5e
 TEST[DATE|TIME] ~~~ Leaving: 24278996.106 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 24278996: 1 statements in 1 transactions ~~~
 TEST[DATE|TIME] ETH check, block 24278996 : no ETH statement, balance unchanged
-TEST[DATE|TIME] Group: 0x5bc0ceee0880c20a95101f6b0c8cea6261398c5e block: 24278996 statements: 1 claimed: -9400000000000000000 real: 0
-TEST[DATE|TIME] A possible nullTransfer
-TEST[DATE|TIME]   nLogs:             35
-TEST[DATE|TIME]     lotsOfLogs:      --> true
-TEST[DATE|TIME]   Sender.IsZero:     0x9531c059098e3d194ff87febb587ab07b30b1306 false
-TEST[DATE|TIME]   or Sender == To:   false
-TEST[DATE|TIME]     mayBeAirdrop:    --> false
-TEST[DATE|TIME]   EndBal-BegBal:     0
-TEST[DATE|TIME]   Material:          true
-TEST[DATE|TIME]     hasBalanceChange: --> false
-TEST[DATE|TIME] Correcting token transfer for a null transfer
-TEST[DATE|TIME] =========================================================
-TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
-TEST[DATE|TIME] =========================================================
-TEST[DATE|TIME] blockNumber:         24278996
-TEST[DATE|TIME] source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
-TEST[DATE|TIME] str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
-TEST[DATE|TIME] source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
-TEST[DATE|TIME] str1 (call/data):    getReserves()
-TEST[DATE|TIME] first:               0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
-TEST[DATE|TIME] reversed:            false
-TEST[DATE|TIME] float0:              6.216028702e+24
-TEST[DATE|TIME] float1:              2.079313658e+21
-TEST[DATE|TIME] float2:              1
-TEST[DATE|TIME] bigPrice:            2989.461776
-TEST[DATE|TIME] price:               2989.461776
-TEST[DATE|TIME] source:              uniswap
-TEST[DATE|TIME] ===================================================
-TEST[DATE|TIME] Previous:               24278994 266 ( true )
-TEST[DATE|TIME] Current:                24278996 106 ( true )
-TEST[DATE|TIME] Next:                   24279038 272 ( true )
-TEST[DATE|TIME] accountedFor:           0x9531c059098e3d194ff87febb587ab07b30b1306
-TEST[DATE|TIME] sender:                 0x9531c059098e3d194ff87febb587ab07b30b1306  ==>  0x0beb75fc8f5dcdb64416644429f04fb656395189
-TEST[DATE|TIME] asset:                  0x5bc0ceee0880c20a95101f6b0c8cea6261398c5e (0x5bc0) decimals: 18
-TEST[DATE|TIME] hash:                   0xada1507bd706d4274d95861f29189d2d65e7b1caf537fc418ac98c8216855e68
-TEST[DATE|TIME] timestamp:              1768948319
-TEST[DATE|TIME] blockNumber:            24278996.106.215
-TEST[DATE|TIME] priceSource:            0 (not-priced)
-TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME] Trial balance:
-TEST[DATE|TIME]    prevBal:             0
-TEST[DATE|TIME]    begBal:              0 (0)
-TEST[DATE|TIME]    totalIn:             0
-TEST[DATE|TIME]    totalOut:            0
-TEST[DATE|TIME]    amountNet:           0
-TEST[DATE|TIME]                        ======================= 
-TEST[DATE|TIME]    endBal:              0 (0)
-TEST[DATE|TIME]    endBalCalc:          0
-TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME]    correctingReasons:   nullTransfer
-TEST[DATE|TIME]    material:            false
-TEST[DATE|TIME]    reconciled:          true
-TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Statement was not material: 0x5bc0ceee0880c20a95101f6b0c8cea6261398c5e 24278996.106
+TEST[DATE|TIME] Group: 0x5bc0ceee0880c20a95101f6b0c8cea6261398c5e block: 24278996 statements: 1 skipped: the token gives no balance
 TEST[DATE|TIME] ------------------------------------ 0 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -793,67 +689,15 @@ TEST[DATE|TIME]
 TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 24279047.305 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+WARN[DATE|TIME] Token 0x4fefe4c28acfb2a64dd088f0dbd6f3253d2fdf5f gives no balance for 0x9531c059098e3d194ff87febb587ab07b30b1306 at block 24279047 (balanceOf failed or answered no number)
+WARN[DATE|TIME] Token 0x4fefe4c28acfb2a64dd088f0dbd6f3253d2fdf5f gives no balance for 0x9531c059098e3d194ff87febb587ab07b30b1306 at block 24279046 (balanceOf failed or answered no number)
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
 TEST[DATE|TIME] Holding token statement for asset: 0x4fefe4c28acfb2a64dd088f0dbd6f3253d2fdf5f
 TEST[DATE|TIME] ~~~ Leaving: 24279047.305 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 24279047: 1 statements in 1 transactions ~~~
 TEST[DATE|TIME] ETH check, block 24279047 : no ETH statement, balance unchanged
-TEST[DATE|TIME] Group: 0x4fefe4c28acfb2a64dd088f0dbd6f3253d2fdf5f block: 24279047 statements: 1 claimed: -9400000000000000000 real: 0
-TEST[DATE|TIME] A possible nullTransfer
-TEST[DATE|TIME]   nLogs:             31
-TEST[DATE|TIME]     lotsOfLogs:      --> true
-TEST[DATE|TIME]   Sender.IsZero:     0x9531c059098e3d194ff87febb587ab07b30b1306 false
-TEST[DATE|TIME]   or Sender == To:   false
-TEST[DATE|TIME]     mayBeAirdrop:    --> false
-TEST[DATE|TIME]   EndBal-BegBal:     0
-TEST[DATE|TIME]   Material:          true
-TEST[DATE|TIME]     hasBalanceChange: --> false
-TEST[DATE|TIME] Correcting token transfer for a null transfer
-TEST[DATE|TIME] =========================================================
-TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
-TEST[DATE|TIME] =========================================================
-TEST[DATE|TIME] blockNumber:         24279047
-TEST[DATE|TIME] source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
-TEST[DATE|TIME] str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
-TEST[DATE|TIME] source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
-TEST[DATE|TIME] str1 (call/data):    getReserves()
-TEST[DATE|TIME] first:               0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
-TEST[DATE|TIME] reversed:            false
-TEST[DATE|TIME] float0:              6.166113744e+24
-TEST[DATE|TIME] float1:              2.096203998e+21
-TEST[DATE|TIME] float2:              1
-TEST[DATE|TIME] bigPrice:            2941.561866
-TEST[DATE|TIME] price:               2941.561866
-TEST[DATE|TIME] source:              uniswap
-TEST[DATE|TIME] ===================================================
-TEST[DATE|TIME] Previous:               24279038 272 ( true )
-TEST[DATE|TIME] Current:                24279047 305 ( true )
-TEST[DATE|TIME] Next:                   24279057 335 ( true )
-TEST[DATE|TIME] accountedFor:           0x9531c059098e3d194ff87febb587ab07b30b1306
-TEST[DATE|TIME] sender:                 0x9531c059098e3d194ff87febb587ab07b30b1306  ==>  0x0beb3f6c2512d1c9d8bfc35799daf54ec15a0189
-TEST[DATE|TIME] asset:                  0x4fefe4c28acfb2a64dd088f0dbd6f3253d2fdf5f (0x4fef) decimals: 18
-TEST[DATE|TIME] hash:                   0xf00fb15f59d04c91492e3504eb3265719e98afe7a461e99d2e818079a35ca020
-TEST[DATE|TIME] timestamp:              1768948931
-TEST[DATE|TIME] blockNumber:            24279047.305.1118
-TEST[DATE|TIME] priceSource:            0 (not-priced)
-TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME] Trial balance:
-TEST[DATE|TIME]    prevBal:             0
-TEST[DATE|TIME]    begBal:              0 (0)
-TEST[DATE|TIME]    totalIn:             0
-TEST[DATE|TIME]    totalOut:            0
-TEST[DATE|TIME]    amountNet:           0
-TEST[DATE|TIME]                        ======================= 
-TEST[DATE|TIME]    endBal:              0 (0)
-TEST[DATE|TIME]    endBalCalc:          0
-TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME]    correctingReasons:   nullTransfer
-TEST[DATE|TIME]    material:            false
-TEST[DATE|TIME]    reconciled:          true
-TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Statement was not material: 0x4fefe4c28acfb2a64dd088f0dbd6f3253d2fdf5f 24279047.305
+TEST[DATE|TIME] Group: 0x4fefe4c28acfb2a64dd088f0dbd6f3253d2fdf5f block: 24279047 statements: 1 skipped: the token gives no balance
 TEST[DATE|TIME] ------------------------------------ 0 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
@@ -2079,67 +1923,15 @@ TEST[DATE|TIME]
 TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 24500735.51 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+WARN[DATE|TIME] Token 0x524068d1d1a9c15c8d9d6a8d929bee640a9bd8c4 gives no balance for 0x9531c059098e3d194ff87febb587ab07b30b1306 at block 24500735 (balanceOf failed or answered no number)
+WARN[DATE|TIME] Token 0x524068d1d1a9c15c8d9d6a8d929bee640a9bd8c4 gives no balance for 0x9531c059098e3d194ff87febb587ab07b30b1306 at block 24500734 (balanceOf failed or answered no number)
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
 TEST[DATE|TIME] Holding token statement for asset: 0x524068d1d1a9c15c8d9d6a8d929bee640a9bd8c4
 TEST[DATE|TIME] ~~~ Leaving: 24500735.51 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 24500735: 1 statements in 1 transactions ~~~
 TEST[DATE|TIME] ETH check, block 24500735 : no ETH statement, balance unchanged
-TEST[DATE|TIME] Group: 0x524068d1d1a9c15c8d9d6a8d929bee640a9bd8c4 block: 24500735 statements: 1 claimed: -3605496978 real: 0
-TEST[DATE|TIME] A possible nullTransfer
-TEST[DATE|TIME]   nLogs:             403
-TEST[DATE|TIME]     lotsOfLogs:      --> true
-TEST[DATE|TIME]   Sender.IsZero:     0x9531c059098e3d194ff87febb587ab07b30b1306 false
-TEST[DATE|TIME]   or Sender == To:   false
-TEST[DATE|TIME]     mayBeAirdrop:    --> false
-TEST[DATE|TIME]   EndBal-BegBal:     0
-TEST[DATE|TIME]   Material:          true
-TEST[DATE|TIME]     hasBalanceChange: --> false
-TEST[DATE|TIME] Correcting token transfer for a null transfer
-TEST[DATE|TIME] =========================================================
-TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
-TEST[DATE|TIME] =========================================================
-TEST[DATE|TIME] blockNumber:         24500735
-TEST[DATE|TIME] source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
-TEST[DATE|TIME] str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
-TEST[DATE|TIME] source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
-TEST[DATE|TIME] str1 (call/data):    getReserves()
-TEST[DATE|TIME] first:               0x6b175474e89094c44da98b954eedeac495271d0f
-TEST[DATE|TIME] second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
-TEST[DATE|TIME] reversed:            false
-TEST[DATE|TIME] float0:              5.090966939e+24
-TEST[DATE|TIME] float1:              2.587043402e+21
-TEST[DATE|TIME] float2:              1
-TEST[DATE|TIME] bigPrice:            1967.870711
-TEST[DATE|TIME] price:               1967.870711
-TEST[DATE|TIME] source:              uniswap
-TEST[DATE|TIME] ===================================================
-TEST[DATE|TIME] Previous:               24500730 226 ( true )
-TEST[DATE|TIME] Current:                24500735 51 ( true )
-TEST[DATE|TIME] Next:                   24500971 209 ( true )
-TEST[DATE|TIME] accountedFor:           0x9531c059098e3d194ff87febb587ab07b30b1306
-TEST[DATE|TIME] sender:                 0x9531c059098e3d194ff87febb587ab07b30b1306  ==>  0x0beb107cced2f067b5fe21d80de671218a705189
-TEST[DATE|TIME] asset:                  0x524068d1d1a9c15c8d9d6a8d929bee640a9bd8c4 (0x5240) decimals: 18
-TEST[DATE|TIME] hash:                   0xc81e29ab51f20c7b9e8600bc9411204c19ddc04f4572ef5e053e3e0c2f143f6d
-TEST[DATE|TIME] timestamp:              1771622675
-TEST[DATE|TIME] blockNumber:            24500735.51.280
-TEST[DATE|TIME] priceSource:            0 (not-priced)
-TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME] Trial balance:
-TEST[DATE|TIME]    prevBal:             0
-TEST[DATE|TIME]    begBal:              0 (0)
-TEST[DATE|TIME]    totalIn:             0
-TEST[DATE|TIME]    totalOut:            0
-TEST[DATE|TIME]    amountNet:           0
-TEST[DATE|TIME]                        ======================= 
-TEST[DATE|TIME]    endBal:              0 (0)
-TEST[DATE|TIME]    endBalCalc:          0
-TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME]    correctingReasons:   nullTransfer
-TEST[DATE|TIME]    material:            false
-TEST[DATE|TIME]    reconciled:          true
-TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Statement was not material: 0x524068d1d1a9c15c8d9d6a8d929bee640a9bd8c4 24500735.51
+TEST[DATE|TIME] Group: 0x524068d1d1a9c15c8d9d6a8d929bee640a9bd8c4 block: 24500735 statements: 1 skipped: the token gives no balance
 TEST[DATE|TIME] ------------------------------------ 0 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 

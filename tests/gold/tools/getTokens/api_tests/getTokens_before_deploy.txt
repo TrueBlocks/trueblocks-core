@@ -1,0 +1,26 @@
+tokens?addrs=0x6b175474e89094c44da98b954eedeac495271d0f%20trueblocks.eth&blocks=8000000&fmt=json
+{
+  "data": [
+    {
+      "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
+      "addressName": "Dai Stablecoin (L1)",
+      "balance": "0",
+      "balanceDec": "0",
+      "blockNumber": 8000000,
+      "decimals": 18,
+      "holder": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+      "name": "Dai Stablecoin (L1)",
+      "symbol": "DAI"
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}
