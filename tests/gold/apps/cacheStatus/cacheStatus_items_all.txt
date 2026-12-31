@@ -113,6 +113,15 @@ TEST[DATE|TIME] Format:  json
           "nFolders": 456,
           "path": "--paths--",
           "sizeInBytes": 789,
+          "type": "payoutsCache"
+        },
+        {
+          "items": [],
+          "lastCached": "--lastCached--",
+          "nFiles": 123,
+          "nFolders": 456,
+          "path": "--paths--",
+          "sizeInBytes": 789,
           "type": "slurpsCache"
         },
         {
@@ -168,15 +177,6 @@ TEST[DATE|TIME] Format:  json
           "path": "--paths--",
           "sizeInBytes": 789,
           "type": "transactionsCache"
-        },
-        {
-          "items": [],
-          "lastCached": "--lastCached--",
-          "nFiles": 123,
-          "nFolders": 456,
-          "path": "--paths--",
-          "sizeInBytes": 789,
-          "type": "withdrawalsCache"
         }
       ],
       "chainConfig": "--paths--",

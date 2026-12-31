@@ -4,7 +4,6 @@ export?addrs=0x2a65aca4d5fc5b5c859090a6c34d164135398226&statements&firstBlock=10
     {
       "accountedFor": "0x2a65aca4d5fc5b5c859090a6c34d164135398226",
       "accountedForName": "DwarfPool1",
-      "amountIn": "1250000000000000000",
       "amountNet": "1250000000000000000",
       "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "assetName": "ETH",
@@ -15,6 +14,7 @@ export?addrs=0x2a65aca4d5fc5b5c859090a6c34d164135398226&statements&firstBlock=10
       "endBal": "2852396620939206641400",
       "endBalCalc": "2852396620939206641400",
       "logIndex": 0,
+      "minerUncleRewardIn": "1250000000000000000",
       "priceSource": "eth-not-priced-pre-maker",
       "recipient": "0x2a65aca4d5fc5b5c859090a6c34d164135398226",
       "recipientName": "DwarfPool1",
