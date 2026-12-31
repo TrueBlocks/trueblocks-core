@@ -17,8 +17,9 @@ TEST[DATE|TIME] ~~~ Leaving: 18301840.83 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 18301840: 1 statements in 1 transactions ~~~
 TEST[DATE|TIME] Group: 0xcf96de57b299676749ddf8234c5d0ea26161878b block: 18301840 statements: 1 claimed: -800000000000000000000 real: 0
-TEST[DATE|TIME] Correcting ending balance diff: -800000000000000000000 absDiff: 800000000000000000000
-TEST[DATE|TIME] correctEndBalIn: 800000000000000000000
+TEST[DATE|TIME] Null transfers: 0xcf96de57b299676749ddf8234c5d0ea26161878b block: 18301840 difference: -800000000000000000000 candidates: 1
+TEST[DATE|TIME] Null transfer: 18301840.83.116 out 800000000000000000000 spam signs: true of 1 matching sets
+TEST[DATE|TIME] Group: 0xcf96de57b299676749ddf8234c5d0ea26161878b block: 18301840 claimed after null transfers: 0
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -51,16 +52,14 @@ TEST[DATE|TIME] ---------------------------------------------------
 TEST[DATE|TIME] Trial balance:
 TEST[DATE|TIME]    prevBal:             0
 TEST[DATE|TIME]    begBal:              0 (0)
-TEST[DATE|TIME]    totalIn:             800
-TEST[DATE|TIME]    totalOut:            800
+TEST[DATE|TIME]    totalIn:             0
+TEST[DATE|TIME]    totalOut:            0
 TEST[DATE|TIME]    amountNet:           0
 TEST[DATE|TIME]                        ======================= 
 TEST[DATE|TIME]    endBal:              0 (0)
 TEST[DATE|TIME]    endBalCalc:          0
 TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME]    correctEndBalIn:     800
-TEST[DATE|TIME]    amountOut:           800
-TEST[DATE|TIME]    correctingReasons:   endBalIn
+TEST[DATE|TIME]    nullTransfer:        800
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
@@ -71,16 +70,14 @@ TEST[DATE|TIME]
     {
       "accountedFor": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "amountNet": "0",
-      "amountOut": "800000000000000000000",
       "asset": "0xcf96de57b299676749ddf8234c5d0ea26161878b",
       "begBal": "0",
       "blockNumber": 18301840,
-      "correctEndBalIn": "800000000000000000000",
-      "correctingReasons": "endBalIn",
       "date": "2023-10-07 23:17:59 UTC",
       "decimals": 18,
       "endBal": "0",
       "logIndex": 116,
+      "nullTransfer": "800000000000000000000",
       "priceSource": "not-priced",
       "recipient": "0x3080961f662165623ad53db85dda8de85e5bcbf7",
       "reconciled": true,
@@ -88,11 +85,11 @@ TEST[DATE|TIME]
       "spotPrice": "0",
       "symbol": "0xcf96",
       "timestamp": 1696720679,
-      "totalIn": "800000000000000000000",
-      "totalOut": "800000000000000000000",
+      "totalIn": "0",
+      "totalOut": "0",
       "transactionHash": "0x032d75af8b7211fd7ed632d9c73982120072bfa119497890ab0c213015de858c",
       "transactionIndex": 83
-    }INFO[DATE|TIME] 0xf503017d7baf7fbc0fff7492b751025c6a78179b: 1 statements, 1 with corrections (endBal: 1)
+    }INFO[DATE|TIME] 0xf503017d7baf7fbc0fff7492b751025c6a78179b: 1 statements, 0 with corrections, 1 null transfers
 
   ]
 }

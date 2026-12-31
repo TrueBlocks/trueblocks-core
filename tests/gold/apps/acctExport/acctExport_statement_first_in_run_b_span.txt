@@ -41,6 +41,8 @@ TEST[DATE|TIME] Rebuilt ETH statement from traces at 24249506 . 29
 TEST[DATE|TIME] ETH check, block 24249506 : adds up after tracing transaction 29
 TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 24249506 statements: 1 claimed: 1191071211456514636 real: 1191071211456514636
 TEST[DATE|TIME] Group: 0xc22bea0be9872d8b7b3933cec70ece4d53a900da block: 24249506 statements: 1 claimed: -1191596898340717320 real: -1191592603824899304
+TEST[DATE|TIME] Null transfers: 0xc22bea0be9872d8b7b3933cec70ece4d53a900da block: 24249506 difference: -4294515818016 candidates: 1
+TEST[DATE|TIME] Null transfers: no single answer, 0 matching sets
 TEST[DATE|TIME] Correcting ending balance diff: -4294515818016 absDiff: 4294515818016
 TEST[DATE|TIME] correctEndBalIn: 4294515818016
 TEST[DATE|TIME] =========================================================
@@ -377,16 +379,9 @@ TEST[DATE|TIME]
 TEST[DATE|TIME] ~~~ Settling block 24249567: 1 statements in 1 transactions ~~~
 TEST[DATE|TIME] ETH check, block 24249567 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x90c264d42a6f2fd55387d2809cf16fcaeda1b8db block: 24249567 statements: 1 claimed: -1255000000000000000 real: 0
-TEST[DATE|TIME] A possible nullTransfer
-TEST[DATE|TIME]   nLogs:             32
-TEST[DATE|TIME]     lotsOfLogs:      --> true
-TEST[DATE|TIME]   Sender.IsZero:     0x9531c059098e3d194ff87febb587ab07b30b1306 false
-TEST[DATE|TIME]   or Sender == To:   false
-TEST[DATE|TIME]     mayBeAirdrop:    --> false
-TEST[DATE|TIME]   EndBal-BegBal:     0
-TEST[DATE|TIME]   Material:          true
-TEST[DATE|TIME]     hasBalanceChange: --> false
-TEST[DATE|TIME] Correcting token transfer for a null transfer
+TEST[DATE|TIME] Null transfers: 0x90c264d42a6f2fd55387d2809cf16fcaeda1b8db block: 24249567 difference: -1255000000000000000 candidates: 1
+TEST[DATE|TIME] Null transfer: 24249567.510.972 out 1255000000000000000 spam signs: true of 1 matching sets
+TEST[DATE|TIME] Group: 0x90c264d42a6f2fd55387d2809cf16fcaeda1b8db block: 24249567 claimed after null transfers: 0
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -426,12 +421,11 @@ TEST[DATE|TIME]                        =======================
 TEST[DATE|TIME]    endBal:              0 (0)
 TEST[DATE|TIME]    endBalCalc:          0
 TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME]    correctingReasons:   nullTransfer
-TEST[DATE|TIME]    material:            false
+TEST[DATE|TIME]    nullTransfer:        1.255
+TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Statement was not material: 0x90c264d42a6f2fd55387d2809cf16fcaeda1b8db 24249567.510
-TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ------------------------------------
@@ -629,16 +623,9 @@ TEST[DATE|TIME]
 TEST[DATE|TIME] ~~~ Settling block 24279038: 1 statements in 1 transactions ~~~
 TEST[DATE|TIME] ETH check, block 24279038 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x659c8dc87113e2e9a4b102b1305799bb6a98bef7 block: 24279038 statements: 1 claimed: -9400000000000000000 real: 0
-TEST[DATE|TIME] A possible nullTransfer
-TEST[DATE|TIME]   nLogs:             559
-TEST[DATE|TIME]     lotsOfLogs:      --> true
-TEST[DATE|TIME]   Sender.IsZero:     0x9531c059098e3d194ff87febb587ab07b30b1306 false
-TEST[DATE|TIME]   or Sender == To:   false
-TEST[DATE|TIME]     mayBeAirdrop:    --> false
-TEST[DATE|TIME]   EndBal-BegBal:     0
-TEST[DATE|TIME]   Material:          true
-TEST[DATE|TIME]     hasBalanceChange: --> false
-TEST[DATE|TIME] Correcting token transfer for a null transfer
+TEST[DATE|TIME] Null transfers: 0x659c8dc87113e2e9a4b102b1305799bb6a98bef7 block: 24279038 difference: -9400000000000000000 candidates: 1
+TEST[DATE|TIME] Null transfer: 24279038.272.1362 out 9400000000000000000 spam signs: true of 1 matching sets
+TEST[DATE|TIME] Group: 0x659c8dc87113e2e9a4b102b1305799bb6a98bef7 block: 24279038 claimed after null transfers: 0
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -678,12 +665,11 @@ TEST[DATE|TIME]                        =======================
 TEST[DATE|TIME]    endBal:              0 (0)
 TEST[DATE|TIME]    endBalCalc:          0
 TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME]    correctingReasons:   nullTransfer
-TEST[DATE|TIME]    material:            false
+TEST[DATE|TIME]    nullTransfer:        9.4
+TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Statement was not material: 0x659c8dc87113e2e9a4b102b1305799bb6a98bef7 24279038.272
-TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ------------------------------------
@@ -711,16 +697,9 @@ TEST[DATE|TIME]
 TEST[DATE|TIME] ~~~ Settling block 24279057: 1 statements in 1 transactions ~~~
 TEST[DATE|TIME] ETH check, block 24279057 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x659c8dc87113e2e9a4b102b1305799bb6a98bef7 block: 24279057 statements: 1 claimed: -9400000000000000000 real: 0
-TEST[DATE|TIME] A possible nullTransfer
-TEST[DATE|TIME]   nLogs:             88
-TEST[DATE|TIME]     lotsOfLogs:      --> true
-TEST[DATE|TIME]   Sender.IsZero:     0x9531c059098e3d194ff87febb587ab07b30b1306 false
-TEST[DATE|TIME]   or Sender == To:   false
-TEST[DATE|TIME]     mayBeAirdrop:    --> false
-TEST[DATE|TIME]   EndBal-BegBal:     0
-TEST[DATE|TIME]   Material:          true
-TEST[DATE|TIME]     hasBalanceChange: --> false
-TEST[DATE|TIME] Correcting token transfer for a null transfer
+TEST[DATE|TIME] Null transfers: 0x659c8dc87113e2e9a4b102b1305799bb6a98bef7 block: 24279057 difference: -9400000000000000000 candidates: 1
+TEST[DATE|TIME] Null transfer: 24279057.335.1463 out 9400000000000000000 spam signs: true of 1 matching sets
+TEST[DATE|TIME] Group: 0x659c8dc87113e2e9a4b102b1305799bb6a98bef7 block: 24279057 claimed after null transfers: 0
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -760,12 +739,11 @@ TEST[DATE|TIME]                        =======================
 TEST[DATE|TIME]    endBal:              0 (0)
 TEST[DATE|TIME]    endBalCalc:          0
 TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME]    correctingReasons:   nullTransfer
-TEST[DATE|TIME]    material:            false
+TEST[DATE|TIME]    nullTransfer:        9.4
+TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
-TEST[DATE|TIME] Statement was not material: 0x659c8dc87113e2e9a4b102b1305799bb6a98bef7 24279057.335
-TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ------------------------------------
@@ -888,16 +866,9 @@ TEST[DATE|TIME]
 TEST[DATE|TIME] ~~~ Settling block 24279632: 1 statements in 1 transactions ~~~
 TEST[DATE|TIME] ETH check, block 24279632 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x059b2051bc369a52dfa4bcbaa77388483279320c block: 24279632 statements: 1 claimed: 5000000000000000000 real: 0
-TEST[DATE|TIME] A possible nullTransfer
-TEST[DATE|TIME]   nLogs:             3000
-TEST[DATE|TIME]     lotsOfLogs:      --> true
-TEST[DATE|TIME]   Sender.IsZero:     0x059b2051bc369a52dfa4bcbaa77388483279320c false
-TEST[DATE|TIME]   or Sender == To:   true
-TEST[DATE|TIME]     mayBeAirdrop:    --> true
-TEST[DATE|TIME]   EndBal-BegBal:     0
-TEST[DATE|TIME]   Material:          true
-TEST[DATE|TIME]     hasBalanceChange: --> false
-TEST[DATE|TIME] Correcting token transfer for a null transfer
+TEST[DATE|TIME] Null transfers: 0x059b2051bc369a52dfa4bcbaa77388483279320c block: 24279632 difference: 5000000000000000000 candidates: 1
+TEST[DATE|TIME] Null transfer: 24279632.222.604 in 5000000000000000000 spam signs: true of 1 matching sets
+TEST[DATE|TIME] Group: 0x059b2051bc369a52dfa4bcbaa77388483279320c block: 24279632 claimed after null transfers: 0
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -947,16 +918,14 @@ TEST[DATE|TIME] ---------------------------------------------------
 TEST[DATE|TIME] Trial balance:
 TEST[DATE|TIME]    prevBal:             5
 TEST[DATE|TIME]    begBal:              5 (0)
-TEST[DATE|TIME]    totalIn:             5
-TEST[DATE|TIME]    totalOut:            5
+TEST[DATE|TIME]    totalIn:             0
+TEST[DATE|TIME]    totalOut:            0
 TEST[DATE|TIME]    amountNet:           0
 TEST[DATE|TIME]                        ======================= 
 TEST[DATE|TIME]    endBal:              5 (0)
 TEST[DATE|TIME]    endBalCalc:          5
 TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME]    correctAmountIn:     5
-TEST[DATE|TIME]    correctAmountOut:    5
-TEST[DATE|TIME]    correctingReasons:   nullTransfer
+TEST[DATE|TIME]    nullTransfer:        5
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
@@ -1299,6 +1268,31 @@ TEST[DATE|TIME]
     {
       "accountedFor": "0x9531c059098e3d194ff87febb587ab07b30b1306",
       "accountedForName": "Grant 0149 Rotki - the Portfolio Tracker and Accounting Tool That Protects Your Privacy",
+      "amountNet": "0",
+      "asset": "0x90c264d42a6f2fd55387d2809cf16fcaeda1b8db",
+      "begBal": "0",
+      "blockNumber": 24249567,
+      "date": "2026-01-16 20:05:11 UTC",
+      "decimals": 18,
+      "endBal": "0",
+      "logIndex": 972,
+      "nullTransfer": "1255000000000000000",
+      "priceSource": "not-priced",
+      "recipient": "0x0beef0b2c8fa609b8172f0a50dfcc4e5cc395189",
+      "reconciled": true,
+      "sender": "0x9531c059098e3d194ff87febb587ab07b30b1306",
+      "senderName": "Grant 0149 Rotki - the Portfolio Tracker and Accounting Tool That Protects Your Privacy",
+      "spotPrice": "0",
+      "symbol": "0x90c2",
+      "timestamp": 1768593911,
+      "totalIn": "0",
+      "totalOut": "0",
+      "transactionHash": "0x7134e9c38d81343229a926f8c1b9afc0855a68241bfb7c06086d1cbd9607d6fc",
+      "transactionIndex": 510
+    },
+    {
+      "accountedFor": "0x9531c059098e3d194ff87febb587ab07b30b1306",
+      "accountedForName": "Grant 0149 Rotki - the Portfolio Tracker and Accounting Tool That Protects Your Privacy",
       "amountNet": "9422314084708328059",
       "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "assetName": "ETH",
@@ -1382,6 +1376,56 @@ TEST[DATE|TIME]
     {
       "accountedFor": "0x9531c059098e3d194ff87febb587ab07b30b1306",
       "accountedForName": "Grant 0149 Rotki - the Portfolio Tracker and Accounting Tool That Protects Your Privacy",
+      "amountNet": "0",
+      "asset": "0x659c8dc87113e2e9a4b102b1305799bb6a98bef7",
+      "begBal": "0",
+      "blockNumber": 24279038,
+      "date": "2026-01-20 22:40:23 UTC",
+      "decimals": 18,
+      "endBal": "0",
+      "logIndex": 1362,
+      "nullTransfer": "9400000000000000000",
+      "priceSource": "not-priced",
+      "recipient": "0x0beef0b2c8fa609b8172f0a50dfcc4e5cc395189",
+      "reconciled": true,
+      "sender": "0x9531c059098e3d194ff87febb587ab07b30b1306",
+      "senderName": "Grant 0149 Rotki - the Portfolio Tracker and Accounting Tool That Protects Your Privacy",
+      "spotPrice": "0",
+      "symbol": "0x659c",
+      "timestamp": 1768948823,
+      "totalIn": "0",
+      "totalOut": "0",
+      "transactionHash": "0x6d1a1954acca86242c60197c3936054c162c5b4a39e5a23cf8c513e463415392",
+      "transactionIndex": 272
+    },
+    {
+      "accountedFor": "0x9531c059098e3d194ff87febb587ab07b30b1306",
+      "accountedForName": "Grant 0149 Rotki - the Portfolio Tracker and Accounting Tool That Protects Your Privacy",
+      "amountNet": "0",
+      "asset": "0x659c8dc87113e2e9a4b102b1305799bb6a98bef7",
+      "begBal": "0",
+      "blockNumber": 24279057,
+      "date": "2026-01-20 22:44:11 UTC",
+      "decimals": 18,
+      "endBal": "0",
+      "logIndex": 1463,
+      "nullTransfer": "9400000000000000000",
+      "priceSource": "not-priced",
+      "recipient": "0x0beef0b2c8fa609b8172f0a50dfcc4e5cc395189",
+      "reconciled": true,
+      "sender": "0x9531c059098e3d194ff87febb587ab07b30b1306",
+      "senderName": "Grant 0149 Rotki - the Portfolio Tracker and Accounting Tool That Protects Your Privacy",
+      "spotPrice": "0",
+      "symbol": "0x659c",
+      "timestamp": 1768949051,
+      "totalIn": "0",
+      "totalOut": "0",
+      "transactionHash": "0x7a803aaf1c3ca787beea324200bfb1a6981f83fcd8783fb64489fa20c1f791a0",
+      "transactionIndex": 335
+    },
+    {
+      "accountedFor": "0x9531c059098e3d194ff87febb587ab07b30b1306",
+      "accountedForName": "Grant 0149 Rotki - the Portfolio Tracker and Accounting Tool That Protects Your Privacy",
       "amountIn": "100000000000",
       "amountNet": "100000000000",
       "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
@@ -1440,14 +1484,12 @@ TEST[DATE|TIME]
       "asset": "0x059b2051bc369a52dfa4bcbaa77388483279320c",
       "begBal": "5000000000000000000",
       "blockNumber": 24279632,
-      "correctAmountIn": "5000000000000000000",
-      "correctAmountOut": "5000000000000000000",
-      "correctingReasons": "nullTransfer",
       "date": "2026-01-21 00:39:47 UTC",
       "decimals": 18,
       "endBal": "5000000000000000000",
       "endBalCalc": "5000000000000000000",
       "logIndex": 604,
+      "nullTransfer": "5000000000000000000",
       "priceSource": "uniswap",
       "recipient": "0x9531c059098e3d194ff87febb587ab07b30b1306",
       "recipientName": "Grant 0149 Rotki - the Portfolio Tracker and Accounting Tool That Protects Your Privacy",
@@ -1456,8 +1498,8 @@ TEST[DATE|TIME]
       "spotPrice": "1.006016876e+12",
       "symbol": "0x059b",
       "timestamp": 1768955987,
-      "totalIn": "5000000000000000000",
-      "totalOut": "5000000000000000000",
+      "totalIn": "0",
+      "totalOut": "0",
       "transactionHash": "0x7f2117bafba3a08de84f23672bb933d70adba3b8d5a44fb4eccce83268246ccc",
       "transactionIndex": 222
     },
@@ -1945,16 +1987,9 @@ TEST[DATE|TIME]
 TEST[DATE|TIME] ~~~ Settling block 24500971: 1 statements in 1 transactions ~~~
 TEST[DATE|TIME] ETH check, block 24500971 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x8d67054b8adc8c8bf0b7eac9386030e699c434c7 block: 24500971 statements: 1 claimed: 5000000000000000000 real: 0
-TEST[DATE|TIME] A possible nullTransfer
-TEST[DATE|TIME]   nLogs:             3000
-TEST[DATE|TIME]     lotsOfLogs:      --> true
-TEST[DATE|TIME]   Sender.IsZero:     0x8d67054b8adc8c8bf0b7eac9386030e699c434c7 false
-TEST[DATE|TIME]   or Sender == To:   true
-TEST[DATE|TIME]     mayBeAirdrop:    --> true
-TEST[DATE|TIME]   EndBal-BegBal:     0
-TEST[DATE|TIME]   Material:          true
-TEST[DATE|TIME]     hasBalanceChange: --> false
-TEST[DATE|TIME] Correcting token transfer for a null transfer
+TEST[DATE|TIME] Null transfers: 0x8d67054b8adc8c8bf0b7eac9386030e699c434c7 block: 24500971 difference: 5000000000000000000 candidates: 1
+TEST[DATE|TIME] Null transfer: 24500971.209.893 in 5000000000000000000 spam signs: true of 1 matching sets
+TEST[DATE|TIME] Group: 0x8d67054b8adc8c8bf0b7eac9386030e699c434c7 block: 24500971 claimed after null transfers: 0
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -2004,16 +2039,14 @@ TEST[DATE|TIME] ---------------------------------------------------
 TEST[DATE|TIME] Trial balance:
 TEST[DATE|TIME]    prevBal:             5
 TEST[DATE|TIME]    begBal:              5 (0)
-TEST[DATE|TIME]    totalIn:             5
-TEST[DATE|TIME]    totalOut:            5
+TEST[DATE|TIME]    totalIn:             0
+TEST[DATE|TIME]    totalOut:            0
 TEST[DATE|TIME]    amountNet:           0
 TEST[DATE|TIME]                        ======================= 
 TEST[DATE|TIME]    endBal:              5 (0)
 TEST[DATE|TIME]    endBalCalc:          5
 TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME]    correctAmountIn:     5
-TEST[DATE|TIME]    correctAmountOut:    5
-TEST[DATE|TIME]    correctingReasons:   nullTransfer
+TEST[DATE|TIME]    nullTransfer:        5
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
@@ -2417,14 +2450,12 @@ TEST[DATE|TIME]
       "asset": "0x8d67054b8adc8c8bf0b7eac9386030e699c434c7",
       "begBal": "5000000000000000000",
       "blockNumber": 24500971,
-      "correctAmountIn": "5000000000000000000",
-      "correctAmountOut": "5000000000000000000",
-      "correctingReasons": "nullTransfer",
       "date": "2026-02-20 22:11:47 UTC",
       "decimals": 18,
       "endBal": "5000000000000000000",
       "endBalCalc": "5000000000000000000",
       "logIndex": 893,
+      "nullTransfer": "5000000000000000000",
       "priceSource": "uniswap",
       "recipient": "0x9531c059098e3d194ff87febb587ab07b30b1306",
       "recipientName": "Grant 0149 Rotki - the Portfolio Tracker and Accounting Tool That Protects Your Privacy",
@@ -2433,8 +2464,8 @@ TEST[DATE|TIME]
       "spotPrice": "5.910206244e+11",
       "symbol": "0x8d67",
       "timestamp": 1771625507,
-      "totalIn": "5000000000000000000",
-      "totalOut": "5000000000000000000",
+      "totalIn": "0",
+      "totalOut": "0",
       "transactionHash": "0x19bdc9ba24e4e7f4d946d38ccdb98d1aa424ffed9982f0190777ba1d66825410",
       "transactionIndex": 209
     },
@@ -2518,7 +2549,7 @@ TEST[DATE|TIME]
       "totalOut": "1712264882849874744",
       "transactionHash": "0x50ca284a1a811ebbcd24cdc5640280a2fe0ef4b879f7ceeaa60b85f0cc07501a",
       "transactionIndex": 379
-    }INFO[DATE|TIME] 0x9531c059098e3d194ff87febb587ab07b30b1306: 27 statements, 4 with corrections (begBal: 1, endBal: 1, nullTransfer: 2)
+    }INFO[DATE|TIME] 0x9531c059098e3d194ff87febb587ab07b30b1306: 30 statements, 2 with corrections (begBal: 1, endBal: 1), 5 null transfers
 
   ]
 }

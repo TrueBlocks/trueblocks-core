@@ -19,6 +19,8 @@ TEST[DATE|TIME] ~~~ Leaving: 11670419.91 ~~~
 TEST[DATE|TIME] 
 TEST[DATE|TIME] ~~~ Settling block 11670419: 1 statements in 1 transactions ~~~
 TEST[DATE|TIME] Group: 0xc713e5e149d5d0715dcd1c156a020976e7e56b88 block: 11670419 statements: 1 claimed: -14922878243871414864 real: -14922878205530494041
+TEST[DATE|TIME] Null transfers: 0xc713e5e149d5d0715dcd1c156a020976e7e56b88 block: 11670419 difference: -38340920823 candidates: 1
+TEST[DATE|TIME] Null transfers: no single answer, 0 matching sets
 TEST[DATE|TIME] Correcting ending balance diff: -38340920823 absDiff: 38340920823
 TEST[DATE|TIME] correctEndBalIn: 38340920823
 TEST[DATE|TIME] =========================================================

@@ -19,8 +19,9 @@ Holding token statement for asset: 0xcf96de57b299676749ddf8234c5d0ea26161878b
 
 ~~~ Settling block 18301840: 1 statements in 1 transactions ~~~
 Group: 0xcf96de57b299676749ddf8234c5d0ea26161878b block: 18301840 statements: 1 claimed: -800000000000000000000 real: 0
-Correcting ending balance diff: -800000000000000000000 absDiff: 800000000000000000000
-correctEndBalIn: 800000000000000000000
+Null transfers: 0xcf96de57b299676749ddf8234c5d0ea26161878b block: 18301840 difference: -800000000000000000000 candidates: 1
+Null transfer: 18301840.83.116 out 800000000000000000000 spam signs: true of 1 matching sets
+Group: 0xcf96de57b299676749ddf8234c5d0ea26161878b block: 18301840 claimed after null transfers: 0
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 =========================================================
@@ -53,37 +54,33 @@ priceSource:            0 (not-priced)
 Trial balance:
    prevBal:             0
    begBal:              0 (0)
-   totalIn:             800
-   totalOut:            800
+   totalIn:             0
+   totalOut:            0
    amountNet:           0
                        ======================= 
    endBal:              0 (0)
    endBalCalc:          0
 --------------------------------------------------- 
-   correctEndBalIn:     800
-   amountOut:           800
-   correctingReasons:   endBalIn
+   nullTransfer:        800
    material:            true
    reconciled:          true
 ---------------------------------------------------
 ------------------------------------ 1 statements generated.
 
-0xf503017d7baf7fbc0fff7492b751025c6a78179b: 1 statements, 1 with corrections (endBal: 1)
+0xf503017d7baf7fbc0fff7492b751025c6a78179b: 1 statements, 0 with corrections, 1 null transfers
 {
   "data": [
     {
       "accountedFor": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "amountNet": "0",
-      "amountOut": "800000000000000000000",
       "asset": "0xcf96de57b299676749ddf8234c5d0ea26161878b",
       "begBal": "0",
       "blockNumber": 18301840,
-      "correctEndBalIn": "800000000000000000000",
-      "correctingReasons": "endBalIn",
       "date": "2023-10-07 23:17:59 UTC",
       "decimals": 18,
       "endBal": "0",
       "logIndex": 116,
+      "nullTransfer": "800000000000000000000",
       "priceSource": "not-priced",
       "recipient": "0x3080961f662165623ad53db85dda8de85e5bcbf7",
       "reconciled": true,
@@ -91,8 +88,8 @@ Trial balance:
       "spotPrice": "0",
       "symbol": "0xcf96",
       "timestamp": 1696720679,
-      "totalIn": "800000000000000000000",
-      "totalOut": "800000000000000000000",
+      "totalIn": "0",
+      "totalOut": "0",
       "transactionHash": "0x032d75af8b7211fd7ed632d9c73982120072bfa119497890ab0c213015de858c",
       "transactionIndex": 83
     }

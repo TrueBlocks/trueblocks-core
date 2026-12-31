@@ -4,16 +4,14 @@ export?addrs=trueblocks.eth&statements&asset=0xcf96de57b299676749ddf8234c5d0ea26
     {
       "accountedFor": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
       "amountNet": "0",
-      "amountOut": "800000000000000000000",
       "asset": "0xcf96de57b299676749ddf8234c5d0ea26161878b",
       "begBal": "0",
       "blockNumber": 18301840,
-      "correctEndBalIn": "800000000000000000000",
-      "correctingReasons": "endBalIn",
       "date": "2023-10-07 23:17:59 UTC",
       "decimals": 18,
       "endBal": "0",
       "logIndex": 116,
+      "nullTransfer": "800000000000000000000",
       "priceSource": "not-priced",
       "recipient": "0x3080961f662165623ad53db85dda8de85e5bcbf7",
       "reconciled": true,
@@ -21,8 +19,8 @@ export?addrs=trueblocks.eth&statements&asset=0xcf96de57b299676749ddf8234c5d0ea26
       "spotPrice": "0",
       "symbol": "0xcf96",
       "timestamp": 1696720679,
-      "totalIn": "800000000000000000000",
-      "totalOut": "800000000000000000000",
+      "totalIn": "0",
+      "totalOut": "0",
       "transactionHash": "0x032d75af8b7211fd7ed632d9c73982120072bfa119497890ab0c213015de858c",
       "transactionIndex": 83
     }
