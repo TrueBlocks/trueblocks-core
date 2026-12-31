@@ -1,11 +1,10 @@
-export?addrs=0x5de92686587b10cd47e03b71f2e2350606fcaf14&statements&firstBlock=962064&lastBlock=962065&cache
-Args: [addrs=0x5de92686587b10cd47e03b71f2e2350606fcaf14 statements firstBlock=962064 lastBlock=962065 cache]
-Opts: {"addrs":["0x5de92686587b10cd47e03b71f2e2350606fcaf14"],"statements":true,"firstBlock":962064,"lastBlock":962065,"cache":true}
+export?addrs=0x5de92686587b10cd47e03b71f2e2350606fcaf14&statements&firstBlock=962064&lastBlock=962065
+Args: [addrs=0x5de92686587b10cd47e03b71f2e2350606fcaf14 statements firstBlock=962064 lastBlock=962065]
+Opts: {"addrs":["0x5de92686587b10cd47e03b71f2e2350606fcaf14"],"statements":true,"firstBlock":962064,"lastBlock":962065}
 Addrs:  [0x5de92686587b10cd47e03b71f2e2350606fcaf14]
 Statements:  true
 FirstBlock:  962064
 LastBlock:  962065
-Cache:  true
 Caps:  cache,decache,ether
 Format:  json
 0: 962064 0

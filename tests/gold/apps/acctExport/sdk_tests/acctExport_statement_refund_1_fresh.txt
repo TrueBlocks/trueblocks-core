@@ -1,11 +1,10 @@
-export?addrs=theguru.eth&statements&firstBlock=4628221&lastBlock=4628222&cache
-Args: [addrs=theguru.eth statements firstBlock=4628221 lastBlock=4628222 cache]
-Opts: {"addrs":["theguru.eth"],"statements":true,"firstBlock":4628221,"lastBlock":4628222,"cache":true}
+export?addrs=theguru.eth&statements&firstBlock=4628221&lastBlock=4628222
+Args: [addrs=theguru.eth statements firstBlock=4628221 lastBlock=4628222]
+Opts: {"addrs":["theguru.eth"],"statements":true,"firstBlock":4628221,"lastBlock":4628222}
 Addrs:  [0x000001f568875f378bf6d170b790967fe429c81a]
 Statements:  true
 FirstBlock:  4628221
 LastBlock:  4628222
-Cache:  true
 Caps:  cache,decache,ether
 Format:  json
 0: 4628221 91

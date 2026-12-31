@@ -1,4 +1,4 @@
-export?addrs=trueblocks.eth&statements&firstBlock=13050875&lastBlock=13050876&fmt=json&cache
+export?addrs=trueblocks.eth&statements&firstBlock=13050875&lastBlock=13050876&fmt=json
 {
   "data": [
     {

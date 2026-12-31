@@ -1,4 +1,4 @@
-export?addrs=theguru.eth&statements&firstBlock=12812312&lastBlock=12816561&fmt=json&cache
+export?addrs=theguru.eth&statements&firstBlock=12812312&lastBlock=12816561&fmt=json
 {
   "data": [
     {

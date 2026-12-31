@@ -1,9 +1,8 @@
-chifra export  trueblocks.eth --statements --first_block 13050875 --last_block 13050876 --fmt json --cache
+chifra export  trueblocks.eth --statements --first_block 13050875 --last_block 13050876 --fmt json
 TEST[DATE|TIME] Addrs:  [0xf503017d7baf7fbc0fff7492b751025c6a78179b]
 TEST[DATE|TIME] Statements:  true
 TEST[DATE|TIME] FirstBlock:  13050875
 TEST[DATE|TIME] LastBlock:  13050876
-TEST[DATE|TIME] Cache:  true
 TEST[DATE|TIME] Caps:  cache,decache,ether
 TEST[DATE|TIME] Format:  json
 TEST[DATE|TIME] 0: 13050875 274
