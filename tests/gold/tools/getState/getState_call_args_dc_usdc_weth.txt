@@ -1,0 +1,10 @@
+chifra state  --call --calldata 0xe6a43905000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000000000000000000000000c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2 0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f 15000000 --decache
+TEST[DATE|TIME] Addrs:  [0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f]
+TEST[DATE|TIME] Blocks:  [15000000]
+TEST[DATE|TIME] Call:  true
+TEST[DATE|TIME] Calldata:  0xe6a43905000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000000000000000000000000c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+TEST[DATE|TIME] Decache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+0 items totaling 0 bytes were removed from the state cache.
+1 items totaling 610 bytes were removed from the results cache.

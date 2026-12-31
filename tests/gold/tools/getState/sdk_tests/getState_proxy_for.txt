@@ -1,30 +1,28 @@
-state?call&calldata='0x0902f1ac()'&addrs=0x3d9819210A31b4961b30EF54bE2aeD79B9c9Cd3B&proxyFor=0xbb2b8038a1640196fbe3e38816f3e67cba72d940&blocks=10092000
-Args: [call calldata='0x0902f1ac()' addrs=0x3d9819210A31b4961b30EF54bE2aeD79B9c9Cd3B proxyFor=0xbb2b8038a1640196fbe3e38816f3e67cba72d940 blocks=10092000]
-Opts: {"addrs":["0x3d9819210A31b4961b30EF54bE2aeD79B9c9Cd3B"],"blocks":["10092000"],"call":true,"calldata":"'0x0902f1ac()'","proxyFor":"0xbb2b8038a1640196fbe3e38816f3e67cba72d940"}
+state?call&calldata='closeFactorMantissa()'&addrs=0x3d9819210A31b4961b30EF54bE2aeD79B9c9Cd3B&proxyFor=0x97bd4cc841fc999194174cd1803c543247a014fe&blocks=10092000
+Args: [call calldata='closeFactorMantissa()' addrs=0x3d9819210A31b4961b30EF54bE2aeD79B9c9Cd3B proxyFor=0x97bd4cc841fc999194174cd1803c543247a014fe blocks=10092000]
+Opts: {"addrs":["0x3d9819210A31b4961b30EF54bE2aeD79B9c9Cd3B"],"blocks":["10092000"],"call":true,"calldata":"'closeFactorMantissa()'","proxyFor":"0x97bd4cc841fc999194174cd1803c543247a014fe"}
 Addrs:  [0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b]
 Blocks:  [10092000]
 Call:  true
-Calldata:  0x0902f1ac()
-ProxyFor:  0xbb2b8038a1640196fbe3e38816f3e67cba72d940
+Calldata:  closeFactorMantissa()
+ProxyFor:  0x97bd4cc841fc999194174cd1803c543247a014fe
 Caps:  cache,decache,ether
 Format:  json
 {
   "data": [
     {
-      "address": "0xbb2b8038a1640196fbe3e38816f3e67cba72d940",
+      "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
       "blockNumber": 10092000,
       "bytes": "",
       "callResult": {
-        "encoding": "0x0902f1ac",
-        "name": "getReserves",
+        "encoding": "0xe8755446",
+        "name": "closeFactorMantissa",
         "outputs": {
-          "_blockTimestampLast": "1589829395",
-          "_reserve0": "11186797",
-          "_reserve1": "5095051840848895862"
+          "val_0": "500000000000000000"
         },
-        "signature": "getReserves()"
+        "signature": "closeFactorMantissa()"
       },
-      "encoding": "0x0902f1ac"
+      "encoding": "0xe8755446"
     }
   ],
   "meta": {
