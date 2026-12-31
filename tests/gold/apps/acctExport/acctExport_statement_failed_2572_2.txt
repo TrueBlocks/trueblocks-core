@@ -68,6 +68,7 @@ TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
+INFO[DATE|TIME] 0x65b0d5e1dc0dee0704f53f660aa865c72e986fc7: 1 statements, 1 with corrections (endBal: 1)
 ----
 Results in ./statement_failed_2572_2_out.file
 {

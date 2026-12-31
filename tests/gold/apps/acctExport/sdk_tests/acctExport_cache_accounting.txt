@@ -97,6 +97,7 @@ Trial balance:
 ---------------------------------------------------
 ------------------------------------ 2 statements generated.
 
+0x04fe1f0c597fbc65700f4fba6f87501edc20e665: 2 statements, 0 with corrections
 {
   "data": [
     {

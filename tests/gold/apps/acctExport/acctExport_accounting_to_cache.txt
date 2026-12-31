@@ -527,6 +527,7 @@ TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
+INFO[DATE|TIME] 0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c: 13 statements, 0 with corrections
 ----
 Results in ./accounting_to_cache_out.file
 blockNumber	transactionIndex	logIndex	transactionHash	timestamp	date	asset	assetName	symbol	decimals	spotPrice	priceSource	accountedFor	accountedForName	sender	senderName	recipient	recipientName	begBal	amountNet	endBal	reconciled	totalIn	amountIn	internalIn	correctBegBalIn	correctAmountIn	correctEndBalIn	selfDestructIn	minerBaseRewardIn	minerNephewRewardIn	minerTxFeeIn	minerUncleRewardIn	prefundIn	withdrawalIn	totalOut	amountOut	internalOut	correctBegBalOut	correctAmountOut	correctEndBalOut	selfDestructOut	gasOut	blobGasOut	begBalDiff	endBalDiff	endBalCalc	correctingReasons

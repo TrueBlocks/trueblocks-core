@@ -264,6 +264,7 @@ TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
+INFO[DATE|TIME] 0xf503017d7baf7fbc0fff7492b751025c6a78179b: 5 statements, 0 with corrections
 ----
 Results in ./rev_not_rev_acct_out.file
 {

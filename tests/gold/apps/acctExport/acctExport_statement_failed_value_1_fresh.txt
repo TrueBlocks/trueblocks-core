@@ -100,6 +100,7 @@ TEST[DATE|TIME]
       "totalOut": "1387144042465522",
       "transactionHash": "0x951ca29981c375282583676b4475864da7e3338bed6b9f9bfeccfe936ffe40c3",
       "transactionIndex": 142
-    }
+    }INFO[DATE|TIME] 0xf503017d7baf7fbc0fff7492b751025c6a78179b: 1 statements, 0 with corrections
+
   ]
 }

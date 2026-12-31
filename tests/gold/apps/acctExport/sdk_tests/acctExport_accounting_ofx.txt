@@ -140,6 +140,7 @@ Fetched 0 unreconciled transfers
 ETH check, block 15507094 : no ETH statement, balance unchanged
 ------------------------------------ 0 statements generated.
 
+0x001d14804b399c6ef80e64576f657660804fec0b: 3 statements, 0 with corrections
 {
   "data": [
     {

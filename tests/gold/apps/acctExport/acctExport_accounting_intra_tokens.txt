@@ -1401,6 +1401,7 @@ TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
+INFO[DATE|TIME] 0x6aed588ca2052ccfc907db8c24df4b7b95a29a5e: 3 statements, 0 with corrections
 ----
 Results in ./accounting_intra_tokens_out.file
 {

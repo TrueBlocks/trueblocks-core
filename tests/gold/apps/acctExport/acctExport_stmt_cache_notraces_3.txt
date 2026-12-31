@@ -1382,6 +1382,7 @@ TEST[DATE|TIME] Found 45 statements in cache for 0xc44f178622833c7e4bfb02e49203e
       "totalOut": "2000000000000000000",
       "transactionHash": "0xc44f178622833c7e4bfb02e49203e4c7b4d4d4b10f436eb9a18a868029375d73",
       "transactionIndex": 117
-    }
+    }INFO[DATE|TIME] 0xf503017d7baf7fbc0fff7492b751025c6a78179b: 49 statements, 0 with corrections
+
   ]
 }

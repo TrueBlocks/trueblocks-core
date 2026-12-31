@@ -128,6 +128,7 @@ TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
+INFO[DATE|TIME] 0x08166f02313feae18bb044e7877c808b55b5bf58: 3 statements, 0 with corrections
 ----
 Results in ./statement_3_accounting_out.file
 {

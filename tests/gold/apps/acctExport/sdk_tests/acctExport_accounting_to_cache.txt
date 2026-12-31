@@ -528,6 +528,7 @@ Trial balance:
 ---------------------------------------------------
 ------------------------------------ 1 statements generated.
 
+0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c: 13 statements, 0 with corrections
 {
   "data": [
     {

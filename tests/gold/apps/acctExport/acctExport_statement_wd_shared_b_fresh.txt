@@ -90,6 +90,7 @@ TEST[DATE|TIME]
       "transactionHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
       "transactionIndex": 99995,
       "withdrawalIn": "4547643423000000000"
-    }
+    }INFO[DATE|TIME] 0x9d213de20afd12c56075137bcb68d0d386122a0c: 1 statements, 0 with corrections
+
   ]
 }

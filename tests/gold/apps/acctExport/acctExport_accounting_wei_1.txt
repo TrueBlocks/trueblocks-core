@@ -140,6 +140,7 @@ TEST[DATE|TIME] ~~~ Settling block 15507094: 0 statements in 1 transactions ~~~
 TEST[DATE|TIME] ETH check, block 15507094 : no ETH statement, balance unchanged
 TEST[DATE|TIME] ------------------------------------ 0 statements generated.
 TEST[DATE|TIME] 
+INFO[DATE|TIME] 0x001d14804b399c6ef80e64576f657660804fec0b: 3 statements, 0 with corrections
 ----
 Results in ./accounting_wei_1_out.file
 {

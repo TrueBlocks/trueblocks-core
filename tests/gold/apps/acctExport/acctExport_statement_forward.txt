@@ -392,6 +392,7 @@ TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
 TEST[DATE|TIME] ------------------------------------ 1 statements generated.
 TEST[DATE|TIME] 
+INFO[DATE|TIME] 0x868b8fd259abfcfdf9634c343593b34ef359641d: 8 statements, 0 with corrections
 ----
 Results in ./statement_forward_out.file
 {
