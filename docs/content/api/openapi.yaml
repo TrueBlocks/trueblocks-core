@@ -1418,7 +1418,7 @@ paths:
               schema:
                 properties:
                   data:
-                    description: Produces <a href="/data-model/accounts/#appearance">Appearance</a>, <a href="/data-model/chaindata/#block">Block</a>, <a href="/data-model/chaindata/#blockcount">BlockCount</a>, <a href="/data-model/chaindata/#lightblock">LightBlock</a>, <a href="/data-model/chaindata/#log">Log</a>, <a href="/data-model/other/#message">Message</a>, <a href="/data-model/chaindata/#rewarditem">RewardItem</a>, <a href="/data-model/chaindata/#trace">Trace</a>, <a href="/data-model/chaindata/#traceaction">TraceAction</a>, <a href="/data-model/chaindata/#traceresult">TraceResult</a> or <a href="/data-model/chaindata/#withdrawal">Withdrawal</a> data. Corresponds to the <a href="/chifra/chaindata/#chifra-blocks">chifra blocks</a> command line.
+                    description: Produces <a href="/data-model/accounts/#appearance">Appearance</a>, <a href="/data-model/chaindata/#block">Block</a>, <a href="/data-model/chaindata/#blockcount">BlockCount</a>, <a href="/data-model/chaindata/#lightblock">LightBlock</a>, <a href="/data-model/chaindata/#log">Log</a>, <a href="/data-model/other/#message">Message</a>, <a href="/data-model/chaindata/#payouts">Payouts</a>, <a href="/data-model/chaindata/#rewarditem">RewardItem</a>, <a href="/data-model/chaindata/#trace">Trace</a>, <a href="/data-model/chaindata/#traceaction">TraceAction</a>, <a href="/data-model/chaindata/#traceresult">TraceResult</a> or <a href="/data-model/chaindata/#withdrawal">Withdrawal</a> data. Corresponds to the <a href="/chifra/chaindata/#chifra-blocks">chifra blocks</a> command line.
                     type: array
                     items:
                       oneOf:
@@ -1428,6 +1428,7 @@ paths:
                         - $ref: "#/components/schemas/lightBlock"
                         - $ref: "#/components/schemas/log"
                         - $ref: "#/components/schemas/message"
+                        - $ref: "#/components/schemas/payouts"
                         - $ref: "#/components/schemas/rewardItem"
                         - $ref: "#/components/schemas/trace"
                         - $ref: "#/components/schemas/traceAction"
@@ -3897,12 +3898,7 @@ components:
           type: array
           items:
             $ref: "#/components/schemas/withdrawal"
-          description: "a possibly empty array of withdrawals (post Shanghai)"
-        rewards:
-          type: array
-          items:
-            $ref: "#/components/schemas/rewardItem"
-          description: "the rewards paid in this block (kept in the cache; not shown)"
+          description: "a possibly empty array of withdrawals (post Shanghai, kept in the block's payouts)"
     transaction:
       description: "transaction data as returned from the RPC (with slight enhancements)"
       type: object
@@ -4456,14 +4452,9 @@ components:
           type: array
           items:
             $ref: "#/components/schemas/withdrawal"
-          description: "a possibly empty array of withdrawals (post Shanghai)"
-        rewards:
-          type: array
-          items:
-            $ref: "#/components/schemas/rewardItem"
-          description: "the rewards paid in this block (kept in the cache; not shown)"
+          description: "a possibly empty array of withdrawals (post Shanghai, kept in the block's payouts)"
     rewardItem:
-      description: "one reward paid in a block (base, nephew, fee or uncle), kept in the cached block"
+      description: "one reward paid in a block (base, nephew, fee or uncle), kept in the block's payouts"
       type: object
       properties:
         address:
@@ -4478,6 +4469,32 @@ components:
           type: string
           format: wei
           description: "the amount paid in wei"
+    payouts:
+      description: "the withdrawals and rewards paid by one block, cached apart from the block"
+      type: object
+      properties:
+        blockNumber:
+          type: number
+          format: blknum
+          description: "the number of the block"
+        hash:
+          type: string
+          format: hash
+          description: "the hash of the block"
+        timestamp:
+          type: number
+          format: timestamp
+          description: "the timestamp of the block"
+        withdrawals:
+          type: array
+          items:
+            $ref: "#/components/schemas/withdrawal"
+          description: "the block's withdrawals (post Shanghai)"
+        rewards:
+          type: array
+          items:
+            $ref: "#/components/schemas/rewardItem"
+          description: "the rewards paid by the block; empty until worked out"
     state:
       description: "the state of an Ethereum account (EOA or smart contract) on-chain"
       type: object

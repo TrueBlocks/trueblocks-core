@@ -17,7 +17,6 @@ Found 1 statements in cache for 0x0000000000000000000000000000000000000000000000
     {
       "accountedFor": "0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c",
       "accountedForName": "Miner_0010_505",
-      "amountIn": "3750000000000000000",
       "amountNet": "3750000000000000000",
       "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "assetName": "ETH",
@@ -28,6 +27,7 @@ Found 1 statements in cache for 0x0000000000000000000000000000000000000000000000
       "endBal": "508281250000000000000",
       "endBalCalc": "508281250000000000000",
       "logIndex": 0,
+      "minerUncleRewardIn": "3750000000000000000",
       "priceSource": "eth-not-priced-pre-maker",
       "recipient": "0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c",
       "recipientName": "Miner_0010_505",
@@ -45,7 +45,6 @@ Found 1 statements in cache for 0x0000000000000000000000000000000000000000000000
     {
       "accountedFor": "0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c",
       "accountedForName": "Miner_0010_505",
-      "amountIn": "5156250000000000000",
       "amountNet": "5156250000000000000",
       "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "assetName": "ETH",
@@ -56,6 +55,8 @@ Found 1 statements in cache for 0x0000000000000000000000000000000000000000000000
       "endBal": "513437500000000000000",
       "endBalCalc": "513437500000000000000",
       "logIndex": 0,
+      "minerBaseRewardIn": "5000000000000000000",
+      "minerNephewRewardIn": "156250000000000000",
       "priceSource": "eth-not-priced-pre-maker",
       "recipient": "0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c",
       "recipientName": "Miner_0010_505",

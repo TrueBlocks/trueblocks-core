@@ -48,7 +48,7 @@ TEST[DATE|TIME]                        =======================
 TEST[DATE|TIME]    endBal:              508.28125 (0)
 TEST[DATE|TIME]    endBalCalc:          508.28125
 TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME]    amountIn:            3.75
+TEST[DATE|TIME]    minerUncleRewardIn:  3.75
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
@@ -75,7 +75,8 @@ TEST[DATE|TIME]                        =======================
 TEST[DATE|TIME]    endBal:              513.4375 (0)
 TEST[DATE|TIME]    endBalCalc:          513.4375
 TEST[DATE|TIME] --------------------------------------------------- 
-TEST[DATE|TIME]    amountIn:            5.15625
+TEST[DATE|TIME]    minerBaseRewardIn:   5
+TEST[DATE|TIME]    minerNephewRewardIn: 0.15625
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
@@ -86,7 +87,6 @@ TEST[DATE|TIME]
     {
       "accountedFor": "0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c",
       "accountedForName": "Miner_0010_505",
-      "amountIn": "3750000000000000000",
       "amountNet": "3750000000000000000",
       "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "assetName": "ETH",
@@ -97,6 +97,7 @@ TEST[DATE|TIME]
       "endBal": "508281250000000000000",
       "endBalCalc": "508281250000000000000",
       "logIndex": 0,
+      "minerUncleRewardIn": "3750000000000000000",
       "priceSource": "eth-not-priced-pre-maker",
       "recipient": "0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c",
       "recipientName": "Miner_0010_505",
@@ -114,7 +115,6 @@ TEST[DATE|TIME]
     {
       "accountedFor": "0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c",
       "accountedForName": "Miner_0010_505",
-      "amountIn": "5156250000000000000",
       "amountNet": "5156250000000000000",
       "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
       "assetName": "ETH",
@@ -125,6 +125,8 @@ TEST[DATE|TIME]
       "endBal": "513437500000000000000",
       "endBalCalc": "513437500000000000000",
       "logIndex": 0,
+      "minerBaseRewardIn": "5000000000000000000",
+      "minerNephewRewardIn": "156250000000000000",
       "priceSource": "eth-not-priced-pre-maker",
       "recipient": "0xd7e30ae310c1d1800f5b641baa7af95b2e1fd98c",
       "recipientName": "Miner_0010_505",

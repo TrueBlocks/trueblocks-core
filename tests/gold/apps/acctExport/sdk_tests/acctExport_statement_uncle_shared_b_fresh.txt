@@ -13,17 +13,70 @@ Format:  json
 ------------------------------------
 ~~~ Entering: 27364.99998 ~~~
 First pass: Fetching unreconciled transfers
-Fetched 0 unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
 ~~~ Leaving: 27364.99998 ~~~
 
-~~~ Settling block 27364: 0 statements in 1 transactions ~~~
-ETH check, block 27364 : claimed 0 real 3125000000000000000 ; tracing one transaction at a time
-Traced 27364 . 99998 : no ETH moved for the account
-ETH check, block 27364 : still off by 3125000000000000000 after tracing every transaction
------------------------------------- 0 statements generated.
+~~~ Settling block 27364: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 27364 statements: 1 claimed: 3125000000000000000 real: 3125000000000000000
+Block 27364 is prior to deployment (3684349) of Maker. No fallback pricing method
+===================================================
+Previous:               27363 0 ( true )
+Current:                27364 99998 ( true )
+Next:                   27365 0 ( true )
+accountedFor:           0xb33f31253e53f81e6bf5b6b57cbf00a42537427c
+sender:                 0x000000000000000000000000000000556e636c65  ==>  0xb33f31253e53f81e6bf5b6b57cbf00a42537427c
+asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+hash:                   0x0000000000000000000000000000000000000000000000000000000000000000
+timestamp:              1438608542
+blockNumber:            27364.99998.0
+priceSource:            0 (eth-not-priced-pre-maker)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             53.90625
+   begBal:              53.90625 (0)
+   totalIn:             3.125
+   totalOut:            0
+   amountNet:           3.125
+                       ======================= 
+   endBal:              57.03125 (0)
+   endBalCalc:          57.03125
+--------------------------------------------------- 
+   minerUncleRewardIn:  3.125
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
 
 {
-  "data": [],
+  "data": [
+    {
+      "accountedFor": "0xb33f31253e53f81e6bf5b6b57cbf00a42537427c",
+      "amountNet": "3125000000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "53906250000000000000",
+      "blockNumber": 27364,
+      "date": "2015-08-03 13:29:02 UTC",
+      "decimals": 18,
+      "endBal": "57031250000000000000",
+      "endBalCalc": "57031250000000000000",
+      "logIndex": 0,
+      "minerUncleRewardIn": "3125000000000000000",
+      "priceSource": "eth-not-priced-pre-maker",
+      "recipient": "0xb33f31253e53f81e6bf5b6b57cbf00a42537427c",
+      "reconciled": true,
+      "sender": "0x000000000000000000000000000000556e636c65",
+      "senderName": "UncleRewardSender",
+      "spotPrice": "0",
+      "symbol": "WEI",
+      "timestamp": 1438608542,
+      "totalIn": "3125000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "transactionIndex": 99998
+    }
+  ],
   "meta": {
     "client": "0xdeadbeef",
     "finalized": "0xdeadbeef",

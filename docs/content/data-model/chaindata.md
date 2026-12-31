@@ -41,8 +41,7 @@ Blocks consist of the following fields:
 | blobGasUsed   | the total amount of blob gas used by the transactions in this block (post Dencun)            | gas                                                 |
 | excessBlobGas | the running excess of blob gas above the target, which sets the blob gas price (post Dencun) | gas                                                 |
 | uncles        | a possibly empty array of uncle hashes                                                       | hash[]                                              |
-| withdrawals   | a possibly empty array of withdrawals (post Shanghai)                                        | [Withdrawal[]](/data-model/chaindata/#withdrawal)   |
-| rewards       | the rewards paid in this block (kept in the cache; not shown)                                | [RewardItem[]](/data-model/chaindata/#rewarditem)   |
+| withdrawals   | a possibly empty array of withdrawals (post Shanghai, kept in the block's payouts)           | [Withdrawal[]](/data-model/chaindata/#withdrawal)   |
 
 ## Transaction
 
@@ -390,16 +389,15 @@ LightBlocks consist of the following fields:
 | blobGasUsed   | the total amount of blob gas used by the transactions in this block (post Dencun)            | gas                                               |
 | excessBlobGas | the running excess of blob gas above the target, which sets the blob gas price (post Dencun) | gas                                               |
 | uncles        | a possibly empty array of uncle hashes                                                       | hash[]                                            |
-| withdrawals   | a possibly empty array of withdrawals (post Shanghai)                                        | [Withdrawal[]](/data-model/chaindata/#withdrawal) |
-| rewards       | the rewards paid in this block (kept in the cache; not shown)                                | [RewardItem[]](/data-model/chaindata/#rewarditem) |
+| withdrawals   | a possibly empty array of withdrawals (post Shanghai, kept in the block's payouts)           | [Withdrawal[]](/data-model/chaindata/#withdrawal) |
 
 ## RewardItem
 
 A `reward item` is one payment made by a block: the miner's base reward, its nephew reward for
 including uncles, its fee (the tips paid by the block's transactions), or one uncle's reward.
-TrueBlocks works these out once per block and keeps them in the cached [block](#block), so that
-statements for miners and uncle miners can be built without asking the node again. Reward items
-are not shown in the output of `chifra blocks`.
+TrueBlocks works these out once per block and keeps them in the block's
+[payouts](#payouts), so that statements for miners and uncle miners can be built without
+asking the node again. Reward items are not shown in any output.
 
 The following commands produce and manage RewardItems:
 
@@ -412,6 +410,28 @@ RewardItems consist of the following fields:
 | address | the address paid                                                               | address |
 | kind    | what the payment is for: 0 base reward, 1 nephew reward, 2 fee, 3 uncle reward | uint64  |
 | amount  | the amount paid in wei                                                         | wei     |
+
+## Payouts
+
+A `reward group` holds what one block paid outside its transactions: its withdrawals and its
+[reward items](#rewarditem) (the miner's base, nephew and fee rewards and each uncle's reward).
+TrueBlocks keeps one per block in the `rewards` cache, apart from the [block](#block), so that
+statements for miners, uncle miners and withdrawal recipients can be built from the cache without
+caching whole blocks. Reward groups are not shown in any output.
+
+The following commands produce and manage Payouts:
+
+- [chifra blocks](/chifra/chaindata/#chifra-blocks)
+
+Payouts consist of the following fields:
+
+| Field       | Description                                           | Type                                              |
+| ----------- | ----------------------------------------------------- | ------------------------------------------------- |
+| blockNumber | the number of the block                               | blknum                                            |
+| hash        | the hash of the block                                 | hash                                              |
+| timestamp   | the timestamp of the block                            | timestamp                                         |
+| withdrawals | the block's withdrawals (post Shanghai)               | [Withdrawal[]](/data-model/chaindata/#withdrawal) |
+| rewards     | the rewards paid by the block; empty until worked out | [RewardItem[]](/data-model/chaindata/#rewarditem) |
 
 ## Base types
 
