@@ -1,12 +1,12 @@
-chifra blocks  12 --decache
-TEST[DATE|TIME] Blocks:  [12]
+chifra blocks  50111 --decache
+TEST[DATE|TIME] Blocks:  [50111]
 TEST[DATE|TIME] Decache:  true
 TEST[DATE|TIME] Caps:  cache,decache,ether
 TEST[DATE|TIME] Format:  json
 {
   "data": [
     {
-      "msg": "2 items totaling 196 bytes were removed from the blocks cache."
+      "msg": "3 items totaling 901 bytes were removed from the blocks cache."
     }
   ]
 }

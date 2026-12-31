@@ -1,14 +1,14 @@
-blocks?blocks=12&decache
-Args: [blocks=12 decache]
-Opts: {"blocks":["12"],"decache":true}
-Blocks:  [12]
+blocks?blocks=50111&decache
+Args: [blocks=50111 decache]
+Opts: {"blocks":["50111"],"decache":true}
+Blocks:  [50111]
 Decache:  true
 Caps:  cache,decache,ether
 Format:  json
 {
   "data": [
     {
-      "msg": "2 items totaling 196 bytes were removed from the blocks cache."
+      "msg": "3 items totaling 901 bytes were removed from the blocks cache."
     }
   ],
   "meta": {
