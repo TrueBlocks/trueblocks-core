@@ -1,0 +1,9 @@
+chifra export  0x9531c059098e3d194ff87febb587ab07b30b1306 --statements --first_block 24249506 --last_block 24651305 --decache
+TEST[DATE|TIME] Addrs:  [0x9531c059098e3d194ff87febb587ab07b30b1306]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] FirstBlock:  24249506
+TEST[DATE|TIME] LastBlock:  24651305
+TEST[DATE|TIME] Decache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  txt
+Removed from the cache for 0x9531c059098e3d194ff87febb587ab07b30b1306 in blocks 24249506 to 24651305: 18 statement files.

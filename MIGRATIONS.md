@@ -4,6 +4,10 @@ There was a near complete re-write of the entire repo between version 5.9.3 and 
 
 **Don't want to migrate?** See [Not Migrating](#not-migrating) for how to stay on the older versions.
 
+## How to migrate to v6.9.5
+
+Nothing must be done to your data. The statements cache now keeps one file per account per block instead of one per transaction (#4194). Older statement files are never read: each one is removed the first time `chifra export --statements` meets its block, and `chifra export --decache` or `chifra monitors --decache` removes them all.
+
 ## How to migrate to v6.9.3
 
 Nothing must be done to your data: transactions and slurp records cached by v6.9.2 or earlier are still read correctly.
