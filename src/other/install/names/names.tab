@@ -19878,7 +19878,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 90-Individuals:Gitcoin Grants	0xbb9a5f5c112f6ed889b1c3f0ace6bf0d34d3cea1	a0114301		Gitcoin Website		false	false	false	false	false	false	
 91-Early:Addresses	0xbb9aa47ea51695591a0b1c44c74d17a33ffde5b4	SkillBeatsLuck_id223_cnt19_2mo		Ether Camp		false	false	false	true	false	false	
 50-Tokens:ERC20	0xbb9b9d9812643e186c0ef39c2b21ae0bc25812b0	INU MOON	IMOON	On chain	9	false	false	false	true	true	false	
-55-Defi	0xbb9bc244d798123fde783fcc1c72d3bb8c189413	TheDAO (L1)	TheDAO	https://docs.optimism.io/chain/tokenlist?utm_source=chatgpt.com	1	false	false	false	true	false	true	
+55-Defi	0xbb9bc244d798123fde783fcc1c72d3bb8c189413	TheDAO (L1)	TheDAO	https://docs.optimism.io/chain/tokenlist?utm_source=chatgpt.com	16	false	false	false	true	true	false	
 90-Individuals:Twitter	0xbba338c304f771e539e545becf4559c64f0c610d	0xhan_uu		banteg on twitter		false	false	false	false	false	false	
 30-Contracts	0xbba477999ed5b067fddbb1fe1797ba026d89eb23	SPARK	FLR	Etherscan 	18	false	false	false	true	true	false	
 90-Individuals:Other	0xbba7eaa249653bac06531b1500e1cb068c3e2451	barnbridge.xyz	Earn rewards on barnbridge.xyz	On chain	2	false	false	false	true	true	false	

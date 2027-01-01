@@ -1,0 +1,65 @@
+export?addrs=0xe2576f60803018c67927fa87adf23371b0d72010&statements&firstBlock=1650195&lastBlock=1650198&fmt=json
+{
+  "data": [
+    {
+      "accountedFor": "0xe2576f60803018c67927fa87adf23371b0d72010",
+      "amountIn": "23328599990000000000",
+      "amountNet": "23328599990000000000",
+      "asset": "0xbb9bc244d798123fde783fcc1c72d3bb8c189413",
+      "assetName": "TheDAO (L1)",
+      "begBal": "0",
+      "blockNumber": 1650195,
+      "date": "2016-06-05 20:31:27 UTC",
+      "decimals": 16,
+      "endBal": "23328599990000000000",
+      "endBalCalc": "23328599990000000000",
+      "logIndex": 0,
+      "priceSource": "token-not-priced-pre-uni",
+      "recipient": "0xe2576f60803018c67927fa87adf23371b0d72010",
+      "reconciled": true,
+      "sender": "0x604d46a07fb3133f900d3850546ad304ad3dd9d2",
+      "spotPrice": "0",
+      "symbol": "TheDAO",
+      "timestamp": 1465158687,
+      "totalIn": "23328599990000000000",
+      "totalOut": "0",
+      "transactionHash": "0xaf9720c1392bd9aeaca60d44023c69f30986cbaa2bcd7029644d05e883a2289b",
+      "transactionIndex": 0
+    },
+    {
+      "accountedFor": "0xe2576f60803018c67927fa87adf23371b0d72010",
+      "amountNet": "-23328599990000000000",
+      "amountOut": "23328599990000000000",
+      "asset": "0xbb9bc244d798123fde783fcc1c72d3bb8c189413",
+      "assetName": "TheDAO (L1)",
+      "begBal": "23328599990000000000",
+      "blockNumber": 1650197,
+      "date": "2016-06-05 20:32:17 UTC",
+      "decimals": 16,
+      "endBal": "0",
+      "logIndex": 0,
+      "priceSource": "token-not-priced-pre-uni",
+      "recipient": "0x0a869d79a7052c7f1b55a8ebabbea3420f0d1e13",
+      "recipientName": "Kraken 2",
+      "reconciled": true,
+      "sender": "0xe2576f60803018c67927fa87adf23371b0d72010",
+      "spotPrice": "0",
+      "symbol": "TheDAO",
+      "timestamp": 1465158737,
+      "totalIn": "0",
+      "totalOut": "23328599990000000000",
+      "transactionHash": "0x553dba680d6142b1c1f864fbe077a349de46c2e3c56971953efafd02970da841",
+      "transactionIndex": 8
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}
