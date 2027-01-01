@@ -1,0 +1,108 @@
+export?addrs=trueblocks.eth&statements&firstBlock=12504638&lastBlock=12504639
+Args: [addrs=trueblocks.eth statements firstBlock=12504638 lastBlock=12504639]
+Opts: {"addrs":["trueblocks.eth"],"statements":true,"firstBlock":12504638,"lastBlock":12504639}
+Addrs:  [0xf503017d7baf7fbc0fff7492b751025c6a78179b]
+Statements:  true
+FirstBlock:  12504638
+LastBlock:  12504639
+Caps:  cache,decache,ether
+Format:  json
+0: 12504638 142
+1: 12504639 205
+
+------------------------------------
+~~~ Entering: 12504638.142 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 12504638.142 ~~~
+
+~~~ Settling block 12504638: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12504638 statements: 1 claimed: -1387144042465522 real: -1387144042465522
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12504638
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.417274795e+25
+float1:              1.721586085e+22
+float2:              1
+bigPrice:            2565.816971
+price:               2565.816971
+source:              uniswap
+===================================================
+Previous:               12504637 0 ( true )
+Current:                12504638 142 ( true )
+Next:                   12504639 205 ( true )
+accountedFor:           0xf503017d7baf7fbc0fff7492b751025c6a78179b
+sender:                 0xf503017d7baf7fbc0fff7492b751025c6a78179b  ==>  0x7a250d5630b4cf539739df2c5dacb4c659f2488d
+asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+hash:                   0x951ca29981c375282583676b4475864da7e3338bed6b9f9bfeccfe936ffe40c3
+timestamp:              1621960696
+blockNumber:            12504638.142.0
+priceSource:            2565.816971 (uniswap)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             31.288014465241694261
+   begBal:              31.288014465241694261 (0)
+   totalIn:             0
+   totalOut:            0.001387144042465522
+   amountNet:           -0.001387144042465522
+                       ======================= 
+   endBal:              31.286627321199228739 (0)
+   endBalCalc:          31.286627321199228739
+--------------------------------------------------- 
+   gasOut:              0.001387144042465522
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+Found 0 statements in cache for 0x436468bfca18b6c3fe4dbc1324de30bf07c702b860ca044851ece9d5fd66295c
+0xf503017d7baf7fbc0fff7492b751025c6a78179b: 1 statements, 0 with corrections
+{
+  "data": [
+    {
+      "accountedFor": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+      "amountNet": "-1387144042465522",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "31288014465241694261",
+      "blockNumber": 12504638,
+      "date": "2021-05-25 16:38:16 UTC",
+      "decimals": 18,
+      "endBal": "31286627321199228739",
+      "endBalCalc": "31286627321199228739",
+      "gasOut": "1387144042465522",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x7a250d5630b4cf539739df2c5dacb4c659f2488d",
+      "recipientName": "Uniswap V2: Router 2",
+      "reconciled": true,
+      "sender": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+      "spotPrice": "2565.816971",
+      "symbol": "WEI",
+      "timestamp": 1621960696,
+      "totalIn": "0",
+      "totalOut": "1387144042465522",
+      "transactionHash": "0x951ca29981c375282583676b4475864da7e3338bed6b9f9bfeccfe936ffe40c3",
+      "transactionIndex": 142
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

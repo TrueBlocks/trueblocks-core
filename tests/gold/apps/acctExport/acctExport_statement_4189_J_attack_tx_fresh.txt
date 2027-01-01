@@ -1,0 +1,216 @@
+chifra export  0x1ff804d8e15d54dc44793269b7749c36c775cb56 --statements --first_block 2302589 --last_block 2356127 --fmt json --cache
+TEST[DATE|TIME] Addrs:  [0x1ff804d8e15d54dc44793269b7749c36c775cb56]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] FirstBlock:  2302589
+TEST[DATE|TIME] LastBlock:  2356127
+TEST[DATE|TIME] Cache:  true
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+TEST[DATE|TIME] 0: 2302589 2
+TEST[DATE|TIME] 1: 2356126 20
+TEST[DATE|TIME] 2: 2356126 21
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 2302589.2 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 1 unreconciled transfers
+TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] ~~~ Leaving: 2302589.2 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 2302589: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 2302589 statements: 1 claimed: 99990000000000000000 real: 99990000000000000000
+TEST[DATE|TIME] Block 2302589 is prior to deployment (3684349) of Maker. No fallback pricing method
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               2302588 0 ( true )
+TEST[DATE|TIME] Current:                2302589 2 ( true )
+TEST[DATE|TIME] Next:                   2356126 20 ( true )
+TEST[DATE|TIME] accountedFor:           0x1ff804d8e15d54dc44793269b7749c36c775cb56
+TEST[DATE|TIME] sender:                 0x32be343b94f860124dc4fee278fdcbd38c102d88  ==>  0x1ff804d8e15d54dc44793269b7749c36c775cb56
+TEST[DATE|TIME] asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+TEST[DATE|TIME] hash:                   0x7eff38ad54ba12d5a3aa16234f4738df1a5e0abbac1d66c7c799cc81b3e97855
+TEST[DATE|TIME] timestamp:              1474494866
+TEST[DATE|TIME] blockNumber:            2302589.2.0
+TEST[DATE|TIME] priceSource:            0 (eth-not-priced-pre-maker)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             0
+TEST[DATE|TIME]    begBal:              0 (0)
+TEST[DATE|TIME]    totalIn:             99.99
+TEST[DATE|TIME]    totalOut:            0
+TEST[DATE|TIME]    amountNet:           99.99
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              99.99 (0)
+TEST[DATE|TIME]    endBalCalc:          99.99
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    amountIn:            99.99
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] ------------------------------------ 1 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 2356126.20 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 1 unreconciled transfers
+TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] ~~~ Leaving: 2356126.20 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 2356126.21 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 1 unreconciled transfers
+TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] ~~~ Leaving: 2356126.21 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 2356126: 2 statements in 2 transactions ~~~
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 2356126 statements: 2 claimed: -10000966000000000000 real: -10000966000000000000
+TEST[DATE|TIME] Block 2356126 is prior to deployment (3684349) of Maker. No fallback pricing method
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               2302589 2 ( true )
+TEST[DATE|TIME] Current:                2356126 20 ( true )
+TEST[DATE|TIME] Next:                   2356126 21 ( false )
+TEST[DATE|TIME] accountedFor:           0x1ff804d8e15d54dc44793269b7749c36c775cb56
+TEST[DATE|TIME] sender:                 0x1ff804d8e15d54dc44793269b7749c36c775cb56  ==>  0xd3e32594cedbc102d739142aa70d21f4caea5618
+TEST[DATE|TIME] asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+TEST[DATE|TIME] hash:                   0x94f24a8698157847987428946e0b71264e764b40b4c024d0e94877b7f90a361e
+TEST[DATE|TIME] timestamp:              1475261525
+TEST[DATE|TIME] blockNumber:            2356126.20.0
+TEST[DATE|TIME] priceSource:            0 (eth-not-priced-pre-maker)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             99.99
+TEST[DATE|TIME]    begBal:              99.99 (0)
+TEST[DATE|TIME]    totalIn:             0
+TEST[DATE|TIME]    totalOut:            5.000483
+TEST[DATE|TIME]    amountNet:           -5.000483
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              94.989517 (0)
+TEST[DATE|TIME]    endBalCalc:          94.989517
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    amountOut:           5
+TEST[DATE|TIME]    gasOut:              0.000483
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] Block 2356126 is prior to deployment (3684349) of Maker. No fallback pricing method
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               2356126 20 ( false )
+TEST[DATE|TIME] Current:                2356126 21 ( true )
+TEST[DATE|TIME] Next:                   2356127 0 ( true )
+TEST[DATE|TIME] accountedFor:           0x1ff804d8e15d54dc44793269b7749c36c775cb56
+TEST[DATE|TIME] sender:                 0x1ff804d8e15d54dc44793269b7749c36c775cb56  ==>  0xde21bc367afe7a3705a15255ff46a5ae91e8341c
+TEST[DATE|TIME] asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+TEST[DATE|TIME] hash:                   0x2e945942a287d3ad19ac7f05515ca75fbd77336891477280abedb73b2e30b940
+TEST[DATE|TIME] timestamp:              1475261525
+TEST[DATE|TIME] blockNumber:            2356126.21.0
+TEST[DATE|TIME] priceSource:            0 (eth-not-priced-pre-maker)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             94.989517
+TEST[DATE|TIME]    begBal:              94.989517 (0)
+TEST[DATE|TIME]    totalIn:             0
+TEST[DATE|TIME]    totalOut:            5.000483
+TEST[DATE|TIME]    amountNet:           -5.000483
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              89.989034 (0)
+TEST[DATE|TIME]    endBalCalc:          89.989034
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    amountOut:           5
+TEST[DATE|TIME]    gasOut:              0.000483
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] ------------------------------------ 2 statements generated.
+TEST[DATE|TIME] 
+{
+  "data": [
+    {
+      "accountedFor": "0x1ff804d8e15d54dc44793269b7749c36c775cb56",
+      "accountedForName": "Shanghai Spam Funder",
+      "amountIn": "99990000000000000000",
+      "amountNet": "99990000000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "0",
+      "blockNumber": 2302589,
+      "date": "2016-09-21 21:54:26 UTC",
+      "decimals": 18,
+      "endBal": "99990000000000000000",
+      "endBalCalc": "99990000000000000000",
+      "logIndex": 0,
+      "priceSource": "eth-not-priced-pre-maker",
+      "recipient": "0x1ff804d8e15d54dc44793269b7749c36c775cb56",
+      "recipientName": "Shanghai Spam Funder",
+      "reconciled": true,
+      "sender": "0x32be343b94f860124dc4fee278fdcbd38c102d88",
+      "senderName": "Poloniex 1",
+      "spotPrice": "0",
+      "symbol": "WEI",
+      "timestamp": 1474494866,
+      "totalIn": "99990000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x7eff38ad54ba12d5a3aa16234f4738df1a5e0abbac1d66c7c799cc81b3e97855",
+      "transactionIndex": 2
+    },
+    {
+      "accountedFor": "0x1ff804d8e15d54dc44793269b7749c36c775cb56",
+      "accountedForName": "Shanghai Spam Funder",
+      "amountNet": "-5000483000000000000",
+      "amountOut": "5000000000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "99990000000000000000",
+      "blockNumber": 2356126,
+      "date": "2016-09-30 18:52:05 UTC",
+      "decimals": 18,
+      "endBal": "94989517000000000000",
+      "endBalCalc": "94989517000000000000",
+      "gasOut": "483000000000000",
+      "logIndex": 0,
+      "priceSource": "eth-not-priced-pre-maker",
+      "recipient": "0xd3e32594cedbc102d739142aa70d21f4caea5618",
+      "recipientName": "Shanghai Spam Sender 0xd3e3",
+      "reconciled": true,
+      "sender": "0x1ff804d8e15d54dc44793269b7749c36c775cb56",
+      "senderName": "Shanghai Spam Funder",
+      "spotPrice": "0",
+      "symbol": "WEI",
+      "timestamp": 1475261525,
+      "totalIn": "0",
+      "totalOut": "5000483000000000000",
+      "transactionHash": "0x94f24a8698157847987428946e0b71264e764b40b4c024d0e94877b7f90a361e",
+      "transactionIndex": 20
+    },
+    {
+      "accountedFor": "0x1ff804d8e15d54dc44793269b7749c36c775cb56",
+      "accountedForName": "Shanghai Spam Funder",
+      "amountNet": "-5000483000000000000",
+      "amountOut": "5000000000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "94989517000000000000",
+      "blockNumber": 2356126,
+      "date": "2016-09-30 18:52:05 UTC",
+      "decimals": 18,
+      "endBal": "89989034000000000000",
+      "endBalCalc": "89989034000000000000",
+      "gasOut": "483000000000000",
+      "logIndex": 0,
+      "priceSource": "eth-not-priced-pre-maker",
+      "recipient": "0xde21bc367afe7a3705a15255ff46a5ae91e8341c",
+      "recipientName": "Shanghai Spam Sender 0xde21",
+      "reconciled": true,
+      "sender": "0x1ff804d8e15d54dc44793269b7749c36c775cb56",
+      "senderName": "Shanghai Spam Funder",
+      "spotPrice": "0",
+      "symbol": "WEI",
+      "timestamp": 1475261525,
+      "totalIn": "0",
+      "totalOut": "5000483000000000000",
+      "transactionHash": "0x2e945942a287d3ad19ac7f05515ca75fbd77336891477280abedb73b2e30b940",
+      "transactionIndex": 21
+    }
+  ]
+}
+INFO[DATE|TIME] 0x1ff804d8e15d54dc44793269b7749c36c775cb56: 3 statements, 0 with corrections

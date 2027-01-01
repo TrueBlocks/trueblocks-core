@@ -1,0 +1,41 @@
+export?addrs=trueblocks.eth&statements&firstBlock=12504638&lastBlock=12504639&fmt=json&cache
+{
+  "data": [
+    {
+      "accountedFor": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+      "amountNet": "-1387144042465522",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "31288014465241694261",
+      "blockNumber": 12504638,
+      "date": "2021-05-25 16:38:16 UTC",
+      "decimals": 18,
+      "endBal": "31286627321199228739",
+      "endBalCalc": "31286627321199228739",
+      "gasOut": "1387144042465522",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x7a250d5630b4cf539739df2c5dacb4c659f2488d",
+      "recipientName": "Uniswap V2: Router 2",
+      "reconciled": true,
+      "sender": "0xf503017d7baf7fbc0fff7492b751025c6a78179b",
+      "spotPrice": "2565.816971",
+      "symbol": "WEI",
+      "timestamp": 1621960696,
+      "totalIn": "0",
+      "totalOut": "1387144042465522",
+      "transactionHash": "0x951ca29981c375282583676b4475864da7e3338bed6b9f9bfeccfe936ffe40c3",
+      "transactionIndex": 142
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

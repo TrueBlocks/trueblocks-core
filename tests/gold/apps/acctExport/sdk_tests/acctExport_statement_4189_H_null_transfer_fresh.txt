@@ -1,0 +1,1265 @@
+export?addrs=0x054993ab0f2b1acc0fdc65405ee203b4271bebe6&statements&asset=0xf5b2c59f6db42ffcdfc1625999c81fdf17953384&lastBlock=15549163&maxRecords=40&cache
+Args: [addrs=0x054993ab0f2b1acc0fdc65405ee203b4271bebe6 statements asset=0xf5b2c59f6db42ffcdfc1625999c81fdf17953384 lastBlock=15549163 maxRecords=40 cache]
+Opts: {"addrs":["0x054993ab0f2b1acc0fdc65405ee203b4271bebe6"],"statements":true,"maxRecords":40,"asset":["0xf5b2c59f6db42ffcdfc1625999c81fdf17953384"],"lastBlock":15549163,"cache":true}
+Addrs:  [0x054993ab0f2b1acc0fdc65405ee203b4271bebe6]
+Statements:  true
+MaxRecords:  40
+Asset:  [0xf5b2c59f6db42ffcdfc1625999c81fdf17953384]
+LastBlock:  15549163
+Cache:  true
+Caps:  cache,decache,ether
+Format:  json
+0: 10277683 200
+1: 10277711 64
+2: 10277776 94
+3: 10277780 102
+4: 10367593 194
+5: 10367608 23
+6: 10958509 72
+7: 10958518 77
+8: 10972535 102
+9: 10972735 84
+10: 11472274 222
+11: 11947926 77
+12: 12110203 88
+13: 12517694 73
+14: 12655959 195
+15: 12697277 188
+16: 12697303 99
+17: 12697322 281
+18: 12697324 88
+19: 13193257 227
+
+------------------------------------
+~~~ Entering: 10277683.200 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 10277683.200 ~~~
+
+~~~ Settling block 10277683: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 10277683 statements: 1 claimed: 1233063180000000000 real: 1233063180000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         10277683
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              3.866817657e+24
+float1:              1.665396037e+22
+float2:              1
+bigPrice:            232.186073
+price:               232.186073
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 10277711.64 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 2 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 10277711.64 ~~~
+
+~~~ Settling block 10277711: 2 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 10277711 statements: 1 claimed: -228075100000000000 real: -228075100000000000
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 10277711 statements: 1 claimed: 51334962093571123198 real: 51334962093571123198
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         10277711
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              3.855381872e+24
+float1:              1.670255855e+22
+float2:              1
+bigPrice:            230.8258259
+price:               230.8258259
+source:              uniswap
+=========================================================
+===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
+=========================================================
+stable-coin
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 10277776.94 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 10277776.94 ~~~
+
+~~~ Settling block 10277776: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 10277776 statements: 1 claimed: -2157666000000000 real: -2157666000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         10277776
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              3.85860733e+24
+float1:              1.668869764e+22
+float2:              1
+bigPrice:            231.2108118
+price:               231.2108118
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 10277780.102 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 3 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 10277780.102 ~~~
+
+~~~ Settling block 10277780: 3 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 10277780 statements: 1 claimed: -2743600000000000 real: -2743600000000000
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 10277780 statements: 2 claimed: -9950000000000000000 real: -9950000000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         10277780
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              3.85860733e+24
+float1:              1.668869764e+22
+float2:              1
+bigPrice:            231.2108118
+price:               231.2108118
+source:              uniswap
+=========================================================
+===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
+=========================================================
+stable-coin
+=========================================================
+===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
+=========================================================
+stable-coin
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 10367593.194 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 10367593.194 ~~~
+
+~~~ Settling block 10367593: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 10367593 statements: 1 claimed: -2951886000000000 real: -2951886000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         10367593
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              2.688877313e+24
+float1:              1.202338719e+22
+float2:              1
+bigPrice:            223.6372555
+price:               223.6372555
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 10367608.23 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 2 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 10367608.23 ~~~
+
+~~~ Settling block 10367608: 2 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 10367608 statements: 1 claimed: -12126531000000000 real: -12126531000000000
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 10367608 statements: 1 claimed: -30000000000000000000 real: -30000000000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         10367608
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              2.688431454e+24
+float1:              1.202538719e+22
+float2:              1
+bigPrice:            223.5629849
+price:               223.5629849
+source:              uniswap
+=========================================================
+===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
+=========================================================
+stable-coin
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 10958509.72 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 10958509.72 ~~~
+
+~~~ Settling block 10958509: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 10958509 statements: 1 claimed: -6605100000000000 real: -6605100000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         10958509
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              1.854009091e+26
+float1:              5.278520824e+23
+float2:              1
+bigPrice:            351.2364833
+price:               351.2364833
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 10958518.77 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 3 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 10958518.77 ~~~
+
+~~~ Settling block 10958518: 3 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 10958518 statements: 1 claimed: -12538500000000000 real: -12538500000000000
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 10958518 statements: 2 claimed: -10000000000000000000 real: -10000000000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         10958518
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              1.854205337e+26
+float1:              5.278164297e+23
+float2:              1
+bigPrice:            351.297389
+price:               351.297389
+source:              uniswap
+=========================================================
+===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
+=========================================================
+stable-coin
+=========================================================
+===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
+=========================================================
+stable-coin
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 10972535.102 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 10972535.102 ~~~
+
+~~~ Settling block 10972535: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 10972535 statements: 1 claimed: -51755002059547626 real: -51755002059547626
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         10972535
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              1.810389584e+26
+float1:              5.19006954e+23
+float2:              1
+bigPrice:            348.8179821
+price:               348.8179821
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 10972735.84 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 10972735.84 ~~~
+
+~~~ Settling block 10972735: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 10972735 statements: 1 claimed: -51795816000000000 real: -51795816000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         10972735
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              1.809500519e+26
+float1:              5.187462682e+23
+float2:              1
+bigPrice:            348.8218865
+price:               348.8218865
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 11472274.222 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 11472274.222 ~~~
+
+~~~ Settling block 11472274: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 11472274 statements: 1 claimed: 988819382100000000 real: 988819382100000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         11472274
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              5.822746378e+25
+float1:              9.004426078e+22
+float2:              1
+bigPrice:            646.6538042
+price:               646.6538042
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 11947926.77 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 11947926.77 ~~~
+
+~~~ Settling block 11947926: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 11947926 statements: 1 claimed: 3148866640000000000 real: 3148866640000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         11947926
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              6.463614179e+25
+float1:              4.654356621e+22
+float2:              1
+bigPrice:            1388.723449
+price:               1388.723449
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 12110203.88 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 2 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 12110203.88 ~~~
+
+~~~ Settling block 12110203: 2 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12110203 statements: 1 claimed: -7253173080000000 real: -7253173080000000
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12110203 statements: 1 claimed: -1000000000000000000 real: -1000000000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12110203
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              5.21936353e+25
+float1:              3.247471031e+22
+float2:              1
+bigPrice:            1607.20865
+price:               1607.20865
+source:              uniswap
+=========================================================
+===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
+=========================================================
+stable-coin
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 12517694.73 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 2 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0xde30da39c46104798bb5aa3fe8b9e0e1f348163f
+~~~ Leaving: 12517694.73 ~~~
+
+~~~ Settling block 12517694: 2 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12517694 statements: 1 claimed: -4770912000000000 real: -4770912000000000
+Group: 0xde30da39c46104798bb5aa3fe8b9e0e1f348163f block: 12517694 statements: 1 claimed: 67538100000000000000 real: 67538100000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12517694
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.523911809e+25
+float1:              1.625672223e+22
+float2:              1
+bigPrice:            2782.794553
+price:               2782.794553
+source:              uniswap
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12517694
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.523911809e+25
+float1:              1.625672223e+22
+float2:              1
+bigPrice:            2782.794553
+price:               2782.794553
+source:              uniswap
+=========================================================
+===> PRICING FOR 0xde30da39c46104798bb5aa3fe8b9e0e1f348163f (GTC) using Uniswap
+=========================================================
+blockNumber:         12517694
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2, 0xde30da39c46104798bb5aa3fe8b9e0e1f348163f)
+source2 (pair):      0xa3509a16bbfc5992eb01cc861b615ccd8e937da8
+str1 (call/data):    getReserves()
+first:               0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+second:              0xde30da39c46104798bb5aa3fe8b9e0e1f348163f
+reversed:            false
+float0:              7.447109932e+19
+float1:              3.395817224e+22
+float2:              2782.794553
+bigPrice:            0.002193024371
+price:               6.102736274
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 12655959.195 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 12655959.195 ~~~
+
+~~~ Settling block 12655959: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12655959 statements: 1 claimed: -398090000000000 real: -398090000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12655959
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.063967376e+25
+float1:              1.738720335e+22
+float2:              1
+bigPrice:            2337.332402
+price:               2337.332402
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 12697277.188 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 2 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984
+~~~ Leaving: 12697277.188 ~~~
+
+~~~ Settling block 12697277: 2 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12697277 statements: 1 claimed: -1582719000000000 real: -1582719000000000
+Group: 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984 block: 12697277 statements: 1 claimed: 400000000000000000000 real: 400000000000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12697277
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.108825764e+25
+float1:              2.091975102e+22
+float2:              1
+bigPrice:            1964.089228
+price:               1964.089228
+source:              uniswap
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12697277
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.108825764e+25
+float1:              2.091975102e+22
+float2:              1
+bigPrice:            1964.089228
+price:               1964.089228
+source:              uniswap
+=========================================================
+===> PRICING FOR 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984 (UNI) using Uniswap
+=========================================================
+blockNumber:         12697277
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x1f9840a85d5af5bf1d1762f925bdaddc4201f984, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xd3d2e2692501a5c9ca623199d38826e513033a17
+str1 (call/data):    getReserves()
+first:               0x1f9840a85d5af5bf1d1762f925bdaddc4201f984
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            true
+float0:              2.301197465e+24
+float1:              2.038830108e+22
+float2:              1964.089228
+bigPrice:            112.8685248
+price:               221683.8537
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 12697303.99 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 3 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+Holding token statement for asset: 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984
+~~~ Leaving: 12697303.99 ~~~
+
+~~~ Settling block 12697303: 3 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12697303 statements: 1 claimed: -2855616000000000 real: -2855616000000000
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12697303 statements: 1 claimed: 250000000000000000000 real: 250000000000000000000
+Group: 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984 block: 12697303 statements: 1 claimed: -14335008704090055595 real: -14335008704090055595
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12697303
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.106775303e+25
+float1:              2.093022742e+22
+float2:              1
+bigPrice:            1962.12646
+price:               1962.12646
+source:              uniswap
+=========================================================
+===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
+=========================================================
+stable-coin
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12697303
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.106775303e+25
+float1:              2.093022742e+22
+float2:              1
+bigPrice:            1962.12646
+price:               1962.12646
+source:              uniswap
+=========================================================
+===> PRICING FOR 0x1f9840a85d5af5bf1d1762f925bdaddc4201f984 (UNI) using Uniswap
+=========================================================
+blockNumber:         12697303
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x1f9840a85d5af5bf1d1762f925bdaddc4201f984, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xd3d2e2692501a5c9ca623199d38826e513033a17
+str1 (call/data):    getReserves()
+first:               0x1f9840a85d5af5bf1d1762f925bdaddc4201f984
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            true
+float0:              2.301197465e+24
+float1:              2.038830108e+22
+float2:              1962.12646
+bigPrice:            112.8685248
+price:               221462.3189
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 12697322.281 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 12697322.281 ~~~
+
+~~~ Settling block 12697322: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12697322 statements: 1 claimed: -511209600000000 real: -511209600000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12697322
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.106747868e+25
+float1:              2.093036812e+22
+float2:              1
+bigPrice:            1962.100162
+price:               1962.100162
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 12697324.88 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 2 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 12697324.88 ~~~
+
+~~~ Settling block 12697324: 2 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12697324 statements: 1 claimed: -953937600000000 real: -953937600000000
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12697324 statements: 1 claimed: -20000000000000000000 real: -20000000000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         12697324
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.107242898e+25
+float1:              2.09278535e+22
+float2:              1
+bigPrice:            1962.572463
+price:               1962.572463
+source:              uniswap
+=========================================================
+===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
+=========================================================
+stable-coin
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 13193257.227 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 13193257.227 ~~~
+
+~~~ Settling block 13193257: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 13193257 statements: 1 claimed: -2896804762073982 real: -2896804762073982
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         13193257
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.138066034e+25
+float1:              1.191617708e+22
+float2:              1
+bigPrice:            3472.645637
+price:               3472.645637
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+0: 13269886 45
+1: 13269900 177
+2: 13269973 178
+3: 13772984 129
+4: 14359849 140
+5: 14359857 202
+6: 14359877 153
+7: 14360325 141
+8: 14360361 80
+9: 14366254 17
+10: 14436713 58
+11: 14436713 59
+12: 14469880 33
+13: 15549162 83
+
+------------------------------------
+~~~ Entering: 13269886.45 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 13269886.45 ~~~
+
+~~~ Settling block 13269886: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 13269886 statements: 1 claimed: -10095858118107180 real: -10095858118107180
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         13269886
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              3.825187531e+25
+float1:              1.276855195e+22
+float2:              1
+bigPrice:            2995.788047
+price:               2995.788047
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 13269900.177 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 2 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 13269900.177 ~~~
+
+~~~ Settling block 13269900: 2 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 13269900 statements: 1 claimed: -21538209121372799 real: -21538209121372799
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 13269900 statements: 1 claimed: -17297900000000000000 real: -17297900000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         13269900
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              3.825087177e+25
+float1:              1.276888795e+22
+float2:              1
+bigPrice:            2995.630623
+price:               2995.630623
+source:              uniswap
+=========================================================
+===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
+=========================================================
+stable-coin
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 13269973.178 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 2 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 13269973.178 ~~~
+
+~~~ Settling block 13269973: 2 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 13269973 statements: 1 claimed: -10552618675577241 real: -10552618675577241
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 13269973 statements: 1 claimed: -5000000000000000000 real: -5000000000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         13269973
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              3.849789009e+25
+float1:              1.268734057e+22
+float2:              1
+bigPrice:            3034.354589
+price:               3034.354589
+source:              uniswap
+=========================================================
+===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
+=========================================================
+stable-coin
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 13772984.129 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 13772984.129 ~~~
+
+~~~ Settling block 13772984: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 13772984 statements: 1 claimed: -6965083237720907 real: -6965083237720907
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         13772984
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              4.257159902e+25
+float1:              1.025466009e+22
+float2:              1
+bigPrice:            4151.439313
+price:               4151.439313
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 14359849.140 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 14359849.140 ~~~
+
+~~~ Settling block 14359849: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14359849 statements: 1 claimed: -1707961481700100 real: -1707961481700100
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         14359849
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              1.252924394e+25
+float1:              4.814281865e+21
+float2:              1
+bigPrice:            2602.515658
+price:               2602.515658
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 14359857.202 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 14359857.202 ~~~
+
+~~~ Settling block 14359857: 1 statements in 1 transactions ~~~
+ETH check, block 14359857 : claimed -34125203948509795 real -32201174717168060 ; tracing one transaction at a time
+Rebuilt ETH statement from traces at 14359857 . 202
+ETH check, block 14359857 : adds up after tracing transaction 202
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14359857 statements: 1 claimed: -32201174717168060 real: -32201174717168060
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         14359857
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              1.255555544e+25
+float1:              4.804223229e+21
+float2:              1
+bigPrice:            2613.441307
+price:               2613.441307
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 14359877.153 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 14359877.153 ~~~
+
+~~~ Settling block 14359877: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14359877 statements: 1 claimed: 10000000000000000 real: 10000000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         14359877
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              1.255555544e+25
+float1:              4.804223229e+21
+float2:              1
+bigPrice:            2613.441307
+price:               2613.441307
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 14360325.141 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 14360325.141 ~~~
+
+~~~ Settling block 14360325: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14360325 statements: 1 claimed: -3813828001214070 real: -3813828001214070
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         14360325
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              1.250492302e+25
+float1:              4.82373419e+21
+float2:              1
+bigPrice:            2592.373984
+price:               2592.373984
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 14360361.80 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 14360361.80 ~~~
+
+~~~ Settling block 14360361: 1 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14360361 statements: 1 claimed: -996344198413668 real: -996344198413668
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         14360361
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              1.250371483e+25
+float1:              4.82420169e+21
+float2:              1
+bigPrice:            2591.872322
+price:               2591.872322
+source:              uniswap
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 14366254.17 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 2 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 14366254.17 ~~~
+
+~~~ Settling block 14366254: 2 statements in 1 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14366254 statements: 1 claimed: -1842309145485675 real: -1842309145485675
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 14366254 statements: 1 claimed: -15000000000000000000 real: -15000000000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         14366254
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              1.250812642e+25
+float1:              4.821399346e+21
+float2:              1
+bigPrice:            2594.293797
+price:               2594.293797
+source:              uniswap
+=========================================================
+===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
+=========================================================
+stable-coin
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 14436713.58 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding ETH statement from the top level
+~~~ Leaving: 14436713.58 ~~~
+
+------------------------------------
+~~~ Entering: 14436713.59 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 2 unreconciled transfers
+Holding ETH statement from the top level
+Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+~~~ Leaving: 14436713.59 ~~~
+
+~~~ Settling block 14436713: 3 statements in 2 transactions ~~~
+Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 14436713 statements: 2 claimed: -2828565482261766 real: -2828565482261766
+Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 14436713 statements: 1 claimed: -25000000000000000000 real: -25000000000000000000
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         14436713
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              1.317620215e+25
+float1:              4.364361535e+21
+float2:              1
+bigPrice:            3019.044605
+price:               3019.044605
+source:              uniswap
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         14436713
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              1.317620215e+25
+float1:              4.364361535e+21
+float2:              1
+bigPrice:            3019.044605
+price:               3019.044605
+source:              uniswap
+=========================================================
+===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
+=========================================================
+stable-coin
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 14469880.33 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 14469880.33 ~~~
+
+~~~ Settling block 14469880: 0 statements in 1 transactions ~~~
+ETH check, block 14469880 : no ETH statement, balance unchanged
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 15549162.83 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding token statement for asset: 0xf5b2c59f6db42ffcdfc1625999c81fdf17953384
+~~~ Leaving: 15549162.83 ~~~
+
+~~~ Settling block 15549162: 1 statements in 1 transactions ~~~
+ETH check, block 15549162 : no ETH statement, balance unchanged
+Group: 0xf5b2c59f6db42ffcdfc1625999c81fdf17953384 block: 15549162 statements: 1 claimed: 2017000000000000000000 real: 0
+Null transfers: 0xf5b2c59f6db42ffcdfc1625999c81fdf17953384 block: 15549162 difference: 2017000000000000000000 candidates: 1
+Null transfer: 15549162.83.1774 in 2017000000000000000000 spam signs: true of 1 matching sets
+Group: 0xf5b2c59f6db42ffcdfc1625999c81fdf17953384 block: 15549162 claimed after null transfers: 0
+=========================================================
+===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+=========================================================
+blockNumber:         15549162
+source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+str1 (call/data):    getReserves()
+first:               0x6b175474e89094c44da98b954eedeac495271d0f
+second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+reversed:            false
+float0:              7.102397414e+24
+float1:              4.931839383e+21
+float2:              1
+bigPrice:            1440.111257
+price:               1440.111257
+source:              uniswap
+===================================================
+Previous:               14469880 33 ( true )
+Current:                15549162 83 ( true )
+Next:                   15549163 0 ( true )
+accountedFor:           0x054993ab0f2b1acc0fdc65405ee203b4271bebe6
+sender:                 0xa27f25d6a8f876c8cdd506f6cc59f3166f2a494f  ==>  0x054993ab0f2b1acc0fdc65405ee203b4271bebe6
+asset:                  0xf5b2c59f6db42ffcdfc1625999c81fdf17953384 (mdai.io) decimals: 18
+hash:                   0x506e7978ba52886681b75797e4403579ba703b5f9df576a34602ada1709085fb
+timestamp:              1663367531
+blockNumber:            15549162.83.1774
+priceSource:            0 (not-priced)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             2017.044745122853478376
+   begBal:              2017.044745122853478376 (0)
+   totalIn:             0
+   totalOut:            0
+   amountNet:           0
+                       ======================= 
+   endBal:              2017.044745122853478376 (0)
+   endBalCalc:          2017.044745122853478376
+--------------------------------------------------- 
+   nullTransfer:        2017
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+0x054993ab0f2b1acc0fdc65405ee203b4271bebe6: 1 statements, 0 with corrections, 1 null transfers
+{
+  "data": [
+    {
+      "accountedFor": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "amountNet": "0",
+      "asset": "0xf5b2c59f6db42ffcdfc1625999c81fdf17953384",
+      "assetName": "mdai.io",
+      "begBal": "2017044745122853478376",
+      "blockNumber": 15549162,
+      "date": "2022-09-16 22:32:11 UTC",
+      "decimals": 18,
+      "endBal": "2017044745122853478376",
+      "endBalCalc": "2017044745122853478376",
+      "logIndex": 1774,
+      "nullTransfer": "2017000000000000000000",
+      "priceSource": "not-priced",
+      "recipient": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "reconciled": true,
+      "sender": "0xa27f25d6a8f876c8cdd506f6cc59f3166f2a494f",
+      "spotPrice": "0",
+      "symbol": "mdai.io",
+      "timestamp": 1663367531,
+      "totalIn": "0",
+      "totalOut": "0",
+      "transactionHash": "0x506e7978ba52886681b75797e4403579ba703b5f9df576a34602ada1709085fb",
+      "transactionIndex": 83
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

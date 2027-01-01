@@ -1,0 +1,65 @@
+export?addrs=0xb30f6d45800bed23901f49aabd6c042da4983a12&statements&firstBlock=22499898&lastBlock=22500003&fmt=json&cache
+{
+  "data": [
+    {
+      "accountedFor": "0xb30f6d45800bed23901f49aabd6c042da4983a12",
+      "amountIn": "304488859776935",
+      "amountNet": "304488859776935",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "0",
+      "blockNumber": 22499898,
+      "date": "2025-05-17 02:51:23 UTC",
+      "decimals": 18,
+      "endBal": "304488859776935",
+      "endBalCalc": "304488859776935",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0xb30f6d45800bed23901f49aabd6c042da4983a12",
+      "reconciled": true,
+      "sender": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+      "spotPrice": "2494.301053",
+      "symbol": "WEI",
+      "timestamp": 1747450283,
+      "totalIn": "304488859776935",
+      "totalOut": "0",
+      "transactionHash": "0xe34737233af13268dc66cf991d39124a235b39bb153b6e55f5b6ea2594d83fd0",
+      "transactionIndex": 74
+    },
+    {
+      "accountedFor": "0xb30f6d45800bed23901f49aabd6c042da4983a12",
+      "amountNet": "-298391588799410",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "304488859776935",
+      "blockNumber": 22500002,
+      "date": "2025-05-17 03:12:11 UTC",
+      "decimals": 18,
+      "endBal": "6097270977525",
+      "endBalCalc": "6097270977525",
+      "internalOut": "298391588799410",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x942f9ce5d9a33a82f88d233aeb3292e680230348",
+      "reconciled": true,
+      "sender": "0xb30f6d45800bed23901f49aabd6c042da4983a12",
+      "spotPrice": "2492.865752",
+      "symbol": "WEI",
+      "timestamp": 1747451531,
+      "totalIn": "0",
+      "totalOut": "298391588799410",
+      "transactionHash": "0x60c1fb63a6a350008912ae671e6b6630eca2711a24f671d3075bf38f3dbbafcd",
+      "transactionIndex": 93
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

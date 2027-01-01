@@ -1,0 +1,206 @@
+chifra export  theguru.eth --statements --first_block 12812312 --last_block 12816561 --fmt json
+TEST[DATE|TIME] Addrs:  [0x000001f568875f378bf6d170b790967fe429c81a]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] FirstBlock:  12812312
+TEST[DATE|TIME] LastBlock:  12816561
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+TEST[DATE|TIME] 0: 12812312 50
+TEST[DATE|TIME] 1: 12814950 172
+TEST[DATE|TIME] 2: 12814950 199
+TEST[DATE|TIME] 3: 12814950 208
+TEST[DATE|TIME] 4: 12816561 154
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 12812312.50 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 1 unreconciled transfers
+TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] ~~~ Leaving: 12812312.50 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 12812312: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12812312 statements: 1 claimed: -2528668400000000 real: -2528668400000000
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] blockNumber:         12812312
+TEST[DATE|TIME] source1 (uni/mkr):   0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f
+TEST[DATE|TIME] str0 (call):         getPair(0x6b175474e89094c44da98b954eedeac495271d0f, 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+TEST[DATE|TIME] source2 (pair):      0xa478c2975ab1ea89e8196811f51a7b7ade33eb11
+TEST[DATE|TIME] str1 (call/data):    getReserves()
+TEST[DATE|TIME] first:               0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] second:              0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+TEST[DATE|TIME] reversed:            false
+TEST[DATE|TIME] float0:              3.604102099e+25
+TEST[DATE|TIME] float1:              1.711700041e+22
+TEST[DATE|TIME] float2:              1
+TEST[DATE|TIME] bigPrice:            2105.56874
+TEST[DATE|TIME] price:               2105.56874
+TEST[DATE|TIME] source:              uniswap
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               12812311 0 ( true )
+TEST[DATE|TIME] Current:                12812312 50 ( true )
+TEST[DATE|TIME] Next:                   12814950 172 ( true )
+TEST[DATE|TIME] accountedFor:           0x000001f568875f378bf6d170b790967fe429c81a
+TEST[DATE|TIME] sender:                 0x000001f568875f378bf6d170b790967fe429c81a  ==>  0xb9ab19454ccb145f9643214616c5571b8a4ef4f2
+TEST[DATE|TIME] asset:                  0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) decimals: 18
+TEST[DATE|TIME] hash:                   0x885f8b5d4f973c0ec7beccfd6508dc756f8eebbb83cfe11d91950179fc7f8850
+TEST[DATE|TIME] timestamp:              1626090970
+TEST[DATE|TIME] blockNumber:            12812312.50.0
+TEST[DATE|TIME] priceSource:            2105.56874 (uniswap)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             0.033475856806105671
+TEST[DATE|TIME]    begBal:              0.033475856806105671 (0)
+TEST[DATE|TIME]    totalIn:             0
+TEST[DATE|TIME]    totalOut:            0.0025286684
+TEST[DATE|TIME]    amountNet:           -0.0025286684
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              0.030947188406105671 (0)
+TEST[DATE|TIME]    endBalCalc:          0.030947188406105671
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    gasOut:              0.0025286684
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] ------------------------------------ 1 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] Found 1 statements in cache for 0x315721c99e4040169ac3a722d6e8a3e12dce23a9337e3c6d8b14f0aefd94678b
+TEST[DATE|TIME] Found 1 statements in cache for 0x06ec8eac1bb76c9beb73958aaa5cd3a4e1a3c411f8cd155b0524925398c7cf1e
+TEST[DATE|TIME] Found 1 statements in cache for 0x47f934ad6b3aa04ccbce030028df60cfbd599da75c1461aa1d753a377d5d12b0
+TEST[DATE|TIME] Found 1 statements in cache for 0x9ff7420be31db0e2c449561eaee8ed61b2f1bfb563f11216e0f20cbb42e4a3d0
+{
+  "data": [
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "-2528668400000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "33475856806105671",
+      "blockNumber": 12812312,
+      "date": "2021-07-12 11:56:10 UTC",
+      "decimals": 18,
+      "endBal": "30947188406105671",
+      "endBalCalc": "30947188406105671",
+      "gasOut": "2528668400000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0xb9ab19454ccb145f9643214616c5571b8a4ef4f2",
+      "recipientName": "Boring Bananas Co.",
+      "reconciled": true,
+      "sender": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "spotPrice": "2105.56874",
+      "symbol": "WEI",
+      "timestamp": 1626090970,
+      "totalIn": "0",
+      "totalOut": "2528668400000000",
+      "transactionHash": "0x885f8b5d4f973c0ec7beccfd6508dc756f8eebbb83cfe11d91950179fc7f8850",
+      "transactionIndex": 50
+    },
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "9750000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "30947188406105671",
+      "blockNumber": 12814950,
+      "date": "2021-07-12 21:43:41 UTC",
+      "decimals": 18,
+      "endBal": "40697188406105671",
+      "endBalCalc": "40697188406105671",
+      "internalIn": "9750000000000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "reconciled": true,
+      "sender": "0x7be8076f4ea4a4ad08075c2508e481d6c946d12b",
+      "senderName": "Project Wyvern Exchange",
+      "spotPrice": "2029.460232",
+      "symbol": "WEI",
+      "timestamp": 1626126221,
+      "totalIn": "9750000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x315721c99e4040169ac3a722d6e8a3e12dce23a9337e3c6d8b14f0aefd94678b",
+      "transactionIndex": 172
+    },
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "9750000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "40697188406105671",
+      "blockNumber": 12814950,
+      "date": "2021-07-12 21:43:41 UTC",
+      "decimals": 18,
+      "endBal": "50447188406105671",
+      "endBalCalc": "50447188406105671",
+      "internalIn": "9750000000000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "reconciled": true,
+      "sender": "0x7be8076f4ea4a4ad08075c2508e481d6c946d12b",
+      "senderName": "Project Wyvern Exchange",
+      "spotPrice": "2029.460232",
+      "symbol": "WEI",
+      "timestamp": 1626126221,
+      "totalIn": "9750000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x06ec8eac1bb76c9beb73958aaa5cd3a4e1a3c411f8cd155b0524925398c7cf1e",
+      "transactionIndex": 199
+    },
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "9750000000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "50447188406105671",
+      "blockNumber": 12814950,
+      "date": "2021-07-12 21:43:41 UTC",
+      "decimals": 18,
+      "endBal": "60197188406105671",
+      "endBalCalc": "60197188406105671",
+      "internalIn": "9750000000000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "reconciled": true,
+      "sender": "0x7be8076f4ea4a4ad08075c2508e481d6c946d12b",
+      "senderName": "Project Wyvern Exchange",
+      "spotPrice": "2029.460232",
+      "symbol": "WEI",
+      "timestamp": 1626126221,
+      "totalIn": "9750000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x47f934ad6b3aa04ccbce030028df60cfbd599da75c1461aa1d753a377d5d12b0",
+      "transactionIndex": 208
+    },
+    {
+      "accountedFor": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "amountNet": "-2583378000000000",
+      "asset": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "assetName": "ETH",
+      "begBal": "60197188406105671",
+      "blockNumber": 12816561,
+      "date": "2021-07-13 04:01:35 UTC",
+      "decimals": 18,
+      "endBal": "57613810406105671",
+      "endBalCalc": "57613810406105671",
+      "gasOut": "2583378000000000",
+      "logIndex": 0,
+      "priceSource": "uniswap",
+      "recipient": "0x31385d3520bced94f77aae104b406994d8f2168c",
+      "recipientName": "BASTARD GAN PUNKS V2",
+      "reconciled": true,
+      "sender": "0x000001f568875f378bf6d170b790967fe429c81a",
+      "spotPrice": "2029.081977",
+      "symbol": "WEI",
+      "timestamp": 1626148895,
+      "totalIn": "0",
+      "totalOut": "2583378000000000",
+      "transactionHash": "0x9ff7420be31db0e2c449561eaee8ed61b2f1bfb563f11216e0f20cbb42e4a3d0",
+      "transactionIndex": 154
+    }
+  ]
+}
+INFO[DATE|TIME] 0x000001f568875f378bf6d170b790967fe429c81a: 5 statements, 0 with corrections

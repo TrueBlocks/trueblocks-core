@@ -1,0 +1,106 @@
+chifra export  0x054993ab0f2b1acc0fdc65405ee203b4271bebe6 --statements --asset 0xf5b2c59f6db42ffcdfc1625999c81fdf17953384 --fmt json --last_block 15549163 --max_records 40
+TEST[DATE|TIME] Addrs:  [0x054993ab0f2b1acc0fdc65405ee203b4271bebe6]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] MaxRecords:  40
+TEST[DATE|TIME] Asset:  [0xf5b2c59f6db42ffcdfc1625999c81fdf17953384]
+TEST[DATE|TIME] LastBlock:  15549163
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+TEST[DATE|TIME] 0: 10277683 200
+TEST[DATE|TIME] 1: 10277711 64
+TEST[DATE|TIME] 2: 10277776 94
+TEST[DATE|TIME] 3: 10277780 102
+TEST[DATE|TIME] 4: 10367593 194
+TEST[DATE|TIME] 5: 10367608 23
+TEST[DATE|TIME] 6: 10958509 72
+TEST[DATE|TIME] 7: 10958518 77
+TEST[DATE|TIME] 8: 10972535 102
+TEST[DATE|TIME] 9: 10972735 84
+TEST[DATE|TIME] 10: 11472274 222
+TEST[DATE|TIME] 11: 11947926 77
+TEST[DATE|TIME] 12: 12110203 88
+TEST[DATE|TIME] 13: 12517694 73
+TEST[DATE|TIME] 14: 12655959 195
+TEST[DATE|TIME] 15: 12697277 188
+TEST[DATE|TIME] 16: 12697303 99
+TEST[DATE|TIME] 17: 12697322 281
+TEST[DATE|TIME] 18: 12697324 88
+TEST[DATE|TIME] 19: 13193257 227
+TEST[DATE|TIME] Found 0 statements in cache for 0xd0918d0a3722fcebed95fbe3a7c2fdecdf69fec8073c69b17a2a978ed93bf17e
+TEST[DATE|TIME] Found 0 statements in cache for 0xc738fc254b05db7933e9b465b2db63ae854215359dc1bd789a647a1850a62acd
+TEST[DATE|TIME] Found 0 statements in cache for 0x284f209482d8c668dacf785aeb223ff0c10fd432f23717c92eafe7fc2319ff0d
+TEST[DATE|TIME] Found 0 statements in cache for 0xdfa263cb6a202c9f301944cbd8be76f8cdd97e1abb42f1ca1347bb3e31fafd00
+TEST[DATE|TIME] Found 0 statements in cache for 0xa996910f6fc7fc490b857279f641dbe87aef91308e301e1e7fd619612a3f70fb
+TEST[DATE|TIME] Found 0 statements in cache for 0xb9904dbdf5fd124e44fe5988fc265ab0c2c5602189b0e527d9a19da03b4f5d47
+TEST[DATE|TIME] Found 0 statements in cache for 0x8eeaf99748b56e0f0e9b28af0b1f878c276bc68f37f38c3e692f7d1d7b367966
+TEST[DATE|TIME] Found 0 statements in cache for 0xfdda26d458c17a618da2d561868539b3a27c6fe91a8a160df6e2e56cc93162ef
+TEST[DATE|TIME] Found 0 statements in cache for 0xf6b589620ea9eb435b711e0e74acb51ccea7120b42bb8b2e4cf1236d296464fb
+TEST[DATE|TIME] Found 0 statements in cache for 0xe71dff6e4f837642a29289eb3289222ad7a9a12619d496194bc15b92d16bdf75
+TEST[DATE|TIME] Found 0 statements in cache for 0x4b4dd316a20f4fccd986df15ea7119393db26a27f60d8544a028e4d067bdc9c2
+TEST[DATE|TIME] Found 0 statements in cache for 0xf3c4bb0c283ff19f19427e2e224414e518b2bd9cd1d5070e5750e0735f687cfa
+TEST[DATE|TIME] Found 0 statements in cache for 0xeac50581e19db4a262c200610521208deab69f938e198c0a62d67f00839ee698
+TEST[DATE|TIME] Found 0 statements in cache for 0xbe60c6da95512eec9db3c4a224a3f987be91c6d350474e97def22953b849649e
+TEST[DATE|TIME] Found 0 statements in cache for 0xee6e3fde6481194fe9b4bdca008a304709de5338e91b050a290773b1df435da0
+TEST[DATE|TIME] Found 0 statements in cache for 0xf27d1dc3d6c09bfe949585cf7e79d92672c2eabec80168037cdcf89f677a412b
+TEST[DATE|TIME] Found 0 statements in cache for 0x8699f14af8aca02073f3008099526a6e77f724bee280e5e3c2fa64b589be9a63
+TEST[DATE|TIME] Found 0 statements in cache for 0x8aafe919bbb808c5aa25c74d37008f9e15f48c8d6a2ef17a264591e2df2bff8a
+TEST[DATE|TIME] Found 0 statements in cache for 0xe85e99989aa700153b17f66300c23b8639a17ae1fb8ae11c7e129062ea8764f7
+TEST[DATE|TIME] Found 0 statements in cache for 0x5884da84dd1640663ac866b314a9ca8c8c19d39beb2a9fed83ff76cd9ed84e87
+TEST[DATE|TIME] 0: 13269886 45
+TEST[DATE|TIME] 1: 13269900 177
+TEST[DATE|TIME] 2: 13269973 178
+TEST[DATE|TIME] 3: 13772984 129
+TEST[DATE|TIME] 4: 14359849 140
+TEST[DATE|TIME] 5: 14359857 202
+TEST[DATE|TIME] 6: 14359877 153
+TEST[DATE|TIME] 7: 14360325 141
+TEST[DATE|TIME] 8: 14360361 80
+TEST[DATE|TIME] 9: 14366254 17
+TEST[DATE|TIME] 10: 14436713 58
+TEST[DATE|TIME] 11: 14436713 59
+TEST[DATE|TIME] 12: 14469880 33
+TEST[DATE|TIME] 13: 15549162 83
+TEST[DATE|TIME] Found 0 statements in cache for 0x91ad50b01a4c7e009a209900641f7b4de10038514ad7524b12e110b6fb6723f4
+TEST[DATE|TIME] Found 0 statements in cache for 0x5f0d0d5acee43b4c4219203d2f953126c978d946b76bcbef335006ede1b3d979
+TEST[DATE|TIME] Found 0 statements in cache for 0x57d38ef36a87152810e60d4102e7b243054883cce7cc34509658eaf9448578d5
+TEST[DATE|TIME] Found 0 statements in cache for 0xd033b070c4a0596a8819f0246fd02a9466d6c4e081cf8ea61939250dc1bd7b47
+TEST[DATE|TIME] Found 0 statements in cache for 0x10fb82bcb8e599bb4710bf9cbcaceba7eed7fe5f210f67af378e60a92ced0be8
+TEST[DATE|TIME] Found 0 statements in cache for 0x49bf377fcfbafd2dab5e782bd25dd3aad247d7aff49b15fd0303cf7ac1c12881
+TEST[DATE|TIME] Found 0 statements in cache for 0xb726c07c3b161001037b751fc64dc4a38245b9f045b0e222f77ac709415e6dea
+TEST[DATE|TIME] Found 0 statements in cache for 0xde4d42161509fb8e1d82bcd715e8bff0b52395ddb6712ddc844fedb919c7d6a3
+TEST[DATE|TIME] Found 0 statements in cache for 0x55ae98f054dac305e34ad9946f3681582109119fe571320f8094b27e2d68db82
+TEST[DATE|TIME] Found 0 statements in cache for 0xa801002bcdd379df9878a791ed1db1ddb6f500a5af24d990ab085e6d4a3aeadf
+TEST[DATE|TIME] Found 0 statements in cache for 0xa9f9ff5b5914f24d86304d1653bda5d6ae29b268b6f882a87f015295cd417184
+TEST[DATE|TIME] Found 0 statements in cache for 0x8b291cc405c937e8547bbb082f2e8f3b3621ebcaf737dedb5b5794ccf3e7b714
+TEST[DATE|TIME] Found 0 statements in cache for 0x5bfdf5bf2344f015cd4dcd5c09149a56bf04f68716b9b4ca2c6973b7c8f0a047
+TEST[DATE|TIME] Found 1 statements in cache for 0x506e7978ba52886681b75797e4403579ba703b5f9df576a34602ada1709085fb
+{
+  "data": [
+    {
+      "accountedFor": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "amountNet": "0",
+      "asset": "0xf5b2c59f6db42ffcdfc1625999c81fdf17953384",
+      "assetName": "mdai.io",
+      "begBal": "2017044745122853478376",
+      "blockNumber": 15549162,
+      "date": "2022-09-16 22:32:11 UTC",
+      "decimals": 18,
+      "endBal": "2017044745122853478376",
+      "endBalCalc": "2017044745122853478376",
+      "logIndex": 1774,
+      "nullTransfer": "2017000000000000000000",
+      "priceSource": "not-priced",
+      "recipient": "0x054993ab0f2b1acc0fdc65405ee203b4271bebe6",
+      "reconciled": true,
+      "sender": "0xa27f25d6a8f876c8cdd506f6cc59f3166f2a494f",
+      "spotPrice": "0",
+      "symbol": "mdai.io",
+      "timestamp": 1663367531,
+      "totalIn": "0",
+      "totalOut": "0",
+      "transactionHash": "0x506e7978ba52886681b75797e4403579ba703b5f9df576a34602ada1709085fb",
+      "transactionIndex": 83
+    }
+  ]
+}
+INFO[DATE|TIME] 0x054993ab0f2b1acc0fdc65405ee203b4271bebe6: 1 statements, 0 with corrections, 1 null transfers

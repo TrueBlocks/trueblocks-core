@@ -1,0 +1,41 @@
+export?addrs=0x1db3439a222c519ab44bb1144fc28167b4fa6ee6&statements&asset=0xe54f9e6ab80ebc28515af8b8233c1aee6506a15e&firstBlock=12038021&lastBlock=12038022&fmt=json&cache
+{
+  "data": [
+    {
+      "accountedFor": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "amountIn": "100",
+      "amountNet": "98",
+      "asset": "0xe54f9e6ab80ebc28515af8b8233c1aee6506a15e",
+      "begBal": "0",
+      "blockNumber": 12038021,
+      "correctEndBalOut": "2",
+      "correctingReasons": "endBalOut",
+      "date": "2021-03-14 17:25:08 UTC",
+      "decimals": 18,
+      "endBal": "98",
+      "endBalCalc": "98",
+      "logIndex": 184,
+      "priceSource": "uniswap",
+      "recipient": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "reconciled": true,
+      "sender": "0xb449dfe00aacf406eb442b22745a25430490fe1b",
+      "spotPrice": "0.2116030096",
+      "symbol": "0xe54f",
+      "timestamp": 1615742708,
+      "totalIn": "100",
+      "totalOut": "2",
+      "transactionHash": "0x022901fc860b3166a2569f33a8b3b0ef5faa59a07cbb4fb8753f043f2da6dfef",
+      "transactionIndex": 121
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

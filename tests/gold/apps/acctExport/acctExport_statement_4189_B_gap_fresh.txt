@@ -1,8 +1,9 @@
-chifra export  theguru.eth --statements --first_block 12812312 --last_block 12816561 --fmt json
+chifra export  theguru.eth --statements --first_block 12812312 --last_block 12816561 --fmt json --cache
 TEST[DATE|TIME] Addrs:  [0x000001f568875f378bf6d170b790967fe429c81a]
 TEST[DATE|TIME] Statements:  true
 TEST[DATE|TIME] FirstBlock:  12812312
 TEST[DATE|TIME] LastBlock:  12816561
+TEST[DATE|TIME] Cache:  true
 TEST[DATE|TIME] Caps:  cache,decache,ether
 TEST[DATE|TIME] Format:  json
 TEST[DATE|TIME] 0: 12812312 50
