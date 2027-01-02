@@ -2,7 +2,7 @@ names?tags&count
 {
   "data": [
     {
-      "count": 2914,
+      "count": 2910,
       "tags": "30-Contracts"
     },
     {
@@ -126,12 +126,16 @@ names?tags&count
       "tags": "50-Ethereum"
     },
     {
-      "count": 7074,
+      "count": 7069,
       "tags": "50-Tokens:ERC20"
     },
     {
       "count": 398,
       "tags": "50-Tokens:ERC721"
+    },
+    {
+      "count": 45,
+      "tags": "50-Tokens:NFT-Early"
     },
     {
       "count": 824,

@@ -147,6 +147,7 @@ tags	address	name	symbol	decimals
 30-Contracts	0x015531a044bae03bf4dab1ceabfc232a969b7175	GU: Rare Pack		
 55-Defi	0x015769601d8d4879c0e193eeab31f10cf03c9ea9	Uniswap V3 (USDC-MLP)		
 50-Tokens:ERC20	0x01597e397605bf280674bf292623460b4204c375	Bent Token	BENT	18
+50-Tokens:NFT-Early	0x015a06a433353f8db634df4eddf0c109882a15ab	PixelMap		
 50-Tokens:ERC20	0x015b94ab2b0a14a96030573fbcd0f3d3d763541f	UZD Zunami Stable	UZD	18
 31-Gitcoin:Grants	0x015bf68ef11bd55e43a119b5752c4b3becae7f24	Grant 0627 Veridex		
 30-Contracts	0x015c7c7a7d65bbdb117c573007219107bd7486f9	Infura Transactions Contract		
@@ -200,4 +201,3 @@ tags	address	name	symbol	decimals
 91-Early:Addresses	0x02268047f5c77a6a533619773474d1a6e510443f	Creator		
 50-Tokens:ERC20	0x022cc93b66a7d28ad6887d1d5a60642d5b02837b	Narutocoin	NARUTO	18
 50-Tokens:ERC20	0x022fc445fd3ec66cc48e0975265ec825245cd7a9	Uniswap V2	UNI-V2	18
-60-Rotki	0x0231f91e02debd20345ae8ab7d71a41f8e140ce7	BSC Wrapped Jupiter	bwJUP	18

@@ -1163,6 +1163,13 @@ names?fmt=json
       "tags": "50-Tokens:ERC20"
     },
     {
+      "address": "0x015a06a433353f8db634df4eddf0c109882a15ab",
+      "isContract": true,
+      "name": "PixelMap",
+      "source": "github.com/VieYang/pixelmap",
+      "tags": "50-Tokens:NFT-Early"
+    },
+    {
       "address": "0x015b94ab2b0a14a96030573fbcd0f3d3d763541f",
       "decimals": 18,
       "isContract": true,
@@ -1618,14 +1625,6 @@ names?fmt=json
       "source": "On chain",
       "symbol": "UNI-V2",
       "tags": "50-Tokens:ERC20"
-    },
-    {
-      "address": "0x0231f91e02debd20345ae8ab7d71a41f8e140ce7",
-      "decimals": 18,
-      "name": "BSC Wrapped Jupiter",
-      "source": "Rotki",
-      "symbol": "bwJUP",
-      "tags": "60-Rotki"
     }
   ],
   "meta": {

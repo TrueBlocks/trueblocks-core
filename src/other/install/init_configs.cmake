@@ -110,6 +110,7 @@ CopyIgnorePresent (${INSTALL_SOURCE}/per-chain/sepolia  "specials.csv"          
 CopyIgnorePresent (${INSTALL_SOURCE}/per-chain/optimism "specials.csv"            ${INSTALL_DEST}/config/optimism/)
 
 CopyIgnorePresent (${INSTALL_SOURCE}/per-chain/mainnet  "shanghai.csv"            ${INSTALL_DEST}/config/mainnet/)
+CopyIgnorePresent (${INSTALL_SOURCE}/per-chain/mainnet  "token_facts.txt"         ${INSTALL_DEST}/config/mainnet/)
 
 CopyNotPresent    (${INSTALL_SOURCE}/names/             "names_custom.tab"        ${INSTALL_DEST}/config/mainnet/)
 

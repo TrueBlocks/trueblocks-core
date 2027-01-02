@@ -1,0 +1,67 @@
+# Token facts: what the chain can't be asked about a token (#4249, #4254). Installed into the
+# chain's config folder by make. One token per line: its address, then its kind and behaviours as
+# words; # starts a comment. Each machine adds the rebasing tokens its own exports find to
+# cache/<chain>/token_facts/rebasing.bin.
+#
+# Kinds (at most one): nft-count  an NFT from before ERC-721 whose amounts count items: a token
+#                                 with 0 decimals, so one item reads 1
+#                      nft-id     an early ERC-721 draft whose Transfer carries an item id where
+#                                 the amount goes: an NFT, its transfers not read as amounts
+# Behaviours:          rebasing   changes holders' balances on its own; gaps for it aren't searched
+#
+# Each old NFT has an outside record of its address (see #4254). A rebasing token is listed only
+# when a holder's balance was seen changing in two blocks in a row, neither an appearance.
+
+# Old NFTs whose amounts count items
+0xb47e3cd837ddf8e4c57f05d70ab865de6e193bbb nft-count # CRYPTOPUNKS
+0x6ba6f2207e343923ba692e5cae646fb0f566db8d nft-count # CRYPTOPUNKS (original)
+0x60cd862c9c687a9de49aecdc3a99b74a4fc54ab6 nft-count # MoonCats
+0x088c6ad962812b5aa905ba6f3c5c145f9d4c079f nft-count # CRYPTOCATS
+0x9508008227b6b3391959334604677d60169ef540 nft-count # CRYPTOCATS (second release)
+0xa185b9e63fb83a5a1a13a4460b8e8605672b6020 nft-count # CRYPTOCATS (first release)
+0xe468d26721b703d224d05563cb64746a7a40e1f4 nft-count # Etheria v0.9
+0xe414716f017b5c1457bf98e985bccb135dff81f2 nft-count # Etheria v1.0
+0x169332ae7d143e4b5c6baedb2fef77bfbddb4011 nft-count # Etheria v1.1
+0xb21f8684f23dbb1008508b4de91a0aaedebdb7e4 nft-count # Etheria v1.2
+0x015a06a433353f8db634df4eddf0c109882a15ab nft-count # PixelMap
+0xc0d72d45cca854e0f2fe3cd2d4bab91e772fe4c0 nft-count # Pixereum
+0xe0b5e6f32d657e0e18d4b3e801ebc76a5959e123 nft-count # Curio17 (17b misprint)
+0x6aa2044c7a0f9e2758edae97247b03a0d7e73d6c nft-count # Curio1
+0xe9a6a26598b05db855483ff5ecc5f1d0c81140c8 nft-count # Curio2
+0x3f8131b6e62472ceea9cb8aa67d87425248a3702 nft-count # Curio3
+0x4f1694be039e447b729ab11653304232ae143c69 nft-count # Curio4
+0x5a3d4a8575a688b53e8b270b5c1f26fd63065219 nft-count # Curio5
+0x1ca6ac0ce771094f0f8a383d46bf3acc9a5bf27f nft-count # Curio6
+0x2647bd8777e0c66819d74ab3479372ea690912c3 nft-count # Curio7
+0x2fce2713a561bb019bc5a110be0a19d10581ee9e nft-count # Curio8
+0xbf4cc966f1e726087c5c55aac374e687000d4d45 nft-count # Curio9
+0x72b34d637c0d14ace58359ef1bf472e4b4c57125 nft-count # Curio10
+0xb36c87f1f1539c5fc6f6e7b1c632e1840c9b66b4 nft-count # Curio11
+0xd15af10a258432e7227367499e785c3532b50271 nft-count # Curio12
+0x2d922712f5e99428c65b44f09ea389373d185bb3 nft-count # Curio13
+0x0565ac44e5119a3224b897de761a46a92aa28ae8 nft-count # Curio14
+0xdb7f262237ad8acca8922aa2c693a34d0d13e8fe nft-count # Curio15
+0x1b63532ccb1fee0595c7fe2cb35cfd70ddf862cd nft-count # Curio16
+0xf59536290906f204c3c7918d40c1cc5f99643d0b nft-count # Curio17
+0xa507d9d28bbca54cbcffad4bb770c2ea0519f4f0 nft-count # Curio18
+0xf26bc97aa8afe176e275cf3b08c363f09de371fa nft-count # Curio19
+0xd0ec99e99ce22f2487283a087614aee37f6b1283 nft-count # Curio20
+0xb7a5a84ff90e8ef91250fb56c50a7bb92a6306ee nft-count # Curio21
+0x148ff761d16632da89f3d30ef3dfe34bc50ca765 nft-count # Curio22
+0xcde7185b5c3ed9ea68605a960f6653aa1a5b5c6c nft-count # Curio23
+0xe67dad99c44547b54367e3e60fc251fc45a145c6 nft-count # Curio24
+0xc7f60c2b1dbdfd511685501edeb05c4194d67018 nft-count # Curio25
+0x1cb5bf4be53eb141b56f7e4bb36345a353b5488c nft-count # Curio26
+0xfb9f3fa2502d01d43167a0a6e80be03171df407e nft-count # Curio27
+0x59d190e8a2583c67e62eec8da5ea7f050d8bf27e nft-count # Curio28
+0xd3540bcd9c2819771f9d765edc189cbd915feabd nft-count # Curio29
+0x7f5b230dc580d1e67df6ed30dee82684dd113d1f nft-count # Curio30
+
+# Early ERC-721 drafts whose Transfer carries an item id
+0xefabe332d31c3982b76f8630a306c960169bd5b3 nft-id # Cryptogs
+0x79986af15539de2db9a5086382daeda917a9cf0c nft-id # Cryptovoxels Parcel
+
+# Rebasing tokens
+0x13e10bd44b93d4f9cf6e11a14c9a1386d64ba795 rebasing # seen changing every block at 22881697-22881698 (#4250)
+0xa8280309f229a5f177c1cde6a3f53a2a97bbdbac rebasing # Shiba Shabu (SHIBSHABU), reflection token
+0xc22bea0be9872d8b7b3933cec70ece4d53a900da rebasing # seen changing every block from 24249507 (#4249)

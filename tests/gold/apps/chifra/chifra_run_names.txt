@@ -56,6 +56,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0x01454cdc3fab2a026cc7d1cb2aea9b909d5ba0ee	deApy.org	deApy.org	Rotki	18	false	false	false	true	true	false	
 50-Tokens:ERC20	0x014b50466590340d41307cc54dcee990c8d58aa8	ICOS		On chain	6	false	false	false	true	true	false	
 50-Tokens:ERC20	0x01597e397605bf280674bf292623460b4204c375	Bent Token	BENT	Rotki	18	false	false	false	true	true	false	
+50-Tokens:NFT-Early	0x015a06a433353f8db634df4eddf0c109882a15ab	PixelMap		github.com/VieYang/pixelmap		false	false	false	true	false	false	
 50-Tokens:ERC20	0x015b94ab2b0a14a96030573fbcd0f3d3d763541f	UZD Zunami Stable	UZD	Rotki	18	false	false	false	true	true	false	
 50-Tokens:ERC20	0x015d78c7ad1289f5aa1dec25bd6b67ba31fac1cf	crvTETH yVault	yvcrvTETH	SmolAssets	18	false	false	false	true	true	false	
 50-Tokens:ERC20	0x016396044709eb3edc69c44f4d5fa6996917e4e8	KingXChain	KXC	On chain	18	false	false	false	true	true	false	
@@ -187,6 +188,7 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 76-DaoToken,50-Tokens:ERC20	0x054d64b73d3d8a21af3d764efd76bcaa774f3bb2	Plasma	PPAY	Tally-Claude,Rotki	18	false	false	false	true	true	false	
 50-Tokens:ERC20	0x054f76beed60ab6dbeb23502178c52d6c5debe40	DeFiner	FIN	Rotki	18	false	false	false	true	true	false	
 50-Tokens:ERC20	0x056354f3ff20743aa4c0da365603871c7000b081	TriumphX	TRIX	Rotki	18	false	false	false	true	true	false	
+50-Tokens:NFT-Early	0x0565ac44e5119a3224b897de761a46a92aa28ae8	Curio14	CRO14	docs.curio.cards		false	false	false	true	true	false	
 50-Tokens:ERC20	0x056f203d89360e78d9f0796e46ae070bd90def9c	Uniswap V2	UNI-V2	On chain	18	false	false	false	true	true	false	
 50-Tokens:ERC20	0x056fd409e1d7a124bd7017459dfea2f387b6d5cd	Gemini dollar	GUSD	Giveth website	2	false	false	false	true	true	false	
 50-Tokens:ERC20	0x0574d99b61d34a41ad9dce1b5f56fdffac17f145	Dragonite.Finance	DRAG	On chain	18	false	false	false	true	true	false	
@@ -201,5 +203,3 @@ tags	address	name	symbol	source	decimals	deleted	isCustom	isPrefund	isContract	i
 50-Tokens:ERC20	0x05ac103f68e05da35e78f6165b9082432fe64b58	eToro Euro	EURX	Rotki	18	false	false	false	true	true	false	
 50-Tokens:ERC20	0x05c26a876ce988f0ca83f367d77d4d68e90805c6	CZ easy 100X	CZ100	On chain	18	false	false	false	true	true	false	
 50-Tokens:ERC20	0x05c7065d644096a4e4c3fe24af86e36de021074b	LendConnect Token	LCT	On chain	18	false	false	false	true	true	false	
-50-Tokens:ERC20	0x05d412ce18f24040bb3fa45cf2c69e506586d8e8	MFTU	MFTU	On chain	18	false	false	false	true	true	false	
-50-Tokens:ERC20	0x05dc4e6b631723d3e9eda8b543d20cfde1a6e790	Curve.fi Factory Crypto Pool: ELONX/ETH Pool	ELONX-f	Rotki	18	false	false	false	true	true	false	
