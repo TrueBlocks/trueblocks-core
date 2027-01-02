@@ -2,6 +2,7 @@ chifra logs  2222222.0 2332332.0 --fmt json
 TEST[DATE|TIME] Transactions:  [2222222.0 2332332.0]
 TEST[DATE|TIME] Caps:  cache,decache
 TEST[DATE|TIME] Format:  json
+EROR[DATE|TIME] transaction at 2222222.0 has no logs
 {
   "data": [
     {

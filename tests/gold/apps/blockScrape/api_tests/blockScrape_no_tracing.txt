@@ -1,6 +1,6 @@
 scrape?chain=non-tracing
 {
   "errors": [
-    "chifra scrape requires tracing, try chifra init instead. Error: Post \"\": unsupported protocol scheme \"\""
+    "chifra scrape requires tracing, try chifra init instead. Error: the node did not answer: Post \"\": unsupported protocol scheme \"\""
   ]
 }

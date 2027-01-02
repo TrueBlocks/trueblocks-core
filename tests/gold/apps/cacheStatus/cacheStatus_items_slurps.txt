@@ -2,6 +2,7 @@ chifra status  slurps --max_records 100
 TEST[DATE|TIME] Modes:  [slurps]
 TEST[DATE|TIME] MaxRecords:  100
 TEST[DATE|TIME] Format:  json
+EROR[DATE|TIME] no files were found in the [slurps] caches
 {
   "data": [],
   "errors": [

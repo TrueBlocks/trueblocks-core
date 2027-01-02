@@ -2,6 +2,7 @@ chifra status  state --max_records 100
 TEST[DATE|TIME] Modes:  [state]
 TEST[DATE|TIME] MaxRecords:  100
 TEST[DATE|TIME] Format:  json
+EROR[DATE|TIME] no files were found in the [state] caches
 {
   "data": [],
   "errors": [

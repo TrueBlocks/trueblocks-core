@@ -5,17 +5,20 @@ TEST[DATE|TIME] NoHeader:  true
 TEST[DATE|TIME] File:  cmd_file.6
 TEST[DATE|TIME] Caps:  cache,decache
 TEST[DATE|TIME] Format:  json
+EROR[DATE|TIME] transaction at 1.0 returned an error: not found
 TEST[DATE|TIME] Transactions:  [1.0]
 TEST[DATE|TIME] Verbose:  true
 TEST[DATE|TIME] NoHeader:  true
 TEST[DATE|TIME] File:  cmd_file.6
 TEST[DATE|TIME] Caps:  cache,decache
 TEST[DATE|TIME] Format:  json
+EROR[DATE|TIME] transaction at 1.0 returned an error: not found
 TEST[DATE|TIME] Transactions:  [1.0 5644882.0]
 TEST[DATE|TIME] NoHeader:  true
 TEST[DATE|TIME] File:  cmd_file.6
 TEST[DATE|TIME] Caps:  cache,decache
 TEST[DATE|TIME] Format:  json
+EROR[DATE|TIME] transaction at 1.0 returned an error: not found
 {
   "data": [
     {
@@ -49,6 +52,7 @@ TEST[DATE|TIME] NoHeader:  true
 TEST[DATE|TIME] File:  cmd_file.6
 TEST[DATE|TIME] Caps:  cache,decache
 TEST[DATE|TIME] Format:  json
+EROR[DATE|TIME] transaction at 1.0 returned an error: not found
 ,
     {
       "blockNumber": 5644883,
@@ -64,6 +68,7 @@ TEST[DATE|TIME] NoHeader:  true
 TEST[DATE|TIME] File:  cmd_file.6
 TEST[DATE|TIME] Caps:  cache,decache
 TEST[DATE|TIME] Format:  json
+EROR[DATE|TIME] transaction at 1.0 returned an error: not found
 ,
     {
       "blockNumber": 5644886,

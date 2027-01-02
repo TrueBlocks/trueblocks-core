@@ -4,6 +4,7 @@ TEST[DATE|TIME] MaxRecords:  2
 TEST[DATE|TIME] OutputFn:  output_test_file
 TEST[DATE|TIME] Format:  json
 INFO[DATE|TIME] { "outputFilename": "--output_filename--" }
+EROR[DATE|TIME] no files were found in the [names] caches
 ----
 Results in ./output_test_file
 {

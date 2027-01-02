@@ -37,7 +37,8 @@ TEST[DATE|TIME] Format:  json
       "reason": "to",
       "timestamp": 1460156189,
       "transactionIndex": 0
-    }
+    }EROR[DATE|TIME] not found
+
   ],
   "errors": [
     "not found"
