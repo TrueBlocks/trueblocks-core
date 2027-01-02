@@ -150,7 +150,6 @@ Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 13328197 statements: 1 
 Group: 0xae7ab96520de3a18e5e111b5eaab095312d7fe84 block: 13328197 statements: 1 claimed: -10626203904845180435 real: -10626203904845180434
 Null transfers: 0xae7ab96520de3a18e5e111b5eaab095312d7fe84 block: 13328197 difference: -1 candidates: 1
 Null transfers: no single answer, 0 matching sets
-Discrepancy detected for 0xae7ab96520de3a18e5e111b5eaab095312d7fe84 at block 13328197 running: 10624732044606957650 chain: 10626203904845180435
 Correcting ending balance diff: -1 absDiff: 1
 correctEndBalIn: 1
 Group: 0xbb0e17ef65f82ab018d8edd776e8dd940327b28b block: 13328197 statements: 1 claimed: 427338614136095365122 real: 427338614136095365122
@@ -171,6 +170,8 @@ float2:              1
 bigPrice:            2970.830358
 price:               2970.830358
 source:              uniswap
+Discrepancy detected for 0xae7ab96520de3a18e5e111b5eaab095312d7fe84 at block 13328197 running: 10624732044606957650 chain: 10626203904845180435
+End-of-block correction for 0xae7ab96520de3a18e5e111b5eaab095312d7fe84 at block 13328197 events: 0 chain: 1
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 =========================================================

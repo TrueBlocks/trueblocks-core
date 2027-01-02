@@ -89,6 +89,7 @@ TEST[DATE|TIME]    gasOut:              0.000525686884202684
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] End-of-block correction for 0xc22bea0be9872d8b7b3933cec70ece4d53a900da at block 24249506 events: 67280747815584 chain: 71575263633600
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -2134,7 +2135,6 @@ TEST[DATE|TIME] Rebuilt ETH statement from traces at 24651304 . 379
 TEST[DATE|TIME] ETH check, block 24651304 : adds up after tracing transaction 379
 TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 24651304 statements: 1 claimed: 1712257542073255503 real: 1712257542073255503
 TEST[DATE|TIME] Group: 0xc22bea0be9872d8b7b3933cec70ece4d53a900da block: 24651304 statements: 1 claimed: -1712264882849874744 real: -1712264882849874744
-TEST[DATE|TIME] Discrepancy detected for 0xc22bea0be9872d8b7b3933cec70ece4d53a900da at block 24651304 running: 71575263633600 chain: 1712264882849874744
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -2179,6 +2179,7 @@ TEST[DATE|TIME]    gasOut:              0.000007340776619241
 TEST[DATE|TIME]    material:            true
 TEST[DATE|TIME]    reconciled:          true
 TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] Discrepancy detected for 0xc22bea0be9872d8b7b3933cec70ece4d53a900da at block 24651304 running: 71575263633600 chain: 1712264882849874744
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================

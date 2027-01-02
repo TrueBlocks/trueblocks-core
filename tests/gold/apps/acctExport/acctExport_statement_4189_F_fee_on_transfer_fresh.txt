@@ -23,6 +23,7 @@ TEST[DATE|TIME] Null transfers: 0xe54f9e6ab80ebc28515af8b8233c1aee6506a15e block
 TEST[DATE|TIME] Null transfers: no single answer, 0 matching sets
 TEST[DATE|TIME] Correcting ending balance diff: 2 absDiff: 2
 TEST[DATE|TIME] correctEndBalOut: 2
+TEST[DATE|TIME] End-of-block correction for 0xe54f9e6ab80ebc28515af8b8233c1aee6506a15e at block 12038021 events: 100 chain: 98
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================

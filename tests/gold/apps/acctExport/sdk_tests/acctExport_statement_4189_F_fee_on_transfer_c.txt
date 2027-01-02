@@ -23,6 +23,7 @@ Null transfers: 0xe54f9e6ab80ebc28515af8b8233c1aee6506a15e block: 12038021 diffe
 Null transfers: no single answer, 0 matching sets
 Correcting ending balance diff: 2 absDiff: 2
 correctEndBalOut: 2
+End-of-block correction for 0xe54f9e6ab80ebc28515af8b8233c1aee6506a15e at block 12038021 events: 100 chain: 98
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 =========================================================
