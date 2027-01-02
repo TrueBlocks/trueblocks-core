@@ -70,10 +70,12 @@ Trial balance:
 ~~~ Entering: 12504639.205 ~~~
 First pass: Fetching unreconciled transfers
 Fetched 0 unreconciled transfers
+Probe for 0xde30da39c46104798bb5aa3fe8b9e0e1f348163f (unread event)
 ~~~ Leaving: 12504639.205 ~~~
 
-~~~ Settling block 12504639: 0 statements in 1 transactions ~~~
+~~~ Settling block 12504639: 1 statements in 1 transactions ~~~
 ETH check, block 12504639 : no ETH statement, balance unchanged
+Group: 0xde30da39c46104798bb5aa3fe8b9e0e1f348163f block: 12504639 statements: 1 claimed: 0 real: 0
 ------------------------------------ 0 statements generated.
 
 0xf503017d7baf7fbc0fff7492b751025c6a78179b: 1 statements, 0 with corrections

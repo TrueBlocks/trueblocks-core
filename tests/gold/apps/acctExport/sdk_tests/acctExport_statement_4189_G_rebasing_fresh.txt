@@ -171,6 +171,7 @@ bigPrice:            2970.830358
 price:               2970.830358
 source:              uniswap
 Discrepancy detected for 0xae7ab96520de3a18e5e111b5eaab095312d7fe84 at block 13328197 running: 10624732044606957650 chain: 10626203904845180435
+  located at 13327094: 1471860238222785, the token did it
 End-of-block correction for 0xae7ab96520de3a18e5e111b5eaab095312d7fe84 at block 13328197 events: 0 chain: 1
 =========================================================
 ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap

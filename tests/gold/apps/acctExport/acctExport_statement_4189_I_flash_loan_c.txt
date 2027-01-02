@@ -19,13 +19,15 @@ TEST[DATE|TIME] Holding token statement for asset: 0x028171bca77440897b824ca71d1
 TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
 TEST[DATE|TIME] Holding token statement for asset: 0x028171bca77440897b824ca71d1c56cac55b68a3
 TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Probe for 0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc (unread event)
 TEST[DATE|TIME] ~~~ Leaving: 12000059.76 ~~~
 TEST[DATE|TIME] 
-TEST[DATE|TIME] ~~~ Settling block 12000059: 8 statements in 1 transactions ~~~
+TEST[DATE|TIME] ~~~ Settling block 12000059: 9 statements in 1 transactions ~~~
 TEST[DATE|TIME] ETH check, block 12000059 : no ETH statement, balance unchanged
 TEST[DATE|TIME] Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 12000059 statements: 4 claimed: 0 real: 0
 TEST[DATE|TIME] Group: 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48 block: 12000059 statements: 2 claimed: 0 real: 0
 TEST[DATE|TIME] Group: 0x028171bca77440897b824ca71d1c56cac55b68a3 block: 12000059 statements: 2 claimed: 0 real: 0
+TEST[DATE|TIME] Group: 0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc block: 12000059 statements: 1 claimed: 0 real: 0
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0x6b175474e89094c44da98b954eedeac495271d0f (DAI) 
 TEST[DATE|TIME] =========================================================

@@ -1,0 +1,1134 @@
+chifra export  0x1db3439a222c519ab44bb1144fc28167b4fa6ee6 --statements --first_block 5473985 --last_block 6146512 --asset 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 --fmt json
+TEST[DATE|TIME] Addrs:  [0x1db3439a222c519ab44bb1144fc28167b4fa6ee6]
+TEST[DATE|TIME] Statements:  true
+TEST[DATE|TIME] Asset:  [0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359]
+TEST[DATE|TIME] FirstBlock:  5473985
+TEST[DATE|TIME] LastBlock:  6146512
+TEST[DATE|TIME] Caps:  cache,decache,ether
+TEST[DATE|TIME] Format:  json
+TEST[DATE|TIME] 0: 5473985 158
+TEST[DATE|TIME] 1: 5474137 40
+TEST[DATE|TIME] 2: 5491918 40
+TEST[DATE|TIME] 3: 5492052 71
+TEST[DATE|TIME] 4: 5492076 46
+TEST[DATE|TIME] 5: 5492080 67
+TEST[DATE|TIME] 6: 5492134 76
+TEST[DATE|TIME] 7: 5492164 192
+TEST[DATE|TIME] 8: 5492231 147
+TEST[DATE|TIME] 9: 5492250 201
+TEST[DATE|TIME] 10: 5492279 55
+TEST[DATE|TIME] 11: 5503150 83
+TEST[DATE|TIME] 12: 5505588 62
+TEST[DATE|TIME] 13: 5512468 188
+TEST[DATE|TIME] 14: 5538434 14
+TEST[DATE|TIME] 15: 5561994 29
+TEST[DATE|TIME] 16: 5626306 10
+TEST[DATE|TIME] 17: 5681488 81
+TEST[DATE|TIME] 18: 5717581 15
+TEST[DATE|TIME] 19: 5720076 23
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5473985.158 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 1 unreconciled transfers
+TEST[DATE|TIME] Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+TEST[DATE|TIME] ~~~ Leaving: 5473985.158 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5473985: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 5473985 statements: 1 claimed: 16300000000000000000000 real: 16300000000000000000000
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] stable-coin
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               5473984 0 ( true )
+TEST[DATE|TIME] Current:                5473985 158 ( true )
+TEST[DATE|TIME] Next:                   5474137 40 ( true )
+TEST[DATE|TIME] accountedFor:           0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+TEST[DATE|TIME] sender:                 0xcd9693a804a4a773583b92a0355dfcbca0542a9e  ==>  0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+TEST[DATE|TIME] asset:                  0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) decimals: 18
+TEST[DATE|TIME] hash:                   0x5fbbd70b47fde0ed5309bb20a491aa7dd842a8502e0b0bf42032f3d039d65aac
+TEST[DATE|TIME] timestamp:              1524225491
+TEST[DATE|TIME] blockNumber:            5473985.158.145
+TEST[DATE|TIME] priceSource:            1 (stable-coin)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             0.001644
+TEST[DATE|TIME]    begBal:              0.001644 (0)
+TEST[DATE|TIME]    totalIn:             16300
+TEST[DATE|TIME]    totalOut:            0
+TEST[DATE|TIME]    amountNet:           16300
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              16300.001644 (0)
+TEST[DATE|TIME]    endBalCalc:          16300.001644
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    amountIn:            16300
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] ------------------------------------ 1 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5474137.40 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5474137.40 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5474137: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5491918.40 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5491918.40 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5491918: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5492052.71 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5492052.71 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5492052: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5492076.46 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5492076.46 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5492076: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5492080.67 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5492080.67 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5492080: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5492134.76 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5492134.76 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5492134: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5492164.192 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5492164.192 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5492164: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5492231.147 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5492231.147 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5492231: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5492250.201 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5492250.201 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5492250: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5492279.55 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 1 unreconciled transfers
+TEST[DATE|TIME] Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+TEST[DATE|TIME] ~~~ Leaving: 5492279.55 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5492279: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 5492279 statements: 1 claimed: -16300000000000000000000 real: -16300000000000000000000
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] stable-coin
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               5492250 201 ( true )
+TEST[DATE|TIME] Current:                5492279 55 ( true )
+TEST[DATE|TIME] Next:                   5503150 83 ( true )
+TEST[DATE|TIME] accountedFor:           0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+TEST[DATE|TIME] sender:                 0x1db3439a222c519ab44bb1144fc28167b4fa6ee6  ==>  0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+TEST[DATE|TIME] asset:                  0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) decimals: 18
+TEST[DATE|TIME] hash:                   0xcb731ae67e3bec006c734b3a6cb860bd9868225eb060015a04f950738bdda977
+TEST[DATE|TIME] timestamp:              1524494786
+TEST[DATE|TIME] blockNumber:            5492279.55.34
+TEST[DATE|TIME] priceSource:            1 (stable-coin)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             16300.001644
+TEST[DATE|TIME]    begBal:              16300.001644 (0)
+TEST[DATE|TIME]    totalIn:             0
+TEST[DATE|TIME]    totalOut:            16300
+TEST[DATE|TIME]    amountNet:           -16300
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              0.001644 (0)
+TEST[DATE|TIME]    endBalCalc:          0.001644
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    amountOut:           16300
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] ------------------------------------ 1 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5503150.83 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5503150.83 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5503150: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5505588.62 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5505588.62 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5505588: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5512468.188 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5512468.188 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5512468: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5538434.14 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5538434.14 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5538434: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5561994.29 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5561994.29 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5561994: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5626306.10 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5626306.10 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5626306: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5681488.81 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5681488.81 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5681488: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5717581.15 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5717581.15 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5717581: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5720076.23 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5720076.23 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5720076: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+{
+  "data": [
+    {
+      "accountedFor": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "amountIn": "16300000000000000000000",
+      "amountNet": "16300000000000000000000",
+      "asset": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
+      "assetName": "Dai Stablecoin v1.0",
+      "begBal": "1644000000000000",
+      "blockNumber": 5473985,
+      "date": "2018-04-20 11:58:11 UTC",
+      "decimals": 18,
+      "endBal": "16300001644000000000000",
+      "endBalCalc": "16300001644000000000000",
+      "logIndex": 145,
+      "priceSource": "stable-coin",
+      "recipient": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "reconciled": true,
+      "sender": "0xcd9693a804a4a773583b92a0355dfcbca0542a9e",
+      "spotPrice": "1",
+      "symbol": "DAI",
+      "timestamp": 1524225491,
+      "totalIn": "16300000000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x5fbbd70b47fde0ed5309bb20a491aa7dd842a8502e0b0bf42032f3d039d65aac",
+      "transactionIndex": 158
+    },
+    {
+      "accountedFor": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "amountNet": "-16300000000000000000000",
+      "amountOut": "16300000000000000000000",
+      "asset": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
+      "assetName": "Dai Stablecoin v1.0",
+      "begBal": "16300001644000000000000",
+      "blockNumber": 5492279,
+      "date": "2018-04-23 14:46:26 UTC",
+      "decimals": 18,
+      "endBal": "1644000000000000",
+      "endBalCalc": "1644000000000000",
+      "logIndex": 34,
+      "priceSource": "stable-coin",
+      "recipient": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
+      "recipientName": "Dai Stablecoin v1.0",
+      "reconciled": true,
+      "sender": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "spotPrice": "1",
+      "symbol": "DAI",
+      "timestamp": 1524494786,
+      "totalIn": "0",
+      "totalOut": "16300000000000000000000",
+      "transactionHash": "0xcb731ae67e3bec006c734b3a6cb860bd9868225eb060015a04f950738bdda977",
+      "transactionIndex": 55
+    }TEST[DATE|TIME] 0: 5733357 47
+TEST[DATE|TIME] 1: 5745761 208
+TEST[DATE|TIME] 2: 5763682 82
+TEST[DATE|TIME] 3: 5779178 39
+TEST[DATE|TIME] 4: 5784183 11
+TEST[DATE|TIME] 5: 5802133 74
+TEST[DATE|TIME] 6: 5825310 49
+TEST[DATE|TIME] 7: 5863227 40
+TEST[DATE|TIME] 8: 5867116 129
+TEST[DATE|TIME] 9: 5873213 31
+TEST[DATE|TIME] 10: 5889420 36
+TEST[DATE|TIME] 11: 5898694 69
+TEST[DATE|TIME] 12: 5910717 131
+TEST[DATE|TIME] 13: 5934686 3
+TEST[DATE|TIME] 14: 5956059 49
+TEST[DATE|TIME] 15: 5965588 99
+TEST[DATE|TIME] 16: 5966943 8
+TEST[DATE|TIME] 17: 5968292 13
+TEST[DATE|TIME] 18: 5975277 42
+TEST[DATE|TIME] 19: 6003980 52
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5733357.47 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5733357.47 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5733357: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5745761.208 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5745761.208 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5745761: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5763682.82 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5763682.82 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5763682: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5779178.39 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5779178.39 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5779178: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5784183.11 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5784183.11 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5784183: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5802133.74 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5802133.74 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5802133: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5825310.49 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5825310.49 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5825310: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5863227.40 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5863227.40 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5863227: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5867116.129 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5867116.129 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5867116: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5873213.31 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5873213.31 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5873213: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5889420.36 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5889420.36 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5889420: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5898694.69 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5898694.69 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5898694: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5910717.131 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5910717.131 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5910717: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5934686.3 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5934686.3 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5934686: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5956059.49 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5956059.49 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5956059: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5965588.99 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5965588.99 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5965588: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5966943.8 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5966943.8 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5966943: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5968292.13 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5968292.13 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5968292: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 5975277.42 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 5975277.42 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 5975277: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6003980.52 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6003980.52 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6003980: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 0: 6004012 24
+TEST[DATE|TIME] 1: 6004040 34
+TEST[DATE|TIME] 2: 6004106 67
+TEST[DATE|TIME] 3: 6004131 46
+TEST[DATE|TIME] 4: 6004299 64
+TEST[DATE|TIME] 5: 6004646 84
+TEST[DATE|TIME] 6: 6006284 78
+TEST[DATE|TIME] 7: 6009906 125
+TEST[DATE|TIME] 8: 6010647 151
+TEST[DATE|TIME] 9: 6010974 146
+TEST[DATE|TIME] 10: 6012108 73
+TEST[DATE|TIME] 11: 6012435 112
+TEST[DATE|TIME] 12: 6012523 81
+TEST[DATE|TIME] 13: 6013141 57
+TEST[DATE|TIME] 14: 6015414 109
+TEST[DATE|TIME] 15: 6019808 152
+TEST[DATE|TIME] 16: 6021584 89
+TEST[DATE|TIME] 17: 6023429 42
+TEST[DATE|TIME] 18: 6029970 4
+TEST[DATE|TIME] 19: 6033688 144
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6004012.24 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6004012.24 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6004012: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6004040.34 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6004040.34 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6004040: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6004106.67 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6004106.67 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6004106: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6004131.46 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6004131.46 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6004131: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6004299.64 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6004299.64 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6004299: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6004646.84 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6004646.84 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6004646: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6006284.78 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6006284.78 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6006284: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6009906.125 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6009906.125 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6009906: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6010647.151 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6010647.151 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6010647: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6010974.146 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6010974.146 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6010974: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6012108.73 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6012108.73 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6012108: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6012435.112 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6012435.112 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6012435: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6012523.81 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6012523.81 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6012523: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6013141.57 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6013141.57 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6013141: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6015414.109 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6015414.109 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6015414: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6019808.152 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6019808.152 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6019808: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6021584.89 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6021584.89 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6021584: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6023429.42 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6023429.42 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6023429: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6029970.4 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6029970.4 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6029970: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6033688.144 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6033688.144 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6033688: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 0: 6035231 4
+TEST[DATE|TIME] 1: 6036283 91
+TEST[DATE|TIME] 2: 6045129 95
+TEST[DATE|TIME] 3: 6046659 24
+TEST[DATE|TIME] 4: 6061705 44
+TEST[DATE|TIME] 5: 6072432 76
+TEST[DATE|TIME] 6: 6076293 105
+TEST[DATE|TIME] 7: 6081206 41
+TEST[DATE|TIME] 8: 6081309 121
+TEST[DATE|TIME] 9: 6083016 134
+TEST[DATE|TIME] 10: 6088390 69
+TEST[DATE|TIME] 11: 6097956 31
+TEST[DATE|TIME] 12: 6136966 220
+TEST[DATE|TIME] 13: 6141620 26
+TEST[DATE|TIME] 14: 6143033 111
+TEST[DATE|TIME] 15: 6146419 24
+TEST[DATE|TIME] 16: 6146426 77
+TEST[DATE|TIME] 17: 6146477 131
+TEST[DATE|TIME] 18: 6146506 98
+TEST[DATE|TIME] 19: 6146509 64
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6035231.4 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6035231.4 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6035231: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6036283.91 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6036283.91 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6036283: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6045129.95 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6045129.95 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6045129: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6046659.24 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6046659.24 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6046659: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6061705.44 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6061705.44 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6061705: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6072432.76 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6072432.76 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6072432: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6076293.105 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6076293.105 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6076293: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6081206.41 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6081206.41 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6081206: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6081309.121 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6081309.121 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6081309: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6083016.134 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6083016.134 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6083016: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6088390.69 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6088390.69 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6088390: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6097956.31 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6097956.31 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6097956: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6136966.220 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6136966.220 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6136966: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6141620.26 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6141620.26 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6141620: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6143033.111 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6143033.111 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6143033: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6146419.24 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6146419.24 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6146419: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6146426.77 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6146426.77 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6146426: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6146477.131 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 1 unreconciled transfers
+TEST[DATE|TIME] Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+TEST[DATE|TIME] ~~~ Leaving: 6146477.131 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6146477: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 6146477 statements: 1 claimed: 8000000000000000000000 real: 8000000000000000000000
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] stable-coin
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               6146426 77 ( true )
+TEST[DATE|TIME] Current:                6146477 131 ( true )
+TEST[DATE|TIME] Next:                   6146506 98 ( true )
+TEST[DATE|TIME] accountedFor:           0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+TEST[DATE|TIME] sender:                 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359  ==>  0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+TEST[DATE|TIME] asset:                  0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) decimals: 18
+TEST[DATE|TIME] hash:                   0x6ebbc11d4d48d5410ef373d823b3677bb61a1efd6f8a06a5794be561f227b038
+TEST[DATE|TIME] timestamp:              1534257983
+TEST[DATE|TIME] blockNumber:            6146477.131.114
+TEST[DATE|TIME] priceSource:            1 (stable-coin)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             0.001644
+TEST[DATE|TIME]    begBal:              0.001644 (0)
+TEST[DATE|TIME]    totalIn:             8000
+TEST[DATE|TIME]    totalOut:            0
+TEST[DATE|TIME]    amountNet:           8000
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              8000.001644 (0)
+TEST[DATE|TIME]    endBalCalc:          8000.001644
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    amountIn:            8000
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] ------------------------------------ 1 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6146506.98 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6146506.98 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6146506: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6146509.64 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] ~~~ Leaving: 6146509.64 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6146509: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ------------------------------------ 0 statements generated.
+TEST[DATE|TIME] 
+,
+    {
+      "accountedFor": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "amountIn": "8000000000000000000000",
+      "amountNet": "8000000000000000000000",
+      "asset": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
+      "assetName": "Dai Stablecoin v1.0",
+      "begBal": "1644000000000000",
+      "blockNumber": 6146477,
+      "date": "2018-08-14 14:46:23 UTC",
+      "decimals": 18,
+      "endBal": "8000001644000000000000",
+      "endBalCalc": "8000001644000000000000",
+      "logIndex": 114,
+      "priceSource": "stable-coin",
+      "recipient": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "reconciled": true,
+      "sender": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
+      "senderName": "Dai Stablecoin v1.0",
+      "spotPrice": "1",
+      "symbol": "DAI",
+      "timestamp": 1534257983,
+      "totalIn": "8000000000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x6ebbc11d4d48d5410ef373d823b3677bb61a1efd6f8a06a5794be561f227b038",
+      "transactionIndex": 131
+    }TEST[DATE|TIME] 0: 6146511 91
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ------------------------------------
+TEST[DATE|TIME] ~~~ Entering: 6146511.91 ~~~
+TEST[DATE|TIME] First pass: Fetching unreconciled transfers
+TEST[DATE|TIME] Fetched 1 unreconciled transfers
+TEST[DATE|TIME] Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+TEST[DATE|TIME] ~~~ Leaving: 6146511.91 ~~~
+TEST[DATE|TIME] 
+TEST[DATE|TIME] ~~~ Settling block 6146511: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 6146511 statements: 1 claimed: -8000000000000000000000 real: -8000000000000000000000
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] ===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
+TEST[DATE|TIME] =========================================================
+TEST[DATE|TIME] stable-coin
+TEST[DATE|TIME] ===================================================
+TEST[DATE|TIME] Previous:               6146510 0 ( true )
+TEST[DATE|TIME] Current:                6146511 91 ( true )
+TEST[DATE|TIME] Next:                   6146512 0 ( true )
+TEST[DATE|TIME] accountedFor:           0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+TEST[DATE|TIME] sender:                 0x1db3439a222c519ab44bb1144fc28167b4fa6ee6  ==>  0xabefabd03097732788d1870a416335298fe65cc8
+TEST[DATE|TIME] asset:                  0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) decimals: 18
+TEST[DATE|TIME] hash:                   0x18d5a897fb5db4066c8884730c63f3165b7239362c11e63c42e01afdcf732786
+TEST[DATE|TIME] timestamp:              1534258524
+TEST[DATE|TIME] blockNumber:            6146511.91.44
+TEST[DATE|TIME] priceSource:            1 (stable-coin)
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME] Trial balance:
+TEST[DATE|TIME]    prevBal:             8000.001644
+TEST[DATE|TIME]    begBal:              8000.001644 (0)
+TEST[DATE|TIME]    totalIn:             0
+TEST[DATE|TIME]    totalOut:            8000
+TEST[DATE|TIME]    amountNet:           -8000
+TEST[DATE|TIME]                        ======================= 
+TEST[DATE|TIME]    endBal:              0.001644 (0)
+TEST[DATE|TIME]    endBalCalc:          0.001644
+TEST[DATE|TIME] --------------------------------------------------- 
+TEST[DATE|TIME]    amountOut:           8000
+TEST[DATE|TIME]    material:            true
+TEST[DATE|TIME]    reconciled:          true
+TEST[DATE|TIME] ---------------------------------------------------
+TEST[DATE|TIME] ------------------------------------ 1 statements generated.
+TEST[DATE|TIME] 
+,
+    {
+      "accountedFor": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "amountNet": "-8000000000000000000000",
+      "amountOut": "8000000000000000000000",
+      "asset": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
+      "assetName": "Dai Stablecoin v1.0",
+      "begBal": "8000001644000000000000",
+      "blockNumber": 6146511,
+      "date": "2018-08-14 14:55:24 UTC",
+      "decimals": 18,
+      "endBal": "1644000000000000",
+      "endBalCalc": "1644000000000000",
+      "logIndex": 44,
+      "priceSource": "stable-coin",
+      "recipient": "0xabefabd03097732788d1870a416335298fe65cc8",
+      "reconciled": true,
+      "sender": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "spotPrice": "1",
+      "symbol": "DAI",
+      "timestamp": 1534258524,
+      "totalIn": "0",
+      "totalOut": "8000000000000000000000",
+      "transactionHash": "0x18d5a897fb5db4066c8884730c63f3165b7239362c11e63c42e01afdcf732786",
+      "transactionIndex": 91
+    }
+  ]
+}
+INFO[DATE|TIME] 0x1db3439a222c519ab44bb1144fc28167b4fa6ee6: 4 statements, 0 with corrections

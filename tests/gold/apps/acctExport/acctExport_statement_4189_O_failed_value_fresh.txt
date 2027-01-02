@@ -68,10 +68,12 @@ TEST[DATE|TIME] ------------------------------------
 TEST[DATE|TIME] ~~~ Entering: 12504639.205 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 0 unreconciled transfers
+TEST[DATE|TIME] Probe for 0xde30da39c46104798bb5aa3fe8b9e0e1f348163f (unread event)
 TEST[DATE|TIME] ~~~ Leaving: 12504639.205 ~~~
 TEST[DATE|TIME] 
-TEST[DATE|TIME] ~~~ Settling block 12504639: 0 statements in 1 transactions ~~~
+TEST[DATE|TIME] ~~~ Settling block 12504639: 1 statements in 1 transactions ~~~
 TEST[DATE|TIME] ETH check, block 12504639 : no ETH statement, balance unchanged
+TEST[DATE|TIME] Group: 0xde30da39c46104798bb5aa3fe8b9e0e1f348163f block: 12504639 statements: 1 claimed: 0 real: 0
 TEST[DATE|TIME] ------------------------------------ 0 statements generated.
 TEST[DATE|TIME] 
 {

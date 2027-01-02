@@ -1,0 +1,1239 @@
+export?addrs=0x1db3439a222c519ab44bb1144fc28167b4fa6ee6&statements&firstBlock=4757700&lastBlock=5349166&asset=0xf53ad2c6851052a81b42133467480961b2321c09&asset=0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+Args: [addrs=0x1db3439a222c519ab44bb1144fc28167b4fa6ee6 statements firstBlock=4757700 lastBlock=5349166 asset=0xf53ad2c6851052a81b42133467480961b2321c09 asset=0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359]
+Opts: {"addrs":["0x1db3439a222c519ab44bb1144fc28167b4fa6ee6"],"statements":true,"asset":["0xf53ad2c6851052a81b42133467480961b2321c09","0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359"],"firstBlock":4757700,"lastBlock":5349166}
+Addrs:  [0x1db3439a222c519ab44bb1144fc28167b4fa6ee6]
+Statements:  true
+Asset:  [0xf53ad2c6851052a81b42133467480961b2321c09 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359]
+FirstBlock:  4757700
+LastBlock:  5349166
+Caps:  cache,decache,ether
+Format:  json
+0: 4757701 178
+1: 4757713 77
+2: 4757728 170
+3: 4757747 142
+4: 4757757 149
+5: 4757768 205
+6: 4757773 182
+7: 4766925 26
+8: 4782069 64
+9: 4794520 0
+10: 4795111 0
+11: 4799538 16
+12: 4800074 1
+13: 4804643 173
+14: 4806555 67
+15: 4816888 84
+16: 4840285 138
+17: 4905618 246
+18: 4909401 41
+19: 4925803 260
+
+------------------------------------
+~~~ Entering: 4757701.178 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding token statement for asset: 0xf53ad2c6851052a81b42133467480961b2321c09
+~~~ Leaving: 4757701.178 ~~~
+
+~~~ Settling block 4757701: 1 statements in 1 transactions ~~~
+Group: 0xf53ad2c6851052a81b42133467480961b2321c09 block: 4757701 statements: 1 claimed: -999000000000000000 real: -999000000000000000
+Block 4757701 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
+===================================================
+Previous:               4757700 0 ( true )
+Current:                4757701 178 ( true )
+Next:                   4757713 77 ( true )
+accountedFor:           0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+sender:                 0x1db3439a222c519ab44bb1144fc28167b4fa6ee6  ==>  0x448a5065aebb8e423f0896e6c5d525c040f59af3
+asset:                  0xf53ad2c6851052a81b42133467480961b2321c09 (PETH) decimals: 18
+hash:                   0x05bc0213540a73b638529bc969121a4c9e24b9947b8f9cd70fc739e9db654e39
+timestamp:              1513652297
+blockNumber:            4757701.178.36
+priceSource:            0 (token-not-priced-pre-uni)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0.999998030642669781
+   begBal:              0.999998030642669781 (0)
+   totalIn:             0
+   totalOut:            0.999
+   amountNet:           -0.999
+                       ======================= 
+   endBal:              0.000998030642669781 (0)
+   endBalCalc:          0.000998030642669781
+--------------------------------------------------- 
+   amountOut:           0.999
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4757713.77 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+~~~ Leaving: 4757713.77 ~~~
+
+~~~ Settling block 4757713: 1 statements in 1 transactions ~~~
+Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 4757713 statements: 1 claimed: 300000000000000000000 real: 300000000000000000000
+=========================================================
+===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
+=========================================================
+stable-coin
+===================================================
+Previous:               4757701 178 ( true )
+Current:                4757713 77 ( true )
+Next:                   4757728 170 ( true )
+accountedFor:           0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+sender:                 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359  ==>  0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+asset:                  0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) decimals: 18
+hash:                   0x07d4b27856a4676cc1c767792007974605b8c7c7b7dcb542acc3f09c25ae6ff2
+timestamp:              1513652484
+blockNumber:            4757713.77.49
+priceSource:            1 (stable-coin)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0
+   begBal:              0 (0)
+   totalIn:             300
+   totalOut:            0
+   amountNet:           300
+                       ======================= 
+   endBal:              300 (0)
+   endBalCalc:          300
+--------------------------------------------------- 
+   amountIn:            300
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4757728.170 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4757728.170 ~~~
+
+~~~ Settling block 4757728: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4757747.142 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+~~~ Leaving: 4757747.142 ~~~
+
+~~~ Settling block 4757747: 1 statements in 1 transactions ~~~
+Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 4757747 statements: 1 claimed: -299998356000000000000 real: -299998356000000000000
+=========================================================
+===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
+=========================================================
+stable-coin
+===================================================
+Previous:               4757728 170 ( true )
+Current:                4757747 142 ( true )
+Next:                   4757757 149 ( true )
+accountedFor:           0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+sender:                 0x1db3439a222c519ab44bb1144fc28167b4fa6ee6  ==>  0x004075e4d4b1ce6c48c81cc940e2bad24b489e64
+asset:                  0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) decimals: 18
+hash:                   0x6572d986a183d6068406497bcd3a9eb4a8eb503fe27110a3ce05b6cc82b85cc0
+timestamp:              1513652994
+blockNumber:            4757747.142.64
+priceSource:            1 (stable-coin)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             300
+   begBal:              300 (0)
+   totalIn:             0
+   totalOut:            299.998356
+   amountNet:           -299.998356
+                       ======================= 
+   endBal:              0.001644 (0)
+   endBalCalc:          0.001644
+--------------------------------------------------- 
+   amountOut:           299.998356
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4757757.149 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding token statement for asset: 0xf53ad2c6851052a81b42133467480961b2321c09
+~~~ Leaving: 4757757.149 ~~~
+
+~~~ Settling block 4757757: 1 statements in 1 transactions ~~~
+Group: 0xf53ad2c6851052a81b42133467480961b2321c09 block: 4757757 statements: 1 claimed: -998030642669781 real: -998030642669781
+Block 4757757 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
+===================================================
+Previous:               4757747 142 ( true )
+Current:                4757757 149 ( true )
+Next:                   4757768 205 ( true )
+accountedFor:           0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+sender:                 0x1db3439a222c519ab44bb1144fc28167b4fa6ee6  ==>  0xf53ad2c6851052a81b42133467480961b2321c09
+asset:                  0xf53ad2c6851052a81b42133467480961b2321c09 (PETH) decimals: 18
+hash:                   0xe39cbb0a7bf886b628d7c0e0df91b2e2e630e4ed84e77f2d8b9ad4b62fdbf649
+timestamp:              1513653141
+blockNumber:            4757757.149.37
+priceSource:            0 (token-not-priced-pre-uni)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0.000998030642669781
+   begBal:              0.000998030642669781 (0)
+   totalIn:             0
+   totalOut:            0.000998030642669781
+   amountNet:           -0.000998030642669781
+                       ======================= 
+   endBal:              0 (0)
+   endBalCalc:          0
+--------------------------------------------------- 
+   amountOut:           0.000998030642669781
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4757768.205 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding token statement for asset: 0xf53ad2c6851052a81b42133467480961b2321c09
+~~~ Leaving: 4757768.205 ~~~
+
+~~~ Settling block 4757768: 1 statements in 1 transactions ~~~
+Group: 0xf53ad2c6851052a81b42133467480961b2321c09 block: 4757768 statements: 1 claimed: 368237307415883831 real: 368237307415883831
+Block 4757768 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
+===================================================
+Previous:               4757757 149 ( true )
+Current:                4757768 205 ( true )
+Next:                   4757773 182 ( true )
+accountedFor:           0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+sender:                 0xf53ad2c6851052a81b42133467480961b2321c09  ==>  0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+asset:                  0xf53ad2c6851052a81b42133467480961b2321c09 (PETH) decimals: 18
+hash:                   0x734e4c8a2da97a748f0e8518b1258cdb2c32ef60e8369b7a0ccfc55d98b6ee08
+timestamp:              1513653297
+blockNumber:            4757768.205.85
+priceSource:            0 (token-not-priced-pre-uni)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0
+   begBal:              0 (0)
+   totalIn:             0.368237307415883831
+   totalOut:            0
+   amountNet:           0.368237307415883831
+                       ======================= 
+   endBal:              0.368237307415883831 (0)
+   endBalCalc:          0.368237307415883831
+--------------------------------------------------- 
+   amountIn:            0.368237307415883831
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4757773.182 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding token statement for asset: 0xf53ad2c6851052a81b42133467480961b2321c09
+~~~ Leaving: 4757773.182 ~~~
+
+~~~ Settling block 4757773: 1 statements in 1 transactions ~~~
+Group: 0xf53ad2c6851052a81b42133467480961b2321c09 block: 4757773 statements: 1 claimed: -368237307415883831 real: -368237307415883831
+Block 4757773 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
+===================================================
+Previous:               4757768 205 ( true )
+Current:                4757773 182 ( true )
+Next:                   4766925 26 ( true )
+accountedFor:           0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+sender:                 0x1db3439a222c519ab44bb1144fc28167b4fa6ee6  ==>  0x448a5065aebb8e423f0896e6c5d525c040f59af3
+asset:                  0xf53ad2c6851052a81b42133467480961b2321c09 (PETH) decimals: 18
+hash:                   0x9bb9a8f300c7c830dcb402650c5226fe122379d3a32794e81e35f15adc6aa1ba
+timestamp:              1513653359
+blockNumber:            4757773.182.41
+priceSource:            0 (token-not-priced-pre-uni)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0.368237307415883831
+   begBal:              0.368237307415883831 (0)
+   totalIn:             0
+   totalOut:            0.368237307415883831
+   amountNet:           -0.368237307415883831
+                       ======================= 
+   endBal:              0 (0)
+   endBalCalc:          0
+--------------------------------------------------- 
+   amountOut:           0.368237307415883831
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4766925.26 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4766925.26 ~~~
+
+~~~ Settling block 4766925: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4782069.64 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4782069.64 ~~~
+
+~~~ Settling block 4782069: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4794520.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4794520.0 ~~~
+
+~~~ Settling block 4794520: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4795111.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4795111.0 ~~~
+
+~~~ Settling block 4795111: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4799538.16 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4799538.16 ~~~
+
+~~~ Settling block 4799538: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4800074.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4800074.1 ~~~
+
+~~~ Settling block 4800074: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4804643.173 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4804643.173 ~~~
+
+~~~ Settling block 4804643: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4806555.67 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4806555.67 ~~~
+
+~~~ Settling block 4806555: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4816888.84 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4816888.84 ~~~
+
+~~~ Settling block 4816888: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4840285.138 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4840285.138 ~~~
+
+~~~ Settling block 4840285: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4905618.246 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4905618.246 ~~~
+
+~~~ Settling block 4905618: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4909401.41 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4909401.41 ~~~
+
+~~~ Settling block 4909401: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4925803.260 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4925803.260 ~~~
+
+~~~ Settling block 4925803: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+0: 4927413 29
+1: 4930859 116
+2: 4930862 102
+3: 4948993 170
+4: 4949008 225
+5: 4949014 70
+6: 4949023 21
+7: 4949024 59
+8: 4949030 154
+9: 4949037 49
+10: 4949054 140
+11: 4956717 66
+12: 4961471 166
+13: 4961478 248
+14: 4972622 237
+15: 4972655 101
+16: 4982669 175
+17: 4982669 176
+18: 4991338 39
+19: 5014577 240
+
+------------------------------------
+~~~ Entering: 4927413.29 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4927413.29 ~~~
+
+~~~ Settling block 4927413: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4930859.116 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4930859.116 ~~~
+
+~~~ Settling block 4930859: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4930862.102 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4930862.102 ~~~
+
+~~~ Settling block 4930862: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4948993.170 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4948993.170 ~~~
+
+~~~ Settling block 4948993: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4949008.225 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4949008.225 ~~~
+
+~~~ Settling block 4949008: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4949014.70 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4949014.70 ~~~
+
+~~~ Settling block 4949014: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4949023.21 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4949023.21 ~~~
+
+~~~ Settling block 4949023: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4949024.59 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4949024.59 ~~~
+
+~~~ Settling block 4949024: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4949030.154 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4949030.154 ~~~
+
+~~~ Settling block 4949030: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4949037.49 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4949037.49 ~~~
+
+~~~ Settling block 4949037: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4949054.140 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4949054.140 ~~~
+
+~~~ Settling block 4949054: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4956717.66 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4956717.66 ~~~
+
+~~~ Settling block 4956717: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4961471.166 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4961471.166 ~~~
+
+~~~ Settling block 4961471: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4961478.248 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4961478.248 ~~~
+
+~~~ Settling block 4961478: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4972622.237 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4972622.237 ~~~
+
+~~~ Settling block 4972622: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4972655.101 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4972655.101 ~~~
+
+~~~ Settling block 4972655: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4982669.175 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4982669.175 ~~~
+
+------------------------------------
+~~~ Entering: 4982669.176 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4982669.176 ~~~
+
+~~~ Settling block 4982669: 0 statements in 2 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 4991338.39 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 4991338.39 ~~~
+
+~~~ Settling block 4991338: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5014577.240 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5014577.240 ~~~
+
+~~~ Settling block 5014577: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+0: 5062218 48
+1: 5073426 19
+2: 5077179 86
+3: 5077534 142
+4: 5084085 98
+5: 5110781 26
+6: 5127921 116
+7: 5167331 78
+8: 5195432 58
+9: 5199396 43
+10: 5211748 43
+11: 5260188 19
+12: 5278459 83
+13: 5349064 147
+14: 5349100 197
+15: 5349119 66
+16: 5349130 55
+17: 5349142 79
+18: 5349155 164
+19: 5349165 36
+
+------------------------------------
+~~~ Entering: 5062218.48 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5062218.48 ~~~
+
+~~~ Settling block 5062218: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5073426.19 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5073426.19 ~~~
+
+~~~ Settling block 5073426: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5077179.86 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5077179.86 ~~~
+
+~~~ Settling block 5077179: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5077534.142 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5077534.142 ~~~
+
+~~~ Settling block 5077534: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5084085.98 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5084085.98 ~~~
+
+~~~ Settling block 5084085: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5110781.26 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5110781.26 ~~~
+
+~~~ Settling block 5110781: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5127921.116 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5127921.116 ~~~
+
+~~~ Settling block 5127921: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5167331.78 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5167331.78 ~~~
+
+~~~ Settling block 5167331: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5195432.58 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5195432.58 ~~~
+
+~~~ Settling block 5195432: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5199396.43 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5199396.43 ~~~
+
+~~~ Settling block 5199396: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5211748.43 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5211748.43 ~~~
+
+~~~ Settling block 5211748: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5260188.19 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5260188.19 ~~~
+
+~~~ Settling block 5260188: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5278459.83 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5278459.83 ~~~
+
+~~~ Settling block 5278459: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5349064.147 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5349064.147 ~~~
+
+~~~ Settling block 5349064: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5349100.197 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5349100.197 ~~~
+
+~~~ Settling block 5349100: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5349119.66 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding token statement for asset: 0xf53ad2c6851052a81b42133467480961b2321c09
+~~~ Leaving: 5349119.66 ~~~
+
+~~~ Settling block 5349119: 1 statements in 1 transactions ~~~
+Group: 0xf53ad2c6851052a81b42133467480961b2321c09 block: 5349119 statements: 1 claimed: 98749180000000000000 real: 98749180000000000000
+Block 5349119 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
+===================================================
+Previous:               5349100 197 ( true )
+Current:                5349119 66 ( true )
+Next:                   5349130 55 ( true )
+accountedFor:           0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+sender:                 0xf53ad2c6851052a81b42133467480961b2321c09  ==>  0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+asset:                  0xf53ad2c6851052a81b42133467480961b2321c09 (PETH) decimals: 18
+hash:                   0x4adc7c42809deb54edd7c754c5a4e8f8cc293134710742fd25b10b102bf0f67b
+timestamp:              1522416367
+blockNumber:            5349119.66.109
+priceSource:            0 (token-not-priced-pre-uni)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0
+   begBal:              0 (0)
+   totalIn:             98.74918
+   totalOut:            0
+   amountNet:           98.74918
+                       ======================= 
+   endBal:              98.74918 (0)
+   endBalCalc:          98.74918
+--------------------------------------------------- 
+   amountIn:            98.74918
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5349130.55 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding token statement for asset: 0xf53ad2c6851052a81b42133467480961b2321c09
+~~~ Leaving: 5349130.55 ~~~
+
+~~~ Settling block 5349130: 1 statements in 1 transactions ~~~
+Group: 0xf53ad2c6851052a81b42133467480961b2321c09 block: 5349130 statements: 1 claimed: -98749180000000000000 real: -98749180000000000000
+Block 5349130 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
+===================================================
+Previous:               5349119 66 ( true )
+Current:                5349130 55 ( true )
+Next:                   5349142 79 ( true )
+accountedFor:           0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+sender:                 0x1db3439a222c519ab44bb1144fc28167b4fa6ee6  ==>  0x448a5065aebb8e423f0896e6c5d525c040f59af3
+asset:                  0xf53ad2c6851052a81b42133467480961b2321c09 (PETH) decimals: 18
+hash:                   0xf89c61cf4dfe0ca51758e28642879da3f6db276d989c1829ba291b8666f6e970
+timestamp:              1522416508
+blockNumber:            5349130.55.29
+priceSource:            0 (token-not-priced-pre-uni)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             98.74918
+   begBal:              98.74918 (0)
+   totalIn:             0
+   totalOut:            98.74918
+   amountNet:           -98.74918
+                       ======================= 
+   endBal:              0 (0)
+   endBalCalc:          0
+--------------------------------------------------- 
+   amountOut:           98.74918
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5349142.79 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+~~~ Leaving: 5349142.79 ~~~
+
+~~~ Settling block 5349142: 1 statements in 1 transactions ~~~
+Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 5349142 statements: 1 claimed: 16000000000000000000000 real: 16000000000000000000000
+=========================================================
+===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
+=========================================================
+stable-coin
+===================================================
+Previous:               5349130 55 ( true )
+Current:                5349142 79 ( true )
+Next:                   5349155 164 ( true )
+accountedFor:           0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+sender:                 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359  ==>  0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+asset:                  0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) decimals: 18
+hash:                   0xb00ba76b6b2847cce45f809e2bf95c23b89407334ccc443bf40e9a1ce3c555c5
+timestamp:              1522416639
+blockNumber:            5349142.79.16
+priceSource:            1 (stable-coin)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0.001644
+   begBal:              0.001644 (0)
+   totalIn:             16000
+   totalOut:            0
+   amountNet:           16000
+                       ======================= 
+   endBal:              16000.001644 (0)
+   endBalCalc:          16000.001644
+--------------------------------------------------- 
+   amountIn:            16000
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5349155.164 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 5349155.164 ~~~
+
+~~~ Settling block 5349155: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 5349165.36 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding token statement for asset: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359
+~~~ Leaving: 5349165.36 ~~~
+
+~~~ Settling block 5349165: 1 statements in 1 transactions ~~~
+Group: 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 block: 5349165 statements: 1 claimed: -16000000000000000000000 real: -16000000000000000000000
+=========================================================
+===> PRICING FOR 0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) 
+=========================================================
+stable-coin
+===================================================
+Previous:               5349155 164 ( true )
+Current:                5349165 36 ( true )
+Next:                   5349166 0 ( true )
+accountedFor:           0x1db3439a222c519ab44bb1144fc28167b4fa6ee6
+sender:                 0x1db3439a222c519ab44bb1144fc28167b4fa6ee6  ==>  0x793ebbe21607e4f04788f89c7a9b97320773ec59
+asset:                  0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359 (DAI) decimals: 18
+hash:                   0xd5f3ae76f2185ed6a0eae7061b5a473cda4888f0c87391cbab06caa863e16186
+timestamp:              1522417080
+blockNumber:            5349165.36.25
+priceSource:            1 (stable-coin)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             16000.001644
+   begBal:              16000.001644 (0)
+   totalIn:             0
+   totalOut:            16000
+   amountNet:           -16000
+                       ======================= 
+   endBal:              0.001644 (0)
+   endBalCalc:          0.001644
+--------------------------------------------------- 
+   amountOut:           16000
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+0x1db3439a222c519ab44bb1144fc28167b4fa6ee6: 10 statements, 0 with corrections
+{
+  "data": [
+    {
+      "accountedFor": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "amountNet": "-999000000000000000",
+      "amountOut": "999000000000000000",
+      "asset": "0xf53ad2c6851052a81b42133467480961b2321c09",
+      "assetName": "Pooled Ether",
+      "begBal": "999998030642669781",
+      "blockNumber": 4757701,
+      "date": "2017-12-19 02:58:17 UTC",
+      "decimals": 18,
+      "endBal": "998030642669781",
+      "endBalCalc": "998030642669781",
+      "logIndex": 36,
+      "priceSource": "token-not-priced-pre-uni",
+      "recipient": "0x448a5065aebb8e423f0896e6c5d525c040f59af3",
+      "recipientName": "SAI Tub",
+      "reconciled": true,
+      "sender": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "spotPrice": "0",
+      "symbol": "PETH",
+      "timestamp": 1513652297,
+      "totalIn": "0",
+      "totalOut": "999000000000000000",
+      "transactionHash": "0x05bc0213540a73b638529bc969121a4c9e24b9947b8f9cd70fc739e9db654e39",
+      "transactionIndex": 178
+    },
+    {
+      "accountedFor": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "amountIn": "300000000000000000000",
+      "amountNet": "300000000000000000000",
+      "asset": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
+      "assetName": "Dai Stablecoin v1.0",
+      "begBal": "0",
+      "blockNumber": 4757713,
+      "date": "2017-12-19 03:01:24 UTC",
+      "decimals": 18,
+      "endBal": "300000000000000000000",
+      "endBalCalc": "300000000000000000000",
+      "logIndex": 49,
+      "priceSource": "stable-coin",
+      "recipient": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "reconciled": true,
+      "sender": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
+      "senderName": "Dai Stablecoin v1.0",
+      "spotPrice": "1",
+      "symbol": "DAI",
+      "timestamp": 1513652484,
+      "totalIn": "300000000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x07d4b27856a4676cc1c767792007974605b8c7c7b7dcb542acc3f09c25ae6ff2",
+      "transactionIndex": 77
+    },
+    {
+      "accountedFor": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "amountNet": "-299998356000000000000",
+      "amountOut": "299998356000000000000",
+      "asset": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
+      "assetName": "Dai Stablecoin v1.0",
+      "begBal": "300000000000000000000",
+      "blockNumber": 4757747,
+      "date": "2017-12-19 03:09:54 UTC",
+      "decimals": 18,
+      "endBal": "1644000000000000",
+      "endBalCalc": "1644000000000000",
+      "logIndex": 64,
+      "priceSource": "stable-coin",
+      "recipient": "0x004075e4d4b1ce6c48c81cc940e2bad24b489e64",
+      "reconciled": true,
+      "sender": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "spotPrice": "1",
+      "symbol": "DAI",
+      "timestamp": 1513652994,
+      "totalIn": "0",
+      "totalOut": "299998356000000000000",
+      "transactionHash": "0x6572d986a183d6068406497bcd3a9eb4a8eb503fe27110a3ce05b6cc82b85cc0",
+      "transactionIndex": 142
+    },
+    {
+      "accountedFor": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "amountNet": "-998030642669781",
+      "amountOut": "998030642669781",
+      "asset": "0xf53ad2c6851052a81b42133467480961b2321c09",
+      "assetName": "Pooled Ether",
+      "begBal": "998030642669781",
+      "blockNumber": 4757757,
+      "date": "2017-12-19 03:12:21 UTC",
+      "decimals": 18,
+      "endBal": "0",
+      "logIndex": 37,
+      "priceSource": "token-not-priced-pre-uni",
+      "recipient": "0xf53ad2c6851052a81b42133467480961b2321c09",
+      "recipientName": "Pooled Ether",
+      "reconciled": true,
+      "sender": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "spotPrice": "0",
+      "symbol": "PETH",
+      "timestamp": 1513653141,
+      "totalIn": "0",
+      "totalOut": "998030642669781",
+      "transactionHash": "0xe39cbb0a7bf886b628d7c0e0df91b2e2e630e4ed84e77f2d8b9ad4b62fdbf649",
+      "transactionIndex": 149
+    },
+    {
+      "accountedFor": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "amountIn": "368237307415883831",
+      "amountNet": "368237307415883831",
+      "asset": "0xf53ad2c6851052a81b42133467480961b2321c09",
+      "assetName": "Pooled Ether",
+      "begBal": "0",
+      "blockNumber": 4757768,
+      "date": "2017-12-19 03:14:57 UTC",
+      "decimals": 18,
+      "endBal": "368237307415883831",
+      "endBalCalc": "368237307415883831",
+      "logIndex": 85,
+      "priceSource": "token-not-priced-pre-uni",
+      "recipient": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "reconciled": true,
+      "sender": "0xf53ad2c6851052a81b42133467480961b2321c09",
+      "senderName": "Pooled Ether",
+      "spotPrice": "0",
+      "symbol": "PETH",
+      "timestamp": 1513653297,
+      "totalIn": "368237307415883831",
+      "totalOut": "0",
+      "transactionHash": "0x734e4c8a2da97a748f0e8518b1258cdb2c32ef60e8369b7a0ccfc55d98b6ee08",
+      "transactionIndex": 205
+    },
+    {
+      "accountedFor": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "amountNet": "-368237307415883831",
+      "amountOut": "368237307415883831",
+      "asset": "0xf53ad2c6851052a81b42133467480961b2321c09",
+      "assetName": "Pooled Ether",
+      "begBal": "368237307415883831",
+      "blockNumber": 4757773,
+      "date": "2017-12-19 03:15:59 UTC",
+      "decimals": 18,
+      "endBal": "0",
+      "logIndex": 41,
+      "priceSource": "token-not-priced-pre-uni",
+      "recipient": "0x448a5065aebb8e423f0896e6c5d525c040f59af3",
+      "recipientName": "SAI Tub",
+      "reconciled": true,
+      "sender": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "spotPrice": "0",
+      "symbol": "PETH",
+      "timestamp": 1513653359,
+      "totalIn": "0",
+      "totalOut": "368237307415883831",
+      "transactionHash": "0x9bb9a8f300c7c830dcb402650c5226fe122379d3a32794e81e35f15adc6aa1ba",
+      "transactionIndex": 182
+    },
+    {
+      "accountedFor": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "amountIn": "98749180000000000000",
+      "amountNet": "98749180000000000000",
+      "asset": "0xf53ad2c6851052a81b42133467480961b2321c09",
+      "assetName": "Pooled Ether",
+      "begBal": "0",
+      "blockNumber": 5349119,
+      "date": "2018-03-30 13:26:07 UTC",
+      "decimals": 18,
+      "endBal": "98749180000000000000",
+      "endBalCalc": "98749180000000000000",
+      "logIndex": 109,
+      "priceSource": "token-not-priced-pre-uni",
+      "recipient": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "reconciled": true,
+      "sender": "0xf53ad2c6851052a81b42133467480961b2321c09",
+      "senderName": "Pooled Ether",
+      "spotPrice": "0",
+      "symbol": "PETH",
+      "timestamp": 1522416367,
+      "totalIn": "98749180000000000000",
+      "totalOut": "0",
+      "transactionHash": "0x4adc7c42809deb54edd7c754c5a4e8f8cc293134710742fd25b10b102bf0f67b",
+      "transactionIndex": 66
+    },
+    {
+      "accountedFor": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "amountNet": "-98749180000000000000",
+      "amountOut": "98749180000000000000",
+      "asset": "0xf53ad2c6851052a81b42133467480961b2321c09",
+      "assetName": "Pooled Ether",
+      "begBal": "98749180000000000000",
+      "blockNumber": 5349130,
+      "date": "2018-03-30 13:28:28 UTC",
+      "decimals": 18,
+      "endBal": "0",
+      "logIndex": 29,
+      "priceSource": "token-not-priced-pre-uni",
+      "recipient": "0x448a5065aebb8e423f0896e6c5d525c040f59af3",
+      "recipientName": "SAI Tub",
+      "reconciled": true,
+      "sender": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "spotPrice": "0",
+      "symbol": "PETH",
+      "timestamp": 1522416508,
+      "totalIn": "0",
+      "totalOut": "98749180000000000000",
+      "transactionHash": "0xf89c61cf4dfe0ca51758e28642879da3f6db276d989c1829ba291b8666f6e970",
+      "transactionIndex": 55
+    },
+    {
+      "accountedFor": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "amountIn": "16000000000000000000000",
+      "amountNet": "16000000000000000000000",
+      "asset": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
+      "assetName": "Dai Stablecoin v1.0",
+      "begBal": "1644000000000000",
+      "blockNumber": 5349142,
+      "date": "2018-03-30 13:30:39 UTC",
+      "decimals": 18,
+      "endBal": "16000001644000000000000",
+      "endBalCalc": "16000001644000000000000",
+      "logIndex": 16,
+      "priceSource": "stable-coin",
+      "recipient": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "reconciled": true,
+      "sender": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
+      "senderName": "Dai Stablecoin v1.0",
+      "spotPrice": "1",
+      "symbol": "DAI",
+      "timestamp": 1522416639,
+      "totalIn": "16000000000000000000000",
+      "totalOut": "0",
+      "transactionHash": "0xb00ba76b6b2847cce45f809e2bf95c23b89407334ccc443bf40e9a1ce3c555c5",
+      "transactionIndex": 79
+    },
+    {
+      "accountedFor": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "amountNet": "-16000000000000000000000",
+      "amountOut": "16000000000000000000000",
+      "asset": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
+      "assetName": "Dai Stablecoin v1.0",
+      "begBal": "16000001644000000000000",
+      "blockNumber": 5349165,
+      "date": "2018-03-30 13:38:00 UTC",
+      "decimals": 18,
+      "endBal": "1644000000000000",
+      "endBalCalc": "1644000000000000",
+      "logIndex": 25,
+      "priceSource": "stable-coin",
+      "recipient": "0x793ebbe21607e4f04788f89c7a9b97320773ec59",
+      "recipientName": "Oasis Proxy",
+      "reconciled": true,
+      "sender": "0x1db3439a222c519ab44bb1144fc28167b4fa6ee6",
+      "spotPrice": "1",
+      "symbol": "DAI",
+      "timestamp": 1522417080,
+      "totalIn": "0",
+      "totalOut": "16000000000000000000000",
+      "transactionHash": "0xd5f3ae76f2185ed6a0eae7061b5a473cda4888f0c87391cbab06caa863e16186",
+      "transactionIndex": 36
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}

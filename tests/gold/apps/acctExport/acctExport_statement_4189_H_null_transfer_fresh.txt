@@ -65,11 +65,13 @@ TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 2 unreconciled transfers
 TEST[DATE|TIME] Holding ETH statement from the top level
 TEST[DATE|TIME] Holding token statement for asset: 0x6b175474e89094c44da98b954eedeac495271d0f
+TEST[DATE|TIME] Probe for 0xa478c2975ab1ea89e8196811f51a7b7ade33eb11 (unread event)
 TEST[DATE|TIME] ~~~ Leaving: 10277711.64 ~~~
 TEST[DATE|TIME] 
-TEST[DATE|TIME] ~~~ Settling block 10277711: 2 statements in 1 transactions ~~~
+TEST[DATE|TIME] ~~~ Settling block 10277711: 3 statements in 1 transactions ~~~
 TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 10277711 statements: 1 claimed: -228075100000000000 real: -228075100000000000
 TEST[DATE|TIME] Group: 0x6b175474e89094c44da98b954eedeac495271d0f block: 10277711 statements: 1 claimed: 51334962093571123198 real: 51334962093571123198
+TEST[DATE|TIME] Group: 0xa478c2975ab1ea89e8196811f51a7b7ade33eb11 block: 10277711 statements: 1 claimed: 0 real: 0
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================
@@ -517,10 +519,12 @@ TEST[DATE|TIME] ~~~ Entering: 12655959.195 ~~~
 TEST[DATE|TIME] First pass: Fetching unreconciled transfers
 TEST[DATE|TIME] Fetched 1 unreconciled transfers
 TEST[DATE|TIME] Holding ETH statement from the top level
+TEST[DATE|TIME] Probe for 0xde30da39c46104798bb5aa3fe8b9e0e1f348163f (unread event)
 TEST[DATE|TIME] ~~~ Leaving: 12655959.195 ~~~
 TEST[DATE|TIME] 
-TEST[DATE|TIME] ~~~ Settling block 12655959: 1 statements in 1 transactions ~~~
+TEST[DATE|TIME] ~~~ Settling block 12655959: 2 statements in 1 transactions ~~~
 TEST[DATE|TIME] Group: 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee block: 12655959 statements: 1 claimed: -398090000000000 real: -398090000000000
+TEST[DATE|TIME] Group: 0xde30da39c46104798bb5aa3fe8b9e0e1f348163f block: 12655959 statements: 1 claimed: 0 real: 0
 TEST[DATE|TIME] =========================================================
 TEST[DATE|TIME] ===> PRICING FOR 0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (WEI) using Uniswap
 TEST[DATE|TIME] =========================================================

@@ -1,0 +1,1968 @@
+export?addrs=0xd1220a0cf47c7b9be7a2e6ba89f429762e7b9adb&statements&firstBlock=1211210&lastBlock=2012177&asset=0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7
+Args: [addrs=0xd1220a0cf47c7b9be7a2e6ba89f429762e7b9adb statements firstBlock=1211210 lastBlock=2012177 asset=0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7]
+Opts: {"addrs":["0xd1220a0cf47c7b9be7a2e6ba89f429762e7b9adb"],"statements":true,"asset":["0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7"],"firstBlock":1211210,"lastBlock":2012177}
+Addrs:  [0xd1220a0cf47c7b9be7a2e6ba89f429762e7b9adb]
+Statements:  true
+Asset:  [0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7]
+FirstBlock:  1211210
+LastBlock:  2012177
+Caps:  cache,decache,ether
+Format:  json
+0: 1211210 4
+1: 1211216 4
+2: 1211228 21
+3: 1211232 6
+4: 1211238 1
+5: 1211628 17
+6: 1211630 7
+7: 1211633 6
+8: 1211637 10
+9: 1211647 6
+10: 1372412 25
+11: 1377382 1
+12: 1407346 0
+13: 1407359 3
+14: 1407363 13
+15: 1407368 9
+16: 1407369 1
+17: 1407371 3
+18: 1407371 5
+19: 1407372 5
+
+------------------------------------
+~~~ Entering: 1211210.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding token statement for asset: 0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7
+~~~ Leaving: 1211210.4 ~~~
+
+~~~ Settling block 1211210: 1 statements in 1 transactions ~~~
+Group: 0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7 block: 1211210 statements: 1 claimed: 2 real: 2
+Block 1211210 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
+===================================================
+Previous:               1211209 0 ( true )
+Current:                1211210 4 ( true )
+Next:                   1211216 4 ( true )
+accountedFor:           0xd1220a0cf47c7b9be7a2e6ba89f429762e7b9adb
+sender:                 0xfb6916095ca1df60bb79ce92ce3ea74c37c5d359  ==>  0xd1220a0cf47c7b9be7a2e6ba89f429762e7b9adb
+asset:                  0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7 (🦄) decimals: 18
+hash:                   0xf6889939e7989a5ef42c4873dde91b86467be214b0db6087d7e8a8d30689b556
+timestamp:              1458860651
+blockNumber:            1211210.4.3
+priceSource:            0 (token-not-priced-pre-uni)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0.000000000000000002
+   begBal:              0.000000000000000002 (0)
+   totalIn:             0.000000000000000002
+   totalOut:            0
+   amountNet:           0.000000000000000002
+                       ======================= 
+   endBal:              0.000000000000000004 (0)
+   endBalCalc:          0.000000000000000004
+--------------------------------------------------- 
+   amountIn:            0.000000000000000002
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1211216.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1211216.4 ~~~
+
+~~~ Settling block 1211216: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1211228.21 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1211228.21 ~~~
+
+~~~ Settling block 1211228: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1211232.6 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1211232.6 ~~~
+
+~~~ Settling block 1211232: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1211238.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1211238.1 ~~~
+
+~~~ Settling block 1211238: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1211628.17 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1211628.17 ~~~
+
+~~~ Settling block 1211628: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1211630.7 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1211630.7 ~~~
+
+~~~ Settling block 1211630: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1211633.6 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1211633.6 ~~~
+
+~~~ Settling block 1211633: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1211637.10 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1211637.10 ~~~
+
+~~~ Settling block 1211637: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1211647.6 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1211647.6 ~~~
+
+~~~ Settling block 1211647: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1372412.25 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1372412.25 ~~~
+
+~~~ Settling block 1372412: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1377382.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1377382.1 ~~~
+
+~~~ Settling block 1377382: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1407346.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1407346.0 ~~~
+
+~~~ Settling block 1407346: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1407359.3 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1407359.3 ~~~
+
+~~~ Settling block 1407359: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1407363.13 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1407363.13 ~~~
+
+~~~ Settling block 1407363: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1407368.9 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1407368.9 ~~~
+
+~~~ Settling block 1407368: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1407369.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1407369.1 ~~~
+
+~~~ Settling block 1407369: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1407371.3 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1407371.3 ~~~
+
+------------------------------------
+~~~ Entering: 1407371.5 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1407371.5 ~~~
+
+~~~ Settling block 1407371: 0 statements in 2 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1407372.5 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1407372.5 ~~~
+
+~~~ Settling block 1407372: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+0: 1416390 3
+1: 1416400 0
+2: 1416404 2
+3: 1416409 2
+4: 1416412 9
+5: 1416414 3
+6: 1416421 2
+7: 1416447 2
+8: 1416463 0
+9: 1416467 0
+10: 1416469 5
+11: 1416476 1
+12: 1416479 1
+13: 1416482 0
+14: 1416500 1
+15: 1416502 0
+16: 1416505 1
+17: 1419277 8
+18: 1419307 0
+19: 1419327 4
+
+------------------------------------
+~~~ Entering: 1416390.3 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416390.3 ~~~
+
+~~~ Settling block 1416390: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416400.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416400.0 ~~~
+
+~~~ Settling block 1416400: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416404.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416404.2 ~~~
+
+~~~ Settling block 1416404: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416409.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416409.2 ~~~
+
+~~~ Settling block 1416409: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416412.9 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416412.9 ~~~
+
+~~~ Settling block 1416412: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416414.3 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416414.3 ~~~
+
+~~~ Settling block 1416414: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416421.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416421.2 ~~~
+
+~~~ Settling block 1416421: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416447.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416447.2 ~~~
+
+~~~ Settling block 1416447: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416463.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416463.0 ~~~
+
+~~~ Settling block 1416463: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416467.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416467.0 ~~~
+
+~~~ Settling block 1416467: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416469.5 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416469.5 ~~~
+
+~~~ Settling block 1416469: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416476.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416476.1 ~~~
+
+~~~ Settling block 1416476: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416479.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416479.1 ~~~
+
+~~~ Settling block 1416479: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416482.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416482.0 ~~~
+
+~~~ Settling block 1416482: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416500.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416500.1 ~~~
+
+~~~ Settling block 1416500: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416502.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416502.0 ~~~
+
+~~~ Settling block 1416502: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1416505.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1416505.1 ~~~
+
+~~~ Settling block 1416505: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1419277.8 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1419277.8 ~~~
+
+~~~ Settling block 1419277: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1419307.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1419307.0 ~~~
+
+~~~ Settling block 1419307: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1419327.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1419327.4 ~~~
+
+~~~ Settling block 1419327: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+0: 1419357 3
+1: 1419363 10
+2: 1419366 4
+3: 1419370 2
+4: 1424843 1
+5: 1424854 0
+6: 1498170 1
+7: 1498178 4
+8: 1498190 15
+9: 1511000 4
+10: 1511626 4
+11: 1600982 14
+12: 1601428 0
+13: 1601438 17
+14: 1601439 0
+15: 1609558 31
+16: 1612636 10
+17: 1612640 3
+18: 1612703 4
+19: 1612737 1
+
+------------------------------------
+~~~ Entering: 1419357.3 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1419357.3 ~~~
+
+~~~ Settling block 1419357: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1419363.10 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1419363.10 ~~~
+
+~~~ Settling block 1419363: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1419366.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1419366.4 ~~~
+
+~~~ Settling block 1419366: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1419370.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1419370.2 ~~~
+
+~~~ Settling block 1419370: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1424843.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1424843.1 ~~~
+
+~~~ Settling block 1424843: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1424854.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1424854.0 ~~~
+
+~~~ Settling block 1424854: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1498170.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1498170.1 ~~~
+
+~~~ Settling block 1498170: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1498178.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1498178.4 ~~~
+
+~~~ Settling block 1498178: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1498190.15 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1498190.15 ~~~
+
+~~~ Settling block 1498190: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1511000.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1511000.4 ~~~
+
+~~~ Settling block 1511000: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1511626.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1511626.4 ~~~
+
+~~~ Settling block 1511626: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1600982.14 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1600982.14 ~~~
+
+~~~ Settling block 1600982: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1601428.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1601428.0 ~~~
+
+~~~ Settling block 1601428: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1601438.17 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1601438.17 ~~~
+
+~~~ Settling block 1601438: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1601439.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1601439.0 ~~~
+
+~~~ Settling block 1601439: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1609558.31 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1609558.31 ~~~
+
+~~~ Settling block 1609558: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1612636.10 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1612636.10 ~~~
+
+~~~ Settling block 1612636: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1612640.3 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1612640.3 ~~~
+
+~~~ Settling block 1612640: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1612703.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1612703.4 ~~~
+
+~~~ Settling block 1612703: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1612737.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1612737.1 ~~~
+
+~~~ Settling block 1612737: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+0: 1625689 1
+1: 1625691 2
+2: 1625795 1
+3: 1626048 4
+4: 1631545 0
+5: 1636201 1
+6: 1636203 4
+7: 1636203 6
+8: 1636203 8
+9: 1642444 1
+10: 1666861 2
+11: 1672197 3
+12: 1720139 16
+13: 1720202 8
+14: 1729233 6
+15: 1729258 20
+16: 1735568 0
+17: 1735574 2
+18: 1735582 6
+19: 1735583 14
+
+------------------------------------
+~~~ Entering: 1625689.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1625689.1 ~~~
+
+~~~ Settling block 1625689: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1625691.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1625691.2 ~~~
+
+~~~ Settling block 1625691: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1625795.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1625795.1 ~~~
+
+~~~ Settling block 1625795: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1626048.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1626048.4 ~~~
+
+~~~ Settling block 1626048: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1631545.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1631545.0 ~~~
+
+~~~ Settling block 1631545: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1636201.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1636201.1 ~~~
+
+~~~ Settling block 1636201: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1636203.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1636203.4 ~~~
+
+------------------------------------
+~~~ Entering: 1636203.6 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1636203.6 ~~~
+
+------------------------------------
+~~~ Entering: 1636203.8 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1636203.8 ~~~
+
+~~~ Settling block 1636203: 0 statements in 3 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1642444.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1642444.1 ~~~
+
+~~~ Settling block 1642444: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1666861.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1666861.2 ~~~
+
+~~~ Settling block 1666861: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1672197.3 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1672197.3 ~~~
+
+~~~ Settling block 1672197: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1720139.16 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1720139.16 ~~~
+
+~~~ Settling block 1720139: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1720202.8 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1720202.8 ~~~
+
+~~~ Settling block 1720202: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1729233.6 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1729233.6 ~~~
+
+~~~ Settling block 1729233: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1729258.20 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1729258.20 ~~~
+
+~~~ Settling block 1729258: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1735568.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1735568.0 ~~~
+
+~~~ Settling block 1735568: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1735574.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1735574.2 ~~~
+
+~~~ Settling block 1735574: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1735582.6 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1735582.6 ~~~
+
+~~~ Settling block 1735582: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1735583.14 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1735583.14 ~~~
+
+~~~ Settling block 1735583: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+0: 1735614 2
+1: 1745163 42
+2: 1758084 15
+3: 1758106 3
+4: 1758197 0
+5: 1758707 4
+6: 1781931 9
+7: 1787293 3
+8: 1787299 0
+9: 1787310 3
+10: 1787380 1
+11: 1787496 0
+12: 1808177 56
+13: 1808178 0
+14: 1808179 28
+15: 1808183 1
+16: 1808186 1
+17: 1808188 4
+18: 1808188 19
+19: 1808190 1
+
+------------------------------------
+~~~ Entering: 1735614.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1735614.2 ~~~
+
+~~~ Settling block 1735614: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1745163.42 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1745163.42 ~~~
+
+~~~ Settling block 1745163: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1758084.15 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1758084.15 ~~~
+
+~~~ Settling block 1758084: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1758106.3 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1758106.3 ~~~
+
+~~~ Settling block 1758106: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1758197.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1758197.0 ~~~
+
+~~~ Settling block 1758197: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1758707.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1758707.4 ~~~
+
+~~~ Settling block 1758707: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1781931.9 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1781931.9 ~~~
+
+~~~ Settling block 1781931: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1787293.3 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1787293.3 ~~~
+
+~~~ Settling block 1787293: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1787299.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1787299.0 ~~~
+
+~~~ Settling block 1787299: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1787310.3 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1787310.3 ~~~
+
+~~~ Settling block 1787310: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1787380.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1787380.1 ~~~
+
+~~~ Settling block 1787380: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1787496.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1787496.0 ~~~
+
+~~~ Settling block 1787496: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1808177.56 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1808177.56 ~~~
+
+~~~ Settling block 1808177: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1808178.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1808178.0 ~~~
+
+~~~ Settling block 1808178: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1808179.28 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1808179.28 ~~~
+
+~~~ Settling block 1808179: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1808183.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1808183.1 ~~~
+
+~~~ Settling block 1808183: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1808186.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1808186.1 ~~~
+
+~~~ Settling block 1808186: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1808188.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1808188.4 ~~~
+
+------------------------------------
+~~~ Entering: 1808188.19 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1808188.19 ~~~
+
+~~~ Settling block 1808188: 0 statements in 2 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1808190.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1808190.1 ~~~
+
+~~~ Settling block 1808190: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+0: 1808191 0
+1: 1824733 11
+2: 1825065 4
+3: 1825065 34
+4: 1831390 2
+5: 1831586 1
+6: 1831627 2
+7: 1837710 1
+8: 1838061 4
+9: 1843656 2
+10: 1847563 13
+11: 1847566 0
+12: 1847571 0
+13: 1848799 9
+14: 1873077 2
+15: 1873086 8
+16: 1877751 1
+17: 1877769 0
+18: 1877801 0
+19: 1877841 7
+
+------------------------------------
+~~~ Entering: 1808191.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1808191.0 ~~~
+
+~~~ Settling block 1808191: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1824733.11 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1824733.11 ~~~
+
+~~~ Settling block 1824733: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1825065.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1825065.4 ~~~
+
+------------------------------------
+~~~ Entering: 1825065.34 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1825065.34 ~~~
+
+~~~ Settling block 1825065: 0 statements in 2 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1831390.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1831390.2 ~~~
+
+~~~ Settling block 1831390: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1831586.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1831586.1 ~~~
+
+~~~ Settling block 1831586: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1831627.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1831627.2 ~~~
+
+~~~ Settling block 1831627: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1837710.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1837710.1 ~~~
+
+~~~ Settling block 1837710: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1838061.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1838061.4 ~~~
+
+~~~ Settling block 1838061: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1843656.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1843656.2 ~~~
+
+~~~ Settling block 1843656: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1847563.13 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1847563.13 ~~~
+
+~~~ Settling block 1847563: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1847566.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1847566.0 ~~~
+
+~~~ Settling block 1847566: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1847571.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1847571.0 ~~~
+
+~~~ Settling block 1847571: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1848799.9 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1848799.9 ~~~
+
+~~~ Settling block 1848799: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1873077.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1873077.2 ~~~
+
+~~~ Settling block 1873077: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1873086.8 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1873086.8 ~~~
+
+~~~ Settling block 1873086: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1877751.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1877751.1 ~~~
+
+~~~ Settling block 1877751: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1877769.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1877769.0 ~~~
+
+~~~ Settling block 1877769: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1877801.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1877801.0 ~~~
+
+~~~ Settling block 1877801: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1877841.7 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1877841.7 ~~~
+
+~~~ Settling block 1877841: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+0: 1877876 6
+1: 1879935 2
+2: 1879938 5
+3: 1879964 11
+4: 1879972 7
+5: 1880062 1
+6: 1880065 1
+7: 1880084 0
+8: 1880134 1
+9: 1880316 1
+10: 1883695 0
+11: 1907497 0
+12: 1907608 3
+13: 1907673 1
+14: 1907931 1
+15: 1907987 4
+16: 1908067 1
+17: 1908149 4
+18: 1908679 1
+19: 1908735 2
+
+------------------------------------
+~~~ Entering: 1877876.6 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1877876.6 ~~~
+
+~~~ Settling block 1877876: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1879935.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1879935.2 ~~~
+
+~~~ Settling block 1879935: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1879938.5 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1879938.5 ~~~
+
+~~~ Settling block 1879938: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1879964.11 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1879964.11 ~~~
+
+~~~ Settling block 1879964: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1879972.7 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1879972.7 ~~~
+
+~~~ Settling block 1879972: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1880062.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1880062.1 ~~~
+
+~~~ Settling block 1880062: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1880065.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1880065.1 ~~~
+
+~~~ Settling block 1880065: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1880084.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1880084.0 ~~~
+
+~~~ Settling block 1880084: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1880134.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1880134.1 ~~~
+
+~~~ Settling block 1880134: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1880316.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1880316.1 ~~~
+
+~~~ Settling block 1880316: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1883695.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1883695.0 ~~~
+
+~~~ Settling block 1883695: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1907497.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1907497.0 ~~~
+
+~~~ Settling block 1907497: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1907608.3 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1907608.3 ~~~
+
+~~~ Settling block 1907608: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1907673.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1907673.1 ~~~
+
+~~~ Settling block 1907673: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1907931.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1907931.1 ~~~
+
+~~~ Settling block 1907931: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1907987.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1907987.4 ~~~
+
+~~~ Settling block 1907987: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1908067.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1908067.1 ~~~
+
+~~~ Settling block 1908067: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1908149.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1908149.4 ~~~
+
+~~~ Settling block 1908149: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1908679.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1908679.1 ~~~
+
+~~~ Settling block 1908679: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1908735.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1908735.2 ~~~
+
+~~~ Settling block 1908735: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+0: 1910228 5
+1: 1910243 11
+2: 1959092 8
+3: 1959112 3
+4: 2004436 0
+5: 2004446 38
+6: 2004592 2
+7: 2004605 1
+8: 2004741 8
+9: 2004821 4
+10: 2005397 12
+11: 2005824 1
+12: 2011093 6
+13: 2011103 1
+14: 2011110 0
+15: 2011183 1
+16: 2011205 0
+17: 2011246 8
+18: 2011264 6
+19: 2011269 21
+
+------------------------------------
+~~~ Entering: 1910228.5 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1910228.5 ~~~
+
+~~~ Settling block 1910228: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1910243.11 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1910243.11 ~~~
+
+~~~ Settling block 1910243: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1959092.8 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1959092.8 ~~~
+
+~~~ Settling block 1959092: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 1959112.3 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 1959112.3 ~~~
+
+~~~ Settling block 1959112: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2004436.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2004436.0 ~~~
+
+~~~ Settling block 2004436: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2004446.38 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2004446.38 ~~~
+
+~~~ Settling block 2004446: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2004592.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2004592.2 ~~~
+
+~~~ Settling block 2004592: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2004605.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2004605.1 ~~~
+
+~~~ Settling block 2004605: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2004741.8 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2004741.8 ~~~
+
+~~~ Settling block 2004741: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2004821.4 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2004821.4 ~~~
+
+~~~ Settling block 2004821: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2005397.12 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2005397.12 ~~~
+
+~~~ Settling block 2005397: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2005824.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2005824.1 ~~~
+
+~~~ Settling block 2005824: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2011093.6 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2011093.6 ~~~
+
+~~~ Settling block 2011093: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2011103.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2011103.1 ~~~
+
+~~~ Settling block 2011103: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2011110.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2011110.0 ~~~
+
+~~~ Settling block 2011110: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2011183.1 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2011183.1 ~~~
+
+~~~ Settling block 2011183: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2011205.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2011205.0 ~~~
+
+~~~ Settling block 2011205: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2011246.8 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2011246.8 ~~~
+
+~~~ Settling block 2011246: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2011264.6 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2011264.6 ~~~
+
+~~~ Settling block 2011264: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2011269.21 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2011269.21 ~~~
+
+~~~ Settling block 2011269: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+0: 2011274 16
+1: 2011318 2
+2: 2011322 20
+3: 2011944 6
+4: 2012014 5
+5: 2012125 3
+6: 2012139 0
+7: 2012176 2
+
+------------------------------------
+~~~ Entering: 2011274.16 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2011274.16 ~~~
+
+~~~ Settling block 2011274: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2011318.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2011318.2 ~~~
+
+~~~ Settling block 2011318: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2011322.20 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2011322.20 ~~~
+
+~~~ Settling block 2011322: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2011944.6 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2011944.6 ~~~
+
+~~~ Settling block 2011944: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2012014.5 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2012014.5 ~~~
+
+~~~ Settling block 2012014: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2012125.3 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2012125.3 ~~~
+
+~~~ Settling block 2012125: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2012139.0 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 0 unreconciled transfers
+~~~ Leaving: 2012139.0 ~~~
+
+~~~ Settling block 2012139: 0 statements in 1 transactions ~~~
+------------------------------------ 0 statements generated.
+
+
+------------------------------------
+~~~ Entering: 2012176.2 ~~~
+First pass: Fetching unreconciled transfers
+Fetched 1 unreconciled transfers
+Holding token statement for asset: 0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7
+~~~ Leaving: 2012176.2 ~~~
+
+~~~ Settling block 2012176: 1 statements in 1 transactions ~~~
+Group: 0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7 block: 2012176 statements: 1 claimed: -1 real: -1
+Discrepancy detected for 0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7 at block 2012176 running: 4 chain: 3
+  located at 1211232: -1, wrong parties named
+Block 2012176 is prior to deployment (10000835) of Uniswap V2. No other source for tokens prior to UniSwap
+===================================================
+Previous:               2012139 0 ( true )
+Current:                2012176 2 ( true )
+Next:                   2012177 0 ( true )
+accountedFor:           0xd1220a0cf47c7b9be7a2e6ba89f429762e7b9adb
+sender:                 0xd1220a0cf47c7b9be7a2e6ba89f429762e7b9adb  ==>  0xd1ccfbf0a0dc2a9ed8a496b07e81dd8ecd7cb00e
+asset:                  0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7 (🦄) decimals: 18
+hash:                   0x852a9c3c14029d6f22854bc6265dacf4dc4837bd4a9ebf51af86bf00dba479c2
+timestamp:              1470346235
+blockNumber:            2012176.2.0
+priceSource:            0 (token-not-priced-pre-uni)
+--------------------------------------------------- 
+Trial balance:
+   prevBal:             0.000000000000000004
+   begBal:              0.000000000000000004 (0)
+   totalIn:             0
+   totalOut:            0.000000000000000002
+   amountNet:           -0.000000000000000002
+                       ======================= 
+   endBal:              0.000000000000000002 (0)
+   endBalCalc:          0.000000000000000002
+--------------------------------------------------- 
+   amountOut:           0.000000000000000001
+   correctBegBalOut:    0.000000000000000001
+   correctingReasons:   begBalOut
+   material:            true
+   reconciled:          true
+---------------------------------------------------
+------------------------------------ 1 statements generated.
+
+0xd1220a0cf47c7b9be7a2e6ba89f429762e7b9adb: 2 statements, 1 with corrections (begBal: 1)
+{
+  "data": [
+    {
+      "accountedFor": "0xd1220a0cf47c7b9be7a2e6ba89f429762e7b9adb",
+      "amountIn": "2",
+      "amountNet": "2",
+      "asset": "0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7",
+      "assetName": "Unicorns",
+      "begBal": "2",
+      "blockNumber": 1211210,
+      "date": "2016-03-24 23:04:11 UTC",
+      "decimals": 18,
+      "endBal": "4",
+      "endBalCalc": "4",
+      "logIndex": 3,
+      "priceSource": "token-not-priced-pre-uni",
+      "recipient": "0xd1220a0cf47c7b9be7a2e6ba89f429762e7b9adb",
+      "reconciled": true,
+      "sender": "0xfb6916095ca1df60bb79ce92ce3ea74c37c5d359",
+      "senderName": "Ethereum Foundation (Tip Jar)",
+      "spotPrice": "0",
+      "symbol": "🦄",
+      "timestamp": 1458860651,
+      "totalIn": "2",
+      "totalOut": "0",
+      "transactionHash": "0xf6889939e7989a5ef42c4873dde91b86467be214b0db6087d7e8a8d30689b556",
+      "transactionIndex": 4
+    },
+    {
+      "accountedFor": "0xd1220a0cf47c7b9be7a2e6ba89f429762e7b9adb",
+      "amountNet": "-2",
+      "amountOut": "1",
+      "asset": "0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7",
+      "assetName": "Unicorns",
+      "begBal": "4",
+      "blockNumber": 2012176,
+      "correctBegBalOut": "1",
+      "correctingReasons": "begBalOut",
+      "date": "2016-08-04 21:30:35 UTC",
+      "decimals": 18,
+      "endBal": "2",
+      "endBalCalc": "2",
+      "logIndex": 0,
+      "priceSource": "token-not-priced-pre-uni",
+      "recipient": "0xd1ccfbf0a0dc2a9ed8a496b07e81dd8ecd7cb00e",
+      "reconciled": true,
+      "sender": "0xd1220a0cf47c7b9be7a2e6ba89f429762e7b9adb",
+      "spotPrice": "0",
+      "symbol": "🦄",
+      "timestamp": 1470346235,
+      "totalIn": "0",
+      "totalOut": "2",
+      "transactionHash": "0x852a9c3c14029d6f22854bc6265dacf4dc4837bd4a9ebf51af86bf00dba479c2",
+      "transactionIndex": 2
+    }
+  ],
+  "meta": {
+    "client": "0xdeadbeef",
+    "finalized": "0xdeadbeef",
+    "staging": "0xdeadbeef",
+    "ripe": "0xdeadbeef",
+    "unripe": "0xdeadbeef",
+    "chainId": 1,
+    "networkId": 1,
+    "chain": "mainnet"
+  }
+}
